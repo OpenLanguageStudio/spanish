@@ -29,7 +29,7 @@ Every page follows the same order. A short lead says what the topic is. The sect
 
 In the examples, the words a section is about are marked. A coloured dotted underline marks a part of speech, such as a verb or a preposition. Shading marks a role in the sentence, such as a case. Only the words the section is about are marked, never the whole sentence.
 
-A section can end with a track, marked *Hear it in practice*: about twenty sentences that use what the section teaches, read by one of the course's presenters. The page closes with a *Summary* of the key points and the most common mistakes, then *Related articles* on the same subject.
+A section can end with a track: about twenty sentences that use what the section teaches, read by one of the course's presenters. The page closes with a *Summary* of the key points and the most common mistakes, then *Related articles* on the same subject.
 
 ## Learning with the app
 

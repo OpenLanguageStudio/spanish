@@ -1,9 +1,36 @@
-# The grammar terms of the Spanish coursebook. Each has one entry on the
-# Terminology page, and the first use of it in an article's prose is written
-# with the {term} role. See the format in the shared list,
-# ol/authoring/glossary-terms.yml in the open-language package.
+# The grammar terms of the Spanish coursebook, on top of the shared list in
+# ol/authoring/glossary-terms.yml in the open-language package. Each has one
+# entry on the Glossary page, and the first use of it in an article's prose
+# is written with the {term} role.
 #
 # Matching is literal, so a word with an everyday meaning stays off the list:
-# `dative case` rather than `case`, `verb stem` rather than a bare `ending`.
+# `stem-changing verb` rather than `change`, `written accent` rather than a
+# bare `accent`. Agreement is explained under gender, not listed, because
+# "agree" is an everyday word.
 
-terms: []
+terms:
+  # Parts of speech
+  - reflexive pronoun
+  - contraction
+
+  # Articles and determiners
+  - definite article
+  - indefinite article
+  - possessive adjective
+  - demonstrative adjective
+
+  # Gender and number
+  - gender
+  - masculine
+  - feminine
+
+  # Spelling
+  - written accent
+
+  # Verbs
+  - term: verb stem
+    forms: [stem, stems]
+  - regular verb
+  - irregular verb
+  - stem-changing verb
+  - reflexive verb
