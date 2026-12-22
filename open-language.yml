@@ -3,3 +3,9 @@ language_code: es
 title: "Open Language - Spanish"
 description: "Learn Spanish with Open Language. Free, open-source, and community-driven language learning resources for all levels."
 author: "Open Language Team"
+
+# The tab labels of the two registers, formal first (ES-W1).
+register_tabs: ["Formal (usted)", "Informal (tú)"]
+
+# Presenters (the voices that speak the tracks) live in the Open Language app,
+# which is their only source of truth. None are kept here.
