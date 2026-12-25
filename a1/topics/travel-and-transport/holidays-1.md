@@ -5,7 +5,7 @@ skills: [a1-everyday-words, a1-shops-and-services]
 myst:
   html_meta:
     description: "Spanish words for holidays, from el viaje and el hotel to la playa and la montaña, and the verbs viajar, reservar, visitar and quedarse."
-    keywords: "holidays, travel, spanish nouns, vacaciones, hotel, maleta, playa, reservar, viajar"
+    keywords: "holidays, travel, vacaciones, hotel, maleta, playa, reservar, viajar"
     "property=og:title": "Holidays"
     "property=og:description": "Spanish words for holidays, from el viaje and el hotel to la playa and la montaña, and the verbs viajar, reservar, visitar and quedarse."
     "property=og:type": "article"

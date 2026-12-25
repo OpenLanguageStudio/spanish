@@ -5,7 +5,7 @@ skills: [a1-everyday-words, a1-get-around]
 myst:
   html_meta:
     description: "Spanish words on signs and in station announcements, from la entrada to el retraso, with abierto, cerrado and the door verbs empujar and tirar."
-    keywords: "signs, announcements, station, spanish nouns, entrada, salida, retraso, abierto, cerrado"
+    keywords: "signs, announcements, spanish nouns, entrada, salida, retraso, abierto, cerrado"
     "property=og:title": "Signs and announcements"
     "property=og:description": "Spanish words on signs and in station announcements, from la entrada to el retraso, with abierto, cerrado and the door verbs empujar and tirar."
     "property=og:type": "article"
