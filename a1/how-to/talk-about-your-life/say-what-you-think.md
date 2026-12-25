@@ -15,9 +15,9 @@ myst:
 (a1-how-to-say-what-you-think)=
 # Say what you think
 
-Opinions in Spanish start with *Creo que …* ("I think that …"). A short judgement follows: *Creo que es muy interesante*. *Yo también* and *Yo tampoco* agree, and *No estoy de acuerdo* does not.
+Opinions in Spanish start with *Creo que …* ("I think that …"). *Yo también* and *Yo tampoco* agree, and *No estoy de acuerdo* does not.
 
-Two small words carry most of an opinion at A1. *Muy* ("very") goes before the judgement (*muy bueno*, *muy caro*), and *porque* ("because") adds one reason. Agreeing with a statement uses *yo también* and *yo tampoco*, as in [*también* and *tampoco*](#a1-grammar-sentences-negacion-tambien-y-tampoco). Agreeing with a like uses *A mí también*, which is on [Talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes).
+Two small words are part of most opinions at A1. *Muy* ("very") goes before the judgement (*muy bueno*, *muy caro*), and *porque* ("because") adds one reason. Agreeing with a statement uses *yo también* and *yo tampoco*, as in [*también* and *tampoco*](#a1-grammar-sentences-negacion-tambien-y-tampoco). Agreeing with a like uses *A mí también*, which is on [Talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes).
 
 ## Giving an opinion
 
@@ -25,7 +25,7 @@ Two small words carry most of an opinion at A1. *Muy* ("very") goes before the j
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Creo que … \| I think that …` | always followed by *que*: *Creo que es caro* |
+| {stack}`Creo que … \| I think that …` | before a sentence, always with *que*: *Creo que es caro* |
 | {stack}`Pienso que … \| I think that …` | the same meaning; *creo que* is more common |
 | {stack}`Creo que sí. / Creo que no. \| I think so. / I don't think so.` | short answers to a yes-or-no question |
 | {stack}`No creo. \| I don't think so.` | fixed phrase; never *No creo que* + a sentence at A1 |
@@ -86,7 +86,7 @@ El mercado es muy bonito, ¿no?
 Es una película muy interesante, ¿no?
 : It's a very interesting film, isn't it?
 
-Sí, creo que es muy bueno.
+Sí, creo que es muy buena.
 : Yes, I think it's very good.
 :::
 
