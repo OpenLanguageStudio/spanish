@@ -169,8 +169,8 @@ Normalmente ceno a las diez.
 Sarah cena poco por la noche.
 : Sarah eats little at night.
 
-Las cenas en España son tarde.
-: Dinners in Spain are late.
+En España cenamos tarde.
+: In Spain we have dinner late.
 
 A veces cenamos con amigos en casa.
 : Sometimes we have dinner with friends at home.

@@ -82,8 +82,8 @@ Mi madre y Miguel alquilan el piso.
 En Madrid mucha gente alquila su casa.
 : In Madrid a lot of people rent their home.
 
-Mi amiga Ana alquila una habitación en Vallecas.
-: My friend Ana rents a room in Vallecas.
+La hermana de mi amiga Ana alquila una habitación en Vallecas.
+: My friend Ana's sister rents a room in Vallecas.
 
 En mi piso hay tres habitaciones.
 : In my flat there are three bedrooms.

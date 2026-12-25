@@ -217,14 +217,14 @@ Yo no vendo nada, solo compro.
 Compro el pan en la tienda de la esquina.
 : I buy the bread at the shop on the corner.
 
-Mis alumnos compran caramelos en la tienda del colegio.
-: My pupils buy sweets at the school shop.
+Mis alumnos compran caramelos en la tienda de al lado del colegio.
+: My pupils buy sweets at the shop next to the school.
 
 Mi hijo Pablo compra pasta, y yo compro verdura.
 : My son Pablo buys pasta, and I buy vegetables.
 
-Con la compra de la semana voy a casa.
-: With the week's shopping I go home.
+Con la compra de la semana vuelvo a casa.
+: With the week's shopping I go back home.
 :::
 
 ## Related articles

@@ -30,7 +30,7 @@ myst:
 | {stack}`la ración \| the portion, the plate to share` | {stack}`las raciones \| the portions` |
 | {stack}`el bocadillo \| the sandwich (in a bread roll)` | {stack}`los bocadillos \| the sandwiches` |
 | {stack}`la tostada \| the toast, the slice of toast` | {stack}`las tostadas \| the slices of toast` |
-| {stack}`la caña \| the small draught beer`² | {stack}`las cañas \| the small draught beers` |
+| {stack}`la caña \| the small draught beer` | {stack}`las cañas \| the small draught beers` |
 | {stack}`el café solo \| the black coffee` | {stack}`los cafés solos \| the black coffees` |
 | {stack}`el café con leche \| the white coffee` | {stack}`los cafés con leche \| the white coffees` |
 | {stack}`el cortado \| the coffee with a drop of milk` | {stack}`los cortados \| the coffees with a drop of milk` |
@@ -40,8 +40,6 @@ myst:
 | {stack}`la propina \| the tip` | {stack}`las propinas \| the tips` |
 
 ¹ A set lunch at a fixed price, with a first course, a second course and a dessert or coffee.
-
-² A small glass of draught beer.
 
 ### Verbs
 
