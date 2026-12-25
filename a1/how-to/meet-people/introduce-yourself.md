@@ -15,9 +15,9 @@ myst:
 (a1-how-to-introduce-yourself)=
 # Introduce yourself
 
-To introduce yourself in Spanish, a speaker gives a name, a place of origin and a place of residence. *Me llamo …* and *Soy de …* carry most of it. Asking the same three things back keeps the talk going.
+To introduce yourself in Spanish, a speaker gives a name, a place of origin and a home, then asks the same things back.
 
-Two sentences start almost every introduction: *Me llamo …* or *Soy …* for the name, then *Soy de …* for the origin. The word for "I", *yo*, is usually left out, because the verb ending already shows the speaker ([Personal pronouns](#a1-grammar-small-words-pronombres-personales-sin-pronombre) explains when *yo* stays). *Soy Sam* is therefore a complete sentence.
+Two sentences start almost every introduction: *Me llamo …* or *Soy …* for the name, then *Soy de …* for the origin. The word for "I", *yo*, is usually left out, because the verb ending already shows the speaker. *Yo* stays only for [emphasis or contrast](#a1-grammar-small-words-pronombres-personales-sin-pronombre). *Soy Sam* is therefore a complete sentence.
 
 ## Name, origin and home
 
@@ -233,7 +233,7 @@ Mucho gusto.
 :::{admonition} Common mistakes
 :class: caution
 
-- Writing a nationality with a capital letter, as English does: in Spanish it takes small letters (see [capital letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas)), so it is **Soy inglés**.
+- Writing a nationality with a capital letter, as English does: Spanish writes nationalities with [small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas), so it is **Soy inglés**.
 - Saying *Encantado* as a woman: the ending agrees with the speaker, so a woman says **Encantada**.
 - Starting every sentence with *yo*: the verb already shows the speaker, so it is **Me llamo Ana. Vivo en Madrid.**
 :::
