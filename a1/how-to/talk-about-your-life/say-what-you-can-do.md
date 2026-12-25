@@ -15,13 +15,13 @@ myst:
 (a1-how-to-say-what-you-can-do)=
 # Say what you can do
 
-Skills in Spanish take *saber* and an infinitive: *Sé nadar*, *No sé cocinar*. Being able to do something right now takes *poder*: *Hoy no puedo*.
+Skills in Spanish take *saber* and an infinitive, as in *Sé nadar*. Being able to do something right now takes *poder*.
 
-A skill that someone has learned is *saber* + {term}`infinitive` ([*saber*](#a1-grammar-verbs-saber-y-conocer)). Whether something is possible now is *poder* + infinitive ([*poder*](#a1-grammar-verbs-verbos-con-infinitivo-poder)). *Sé* and *juego* are forms of [irregular verbs](#a1-grammar-verbs-verbos-irregulares). Likes belong to [Talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes).
+A skill that someone has learned is [*saber*](#a1-grammar-verbs-saber-y-conocer) + {term}`infinitive`. Whether something is possible now is [*poder*](#a1-grammar-verbs-verbos-con-infinitivo-poder) + infinitive: *Hoy no puedo*. *Sé* and *juego* are forms of [irregular verbs](#a1-grammar-verbs-verbos-irregulares). Likes belong to [Talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes).
 
 ## Skills
 
-*Un poco*, *bastante bien* and *muy bien* come after the infinitive: *Sé nadar un poco*. For sports and instruments, Spanish does not use *saber*. A sport takes *jugar al* + sport (*Juego al fútbol*), and an instrument takes *tocar la* + instrument (*Toco la guitarra*). Languages are on [Talk about learning Spanish](#a1-how-to-talk-about-learning-spanish).
+*Un poco*, *bastante bien* and *muy bien* come after the infinitive: *Sé nadar un poco*. A sport or an instrument that someone plays often needs no *saber*. A sport takes *jugar al* + sport (*Juego al fútbol*), and an instrument takes *tocar* + instrument (*Toco la guitarra*). Languages are on [Talk about learning Spanish](#a1-how-to-talk-about-learning-spanish).
 
 | Phrase | Notes |
 |---|---|
@@ -31,7 +31,7 @@ A skill that someone has learned is *saber* + {term}`infinitive` ([*saber*](#a1-
 | {stack}`Sé nadar bastante bien. \| I can swim quite well.` | *bastante bien* is "quite well" |
 | {stack}`Sé nadar muy bien. \| I can swim very well.` | *muy bien* is "very well" |
 | {stack}`Juego al fútbol. \| I play football.` | sports take *jugar al* (the same for tennis: *al tenis*) |
-| {stack}`Toco la guitarra. \| I play the guitar.` | instruments take *tocar la*, never *jugar* |
+| {stack}`Toco la guitarra. \| I play the guitar.` | instruments take *tocar*, never *jugar* |
 | {stack}`¿Sabes nadar? \| Can you swim?` | to a friend; polite: *¿Sabe nadar?* |
 
 :::{audio-examples}
@@ -128,7 +128,7 @@ Sé nadar, pero hoy no puedo.
 :mode: examples
 :presenters: valeria
 :title: ¿Sabes o puedes?
-:title-en: Can you, or can you?
+:title-en: Do you know how, or can you?
 :tags: leisure, sport
 
 Sé jugar al voleibol.
@@ -178,7 +178,7 @@ Sí, mañana puedo.
 
 - *Sé* + infinitive is a learned skill: *Sé nadar*, *No sé cocinar*. *Un poco*, *bastante bien* and *muy bien* come after it.
 - *Puedo* + infinitive is what is possible now: *Hoy no puedo*.
-- Sports take *jugar al* (*Juego al fútbol*) and instruments take *tocar la* (*Toco la guitarra*).
+- Sports take *jugar al* (*Juego al fútbol*) and instruments take *tocar* (*Toco la guitarra*).
 - *¿Sabes …?* asks a friend about a skill, and *¿Sabe …?* asks someone older or a stranger.
 :::
 
@@ -187,7 +187,6 @@ Sí, mañana puedo.
 
 - Saying *Puedo nadar* for a learned skill: *poder* means it is possible now ([*poder*](#a1-grammar-verbs-verbos-con-infinitivo-poder)), so a skill is **Sé** nadar.
 - Using *jugar* for an instrument: only a game takes *jugar*, so it is **Toco** la guitarra.
-- Leaving out *al* with a sport: *jugar* needs it, so it is *Juego **al** fútbol*.
 :::
 
 ## Related articles
