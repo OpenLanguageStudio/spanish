@@ -89,20 +89,20 @@ Las tostadas de la carta llevan tomate o jamón.
 Una tostada con aceite cuesta poco, y el café también.
 : A toast with oil costs little, and so does the coffee.
 
-Mi bar tiene una carta pequeña.
-: My bar has a small menu.
+Nuestro bar tiene una carta pequeña.
+: Our bar has a small menu.
 
 Las cartas están en las mesas.
 : The menus are on the tables.
 
 La carta del restaurante de la esquina es muy larga.
-: The menu at the restaurant across the street is very long.
+: The menu at the restaurant on the corner is very long.
 
 Hay tres restaurantes en mi calle.
 : There are three restaurants on my street.
 
 El restaurante de enfrente tiene un menú del día muy bueno.
-: That restaurant has a very good set lunch.
+: The restaurant opposite has a very good set lunch.
 
 Los menús del día son baratos y llevan pan y bebida.
 : The set lunches are cheap and come with bread and a drink.
@@ -122,7 +122,7 @@ De segundo plato quiero pescado.
 Los segundos platos son de carne o de pescado.
 : The second courses are meat or fish dishes.
 
-Para el postre pido flan o fruta.
+De postre pido flan o fruta.
 : For dessert I order flan or fruit.
 
 Los postres de mi abuela son muy buenos.
@@ -146,8 +146,8 @@ Una ración de croquetas es para compartir.
 Pablo y yo pedimos dos raciones de patatas bravas.
 : Pablo and I order two portions of patatas bravas.
 
-Las raciones son grandes, y las compartimos.
-: The portions are big, and we share them.
+Las raciones son grandes, y siempre compartimos.
+: The portions are big, and we always share.
 
 Yo comparto la ración con mi amigo.
 : I share the portion with my friend.
@@ -188,8 +188,8 @@ Los vinos blancos están muy fríos.
 Un cliente pide la cuenta.
 : A customer asks for the bill.
 
-Las cuentas de mi bar son siempre claras.
-: The bills in my bar are always clear.
+Las cuentas de nuestro bar son siempre claras.
+: The bills in our bar are always clear.
 
 La cuenta es de veintidós euros.
 : The bill is twenty-two euros.
@@ -200,8 +200,8 @@ Hoy invito yo.
 Mi abuelo siempre invita a toda la familia.
 : My grandfather always treats the whole family.
 
-Es mi cumpleaños y mis amigos invitan a una caña.
-: It is my birthday and my friends are buying the beers.
+Es mi cumpleaños y mis amigos me invitan a una caña.
+: It is my birthday and my friends treat me to a small beer.
 
 La propina no es obligatoria en España.
 : Tipping is not compulsory in Spain.
@@ -218,8 +218,8 @@ Esta noche pido un bocadillo y un vino blanco.
 El jueves invito a Pablo a una ración de jamón.
 : On Thursday I'm treating Pablo to a portion of ham.
 
-Mi bar es pequeño, pero siempre hay gente.
-: My bar is small, but there are always people.
+Nuestro bar es pequeño, pero siempre hay gente.
+: Our bar is small, but there are always people.
 
 Aquí pedimos, compartimos y pagamos rápido.
 : Here we order, share and pay quickly.
