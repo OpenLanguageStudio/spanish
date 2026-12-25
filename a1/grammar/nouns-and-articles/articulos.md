@@ -17,7 +17,7 @@ myst:
 
 Spanish has two kinds of article: *el, la, los, las* for "the", and *un, una, unos, unas* for "a" and "some". Spanish articles agree with their noun.
 
-Both kinds take the {term}`gender` and the number of the noun that follows, so each noun has its own set of four forms. The [nouns page](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero) shows how the gender of a noun is learned. For example,
+Both kinds take the {term}`gender` and the number of the noun that follows, so each kind of article has four forms. The [nouns page](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero) shows how the gender of a noun is learned. For example,
 
 :::{ol-examples}
 :presenters: sarah
@@ -74,7 +74,7 @@ Los pacientes llegan a las nueve.
 : The patients arrive at nine.
 
 Las sillas están en la sala.
-: The chairs are in the waiting room.
+: The chairs are in the room.
 
 El metro está cerca.
 : The metro is nearby.
@@ -183,7 +183,7 @@ Tengo unos libros en casa.
 :::{subtitle} to the & of the
 :::
 
-Two small words join with *el* into one, a {term}`contraction`: *a* + *el* = *al*, and *de* + *el* = *del*. It is *Voy al cine* and *Salgo del colegio*, never *a el* or *de el*. The other forms stay apart: *a la*, *a los*, *a las*, *de la*, *de los*, *de las*. The contraction is only for the article, so *él* "he" keeps its own words: *El libro es de él*. The page on [prepositions](#a1-grammar-small-words-preposiciones) covers *a* and *de*.
+Two small words join with *el* into one, a {term}`contraction`: *a* + *el* = *al*, and *de* + *el* = *del*. It is *Voy al cine* and *Salgo del instituto*, never *a el* or *de el*. The other forms stay apart: *a la*, *a los*, *a las*, *de la*, *de los*, *de las*. The contraction is only for the article, so *a* and *de* stay apart before *él* "he": *El libro es de él*. The page on [prepositions](#a1-grammar-small-words-preposiciones) covers *a* and *de*.
 
 :::{audio-examples}
 :track: a1/grammar/articulos-al-del
@@ -192,13 +192,13 @@ Two small words join with *el* into one, a {term}`contraction`: *a* + *el* = *al
 :title-en: To the and of the
 :tags: contraction
 
-Voy al colegio.
+Voy al instituto.
 : I go to school.
 
 Voy al cine con mis amigos.
 : I go to the cinema with my friends.
 
-Salgo del colegio a las dos.
+Salgo del instituto a las dos.
 : I leave school at two.
 
 Voy a la biblioteca.
@@ -210,7 +210,7 @@ Vamos al centro.
 Voy a ir al cine.
 : I'm going to go to the cinema.
 
-La profesora del colegio es simpática.
+La profesora del instituto es simpática.
 : The teacher at the school is nice.
 
 La página del libro es difícil.
@@ -246,7 +246,7 @@ Voy al parque con mi madre.
 :::{subtitle} Mr & Mrs
 :::
 
-Talking about someone takes the article: *El señor García es mi paciente*. Talking to someone does not: *Buenos días, señor García*. The words that go with *usted* are on the page about [choosing *tú* or *usted*](#a1-how-to-choose-between-tu-and-usted).
+Talking about someone takes the article: *El señor García es mi paciente*. Talking to someone does not: *Buenos días, señor García*.
 
 :::{ol-examples}
 :presenters: sarah
@@ -274,7 +274,7 @@ La señora Rojas está en la consulta.
 :::{admonition} Common mistakes
 :class: caution
 
-- Writing the two words apart before *el*: the contraction is compulsory. *Voy a el cine* is wrong: Voy **al** cine. *Salgo de el colegio* is wrong: Salgo **del** colegio.
+- Writing the two words apart before *el*: the contraction is compulsory. *Voy a el cine* is wrong: Voy **al** cine. *Salgo de el instituto* is wrong: Salgo **del** instituto.
 - Using the article when speaking to someone: it belongs to talking about the person. *Hola, la señora Rojas* is wrong: Hola, señora Rojas.
 :::
 
