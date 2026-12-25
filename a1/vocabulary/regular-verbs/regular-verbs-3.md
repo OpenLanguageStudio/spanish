@@ -57,7 +57,7 @@ Los niños aprenden a nadar en verano.
 Quiero aprender más del barrio.
 : I want to learn more about the neighbourhood.
 
-Escucho podcasts en el tren.
+Escucho pódcasts en el tren.
 : I listen to podcasts on the train.
 
 ¿Escuchas música en el metro?
@@ -69,7 +69,7 @@ Mi madre escucha la radio.
 Escuchamos a los vecinos en la calle.
 : We listen to the neighbours in the street.
 
-¿Escucháis podcasts?
+¿Escucháis pódcasts?
 : Do you listen to podcasts?
 
 Mis amigos escuchan música en el Rastro.
@@ -126,7 +126,7 @@ Recibimos visitas el domingo.
 ¿Recibís el correo en la oficina?
 : Do you get the post at the office?
 
-Los lectores reciben el boletín por correo.
+Los lectores reciben el boletín por correo electrónico.
 : The readers get the newsletter by email.
 
 Estudio mucho para mis artículos.
