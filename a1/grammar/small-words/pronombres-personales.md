@@ -289,7 +289,7 @@ Hoy estoy en casa.
 :class: caution
 
 - A pronoun in every sentence: it is not wrong, but it sounds heavy and insistent, because the ending already says "I". *Yo me llamo Sarah. Yo soy alemana. Yo vivo en Madrid.* sounds better as **Me llamo** Sarah. **Soy** alemana. **Vivo** en Madrid.
-- *él* or *ella* for a thing: *\*Él es caro.* said of a coffee → **Es** caro. (no pronoun for "it")
+- There is no pronoun for "it": *\*Él es caro.* said of a coffee → **Es** caro.
 :::
 
 ## Related articles
