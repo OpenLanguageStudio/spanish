@@ -184,12 +184,6 @@ Un abrazo fuerte.
 - For bad news, *Lo siento mucho* is enough.
 :::
 
-:::{admonition} Common mistakes
-:class: caution
-
-- Dropping the opening mark: Spanish [exclamations](#a1-grammar-sentences-preguntas-signos) start with *¡*, so it is **¡Felicidades!**.
-:::
-
 ## Related articles
 
 :::{related-articles}

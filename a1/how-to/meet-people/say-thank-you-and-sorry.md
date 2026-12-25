@@ -118,8 +118,8 @@ Perdón, mamá, llego tarde.
 Lo siento mucho, Sam.
 : I'm very sorry, Sam.
 
-Tranquila, mamá. No pasa nada.
-: Don't worry, Mum. It's nothing.
+Perdón por el ruido.
+: Sorry for the noise.
 :::
 
 :::{audio-examples}
@@ -190,7 +190,7 @@ Four short words attract attention or clear a way. *Perdone* and *perdona* come 
 | {stack}`Perdone. / Perdona. \| Excuse me.` | to get attention or to say sorry; formal / informal; fixed forms |
 | {stack}`Disculpe. / Disculpa. \| Excuse me.` | a little more formal; fixed forms |
 | {stack}`Oiga. / Oye. \| Excuse me. / Hey.` | to call someone; *oiga* can sound abrupt, so add *perdone*; fixed forms |
-| {stack}`Con permiso. \| Excuse me.` | to get past someone, on the metro or in a shop |
+| {stack}`Con permiso. \| Excuse me.` | to get past someone; understood everywhere, though in Spain *perdón* is just as common |
 
 :::::{tab-set}
 
