@@ -19,7 +19,7 @@ At the Spanish post office, *Correos*, a short exchange covers what is sent, whe
 
 ## At the counter
 
-*Quería enviar …* ("I'd like to send …") is the polite way to start. *Quería* is softer than *quiero*, and here it is a fixed phrase, learned whole. *Quiero enviar …* is also fine. The price question and the delivery question follow. Paying is covered in [Shop and pay](#a1-how-to-shop-and-pay).
+*Quería enviar …* ("I'd like to send …") is the polite way to start. *Quería* is softer than *quiero*, and here it is a fixed phrase, learned whole. *Quiero enviar …* is also fine. Paying is covered in [Shop and pay](#a1-how-to-shop-and-pay).
 
 :::{note}
 Staff at the counter are addressed with *usted*, so this page has no informal forms.
