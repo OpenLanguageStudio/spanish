@@ -81,8 +81,8 @@ Lucía
 :::{admonition} Common mistakes
 :class: caution
 
-- *Ser* for a place: where something is takes *estar*. *Soy en Granada* becomes *Estoy en Granada*. Learn more in [*Ser* and *estar*](#a1-grammar-verbs-ser-y-estar).
-- *Es* for the weather: Spanish uses the fixed phrase with *hace*. *Es calor* becomes *Hace calor*. Learn more in [Weather and seasons](#a1-topics-weather-and-seasons-1).
+- *Ser* for a place: where someone is takes [*estar*](#a1-grammar-verbs-ser-y-estar). *Soy en Granada* becomes *Estoy en Granada*.
+- *Es* for the weather: Spanish uses the [fixed phrase with *hace*](#a1-topics-weather-and-seasons-1). *Es calor* becomes *Hace calor*.
 :::
 
 ## Related articles
