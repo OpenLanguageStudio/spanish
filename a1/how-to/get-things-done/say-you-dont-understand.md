@@ -21,7 +21,7 @@ Native speakers often talk fast, and asking is normal. Nobody is offended by *¿
 
 ## Not understanding
 
-*No entiendo* works in every situation. *No le entiendo* ("I don't understand you", polite) and *No te entiendo* (to a friend) are fixed phrases here. *Hablo poco español* tells the other person to use simple words. The same phrases help on the phone, where there are no gestures: [Make a phone call](#a1-how-to-make-a-phone-call). *No comprendo* is correct too, but *No entiendo* is much more common in speech.
+*No entiendo* works in every situation. *No te entiendo* ("I don't understand you", to a friend) is a fixed phrase here. To someone addressed as *usted*, *Perdone, no entiendo* is the safe form. *Hablo poco español* tells the other person to use simple words. The same phrases help on the phone, where there are no gestures: [Make a phone call](#a1-how-to-make-a-phone-call). *No comprendo* is correct too, but *No entiendo* is much more common in speech.
 
 :::{important}
 A bare *¿Qué?* sounds abrupt. *¿Cómo?* or *¿Perdón?* asks for a repeat politely. To a friend, *¿Perdona?* is also common.
@@ -30,7 +30,7 @@ A bare *¿Qué?* sounds abrupt. *¿Cómo?* or *¿Perdón?* asks for a repeat pol
 | Phrase | Notes |
 |---|---|
 | {stack}`No entiendo. \| I don't understand.` | works with everyone |
-| {stack}`No le entiendo. \| I don't understand you.` | fixed phrase; polite (*usted*) |
+| {stack}`Perdone, no entiendo. \| Excuse me, I don't understand.` | polite (*usted*); *perdone* is a fixed form |
 | {stack}`No te entiendo. \| I don't understand you.` | fixed phrase; informal (*tú*) |
 | {stack}`¿Puede repetir, por favor? \| Can you repeat, please?` | polite (*usted*) |
 | {stack}`¿Puedes repetir? \| Can you repeat?` | informal (*tú*) |
@@ -44,8 +44,8 @@ A bare *¿Qué?* sounds abrupt. *¿Cómo?* or *¿Perdón?* asks for a repeat pol
 ::::{tab-item} Formal (usted)
 :::{ol-examples}
 :presenters: sam
-No le entiendo, lo siento.
-: I don't understand you, I'm sorry.
+Perdone, no entiendo.
+: Excuse me, I don't understand.
 
 ¿Puede repetir, por favor?
 : Can you repeat, please?
@@ -85,14 +85,14 @@ No entiendo.
 Lo siento, no entiendo.
 : I'm sorry, I don't understand.
 
-Hablo poco español.
-: I speak little Spanish.
+Hablo poco alemán.
+: I speak little German.
 
-Hablo poco español, pero entiendo un poco.
-: I speak little Spanish, but I understand a little.
+Hablo poco alemán, pero entiendo un poco.
+: I speak little German, but I understand a little.
 
-No le entiendo, lo siento.
-: I don't understand you, I'm sorry.
+Perdone, no entiendo.
+: Excuse me, I don't understand.
 
 ¿Puede repetir, por favor?
 : Can you repeat, please?
@@ -200,7 +200,7 @@ Muy bien, gracias.
 :::{admonition} Key points
 :class: note
 
-- *No entiendo* is the basic phrase. *No le entiendo* is polite and *No te entiendo* is for a friend.
+- *No entiendo* is the basic phrase. *Perdone, no entiendo* is polite and *No te entiendo* is for a friend.
 - Ask for a repeat with *¿Puede repetir, por favor?* or *¿Puedes repetir?*, and for a slower pace with *Más despacio, por favor*.
 - Use *¿Cómo?* or *¿Perdón?* to ask for a repeat. A bare *¿Qué?* sounds abrupt.
 - *¿Qué significa …?* and *¿Cómo se dice … en español?* check a word.

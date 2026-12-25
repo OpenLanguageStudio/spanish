@@ -194,12 +194,6 @@ Sí, claro, ¡adelante!
 - Say no softly with *No, mejor no* or *Aquí no, lo siento*, and give a reason if one helps.
 :::
 
-:::{admonition} Common mistakes
-:class: caution
-
-- Adding *a* after [*poder*](#a1-grammar-verbs-verbos-con-infinitivo-poder): the infinitive follows it directly. It is **¿Puedo pasar?**, not *¿Puedo a pasar?*.
-:::
-
 ## Related articles
 
 :::{related-articles}

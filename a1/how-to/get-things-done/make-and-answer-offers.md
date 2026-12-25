@@ -17,7 +17,7 @@ myst:
 
 To make an offer in Spanish, the question starts with *quieres* or *quiere*: *¿Quieres un café?*. The answer is a thank-you with *sí* or *no*.
 
-A first *no* is often only polite. In Spain the host usually asks again, and a guest can say yes the second time. Offers of help follow the same pattern. An invitation to an event is a different thing: [Invite someone and reply](#a1-how-to-invite-someone-and-reply) covers it. An offer is also the other side of a request: [Make and answer requests](#a1-how-to-make-and-answer-requests).
+An invitation to an event is a different thing: [Invite someone and reply](#a1-how-to-invite-someone-and-reply) covers it. An offer is also the other side of a request: [Make and answer requests](#a1-how-to-make-and-answer-requests).
 
 ## Offering
 
