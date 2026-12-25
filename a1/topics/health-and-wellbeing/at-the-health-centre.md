@@ -8,7 +8,7 @@ tags: ["health"]
 myst:
   html_meta:
     description: "Pablo goes to Dr Sarah Neumann at the health centre in Delicias with a fever and a cough. He asks her to repeat, and she tells him to rest."
-    keywords: "spanish, a1, situations, health centre, ¿qué te pasa?, tengo fiebre, estoy enfermo, más despacio, tienes que descansar"
+    keywords: "health centre, ¿qué te pasa?, tengo fiebre, estoy enfermo, más despacio, tienes que descansar"
     "property=og:title": "At the health centre"
     "property=og:description": "Pablo goes to Dr Sarah Neumann at the health centre in Delicias with a fever and a cough. He asks her to repeat, and she tells him to rest."
     "property=og:type": "article"
@@ -63,7 +63,7 @@ pablo: Vale. Gracias, Sarah.
 ## What to listen for
 
 - *¿Qué te pasa?* is how a doctor or a friend asks what is wrong.
-- *Estoy enfermo* and *Tengo fiebre*: *estar* for how you are, *tener* for the fever.
+- *Estoy enfermo* and *Tengo fiebre*: *estar* for a state, *tener* for the fever.
 - *Perdona, no te entiendo. ¿Puedes repetir? Más despacio, por favor* is the full request for a repeat.
 - *Tienes que descansar* gives advice with *tener que*.
 
