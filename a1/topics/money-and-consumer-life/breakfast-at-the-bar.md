@@ -8,7 +8,7 @@ tags: ["bars", "food and drink"]
 myst:
   html_meta:
     description: "Karim orders a café con leche and a tostada at Rubén's coffee bar in Malasaña, then pays in cash and leaves the change."
-    keywords: "spanish, a1, situations, breakfast at the bar, café con leche, tostada con tomate, ¿qué le pongo?, ¿me cobra?"
+    keywords: "breakfast at the bar, café con leche, tostada con tomate, ¿qué le pongo?, ¿me cobra?"
     "property=og:title": "Breakfast at the bar"
     "property=og:description": "Karim orders a café con leche and a tostada at Rubén's coffee bar in Malasaña, then pays in cash and leaves the change."
     "property=og:type": "article"
@@ -64,7 +64,7 @@ karim: Hasta mañana, Rubén.
 
 ## What to listen for
 
-- *¿Qué le pongo?* is how bar staff ask for your order.
+- *¿Qué le pongo?* is how bar staff ask for an order.
 - *¿Me pone un café con leche, por favor?* is how customers order in Spain.
 - *¿Me cobra, por favor?* asks to pay. Prices use *con*: *tres euros con veinte*.
 - *Quédese con el cambio* leaves the change as a tip.
