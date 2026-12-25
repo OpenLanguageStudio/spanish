@@ -36,8 +36,8 @@ ming: La máquina pregunta: ¿de ida o de ida y vuelta?
 karim: De ida y vuelta, claro.
 : Return, of course.
 
-ming: Son nueve euros.
-: That's nine euros.
+ming: Son veintidós euros.
+: That's twenty-two euros.
 
 karim: ¿A qué hora sale el próximo tren?
 : What time does the next train leave?
@@ -57,8 +57,8 @@ karim: ¿A qué hora llega?
 ming: A las nueve y media, más o menos.
 : At half past nine, more or less.
 
-ming: Escucha. Dice que el tren tiene un retraso de diez minutos.
-: Listen. It says the train has a ten-minute delay.
+ming: Oye, dice que el tren tiene un retraso de diez minutos.
+: Hey, it says the train has a ten-minute delay.
 
 karim: Entonces tenemos tiempo. Hoy hace mucho frío en la Sierra.
 : Then we have time. It's very cold in the Sierra today.
