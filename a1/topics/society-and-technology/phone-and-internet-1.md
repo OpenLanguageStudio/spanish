@@ -72,8 +72,8 @@ Mi móvil está siempre conmigo.
 Hay móviles muy baratos y móviles muy caros.
 : There are very cheap mobile phones and very expensive ones.
 
-Mis amigos y yo tenemos móviles nuevos.
-: My friends and I have new mobile phones.
+Mis amigos tienen móviles nuevos.
+: My friends have new mobile phones.
 
 Mi teléfono es viejo, pero funciona bien.
 : My telephone is old, but it works well.
