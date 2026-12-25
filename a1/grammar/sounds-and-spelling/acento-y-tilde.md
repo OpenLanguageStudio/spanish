@@ -92,7 +92,7 @@ Escucho la radio en casa.
 El doctor García es muy amable.
 : Dr García is very kind.
 
-Valeria estudia en el colegio.
+Valeria estudia en el instituto.
 : Valeria studies at school.
 :::
 
@@ -236,8 +236,8 @@ Tú eres de Madrid, y tu familia también.
 Tomo un té con leche.
 : I have a tea with milk.
 
-Sí, tengo un hermano.
-: Yes, I have a brother.
+Sí, tengo una hermana.
+: Yes, I have a sister.
 
 Sé que hablas español.
 : I know that you speak Spanish.
@@ -272,7 +272,7 @@ Tu casa es muy bonita.
 :::{admonition} Common mistakes
 :class: caution
 
-- Dropping the accent on a question word: it always carries it. *Que quieres?* is wrong: ¿**Qué** quieres?
+- Dropping the accent on a question word: it always carries it. *¿Que quieres?* is wrong: ¿**Qué** quieres?
 - Dropping the accent on a capital letter: capitals keep it. *Alvaro* is wrong: **Á**lvaro.
 - Using the wrong mark: Spanish has only the acute accent. *Café* is right and *cafè* is wrong.
 :::
