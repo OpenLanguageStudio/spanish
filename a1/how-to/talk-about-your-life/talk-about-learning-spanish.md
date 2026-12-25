@@ -17,7 +17,7 @@ myst:
 
 Learning Spanish comes up in most first conversations. *Hablo alemán* says which languages someone speaks, and *Estudio español para trabajar* says why they study.
 
-Languages are written with small letters: *inglés*, *español*, *alemán* ([small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas)). They go straight after *hablar*, with no article: *Hablo alemán*. When Spanish does not follow *hablar*, it takes an article: *El español es fácil*.
+Languages are written with [small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas): *inglés*, *español*, *alemán*. They go straight after *hablar*, with no article: *Hablo alemán*. At the start of a sentence, a language takes an article: *El español es fácil*.
 
 ## Languages
 
@@ -91,7 +91,7 @@ Hablo español con mi marido.
 
 ## Learning Spanish
 
-*Para* + {term}`infinitive` says the purpose: *Estudio español para trabajar* ("I study Spanish in order to work"). More on [Prepositions](#a1-grammar-small-words-preposiciones). Where someone studies takes *en* or *con*. Words for classes and school are in [School and classes](#a1-topics-school-and-classes-1). When a sentence is too fast to follow, [Say you don't understand](#a1-how-to-say-you-dont-understand) has the phrases.
+*Para* + {term}`infinitive` says the purpose: *Estudio español para trabajar* ("I study Spanish in order to work"). More on [Prepositions](#a1-grammar-small-words-preposiciones). Where or how someone studies takes *en* or *con*. Words for classes and school are in [School and classes](#a1-topics-school-and-classes-1). When a sentence is too fast to follow, [Say you don't understand](#a1-how-to-say-you-dont-understand) has the phrases.
 
 | Phrase | Notes |
 |---|---|
@@ -100,7 +100,7 @@ Hablo español con mi marido.
 | {stack}`Estudio en una academia. \| I study at a language school.` | *academia* is a private language school |
 | {stack}`Estudio con una app. \| I study with an app.` | *con* + the thing used |
 | {stack}`Estudio en un intercambio. \| I study in a language exchange.` | *intercambio*: two people teach each other their languages |
-| {stack}`Es fácil. / Es difícil. \| It's easy. / It's difficult.` | the thing comes first: *El español es fácil* |
+| {stack}`Es fácil. / Es difícil. \| It's easy. / It's difficult.` | also with the thing named: *El español es fácil* |
 | {stack}`La pronunciación es difícil. \| The pronunciation is difficult.` | the noun keeps its article |
 | {stack}`Soy principiante. \| I'm a beginner.` | the same for a man and a woman |
 
@@ -169,8 +169,8 @@ No soy principiante, pero a veces confundo ser y estar.
 ¿Es difícil el español?
 : Is Spanish difficult?
 
-El español es fácil, pero a veces es difícil.
-: Spanish is easy, but sometimes it's difficult.
+El español es bonito, pero a veces es difícil.
+: Spanish is beautiful, but sometimes it's difficult.
 :::
 
 ## Summary
