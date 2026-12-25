@@ -91,9 +91,6 @@ Vivo en Arganzuela.
 ¿Cuánto cuesta ir al aeropuerto?
 : How much does it cost to go to the airport?
 
-Cuesta unos treinta euros.
-: It costs about thirty euros.
-
 ¿Cuánto cuesta ir a Arganzuela?
 : How much does it cost to go to Arganzuela?
 

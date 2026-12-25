@@ -21,7 +21,7 @@ To ask for directions in Spanish, one polite question is enough: *Perdone, ¿dó
 
 ## Asking the way
 
-A stranger gets *usted*: *Perdone* opens the question. A friend gets *tú*. Before *el*, the word *a* joins with it into *al*: *¿Para ir al museo?* The contraction is in [*al* and *del*](#a1-grammar-nouns-and-articles-articulos-al-y-del).
+A stranger gets *usted*: *Perdone* opens the question. Before *el*, the word *a* joins with it into *al*: *¿Para ir al museo?* The contraction is in [*al* and *del*](#a1-grammar-nouns-and-articles-articulos-al-y-del).
 
 | Phrase | Notes |
 |---|---|
