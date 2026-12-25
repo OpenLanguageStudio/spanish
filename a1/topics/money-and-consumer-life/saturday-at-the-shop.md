@@ -7,10 +7,10 @@ skills: ["a1-shops-and-services", "a1-meet-people"]
 tags: ["shopping", "numbers"]
 myst:
   html_meta:
-    description: "Patricia buys tomatoes, lemons, mandarins and cilantro by the kilo at Ming's parents' grocery shop in Usera, asks the prices and pays by card."
+    description: "Patricia buys cilantro, and tomatoes, lemons and mandarins by the kilo, at Ming's parents' grocery shop in Usera, asks the prices and pays by card."
     keywords: "grocery shop, ¿qué desea?, ¿cuánto cuestan?, ¿cuánto es todo?, medio kilo, ¿puedo pagar con tarjeta?"
     "property=og:title": "Saturday at the shop"
-    "property=og:description": "Patricia buys tomatoes, lemons, mandarins and cilantro by the kilo at Ming's parents' grocery shop in Usera, asks the prices and pays by card."
+    "property=og:description": "Patricia buys cilantro, and tomatoes, lemons and mandarins by the kilo, at Ming's parents' grocery shop in Usera, asks the prices and pays by card."
     "property=og:type": "article"
     author: "Open Language - Spanish"
 ---
@@ -18,7 +18,7 @@ myst:
 (a1-topics-saturday-at-the-shop)=
 # Saturday at the shop
 
-On Saturdays Ming helps in his parents' grocery shop in Usera. Patricia comes in for cilantro, tomatoes and fruit, asks the prices, adds up what she owes and pays by card.
+On Saturdays Ming helps in his parents' grocery shop in Usera. Patricia comes in for cilantro, tomatoes and fruit, asks the prices and the total, and pays by card.
 
 :::{audio-examples}
 :track: a1/topics/saturday-at-the-shop
