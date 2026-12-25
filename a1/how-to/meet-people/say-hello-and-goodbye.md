@@ -295,7 +295,6 @@ Buenas noches, mamá. Hasta mañana.
 :class: caution
 
 - Saying *buenas noches* at six in the evening: *buenas tardes* lasts until dinner time in Spain, so it is **Buenas tardes**.
-- Saving *hasta luego* for a meeting later the same day: it is a general goodbye, so **Hasta luego** also closes a talk with a shopkeeper.
 :::
 
 ## Related articles

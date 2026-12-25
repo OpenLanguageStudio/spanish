@@ -46,7 +46,7 @@ Soy australiano.
 : I'm Australian.
 :::
 
-*Mi nombre es …* also exists. It is correct, but it sounds stiff in speech and appears mostly in written forms.
+*Mi nombre es …* also exists. It is correct, but it sounds formal in speech.
 
 :::{audio-examples}
 :track: a1/how-to/introduce-yourself
