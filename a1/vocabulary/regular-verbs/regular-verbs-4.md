@@ -42,8 +42,8 @@ Subo por las escaleras en Legazpi.
 ¿Subes en Atocha?
 : Do you get on at Atocha?
 
-Valeria sube al metro a las ocho.
-: Valeria gets on the metro at eight.
+Carolina sube al metro a las ocho.
+: Carolina gets on the metro at eight.
 
 Subimos al tren en Atocha.
 : We get on the train at Atocha.
