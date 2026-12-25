@@ -40,7 +40,7 @@ html_theme.sidebar_secondary.remove:
 (a1-index)=
 # A1
 
-A1 is the first CEFR level, for learners starting Spanish from nothing. It covers the language of the first days in Madrid: names, numbers, food, directions and the basic sentence.
+A1 is the first CEFR level, for learners starting Spanish from nothing. It covers the first days in Madrid: names, numbers, food, directions and the basic sentence.
 
 ## What learners know
 
@@ -51,3 +51,66 @@ A1 is the first CEFR level, for learners starting Spanish from nothing. It cover
 
 :::{skills} can
 :::
+
+```{toctree}
+:maxdepth: 2
+:hidden:
+
+how-to/index
+grammar/index
+writing/index
+vocabulary/index
+topics/index
+```
+
+## Categories
+
+::::{grid} 1 1 2 2
+:gutter: 3
+
+:::{grid-item-card} How to
+:link: how-to/index
+:link-type: doc
+
+Everyday tasks, one per page, such as greeting someone or asking the way.
+:::
+
+:::{grid-item-card} Grammar
+:link: grammar/index
+:link-type: doc
+
+How the language is built, one topic per page.
+:::
+
+:::{grid-item-card} Writing
+:link: writing/index
+:link-type: doc
+
+Model texts for everyday messages, with the phrases that frame them.
+:::
+
+:::{grid-item-card} Vocabulary
+:link: vocabulary/index
+:link-type: doc
+
+Word packs in series, such as the most common regular verbs.
+:::
+
+:::{grid-item-card} Topics
+:link: topics/index
+:link-type: doc
+
+Words for one field, such as family or food, and everyday scenes in Madrid.
+:::
+::::
+
+## Additional reading
+
+External resources that complement this level.
+
+- [Instituto Cervantes: Plan curricular, grammar inventory A1-A2 (ES)](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm), the official list of what A1 and A2 Spanish grammar covers
+- [Instituto Cervantes: Plan curricular, functions inventory A1-A2 (ES)](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/05_funciones_inventario_a1-a2.htm), what a learner can do with the language at A1 and A2
+- [Instituto Cervantes: Plan curricular, specific notions A1-A2 (ES)](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/09_nociones_especificas_inventario_a1-a2.htm), the word fields of A1 and A2 by theme
+- [Instituto Cervantes: DELE exams (ES)](https://cervantes.org/es/examenes/dele), the official Spanish exams, A1 included
+- [Council of Europe: CEFR level descriptions](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions), what A1 means in the European framework
+- [Council of Europe: CEFR self-assessment grid](https://www.coe.int/en/web/common-european-framework-reference-languages/table-2-cefr-3.3-common-reference-levels-self-assessment-grid), a grid for judging a level skill by skill
