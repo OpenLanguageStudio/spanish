@@ -17,7 +17,7 @@ myst:
 
 Some Spanish verbs are followed by a second verb, and the pair says what someone plans, wants, can or has to do. Six patterns cover most of it at A1: *ir a*, *querer*, *preferir*, *poder*, *tener que* and *hay que*.
 
-In every pattern the first verb takes the ending for the person, and the second verb stays in the {term}`infinitive`: *Quiero comer*, *Queremos comer*. The forms of *querer*, *preferir*, *poder* and *ir* are on the page of [irregular verbs](#a1-grammar-verbs-verbos-irregulares) and are not repeated here. For example,
+In every pattern the first verb takes the ending for the person, and the second verb stays in the {term}`infinitive`. The forms of *querer*, *preferir*, *poder* and *ir* are on the page of [irregular verbs](#a1-grammar-verbs-verbos-irregulares) and are not repeated here. For example,
 
 :::{ol-examples}
 :presenters: valeria
@@ -89,7 +89,7 @@ Ellas van a estudiar en la biblioteca.
 ¿Va a venir usted mañana?
 : Are you going to come tomorrow?
 
-¿Van a comer aquí?
+¿Ustedes van a comer aquí?
 : Are you going to eat here?
 
 Voy a hacer música esta noche.
@@ -119,7 +119,7 @@ El domingo voy a ir al estadio con Rubén.
 :::{subtitle} want
 :::
 
-*Querer* with an infinitive says what someone wants to do. In English the second verb takes "to", and in Spanish the infinitive follows directly. To ask for a thing with *querer*, as in a café, see the page on how to [order food and drink](#a1-how-to-order-food-and-drink).
+*Querer* with an infinitive says what someone wants to do. In English the second verb takes "to", and in Spanish the infinitive follows directly. *Querer* with a noun, as in a café, is the way to [order food and drink](#a1-how-to-order-food-and-drink).
 
 :::{ol-examples}
 :presenters: valeria
@@ -130,7 +130,7 @@ El domingo voy a ir al estadio con Rubén.
 : I want to make a video.
 :::
 
-:::{note}
+::::{note}
 *Preferir* works in the same way: the first verb changes for the person and the second stays in the infinitive.
 
 :::{ol-examples}
@@ -138,7 +138,7 @@ El domingo voy a ir al estadio con Rubén.
 {verb}`Prefiero` {verb}`ir` mañana.
 : I prefer to go tomorrow.
 :::
-:::
+::::
 
 :::{audio-examples}
 :track: a1/grammar/verbos-con-infinitivo-querer
