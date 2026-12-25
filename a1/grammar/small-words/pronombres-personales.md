@@ -25,7 +25,7 @@ The verb ending already shows who is meant, so a learner can leave out the {term
 : I'm from Maracaibo and she's from Madrid.
 :::
 
-keeps both pronouns because the sentence sets two people against each other.
+This sentence keeps both pronouns because it sets two people against each other.
 
 ## Subject pronouns
 
@@ -109,7 +109,7 @@ Ellas son hermanas y nosotras somos amigas.
 :::{subtitle} you, formal
 :::
 
-*Usted* and *ustedes* mean "you", the polite way to speak to one person or to several. They look like second-person words but take the verb form of *él* and *ellos*: *usted es*, not *usted eres*. The page on how to [choose between *tú* and *usted*](#a1-how-to-choose-between-tu-and-usted) says who gets which.
+*Usted* and *ustedes* mean "you", the polite way to speak to one person or to several. They mean "you", but they take the verb form of *él* and *ellos*: *usted es*, not *usted eres*. The page on how to [choose between *tú* and *usted*](#a1-how-to-choose-between-tu-and-usted) says who gets which.
 
 :::::{tab-set}
 
@@ -118,6 +118,9 @@ Ellas son hermanas y nosotras somos amigas.
 :presenters: karim
 ¿{verb}`Es` {pronoun}`usted` de Madrid?
 : Are you from Madrid?
+
+¿{verb}`Son` {pronoun}`ustedes` hermanos?
+: Are you brothers?
 :::
 ::::
 
@@ -130,14 +133,6 @@ Ellas son hermanas y nosotras somos amigas.
 ::::
 
 :::::
-
-The plural *ustedes* works the same way, with the verb form of *ellos*. For example,
-
-:::{ol-examples}
-:presenters: karim
-¿{verb}`Son` {pronoun}`ustedes` hermanos?
-: Are you brothers?
-:::
 
 :::{audio-examples}
 :track: a1/grammar/pronombres-personales-usted
@@ -293,7 +288,7 @@ Hoy estoy en casa.
 :::{admonition} Common mistakes
 :class: caution
 
-- A pronoun in every sentence: *\*Yo me llamo Sarah. Yo soy alemana. Yo vivo en Madrid.* → **Me llamo** Sarah. **Soy** alemana. **Vivo** en Madrid. (the ending already says "I")
+- A pronoun in every sentence: it is not wrong, but it sounds heavy and insistent, because the ending already says "I". *Yo me llamo Sarah. Yo soy alemana. Yo vivo en Madrid.* sounds better as **Me llamo** Sarah. **Soy** alemana. **Vivo** en Madrid.
 - *él* or *ella* for a thing: *\*Él es caro.* said of a coffee → **Es** caro. (no pronoun for "it")
 :::
 
