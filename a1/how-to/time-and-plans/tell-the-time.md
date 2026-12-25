@@ -169,6 +169,9 @@ Salgo a las ocho y media de la mañana.
 Llego a la redacción a las nueve.
 : I get to the newsroom at nine.
 
+La reunión es a la una.
+: The meeting is at one.
+
 Por la mañana trabajo en la redacción.
 : In the morning I work in the newsroom.
 

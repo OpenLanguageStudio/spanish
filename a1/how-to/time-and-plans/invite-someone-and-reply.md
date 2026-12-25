@@ -21,7 +21,7 @@ To invite someone in Spanish, ask *¿Quieres venir a …?*. The answer is a than
 
 ## Inviting
 
-The present is enough to name the event: *El viernes hago una cena en casa*. *Te invito a …* and *Le invito a …* are fixed phrases here. *Hago* comes from *hacer*, one of the [irregular verbs](#a1-grammar-verbs-verbos-irregulares).
+The present is enough to name the event: *El viernes hago una cena en casa*. *Te invito a …* is a fixed phrase here; the polite invitation is *¿Quiere venir a …?*. *Hago* comes from *hacer*, one of the [irregular verbs](#a1-grammar-verbs-verbos-irregulares).
 
 :::{culture-note}
 *Te invito* in a bar or a restaurant usually means "I'm paying". People in Spain often take turns, so one pays this time and the other the next. Customs differ between groups.
@@ -33,7 +33,6 @@ The present is enough to name the event: *El viernes hago una cena en casa*. *Te
 | {stack}`¿Quiere venir a la cena? \| Would you like to come to the dinner?` | polite (*usted*) |
 | {stack}`¿Queréis venir el viernes? \| Would you like to come on Friday?` | to friends (*vosotros*) |
 | {stack}`Te invito a cenar. \| I'm inviting you to dinner.` | fixed phrase; often "I'm paying" |
-| {stack}`Le invito a la cena. \| I'm inviting you to the dinner.` | fixed phrase; polite |
 | {stack}`El viernes hago una cena en casa. \| On Friday I'm having a dinner at home.` | the present for a plan |
 | {stack}`¿Llevo algo? \| Shall I bring anything?` | a guest asks; *llevar* means "to carry, to bring" |
 | {stack}`¿A qué hora es? \| What time is it at?` | here: "What time is the event?" |
@@ -45,9 +44,6 @@ The present is enough to name the event: *El viernes hago una cena en casa*. *Te
 :presenters: sarah
 ¿Quiere venir a la cena de Navidad del centro?
 : Would you like to come to the centre's Christmas dinner?
-
-Le invito a la cena de Navidad.
-: I'm inviting you to the Christmas dinner.
 
 ¿Quiere venir con su familia?
 : Would you like to come with your family?
@@ -107,9 +103,6 @@ Te invito a un café.
 
 ¿Quiere venir a la cena de Navidad del centro?
 : Would you like to come to the centre's Christmas dinner?
-
-Le invito a la cena de Navidad.
-: I'm inviting you to the Christmas dinner.
 
 ¿Quiere venir con su familia?
 : Would you like to come with your family?

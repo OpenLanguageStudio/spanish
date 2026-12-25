@@ -21,7 +21,7 @@ To make an appointment in Spanish, ask for *cita* and offer a day. The same few 
 
 ## Asking for an appointment
 
-*Quería pedir cita* is a fixed phrase. *Quería* is softer than *quiero*, so it is the usual way to start on the phone. *Quiero una cita* is correct but sounds abrupt. People say *pedir cita*, not *hacer una cita*.
+*Quería pedir cita* is a fixed phrase. *Quería* is softer than *quiero*, so it is the usual way to start on the phone. *Quiero una cita* is correct but sounds abrupt. In Spain people say *pedir cita*.
 
 | Phrase | Notes |
 |---|---|
@@ -220,12 +220,6 @@ Hasta el jueves, Karim.
 - On arriving, say *Tengo cita a las …*.
 - To change or cancel, use *Quería cambiar la cita* or *Quería anular la cita*.
 - The receptionist asks *¿A nombre de quién?* and then for a phone number.
-:::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- Saying *hacer una cita* for an appointment: Spanish asks for it, so it is **pedir cita**.
 :::
 
 ## Related articles
