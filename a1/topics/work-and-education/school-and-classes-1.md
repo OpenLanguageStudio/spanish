@@ -73,8 +73,8 @@ Los colegios de mi barrio son muy antiguos.
 Mis alumnos tienen cinco o seis años.
 : My pupils are five or six years old.
 
-El instituto de Valeria está cerca del colegio.
-: Valeria's secondary school is near the school.
+El instituto de Valeria está en Arganzuela.
+: Valeria's secondary school is in Arganzuela.
 
 Los niños van al instituto a los doce años.
 : Children go to secondary school at twelve.
@@ -103,8 +103,8 @@ Hoy tenemos una clase de música.
 El curso empieza en septiembre.
 : The school year starts in September.
 
-Un curso de inglés es muy popular en el barrio.
-: An English course is very popular in the neighbourhood.
+En el colegio hay un curso de inglés por la tarde.
+: At the school there is an English course in the afternoon.
 
 Los cursos de español para adultos son muy populares.
 : Spanish courses for adults are very popular.
@@ -202,8 +202,8 @@ Valeria estudia todos los días por la tarde.
 Karim viene a las reuniones con los padres y traduce.
 : Karim comes to the parents' evenings and translates.
 
-Hoy no tengo deberes.
-: Today I have no homework.
+Hoy mis alumnos no tienen deberes.
+: Today my pupils have no homework.
 
 Los deberes de mis alumnos son muy cortos.
 : My pupils' homework is very short.
