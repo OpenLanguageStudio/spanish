@@ -37,10 +37,10 @@ myst:
 :tags: preposition, home
 
 Mi casa está cerca del metro.
-: My house is near the metro.
+: My flat is near the metro.
 
 Hay un parque cerca de mi casa.
-: There's a park near my house.
+: There's a park near my flat.
 
 ¿Hay una panadería cerca de aquí?
 : Is there a bakery near here?
@@ -115,7 +115,7 @@ El supermercado está al lado de la estación.
 : The supermarket is next to the station.
 
 Hay una farmacia al lado de mi casa.
-: There's a pharmacy next to my house.
+: There's a pharmacy next to my flat.
 
 ¿Hay un banco al lado del metro?
 : Is there a bank next to the metro?
@@ -124,7 +124,7 @@ El bar está enfrente del metro.
 : The bar is opposite the metro.
 
 Hay una panadería enfrente de mi casa.
-: There's a bakery opposite my house.
+: There's a bakery opposite my flat.
 
 El colegio está enfrente del parque.
 : The school is opposite the park.
