@@ -180,10 +180,10 @@ Quiero un café porque tengo sueño.
 :::{subtitle} that
 :::
 
-*Que* "that" has two uses. After *creo*, "I think", it introduces what is thought: *Creo que es caro*, and *Creo que sí* for "I think so". It also joins a sentence to a noun, as in *el chico que vive aquí* "the boy who lives here". A sentence that describes a noun in this way is a {term}`relative clause`, and the same *que* serves for people and things.
+*Que* "that" has two uses. After *creo*, "I think", it introduces what is thought, as in *Creo que es caro*, and *Creo que sí* for "I think so". It also joins a sentence to a noun, as in *el chico que vive aquí* "the boy who lives here". A sentence that describes a noun in this way is a {term}`relative clause`, and the same *que* serves for people and things.
 
 :::{important}
-English can leave out "that": "I think it's expensive". Spanish never leaves out *que*: *Creo que es caro*, not *\*Creo es caro*.
+English can leave out "that": "I think it's expensive". Spanish never leaves out *que*, so it is *Creo que es caro*, not *\*Creo es caro*.
 :::
 
 :::{ol-examples}
@@ -268,8 +268,8 @@ La profesora que trabaja aquí es de Lima.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *que*: *\*Creo es caro.* → Creo **que** es caro. (*que* is always there)
-- *porque* in a question: *\*¿Porque vives en Madrid?* → ¿**Por qué** vives en Madrid? (a question takes two words, with an accent)
+- *Que* is always there after *creo*: *\*Creo es caro.* → Creo **que** es caro.
+- A question takes two words, with an accent: *\*¿Porque vives en Madrid?* → ¿**Por qué** vives en Madrid?
 :::
 
 ## Related articles
