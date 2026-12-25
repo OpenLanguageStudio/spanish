@@ -103,7 +103,7 @@ La hormiga es muy pequeña.
 : The ant is very small.
 
 Los ratones son pequeños.
-: Kittens are small.
+: Mice are small.
 
 Tengo una clínica pequeña en Usera.
 : I have a small clinic in Usera.
