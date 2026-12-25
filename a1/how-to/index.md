@@ -36,21 +36,21 @@ Greetings, thanks, introductions, spelling, numbers, personal details and tú or
 :link: talk-about-your-life/index
 :link-type: doc
 
-Family, work, home, people, the day, likes, skills, opinions and feelings.
+Family, work, home, people, the day, likes, skills, opinions, feelings and the weather.
 :::
 
 :::{grid-item-card} Shops and services
 :link: shops-and-services/index
 :link-type: doc
 
-Ordering, paying, shopping for food and clothes, opening times and booking a room.
+Ordering, paying, shopping for food and clothes, the post, opening times and booking a room.
 :::
 
 :::{grid-item-card} Get around
 :link: get-around/index
 :link-type: doc
 
-Directions, the metro and buses, tickets, taxis, signs and announcements.
+Directions, where things are, the metro and buses, tickets, taxis and signs.
 :::
 
 :::{grid-item-card} Time and plans
