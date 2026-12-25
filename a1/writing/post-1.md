@@ -74,14 +74,13 @@ Sí, claro. A las siete en el parque.
 :::{admonition} Common mistakes
 :class: caution
 
-- *Gustar* like "like". *Yo gusto la montaña* should be *me gusta la montaña*. Learn more in [*gustar*](#a1-grammar-sentences-gustar).
-- Missing opening mark. *Qué bonito!* needs ¡ at the start: *¡Qué bonito!* Learn more in [Question and exclamation marks](#a1-grammar-sentences-preguntas-signos).
+- *Gustar* used like English "like": with [*gustar*](#a1-grammar-sentences-gustar) the thing liked is the subject. *Yo gusto la montaña* should be *me gusta la montaña*.
+- Missing opening mark: every exclamation opens with [*¡*](#a1-grammar-sentences-preguntas-signos). *Qué bonito!* should be *¡Qué bonito!*
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-writing-postcard-1
 a1-how-to-talk-about-likes-and-dislikes
 a1-topics-weather-and-seasons-1
 :::
