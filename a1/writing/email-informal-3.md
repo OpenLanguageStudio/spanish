@@ -86,8 +86,8 @@ Pablo
 :::{admonition} Common mistakes
 :class: caution
 
-- Age with *ser*: Spanish says *tener* for age. *Soy veinticinco años* becomes *Tengo veinticinco años*. Learn more in [Tener](#a1-grammar-verbs-tener).
-- *Gusta* with a plural thing: *gustar* agrees with what is liked. *Me gusta los videojuegos* becomes *Me gustan los videojuegos*. Learn more in [Gustar](#a1-grammar-sentences-gustar).
+- Age with *ser*: Spanish says [*tener*](#a1-grammar-verbs-tener) for age. *Soy veinticinco años* becomes *Tengo veinticinco años*.
+- *Gusta* with a plural thing: [*gustar*](#a1-grammar-sentences-gustar) agrees with what is liked. *Me gusta los videojuegos* becomes *Me gustan los videojuegos*.
 :::
 
 ## Related articles
