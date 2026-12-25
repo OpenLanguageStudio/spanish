@@ -33,9 +33,26 @@ Vives en Madrid.
 :::{subtitle} Preguntas de sí o no
 :::
 
-A yes/no question has the order of the statement, and the voice rises on the last word. The answer is *sí* or *no*: *¿Eres de Madrid?*, *¿Tienes hermanos?* Spanish does not need a helper word, and the {term}`subject` can be left out, because the verb ending shows who is meant.
+A yes/no question has the order of the statement, and the voice rises on the last word. The answer is *sí* or *no*. For example,
 
-To check something that is nearly sure, *¿no?* or *¿verdad?* goes at the end of a statement: *Eres alemana, ¿no?* The listener answers *sí* or *no*.
+:::{ol-examples}
+:presenters: karim
+¿Eres de Madrid?
+: Are you from Madrid?
+
+¿Tienes hermanos?
+: Do you have brothers and sisters?
+:::
+
+Spanish does not need a helper word, and the {term}`subject` can be left out, because the verb ending shows who is meant.
+
+To check something that is nearly sure, *¿no?* or *¿verdad?* goes at the end of a statement. The listener answers *sí* or *no*. For example,
+
+:::{ol-examples}
+:presenters: karim
+Eres alemana, ¿no?
+: You are German, aren't you?
+:::
 
 :::{audio-examples}
 :track: a1/grammar/preguntas
@@ -111,7 +128,7 @@ A question with a {term}`question word <question word>` starts with that word, a
 :::{subtitle} where & where from
 :::
 
-*Dónde* asks for a place: *¿Dónde vives?*, *¿Dónde está el baño?* *De dónde* asks for the place someone comes from: *¿De dónde eres?* To a stranger, *usted* takes the same verb as *él* and *ella*.
+*Dónde* asks for a place, as in *¿Dónde vives?* and *¿Dónde está el baño?* *De dónde* asks for the place someone comes from. To a stranger, *usted* takes the same verb as *él* and *ella*.
 
 :::::{tab-set}
 
@@ -132,8 +149,6 @@ A question with a {term}`question word <question word>` starts with that word, a
 ::::
 
 :::::
-
-The plural forms follow the same split: *¿De dónde son ustedes?* and *¿De dónde sois?*
 
 :::{audio-examples}
 :track: a1/grammar/preguntas-donde
@@ -202,7 +217,7 @@ Ana, ¿dónde vives?
 :::{subtitle} what, who, how & when
 :::
 
-These four words have one form each and never change: *¿Qué haces?* "What are you doing?", *¿Quién es?* "Who is it?", *¿Cómo estás?* "How are you?", *¿Cuándo trabajas?* "When do you work?" *¿Cómo te llamas?* asks a name. The page on how to [give your personal details](#a1-how-to-give-your-personal-details) uses it.
+These four words have one form each and never change. They are *¿Qué haces?* "What are you doing?", *¿Quién es?* "Who is it?", *¿Cómo estás?* "How are you?" and *¿Cuándo trabajas?* "When do you work?" *¿Cómo te llamas?* asks a name. The page on how to [give your personal details](#a1-how-to-give-your-personal-details) uses it.
 
 :::{audio-examples}
 :track: a1/grammar/preguntas-que-quien-como-cuando
@@ -339,7 +354,7 @@ These four words have one form each and never change: *¿Qué haces?* "What are 
 :::{subtitle} why & because
 :::
 
-The question is two words with an accent: *¿Por qué estudias español?* The answer is one word with no accent: *Porque es una lengua bonita.* *Porque* is a {term}`conjunction`, and [conjunctions](#a1-grammar-small-words-conjunciones) covers it.
+The question is two words with an accent, as in *¿Por qué estudias español?* The answer is one word with no accent, as in *Porque es una lengua bonita.* *Porque* is a {term}`conjunction`, and [conjunctions](#a1-grammar-small-words-conjunciones) covers it.
 
 :::{audio-examples}
 :track: a1/grammar/preguntas-por-que
@@ -406,7 +421,15 @@ Porque trabajo en un periódico.
 (a1-grammar-sentences-preguntas-que-o-cual)=
 ### Choosing *qué* or *cuál*
 
-A question with *es* that asks for one piece of information takes *cuál*. Examples are a name, a number and an address: *¿Cuál es tu número de teléfono?*, *¿Cuál es tu dirección?* *Qué es* asks what a thing is: *¿Qué es esto?* *Qué* also stands before a noun: *¿Qué hora es?*, *¿Qué día es hoy?* The page on how to [give your personal details](#a1-how-to-give-your-personal-details) uses these questions.
+A question with *es* that asks for one piece of information takes *cuál*. Examples are a name, a number and an address, as in
+
+:::{ol-examples}
+:presenters: patricia
+¿Cuál es tu número de teléfono?
+: What is your phone number?
+:::
+
+*Qué es* asks what a thing is, as in *¿Qué es esto?* *Qué* also stands before a noun, as in *¿Qué hora es?* and *¿Qué día es hoy?* The page on how to [give your personal details](#a1-how-to-give-your-personal-details) uses these questions.
 
 :::{important}
 *¿Qué es tu nombre?* is wrong. Ask *¿Cómo te llamas?* or *¿Cuál es tu nombre?*
@@ -465,7 +488,7 @@ A question with *es* that asks for one piece of information takes *cuál*. Examp
 (a1-grammar-sentences-preguntas-signos)=
 ## Writing *¿* & *¡*
 
-A Spanish question opens with *¿* and closes with *?*. An exclamation opens with *¡* and closes with *!*. The opening mark stands where the question or exclamation starts, often in the middle of a sentence: *Ana, ¿vienes?* and *Y tú, ¿de dónde eres?* The opening mark has its own key on a Spanish keyboard, and a capital letter still takes its accent.
+A Spanish question opens with *¿* and closes with *?*. An exclamation opens with *¡* and closes with *!*. The opening mark stands where the question or exclamation starts, often in the middle of a sentence. The opening mark has its own key on a Spanish keyboard, and a capital letter still takes its accent. For example,
 
 :::{ol-examples}
 :presenters: carolina
