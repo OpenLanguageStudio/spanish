@@ -17,7 +17,7 @@ myst:
 
 To *reservar una habitación* ("book a room") by email in Spanish, the writer gives the dates, the kind of room and the number of people. A few questions about the price and extras finish the email.
 
-Small hotels, *hostales* (small, simple hotels) and *casas rurales* (country houses that rent rooms) often take bookings by email. The owner needs three facts: the dates, the kind of room and how many people. The email uses the [formal email frame](#a1-writing-email-formal-1) and *usted*, as in [asking about a course](#a1-writing-email-formal-3). Spanish says the dates as *del 2 al 5 de mayo* ("from 2 to 5 May"), with the month in small letters.
+Small hotels, *hostales* (small, simple hotels) and *casas rurales* (country houses that rent rooms) often take bookings by email. The owner needs three facts: the dates, the kind of room and how many people. The email uses the [formal email frame](#a1-writing-email-formal-1), with the greeting for an office from [asking about a course](#a1-writing-email-formal-3). Spanish says the dates as *del 2 al 5 de mayo* ("from 2 to 5 May"), with the month in small letters.
 
 ## Building blocks
 
@@ -129,8 +129,8 @@ Miguel Fernández
 :::{admonition} Common mistakes
 :class: caution
 
-- A capital letter on the month: *del 2 al 5 de Mayo* → *del 2 al 5 de mayo*. Learn more in [capital letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas).
-- English date order: *mayo 2* → *2 de mayo*. Learn more in [saying the date](#a1-how-to-say-the-date).
+- A capital letter on the month: months are written in [small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas). *del 2 al 5 de Mayo* → *del 2 al 5 de mayo*
+- American date order: [the date](#a1-how-to-say-the-date) puts the day first, then *de* and the month. *mayo 2* → *2 de mayo*
 :::
 
 ## Related articles
