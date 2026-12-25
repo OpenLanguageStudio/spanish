@@ -5,7 +5,7 @@ tags: [signs and announcements, transport]
 myst:
   html_meta:
     description: "How to understand signs and announcements in Spanish: Entrada, Salida, Empujar, Tirar, Aseos, Prohibido fumar, Próxima estación and Atención, por favor."
-    keywords: "understand signs in spanish, entrada y salida, empujar o tirar, aseos, prohibido fumar, próxima estación, atención por favor, avisos en español"
+    keywords: "understand signs in spanish, entrada y salida, empujar o tirar, aseos, prohibido fumar, próxima estación, atención por favor"
     "property=og:title": "Understand signs and announcements"
     "property=og:description": "How to understand signs and announcements in Spanish: Entrada, Salida, Empujar, Tirar, Aseos, Prohibido fumar, Próxima estación and Atención, por favor."
     "property=og:type": "article"
@@ -21,7 +21,9 @@ A sign is one or two words, and the same ones appear on doors, in stations and i
 
 ## Signs
 
-Most signs name a place or give an order. *Entrada y salida* are at doors, and *empujar o tirar* is on handles. *Aseos* or *Servicios* are the toilets, and *Caballeros* and *Señoras* are the men's and women's doors. *Prohibido* is "not allowed". *Libre* and *Ocupado* show whether a toilet is free or taken. Whether a shop is open is on the sign *Abierto* or *Cerrado*, and the times are in [Ask about opening times](#a1-how-to-ask-about-opening-times).
+Most signs name a place, such as *entrada y salida* at a door, or give an order, such as *empujar o tirar* on a handle. An order on a sign is an {term}`infinitive`, so it speaks to nobody in particular. Opening times are in [Ask about opening times](#a1-how-to-ask-about-opening-times).
+
+To read a sign aloud, people say *Aquí pone …*. *Pone* is "it says" here, a fixed phrase.
 
 | Phrase | Notes |
 |---|---|
@@ -49,8 +51,6 @@ Aquí pone «Prohibido el paso».
 Aquí pone «Aseos».
 : Here it says "Toilets".
 :::
-
-*Pone* is "it says". It is a fixed phrase for reading a sign aloud, as in *Aquí pone «Empujar»*.
 
 :::{audio-examples}
 :track: a1/how-to/understand-signs-and-announcements
@@ -111,7 +111,7 @@ Aquí pone «Cerrado».
 
 ## Announcements
 
-Announcements in Spanish (*avisos en español*) come in the same order, so a few words are enough to follow them. The metro says *Próxima estación* with the name, and *Correspondencia con línea …* when a change is possible. The station says which train leaves from which track: *El tren con destino … sale de la vía …*. For a delay it adds *con un retraso de diez minutos*. The tickets and platforms are in [Buy a ticket](#a1-how-to-buy-a-ticket), and the metro itself in [Use the metro and buses](#a1-how-to-use-the-metro-and-buses). Times are said in words: see [Tell the time](#a1-how-to-tell-the-time).
+Announcements follow a fixed order, so a few words are enough to follow them. The metro says *Próxima estación* with the name, and *Correspondencia con línea …* when a change is possible. The station says which train leaves from which track: *El tren con destino … sale de la vía …*. For a delay it adds *con un retraso de diez minutos*. The tickets and platforms are in [Buy a ticket](#a1-how-to-buy-a-ticket), and the metro itself in [Use the metro and buses](#a1-how-to-use-the-metro-and-buses). Times are said in words, as in [Tell the time](#a1-how-to-tell-the-time).
 
 In a shop, *Atención, por favor* and *Señores clientes* start an announcement. *Les informamos que …* ("we inform you that …") is a fixed phrase, for understanding only.
 
