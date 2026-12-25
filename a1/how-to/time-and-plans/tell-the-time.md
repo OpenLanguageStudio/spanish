@@ -23,6 +23,8 @@ The hour decides the verb: *Es la una* for one o'clock and *Son las …* for eve
 
 Up to the half hour, Spain adds minutes with *y*: *las tres y diez*. After the half hour it counts down to the next hour with *menos*: *las diez menos veinte* for 9:40. People usually say a quarter or a half hour, not exact minutes. A stranger is asked *¿Tiene hora?* ("Do you have the time?"), and a friend *¿Tienes hora?*.
 
+*Es la una y cinco* and *Es la una menos cuarto* stay singular too, because the hour is one. From two on, the sentence is plural: *Son las dos y media*.
+
 | Phrase | Notes |
 |---|---|
 | {stack}`¿Qué hora es? \| What time is it?` | the basic question; the answer starts with *es* or *son* |
@@ -53,8 +55,6 @@ Es la una.
 Son las diez menos veinte.
 : It's twenty to ten.
 :::
-
-*Es la una y cinco* and *Es la una menos cuarto* stay singular too, because the hour is one. From two on, the sentence is plural: *Son las dos y media*.
 
 :::{audio-examples}
 :track: a1/how-to/tell-the-time
@@ -225,8 +225,6 @@ Mi hermano llega a las siete de la tarde.
 :class: caution
 
 - Using *es* for every hour: only one o'clock is singular, so it is **Son las dos** and **Es la una**.
-- Saying exact minutes after the half hour: Spain counts down, so 9:40 is **las diez menos veinte**, not *las nueve y cuarenta*.
-- Using *en la mañana* in Spain: Latin America says it, but in Madrid it is **por la mañana**.
 :::
 
 ## Related articles
