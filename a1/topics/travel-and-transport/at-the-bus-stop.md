@@ -74,8 +74,8 @@ lucia: Venga, que ya viene.
 
 - *¿Colectivo? En Madrid es «autobús»* corrects one word: *colectivo* is the Argentine bus, *autobús* the Spanish one.
 - *¿Este autobús va a Atocha?* asks where a bus goes.
-- *¿Cómo? No te entiendo* asks for a repeat politely. A bare *¿Qué?* is rude.
-- *Decimos «tomar»* is the safe verb: *coger* is normal in Spain but rude in much of Latin America.
+- *¿Cómo? No te entiendo* asks for a repeat politely. A bare *¿Qué?* can sound rude.
+- *Decimos «tomar»* names the safe verb: *coger* is normal in Spain but rude in much of Latin America.
 
 ## Related articles
 
