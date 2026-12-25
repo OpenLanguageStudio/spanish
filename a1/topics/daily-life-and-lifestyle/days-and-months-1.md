@@ -70,11 +70,11 @@ myst:
 :title-en: Days and months
 :tags: time and dates
 
-Soy profesora, y mi semana tiene siete días.
+Soy maestra, y mi semana tiene siete días.
 : I am a teacher, and my week has seven days.
 
 Los lunes empiezo la semana con mis niños de cinco años.
-: On Mondays I start the week with my five-year-old children.
+: On Mondays I start the week with my five-year-olds.
 
 Los martes tengo reunión con los otros profesores.
 : On Tuesdays I have a meeting with the other teachers.
@@ -127,6 +127,9 @@ Los fines de semana mis hijos comen en casa.
 Hoy es sábado, el nueve de julio.
 : Today is Saturday, the ninth of July.
 
+Mañana es domingo, y mis hijos vienen a comer.
+: Tomorrow is Sunday, and my children are coming for lunch.
+
 El año tiene doce meses.
 : The year has twelve months.
 
@@ -148,8 +151,8 @@ En septiembre los niños vuelven al colegio.
 En octubre ya hace frío por la mañana.
 : In October it is already cold in the morning.
 
-En noviembre empiezo el ensayo de Navidad en el coro.
-: In November I start the Christmas rehearsal at choir.
+En noviembre empiezan los ensayos de Navidad en el coro.
+: In November the Christmas rehearsals start at choir.
 
 En diciembre hay mucho trabajo y muchas fiestas.
 : In December there is a lot of work and a lot of parties.
@@ -163,8 +166,8 @@ En febrero hay carnaval en el colegio.
 El cumpleaños de mi hija Lucía es el catorce de marzo.
 : My daughter Lucía's birthday is on the fourteenth of March.
 
-En abril hay vacaciones de Semana Santa.
-: In April there are Easter holidays.
+En marzo o en abril hay vacaciones de Semana Santa.
+: In March or April there are Easter holidays.
 
 En mayo hay flores por toda la ciudad.
 : In May there are flowers all over the city.
@@ -217,11 +220,11 @@ Las tardes de otoño son tranquilas.
 Por la noche leo mi libro del club.
 : At night I read my book for the club.
 
-Las noches de verano son largas y calientes.
-: Summer nights are long and warm.
+Las noches de verano son cortas, y hace calor.
+: Summer nights are short, and it is hot.
 
-El cumpleaños de Pablo es en enero, creo.
-: Pablo's birthday is in January, I think.
+El cumpleaños de Pablo es en enero.
+: Pablo's birthday is in January.
 
 Los domingos llamo a mi familia en Lima.
 : On Sundays I call my family in Lima.
@@ -232,8 +235,8 @@ Los días en el colegio pasan rápido.
 Los años pasan, pero mis domingos son iguales.
 : Years go by, but my Sundays stay the same.
 
-Los lunes, los martes, los miércoles... todos los días trabajo.
-: Mondays, Tuesdays, Wednesdays... every day I work.
+Los lunes, los martes y los miércoles trabajo hasta las cinco.
+: On Mondays, Tuesdays and Wednesdays I work until five.
 
 Mi cumpleaños es en agosto.
 : My birthday is in August.
