@@ -180,8 +180,8 @@ Pago la cuenta del restaurante.
 Karim paga el café.
 : Karim pays for the coffee.
 
-Pagamos con tarjeta en la clínica.
-: We pay by card at the clinic.
+Pagamos con tarjeta en el mercado.
+: We pay by card at the market.
 
 ¿Pagáis juntos?
 : Are you paying together?
