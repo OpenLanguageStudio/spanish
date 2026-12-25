@@ -173,7 +173,6 @@ Nuestro piso tiene dos habitaciones.
 : Our flat has two rooms.
 :::
 
-(a1-grammar-small-words-posesivos-su)=
 ## Who *su* refers to
 
 *Su* is one word for many owners: "his", "her", "its", "their" and the polite "your" for *usted* and *ustedes*. The situation shows which one is meant. For example,
@@ -192,7 +191,7 @@ Nuestro piso tiene dos habitaciones.
 
 ## Saying whose with *de*
 
-Spanish has no *'s*. The owner comes after the thing owned, joined by *de*: *el coche de Ana* "Ana's car", *la madre de Pablo*, *la casa de mis padres*. *De* and *el* join into *del*, as the page on [articles](#a1-grammar-nouns-and-articles-articulos) explains. A possessive can be the owner too, so *mis padres* is the owner in *la tienda de mis padres*.
+Spanish has no *'s*. The owner comes after the thing owned, joined by *de*: *el coche de Ana* "Ana's car", *la madre de Pablo*, *la casa de mis padres*. *De* and *el* join into *del*, as the page on [articles](#a1-grammar-nouns-and-articles-articulos) explains. The owner can have a possessive of its own: *la tienda de mis padres*.
 
 :::{ol-examples}
 :presenters: ming
@@ -246,8 +245,8 @@ La casa de mis amigos es grande.
 Los hijos de Patricia vienen a comer los domingos.
 : Patricia's children come for lunch on Sundays.
 
-El perro de mi hermana es pequeño.
-: My sister's dog is small.
+El perro de mi vecina es pequeño.
+: My neighbour's dog is small.
 
 La tienda de mis padres es pequeña, pero bonita.
 : My parents' shop is small, but pretty.
@@ -268,7 +267,6 @@ La tienda de mis padres es pequeña, pero bonita.
 :class: caution
 
 - A possessive that agrees with the owner: *\*sus coche* for "their car" → **su** coche. (*su* agrees with the one car, not with the owners)
-- An article before the possessive: *\*el mi libro* → **mi** libro. (a possessive replaces the article)
 - *'s* for the owner: *\*Ana's coche* → el coche **de** Ana. (Spanish uses *de*)
 :::
 
