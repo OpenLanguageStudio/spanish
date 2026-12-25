@@ -30,7 +30,7 @@ La casa de mi madre es {adj}`pequeña`.
 
 ## Adjectives after the noun
 
-The usual place of an adjective is after the noun: *un coche rojo*, *una ciudad bonita*, *un piso grande*. After *ser* it follows the verb and still agrees with the subject: *El piso es pequeño*, as the page on [*ser* & *estar*](#a1-grammar-verbs-ser-y-estar) shows. A few common adjectives can also stand before the noun, but the place after it is the one to learn first.
+The usual place of an adjective is after the noun: *un coche rojo*, *una ciudad bonita*, *un piso grande*. After *ser* it follows the verb and still agrees with the {term}`subject`, as in *El piso es pequeño*. The page on [*ser* & *estar*](#a1-grammar-verbs-ser-y-estar) has more on this. A few common adjectives can also stand before the noun, but the place after it is the one to learn first.
 
 :::{audio-examples}
 :track: a1/grammar/adjetivos
@@ -255,8 +255,8 @@ The accent of *inglés*, *alemán* and *francés* disappears in the feminine and
 Soy marroquí.
 : I'm Moroccan.
 
-Mi mujer es marroquí también.
-: My wife is Moroccan too.
+Mi vecina es marroquí también.
+: My neighbour is Moroccan too.
 
 Hablo español, árabe y francés.
 : I speak Spanish, Arabic and French.
@@ -310,10 +310,10 @@ Las turistas alemanas están en el hotel.
 (a1-grammar-nouns-and-articles-adjetivos-muy-o-mucho)=
 ## Choosing *muy* or *mucho*
 
-*Muy* "very" goes before an adjective and never changes: *muy bonito*, *muy cansada*. *Mucho* "a lot" goes after a verb and never changes there: *Trabajo mucho*. Before a noun *mucho* agrees with it, like an adjective: *mucho tiempo*, *mucha gente*, *muchos amigos*, *muchas tiendas*.
+*Muy* "very" goes before an adjective and never changes: *muy bonito*, *muy cansada*. *Mucho* "a lot" goes after a verb and never changes there, as in *Trabajo mucho*. Before a noun *mucho* agrees with it, like an adjective: *mucho tiempo*, *mucha gente*, *muchos amigos*, *muchas tiendas*.
 
 :::{note}
-*Poco* "little, not much" works in the same way as *mucho*: *Duermo poco*, *poco tiempo*. *Bastante* "quite" can stand before an adjective, like *muy*: *bastante grande*.
+*Poco* "little, not much" works in the same way as *mucho*, as in *Duermo poco* and *poco tiempo*. *Bastante* "quite" can stand before an adjective, like *muy*: *bastante grande*.
 :::
 
 :::{audio-examples}
