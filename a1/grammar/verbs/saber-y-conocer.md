@@ -135,7 +135,7 @@ Sé dónde está el museo.
 :::{subtitle} know, be familiar with
 :::
 
-*Conocer* is for places and for people. It says that someone has been there or has met the person. For example, is used for a person, with a small word before the name, explained in the section on the [personal *a*](#a1-grammar-verbs-saber-y-conocer-a-personal).
+*Conocer* is for places and for people. It says that someone has been there or has met the person. For example,
 
 :::{ol-examples}
 :presenters: lucia
