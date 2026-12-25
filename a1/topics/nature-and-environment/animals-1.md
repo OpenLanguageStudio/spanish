@@ -223,11 +223,11 @@ Yo doy de comer al perro de mi amigo.
 El perro da la pata.
 : The dog gives his paw.
 
-La mascota da alegría a la familia.
-: The pet gives joy to the family.
+Las mascotas dan alegría a la familia.
+: Pets bring joy to the family.
 
-Esta noche mi padre da de comer a los animales.
-: Tonight my father feeds the animals.
+Esta noche mi padre da de comer a los gatos de la calle.
+: Tonight my father feeds the street cats.
 :::
 
 ## Related articles
