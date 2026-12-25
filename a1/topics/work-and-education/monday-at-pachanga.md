@@ -8,17 +8,17 @@ skills: [a1-get-things-done]
 tags: [work, asking for help]
 myst:
   html_meta:
-    description: "Monday morning at the Pachanga office. Sam asks Pablo for help with a bug, asks him to speak more slowly and turns down an offer of more help."
-    keywords: "monday morning, me ayudas, no te entiendo, más despacio, qué significa, quieres un café"
+    description: "Monday afternoon at the Pachanga office. Sam asks Pablo for help with a bug, asks him to speak more slowly and turns down an offer of more help."
+    keywords: "monday afternoon, me ayudas, no te entiendo, más despacio, qué significa, quieres un café"
     "property=og:title": "Monday at Pachanga"
-    "property=og:description": "Monday morning at the Pachanga office. Sam asks Pablo for help with a bug, asks him to speak more slowly and turns down an offer of more help."
+    "property=og:description": "Monday afternoon at the Pachanga office. Sam asks Pablo for help with a bug, asks him to speak more slowly and turns down an offer of more help."
     "property=og:type": "article"
     author: "Open Language - Spanish"
 ---
 (a1-topics-monday-at-pachanga)=
 # Monday at Pachanga
 
-Sam is at his desk in the Pachanga office in Malasaña on a Monday morning. Pablo arrives half asleep, and Sam asks him for help with a problem in the app.
+Sam is at his desk in the Pachanga office in Malasaña on a Monday afternoon. Pablo arrives half asleep, and Sam asks him for help with a problem in the app.
 
 :::{audio-examples}
 :track: a1/topics/monday-at-pachanga
@@ -28,10 +28,10 @@ Sam is at his desk in the Pachanga office in Malasaña on a Monday morning. Pabl
 :presenters: sam, pablo
 :tags: work, asking for help, informal
 
-sam: Buenos días, Pablo. ¿Quieres un café?
-: Good morning, Pablo. Do you want a coffee?
-pablo: Buenos días... Sí, gracias. Es muy pronto.
-: Good morning... Yes, thanks. It's very early.
+sam: Buenas tardes, Pablo. ¿Quieres un café?
+: Good afternoon, Pablo. Do you want a coffee?
+pablo: Hola... Sí, gracias. Tengo mucho sueño.
+: Hi... Yes, thanks. I'm very sleepy.
 sam: Pablo, ¿me ayudas? La aplicación no funciona.
 : Pablo, can you help me? The app isn't working.
 pablo: Claro. A ver...
@@ -49,7 +49,7 @@ pablo: Apagar y encender otra vez.
 : Switch off and on again.
 sam: ¡Ah, vale! ¿Puedes repetir, por favor?
 : Ah, okay! Can you repeat that, please?
-pablo: Hay que apagar el servidor y encender el servidor otra vez.
+pablo: Hay que apagar y encender el servidor otra vez.
 : You have to switch the server off and on again.
 
 pablo: ¿Te ayudo con los tests?
@@ -69,6 +69,5 @@ pablo: Vale, vale.
 ## Related articles
 
 :::{related-articles}
-a1-topics-work-1
 a1-topics-phone-and-internet-1
 :::
