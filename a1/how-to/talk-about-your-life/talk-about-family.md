@@ -17,7 +17,7 @@ myst:
 
 To talk about family in Spanish, the speaker says who is in it with *tener* and gives names and ages. Questions about family are short and use the same verb.
 
-A family is described with [*tener*](#a1-grammar-verbs-tener) (*Tengo dos hijos*) and the [possessives](#a1-grammar-small-words-posesivos) *mi*, *tu*, *su*. After *no tengo* the noun takes no article: *No tengo hermanos*, never *No tengo unos hermanos*. The family words themselves are in [Family](#a1-topics-family-1).
+A family is described with [*tener*](#a1-grammar-verbs-tener) (*Tengo dos hijos*) and the [possessives](#a1-grammar-small-words-posesivos) *mi*, *tu*, *su*. After *no tengo* the noun takes no article: *No tengo hermanos*, not *No tengo un hermano*. The family words themselves are in [Family](#a1-topics-family-1).
 
 ## Family members
 
@@ -87,7 +87,7 @@ Soy viuda.
 Nuestra familia es pequeña.
 : Our family is small.
 
-En mi clase somos veinte niños.
+En mi clase hay veinte niños.
 : There are twenty children in my class.
 
 Muchos niños no tienen hermanos.
@@ -111,7 +111,7 @@ Mi vecina tiene pareja.
 
 ## Asking about family
 
-The questions use the same words in two forms. *Usted* is for a person who is not a friend, and *tú* is for a friend. A question about marriage is natural among friends and on forms. With someone met only once, questions about children and brothers and sisters come first. The same questions appear on a school form, as in [the school email](#a1-writing-email-formal-5). The answer to *¿Cuántos años tiene?* is *Tiene … años*, with the number as a word in the audio.
+The questions use the same words in two forms. *Usted* is for a person who is not a friend, and *tú* is for a friend. A question about marriage is natural among friends and on forms. With someone met only once, questions about children and brothers and sisters come first. Family members also come up in writing to a school, as in [Emails about school](#a1-writing-email-formal-5). The answer to *¿Cuántos años tiene?* is *Tiene … años*, with the number as a word in the audio.
 
 :::::{tab-set}
 ::::{tab-item} Formal (usted)
@@ -217,7 +217,7 @@ Mi madre vive en Maracaibo.
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting an article after *no tengo*: a noun after a negative takes none. *No tengo un hermano* means "I don't have one brother". Say **No tengo hermanos**.
+- Putting an article after *no tengo*: the noun follows with no article. *No tengo un hermano* sounds like "I don't have one brother". Say **No tengo hermanos**.
 - Using *ser* for being married: in Spain it is **Estoy casado** and **Estoy casada**, with [*estar*](#a1-grammar-verbs-ser-y-estar-estar). *Soy casado* is also heard, especially in Latin America.
 :::
 
