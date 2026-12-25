@@ -18,7 +18,7 @@ myst:
 (a1-topics-first-visit-to-the-physio)=
 # First visit to the physio
 
-Sam has a bad knee and comes to Ming's small physio clinic in Usera. Ming needs his details for the patient form. Then they stop using *usted* and start using *tú*.
+Sam has a bad knee and comes to Ming's small physio clinic in Usera, where Ming needs his details for the patient form. Then they stop using *usted* and start using *tú*.
 
 :::{audio-examples}
 :track: a1/topics/first-visit-to-the-physio
