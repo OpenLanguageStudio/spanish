@@ -251,7 +251,7 @@ En agosto voy a Lima.
 :::{admonition} Common mistakes
 :class: caution
 
-- Guessing the gender from the meaning or from English. *La libro* is wrong, because *libro* is masculine: **el** libro.
+- Guessing the gender of a noun in *-e* or a consonant instead of learning it with its article. *La coche* is wrong, because *coche* is masculine: **el** coche.
 - Treating *día* as feminine because of its ending. *La día* is wrong: **el** día.
 - Using English capitals. *Lunes* and *Español* in the middle of a sentence are wrong: *lunes*, *español*.
 :::
