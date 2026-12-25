@@ -46,7 +46,7 @@ myst:
 | {stack}`cenar \| to have dinner` | ceno | cena |
 | {stack}`acostarse \| to go to bed` | me acuesto | se acuesta |
 
-¹ *Lavarse los dientes*: to brush your teeth.
+¹ *Lavarse los dientes* means to brush the teeth.
 
 ² *Comer* also means "to have lunch".
 
