@@ -89,8 +89,8 @@ Valeria
 :::{admonition} Common mistakes
 :class: caution
 
-- Wrong word before the hour. *Vuelvo en las ocho* should be *vuelvo a las ocho*. Learn more in [Tell the time](#a1-how-to-tell-the-time).
-- *Ser* for a place. *Soy en el taller* should be *estoy en el taller*. Learn more in [*ser* & *estar*](#a1-grammar-verbs-ser-y-estar).
+- Wrong word before the hour: [a clock time](#a1-how-to-tell-the-time) takes *a las*. *Vuelvo en las ocho* should be *vuelvo a las ocho*.
+- *Ser* for a place: where someone is takes [*estar*](#a1-grammar-verbs-ser-y-estar). *Soy en el taller* should be *estoy en el taller*.
 :::
 
 ## Related articles
