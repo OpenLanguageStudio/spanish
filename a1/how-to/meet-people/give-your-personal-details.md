@@ -21,7 +21,7 @@ Most people in Spain have two surnames, traditionally the father's first and the
 
 ## Age, address and phone
 
-Age takes *tener*, not *ser*: *Tengo treinta y tres años* (see [*tener* for age](#a1-grammar-verbs-tener-edad-y-estados)). Phone numbers are said in short groups of digits ([Count and give numbers](#a1-how-to-count-and-give-numbers-phone-numbers)). For an email address, *arroba* is "@" and *punto* is "." ([Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud)).
+Age uses [*tener*](#a1-grammar-verbs-tener-edad-y-estados), not *ser*. Phone numbers are said in short groups of digits, as in [Count and give numbers](#a1-how-to-count-and-give-numbers-phone-numbers). For an email address, *arroba* is "@" and *punto* is ".", the words used to [spell names and words aloud](#a1-how-to-spell-names-and-words-aloud).
 
 | Phrase | Notes |
 |---|---|
@@ -93,7 +93,7 @@ Tengo treinta y tres años y vivo en Usera.
 
 ## Desk questions
 
-At a desk the questions come in a formal and an informal form. Only *su* or *tu* and the verb ending change. *¿Cuál es …?* asks for one item, such as a number or an address ([*qué* or *cuál*](#a1-grammar-sentences-preguntas-que-o-cual)). Dates of birth are said as in [Say the date](#a1-how-to-say-the-date).
+At a desk the questions come in a formal and an informal form. Only *su* or *tu* and the verb ending change. Where English says "What is …?", Spanish asks for a number, an address or an email with *¿Cuál es …?*, not *¿Qué es …?*. The rule is on [*qué* or *cuál*](#a1-grammar-sentences-preguntas-que-o-cual). Dates of birth are said as in [Say the date](#a1-how-to-say-the-date).
 
 | Phrase | Notes |
 |---|---|
@@ -148,7 +148,7 @@ At a desk the questions come in a formal and an informal form. Only *su* or *tu*
 :presenters: sarah
 :title: Preguntas en la mesa
 :title-en: Questions at the desk
-:tags: personal details, formal
+:tags: personal details, formal, informal
 
 ¿Me dice su nombre completo?
 : Can you tell me your full name?
@@ -277,7 +277,7 @@ El pasaporte, por favor.
 - Age takes *tener*: *Tengo treinta y tres años*.
 - Phone numbers come in short groups, and an email address uses *arroba* and *punto*.
 - Desk staff ask *¿Cuál es su …?*. A friend asks *¿Cuál es tu …?*.
-- *Nací en …* is a fixed phrase for the place and date of birth.
+- *Nací en …* (a place) and *Nací el …* (a date) are fixed phrases for the place and date of birth.
 - A form asks for *apellidos*, two surnames. A person with one surname writes it under *primer apellido*.
 :::
 
