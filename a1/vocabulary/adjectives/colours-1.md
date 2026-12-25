@@ -162,7 +162,7 @@ Mi hermana tiene un jersey rosa.
 : My sister has a pink jumper.
 
 El jamón cocido es rosa.
-: Boiled ham is pink.
+: Cooked ham is pink.
 
 La berenjena es morada.
 : The aubergine is purple.
