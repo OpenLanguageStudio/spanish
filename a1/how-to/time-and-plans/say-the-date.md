@@ -31,7 +31,7 @@ Dates use ordinary numbers and *de*: *el nueve de julio*. Days and months are wr
 | {stack}`los lunes \| on Mondays` | every week; *los* with the day, a chunk |
 | {stack}`hoy / mañana / pasado mañana \| today / tomorrow / the day after tomorrow` | *mañana* also means "morning", but the sentence shows which |
 | {stack}`esta semana \| this week` | *esta* with *semana* |
-| {stack}`el fin de semana \| the weekend` | *el*, and it stays singular |
+| {stack}`el fin de semana \| the weekend` | masculine, so *el* |
 
 :::{ol-examples}
 :presenters: valeria
@@ -104,12 +104,12 @@ Hoy no tengo entrenamiento.
 
 ## Dates and birthdays
 
-A date is *el* + number + *de* + month: *el nueve de julio*. A year is read as one number after *de*: *de dos mil veintiséis*. Spain says *el uno de mayo* for the first. The other days use the ordinary number. Months and seasons take *en*: *en julio*, *en verano*. A day or a month is not a name, so it has no capital letter (see [capital letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas)).
+A date is *el* + number + *de* + month: *el nueve de julio*. A year is read as one number after *de*: *de dos mil veintiséis*. Spain usually says *el uno de mayo* for the first. The other days use the ordinary number. Months and seasons take *en*: *en julio*, *en verano*. A day or a month is not a name, so it takes no [capital letter](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas).
 
 | Phrase | Notes |
 |---|---|
 | {stack}`el nueve de julio \| the ninth of July` | the number is a plain number, and *de* is always needed |
-| {stack}`el uno de mayo \| the first of May` | only the first uses *uno*; two to thirty-one are the plain numbers |
+| {stack}`el uno de mayo \| the first of May` | the first is a plain number too: *uno* |
 | {stack}`el nueve de julio de dos mil veintiséis \| the ninth of July 2026` | the year is one number after a second *de* |
 | {stack}`¿A cuántos estamos? \| What's the date?` | fixed phrase, Spain; the answer is *Estamos a nueve de julio* |
 | {stack}`¿Cuándo es tu cumpleaños? \| When is your birthday?` | to a friend; the answer is *Es el …* |
@@ -196,7 +196,7 @@ No, es el uno de diciembre.
 
 - *El lunes* is one Monday and *los lunes* is every Monday. Neither has a preposition.
 - A date is *el* + number + *de* + month: *el nueve de julio*. The year follows a second *de*.
-- Spain says *el uno de mayo*. *El primero de mayo* is the Latin American form.
+- Spain usually says *el uno de mayo*. Latin America says *el primero de mayo*.
 - *¿Cuándo es tu cumpleaños?* is answered with *Es el …*.
 - Days, months and seasons are written in small letters.
 :::
