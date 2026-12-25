@@ -42,8 +42,8 @@ Mi madre es de Lima.
 Mi hermano se llama Pablo.
 : My brother is called Pablo.
 
-Vivo en Vallecas.
-: I live in Vallecas.
+Vivo en Lavapiés.
+: I live in Lavapiés.
 
 La casa es pequeña, pero bonita.
 : The house is small, but pretty.
@@ -87,7 +87,7 @@ Ana, Eva, Inés, Olga y Úrsula son amigas.
 
 ## Consonants that differ from English
 
-Most consonants are close to English, so the sections below cover only the others. One small difference runs through all of them. Spanish *p*, *t* and *k* have no puff of air after them, so *papá*, *taxi* and *kilo* sound softer than the English words.
+Most consonants are close to English, so the sections below cover only the others. One small difference concerns three consonants that are otherwise the same as in English. Spanish *p*, *t* and *k* have no puff of air after them, so *papá*, *taxi* and *kilo* sound softer than the English words.
 
 ### *b*, *v* & *h*
 
@@ -289,7 +289,7 @@ El otoño en Asturias es muy bonito.
 
 ### *r* & *rr*
 
-Between vowels *r* is one quick tap of the tongue behind the upper teeth: *pero*, *cara*. *Rr*, and *r* at the start of a word, is a trill: *perro*, *Roma*, *Rubén*. The difference changes the word: *pero* "but" and *perro* "dog".
+Between vowels *r* is one quick tap of the tongue behind the upper teeth: *pero*, *cara*. *Rr*, and *r* at the start of a word or after *n*, is a trill: *perro*, *Roma*, *Rubén*, *Enrique*. The difference changes the word: *pero* "but" and *perro* "dog".
 
 :::{audio-examples}
 :track: a1/grammar/letras-y-sonidos-r-rr
@@ -298,8 +298,8 @@ Between vowels *r* is one quick tap of the tongue behind the upper teeth: *pero*
 :title-en: R and rr
 :tags: consonant
 
-Tengo un perro, pero no tengo un gato.
-: I have a dog, but I don't have a cat.
+Ana tiene un perro, pero no tiene gato.
+: Ana has a dog, but she doesn't have a cat.
 
 Quiero un perro, pero mi piso es pequeño.
 : I want a dog, but my flat is small.
@@ -499,8 +499,8 @@ Salgo a las ocho y llego a las nueve.
 Los alumnos están en el parque.
 : The pupils are in the park.
 
-Tengo un amigo en el metro.
-: I have a friend on the metro.
+Tengo un amigo en Usera.
+: I have a friend in Usera.
 :::
 
 ## Summary
