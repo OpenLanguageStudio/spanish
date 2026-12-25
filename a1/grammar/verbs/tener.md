@@ -162,8 +162,8 @@ Tengo sed. ¿Tomamos un café?
 En el bar tenemos calor.
 : In the bar we're hot.
 
-Mi abuela tiene setenta años.
-: My grandmother is seventy years old.
+Mi abuela tiene ochenta años.
+: My grandmother is eighty years old.
 
 ¿Tienes frío?
 : Are you cold?
