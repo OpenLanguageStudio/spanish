@@ -59,7 +59,7 @@ nicolas: ¡Ja! Siempre llegas a las once.
 
 - *¿Te apetece ir a un concierto?* is the usual way in Spain to suggest a plan.
 - *Lo siento, el viernes no puedo. Tengo que estudiar.* refuses and gives the reason.
-- *¿A qué hora quedamos?* asks when and where to meet.
+- *¿A qué hora quedamos?* asks what time to meet. *Quedar* is the everyday verb for arranging to meet.
 - *Te invito* means "I'm paying".
 
 ## Related articles
