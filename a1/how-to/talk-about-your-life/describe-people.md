@@ -93,8 +93,8 @@ Mi primera profesora, Patricia, tiene el pelo gris.
 ¿Cómo es tu profesora?
 : What is your teacher like?
 
-¿Es alto o bajo?
-: Is he tall or short?
+¿Es alta o baja?
+: Is she tall or short?
 
 ¿Cómo es tu amigo?
 : What is your friend like?
