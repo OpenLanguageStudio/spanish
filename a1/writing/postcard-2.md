@@ -16,7 +16,7 @@ myst:
 
 A birthday card in Spanish opens with the wish, adds one warm line and often a plan. It is short and friendly.
 
-The wish comes first: *¡Feliz cumpleaños!* or *¡Muchas felicidades!* ("Congratulations!"). *¡Felicidades!* works for a birthday and for a saint's day too. The spoken wishes are in [Give good wishes](#a1-how-to-give-good-wishes). The card uses *tú* and the [informal frame](#a1-writing-postcard-1), with the date at the top, as in [Say the date](#a1-how-to-say-the-date). A card to a close friend often ends with an invitation, as in [Inviting a friend](#a1-writing-email-informal-2).
+The wish comes first: *¡Feliz cumpleaños!* or *¡Muchas felicidades!* ("Congratulations!"). *¡Felicidades!* works for a birthday and for a saint's day too. The spoken wishes are in [Give good wishes](#a1-how-to-give-good-wishes). The card uses *tú* and the [informal frame](#a1-writing-email-informal-1), with the date at the top, as in [Say the date](#a1-how-to-say-the-date). A card to a close friend often ends with an invitation, as in [Inviting a friend](#a1-writing-email-informal-2).
 
 ## Building blocks
 
@@ -51,7 +51,7 @@ Querida Carolina:
 
 ¡Feliz cumpleaños! ¡Muchas felicidades! Eres una amiga muy especial para mí. Hablamos de libros, de comida y de la vida, y siempre estoy contenta. Hoy es tu día.
 
-El domingo voy a preparar ceviche en casa. ¿Quieres venir a comer con Miguel y Valeria? Es a las dos. Hay también vino y postre peruano.
+El domingo voy a preparar ceviche en casa. ¿Quieres venir a comer con Miguel y Valeria? Es a las dos. También hay vino y un postre peruano.
 
 Un abrazo muy fuerte,
 Patricia
@@ -81,8 +81,8 @@ Patricia
 :::{admonition} Common mistakes
 :class: caution
 
-- A missing opening exclamation mark: *Feliz cumpleaños!* becomes *¡Feliz cumpleaños!* (learn more in [Question and exclamation marks](#a1-grammar-sentences-preguntas-signos)).
-- A capital letter on the month: *12 de Marzo* becomes *12 de marzo* (learn more in [Capital letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas)).
+- A missing opening exclamation mark: *Feliz cumpleaños!* becomes *¡Feliz cumpleaños!*. Learn more in [Question and exclamation marks](#a1-grammar-sentences-preguntas-signos).
+- A capital letter on the month: *12 de Marzo* becomes *12 de marzo*. Learn more in [Capital letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas).
 :::
 
 ## Related articles

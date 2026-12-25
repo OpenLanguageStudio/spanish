@@ -90,7 +90,7 @@ Papá
 :class: caution
 
 - A missing comma before the name in a greeting: the name is spoken to, so it needs a comma. *Hola Nadia* becomes *Hola, Nadia*.
-- A {term}`personal pronoun` before every verb: Spanish drops it, as the email does with *Trabajo mucho*. *Yo trabajo … Yo juego …* sounds heavy (learn more in [Dropping the pronoun](#a1-grammar-small-words-pronombres-personales-sin-pronombre)).
+- A {term}`personal pronoun` before every verb: Spanish drops it, as the email does with *Trabajo mucho*. *Yo trabajo … Yo juego …* sounds heavy. Learn more in [Dropping the pronoun](#a1-grammar-small-words-pronombres-personales-sin-pronombre).
 :::
 
 ## Related articles

@@ -96,8 +96,8 @@ Nicolás
 :::{admonition} Common mistakes
 :class: caution
 
-- *Ir a* without *a*: a plan needs the small word *a* before the infinitive. *Vamos hacer una barbacoa* becomes *Vamos a hacer una barbacoa* (learn more in [Verbs with *ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a)).
-- A missing opening exclamation mark: *Qué bien!* becomes *¡Qué bien!* (learn more in [Question and exclamation marks](#a1-grammar-sentences-preguntas-signos)).
+- *Ir a* without *a*: a plan needs the small word *a* before the infinitive. *Vamos hacer una barbacoa* becomes *Vamos a hacer una barbacoa*. Learn more in [Verbs with *ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a).
+- A missing opening exclamation mark: *Qué bien!* becomes *¡Qué bien!*. Learn more in [Question and exclamation marks](#a1-grammar-sentences-preguntas-signos).
 :::
 
 ## Related articles

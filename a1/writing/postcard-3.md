@@ -81,8 +81,8 @@ Sarah y Sam
 :::{admonition} Common mistakes
 :class: caution
 
-- *Tú* forms to two people: *¿Cómo estás, Carolina y Miguel?* becomes *¿Cómo estáis?* (learn more in [Personal pronouns](#a1-grammar-small-words-pronombres-personales)).
-- A dropped accent: *estais* becomes *estáis*, because the written accent shows the stress (learn more in [Accents](#a1-grammar-sounds-and-spelling-acento-y-tilde)).
+- *Tú* forms to two people: *¿Cómo estás, Carolina y Miguel?* becomes *¿Cómo estáis?*. Learn more in [Personal pronouns](#a1-grammar-small-words-pronombres-personales).
+- A dropped accent: *estais* becomes *estáis*, because the [written accent](#a1-grammar-sounds-and-spelling-acento-y-tilde) shows where the voice goes up.
 :::
 
 ## Related articles
