@@ -42,7 +42,7 @@ myst:
 
 ¹ A mixed group takes the {term}`masculine` plural: *los padres* "the parents", *los hijos* "the children", *los hermanos* "brothers and sisters", *los abuelos* "the grandparents".
 
-² Also "the wife". *El marido* is "the husband"; *el esposo* and *la esposa* are more formal.
+² *El marido* and *la mujer* are the everyday words for husband and wife; *el esposo* and *la esposa* are more formal.
 
 ### Verbs
 
@@ -151,8 +151,8 @@ Las mujeres de mi familia cocinan arepas.
 Mi tío dice que su mujer cocina muy bien.
 : My uncle says that his wife cooks very well.
 
-Miguel es mi pareja y mi mejor amigo.
-: Miguel is my partner and my best friend.
+Miguel y yo somos pareja desde dos mil diecisiete.
+: Miguel and I have been a couple since 2017.
 
 Las parejas jóvenes salen a correr por el río.
 : Young couples go running by the river.
@@ -199,8 +199,8 @@ Miguel y yo estamos casados desde dos mil diecinueve.
 Mi vecina se casa el sábado y toda su familia viene a Madrid.
 : My neighbour is getting married on Saturday and all her family is coming to Madrid.
 
-Mi mejor amiga es como una hermana.
-: My best friend is like a sister.
+Mi amiga Patricia es como una hermana para mí.
+: My friend Patricia is like a sister to me.
 
 Mis amigos se casan en septiembre.
 : My friends are getting married in September.
