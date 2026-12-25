@@ -3,14 +3,14 @@ skills: [a1-nouns-and-articles, a1-verbs, a1-sentences, a1-small-words]
 menu_hidden: true
 myst:
   html_meta:
-    description: "A complete A1 Spanish grammar reference covering sounds and spelling, nouns and articles, verbs, sentence building and small words such as pronouns and prepositions."
-    keywords: "spanish, spanish grammar, a1, beginner spanish, verbs, ser and estar, nouns and articles, word order, prepositions"
+    description: "A1 Spanish grammar reference: sounds and spelling, nouns and articles, verbs, sentence building and small words such as pronouns and prepositions."
+    keywords: "spanish grammar, a1, verbs, present tense, nouns and articles, sentence building, prepositions"
 html_theme.sidebar_secondary.remove:
 ---
 (a1-grammar-index)=
 # Grammar
 
-Each grammar article covers one topic: its rules, forms, examples and common mistakes. The groups follow the order learners need them: sounds and spelling, nouns and articles, verbs, sentence building, and small words. Any page can be read first.
+Each Spanish grammar article covers one topic: its rules, forms, examples and common mistakes. The groups follow the order learners need them: sounds and spelling, nouns and articles, verbs, sentence building, and small words. Any page can be read first.
 
 ```{toctree}
 :maxdepth: 1
