@@ -103,7 +103,7 @@ Estoy triste.
 
 ## Hungry, sleepy, cold
 
-*Tener* takes a noun here, so nothing changes for a man or a woman. *Hambre* is a {term}`feminine` noun, so it takes *mucha* ("a lot of"): *Tengo mucha hambre*. *Sed* and *prisa* take *mucha* as well. *Frío*, *calor* and *sueño* take *mucho*.
+*Tener* takes a noun here, so nothing changes for a man or a woman. *Hambre* is a {term}`feminine` noun, so it takes *mucha* ("a lot of"): *Tengo mucha hambre*. *Sed* and *prisa* take *mucha* as well. *Frío*, *calor* and *sueño* take *mucho*. *Tengo calor* is a person who feels hot; the weather itself is *Hace calor*, in [Talk about the weather](#a1-how-to-talk-about-the-weather).
 
 | Phrase | Notes |
 |---|---|
