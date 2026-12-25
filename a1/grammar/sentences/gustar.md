@@ -155,11 +155,11 @@ Mis amigos juegan mucho. Les gusta el deporte.
 Mis amigas bailan mucho. Les gusta la música latina.
 : My friends dance a lot. They like Latin music.
 
-Profesora, ¿le gusta la música?
-: Teacher, do you like music?
+Señora, ¿le gusta el barrio?
+: Do you like the neighbourhood, madam?
 
-Señores, ¿les gusta la ciudad?
-: Ladies and gentlemen, do you like the city?
+¿Les gusta Madrid?
+: Do you like Madrid?
 
 Me gusta dibujar.
 : I like drawing.
@@ -314,4 +314,11 @@ No, no me gusta el café.
 
 - Using *gustar* like "like": *\*Yo gusto el café.* → **Me gusta** el café. (the person is not the subject)
 - A singular verb with a plural thing: *\*Me gusta los libros.* → Me **gustan** los libros. (the verb agrees with the thing liked)
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-nouns-and-articles-articulos
+a1-how-to-talk-about-likes-and-dislikes
 :::

@@ -294,3 +294,9 @@ In this fixed phrase, Spanish keeps both negative words: *no* before the verb an
 - *no* with *también*: *\*Yo no también.* → Yo **tampoco**.
 - *nada* without *no*: *\*Tengo nada.* → **No** tengo nada.
 :::
+
+## Related articles
+
+:::{related-articles}
+a1-how-to-say-what-you-think
+:::

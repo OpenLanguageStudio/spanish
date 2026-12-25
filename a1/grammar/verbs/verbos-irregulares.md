@@ -393,11 +393,11 @@ Voy a la cafetería.
 Vamos a Lavapiés.
 : We're going to Lavapiés.
 
-Voy a tomar un café.
-: I'm going to have a coffee.
+Voy al bar a las siete.
+: I go to the bar at seven.
 
-Mañana voy a cocinar con mi abuela.
-: Tomorrow I'm going to cook with my grandmother.
+El domingo voy a casa de mi abuela.
+: On Sunday I'm going to my grandmother's.
 :::
 
 ## Summary

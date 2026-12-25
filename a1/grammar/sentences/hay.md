@@ -230,3 +230,11 @@ El museo {verb}`está` en la plaza.
 - *hay* with *el* or *la*: *\*Hay el museo en la plaza.* → **El museo está** en la plaza. (a known thing takes *estar*)
 - A plural verb for several things: *\*Están dos camas.* → **Hay** dos camas. (new things take *hay*, with one form)
 :::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-verbs-ser-y-estar
+a1-grammar-nouns-and-articles-articulos
+a1-how-to-ask-for-and-give-directions
+:::

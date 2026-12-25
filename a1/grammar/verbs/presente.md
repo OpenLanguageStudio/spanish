@@ -45,7 +45,7 @@ One table holds the three groups. The endings are in bold.
 :::{subtitle} Verbos en -ar
 :::
 
-*-ar* is the largest group. Common verbs are *hablar*, *trabajar*, *estudiar*, *escuchar*, *comprar*, *tomar*, *llegar* and *cenar*. The verb *tomar* also means "have" for food and drink: *tomo un café*. Spain also uses *coger* for "take", for example a bus, but *tomar* is understood everywhere.
+*-ar* is the largest group. Common verbs are *hablar*, *trabajar*, *estudiar*, *escuchar*, *comprar*, *tomar*, *llegar* and *cenar*. The verb *tomar* also means "have" for food and drink: *tomo un café*.
 
 :::{audio-examples}
 :track: a1/grammar/presente
