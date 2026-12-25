@@ -81,8 +81,8 @@ Este fin de semana voy a viajar a Salamanca.
 El viaje a Salamanca dura dos horas y media.
 : The trip to Salamanca takes two and a half hours.
 
-Los viajes en tren son mi parte favorita.
-: Train trips are my favourite part.
+Me encantan los viajes en tren.
+: I love train trips.
 
 En mayo voy a ir a Granada.
 : In May I'm going to go to Granada.
@@ -135,8 +135,8 @@ Este hotel tiene habitaciones dobles con vistas al mar.
 Tengo una reserva a nombre de Martín.
 : I have a booking in the name of Martín.
 
-Las reservas son en la recepción.
-: Bookings are at reception.
+Hago todas mis reservas por internet.
+: I make all my bookings online.
 
 La recepción abre a las ocho.
 : Reception opens at eight.
