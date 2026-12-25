@@ -8,7 +8,7 @@ tags: ["bars", "opinions"]
 myst:
   html_meta:
     description: "Nicolás orders his usual cortado from Rubén, says the Spanish breakfast is small, and Rubén disagrees. Two friends at a coffee bar."
-    keywords: "spanish, a1, situations, morning coffee, cortado, ¿lo de siempre?, creo que, no estoy de acuerdo, tienes razón"
+    keywords: "morning coffee, cortado, ¿lo de siempre?, creo que, no estoy de acuerdo, tienes razón"
     "property=og:title": "Morning coffee in Malasaña"
     "property=og:description": "Nicolás orders his usual cortado from Rubén, says the Spanish breakfast is small, and Rubén disagrees. Two friends at a coffee bar."
     "property=og:type": "article"
