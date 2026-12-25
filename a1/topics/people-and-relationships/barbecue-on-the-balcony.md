@@ -18,7 +18,7 @@ myst:
 (a1-topics-barbecue-on-the-balcony)=
 # Barbecue on the balcony
 
-At his balcony barbecue in Malasaña, Nicolás wants to introduce someone: his colleague Lucía meets his friend Sam. They ask each other where they are from and what they do.
+Sam is at Nicolás's balcony barbecue in Malasaña, and Nicolás wants to introduce someone: his colleague Lucía. They ask each other where they are from and what they do, and find out they both know Pablo.
 
 :::{audio-examples}
 :track: a1/topics/barbecue-on-the-balcony
@@ -63,8 +63,10 @@ nicolas: Chicos, la carne ya está lista. ¡A comer!
 : Guys, the meat is ready. Time to eat!
 lucia: Bueno, yo me voy ya. Mañana trabajo temprano. ¡Hasta luego!
 : Right, I'm off now. I work early tomorrow. See you later!
-sam: ¡Hasta luego, Lucía! Nos vemos el domingo con Pablo.
-: See you later, Lucía! See you on Sunday with Pablo.
+sam: ¡Hasta luego, Lucía! Saludos a Pablo.
+: See you later, Lucía! Say hi to Pablo.
+nicolas: ¡Nos vemos mañana en el periódico!
+: See you tomorrow at the paper!
 :::
 
 ## What to listen for
