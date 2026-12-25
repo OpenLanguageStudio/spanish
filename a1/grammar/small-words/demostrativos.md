@@ -390,7 +390,7 @@ Mi móvil está aquí.
 :::{admonition} Common mistakes
 :class: caution
 
-- *esto* before a noun: *\*esto libro* → **este** libro. (*esto* stands alone, and *este* goes with a noun)
+- *Esto* stands alone, and *este* goes with a noun: *\*esto libro* → **este** libro.
 :::
 
 ## Related articles
