@@ -78,8 +78,8 @@ En México dicen «el carro».
 En Argentina decimos «el auto».
 : In Argentina we say "el auto".
 
-Mi madre no tiene auto, pero tiene un colectivo cerca de casa.
-: My mother does not have a car, but she has a colectivo near her house.
+Mi madre tiene un auto viejo, pero toma el colectivo.
+: My mother has an old car, but she takes the colectivo.
 
 En Madrid mucha gente no tiene coche.
 : In Madrid many people do not have a car.
@@ -123,8 +123,8 @@ En España dicen «el zumo de naranja».
 En muchos países de América Latina dicen «el jugo de naranja».
 : In many countries in Latin America they say "el jugo de naranja".
 
-En el bar de Rubén pido un zumo de naranja.
-: In Rubén's bar I ask for an orange juice.
+En el bar donde trabaja Rubén pido un zumo de naranja.
+: In the bar where Rubén works I ask for an orange juice.
 
 En Buenos Aires compro un boleto para el colectivo.
 : In Buenos Aires I buy a ticket for the colectivo.
@@ -174,8 +174,8 @@ En México dicen «el camión» para el autobús.
 En Buenos Aires hay colectivos de muchos colores.
 : In Buenos Aires there are colectivos in many colours.
 
-En Madrid no puedo aparcar cerca de mi casa.
-: In Madrid I cannot park near my house.
+En Madrid es difícil aparcar en el centro.
+: In Madrid it is difficult to park in the centre.
 
 En Argentina decimos «estacionar».
 : In Argentina we say "estacionar".
@@ -204,8 +204,8 @@ En Argentina decimos «la campera».
 En Buenos Aires uso una campera en invierno, y en Madrid uso una chaqueta.
 : In Buenos Aires I wear a campera in winter, and in Madrid I wear a chaqueta.
 
-En España dicen «coger el autobús».
-: In Spain they say "coger el autobús".
+En España dicen «coger el autobús» o «tomar el autobús».
+: In Spain they say "coger el autobús" or "tomar el autobús".
 
 En muchos países de América Latina «coger» es una palabra vulgar, y por eso dicen «tomar».
 : In many countries in Latin America "coger" is a vulgar word, and so they say "tomar".
