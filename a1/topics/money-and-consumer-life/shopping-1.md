@@ -58,7 +58,7 @@ myst:
 :title-en: Shopping
 :tags: shopping, money
 
-Soy profesora y los sábados hago la compra en Vallecas.
+Soy maestra y los sábados hago la compra en Vallecas.
 : I am a teacher and on Saturdays I do the shopping in Vallecas.
 
 Primero voy al mercado de mi barrio.
@@ -85,8 +85,8 @@ Compro medio kilo de tomates.
 Necesito dos kilos de patatas.
 : I need two kilos of potatoes.
 
-Los kilos de fruta pesan mucho.
-: The kilos of fruit weigh a lot.
+Cinco kilos de fruta pesan mucho.
+: Five kilos of fruit weigh a lot.
 
 Un kilo de naranjas cuesta dos euros con cincuenta.
 : A kilo of oranges costs two euros fifty.
@@ -109,8 +109,8 @@ Cien gramos de jamón son suficientes para dos personas.
 Compro una docena de huevos.
 : I buy a dozen eggs.
 
-Las docenas de huevos son baratas en el mercado.
-: Dozens of eggs are cheap at the market.
+Para la tortilla del domingo compro dos docenas.
+: For Sunday's tortilla I buy two dozen.
 
 Pago en efectivo en el mercado.
 : I pay cash at the market.
@@ -145,8 +145,8 @@ Compro dos litros de leche.
 Un litro de aceite cuesta ocho euros.
 : A litre of oil costs eight euros.
 
-Los litros de agua son pesados para llevar.
-: Litres of water are heavy to carry.
+Seis litros de agua son pesados para llevar.
+: Six litres of water are heavy to carry.
 
 Una botella de vino cuesta cinco euros con noventa.
 : A bottle of wine costs five euros ninety.
@@ -178,8 +178,8 @@ Un café cuesta un euro con veinte céntimos.
 Las monedas de cincuenta céntimos son útiles para el carrito.
 : Fifty-cent coins are useful for the trolley.
 
-Los euros no son baratos para una profesora.
-: Euros are not cheap for a teacher.
+Para el mercado llevo veinte euros en efectivo.
+: For the market I take twenty euros in cash.
 
 ¿Pagas en efectivo o con tarjeta?
 : Do you pay cash or by card?
@@ -190,8 +190,8 @@ Hoy pago con tarjeta.
 Mi tarjeta no funciona en esta tienda.
 : My card doesn't work in this shop.
 
-Las tarjetas de crédito no valen en el mercado.
-: Credit cards aren't accepted at the market.
+En mi frutería no puedo pagar con tarjeta.
+: In my fruit shop I can't pay by card.
 
 Siempre llevo mi bolsa de tela.
 : I always bring my cloth bag.
