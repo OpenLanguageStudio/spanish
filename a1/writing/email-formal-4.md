@@ -15,7 +15,7 @@ myst:
 (a1-writing-email-formal-4)=
 # Booking a room by email
 
-To reservar una habitación ("book a room") by email in Spanish, the writer gives the dates, the kind of room and the number of people. A few questions about the price and extras finish the email.
+To *reservar una habitación* ("book a room") by email in Spanish, the writer gives the dates, the kind of room and the number of people. A few questions about the price and extras finish the email.
 
 Small hotels, *hostales* (small, simple hotels) and *casas rurales* (country houses that rent rooms) often take bookings by email. The owner needs three facts: the dates, the kind of room and how many people. The email uses the [formal email frame](#a1-writing-email-formal-1) and *usted*, as in [asking about a course](#a1-writing-email-formal-3). Spanish says the dates as *del 2 al 5 de mayo* ("from 2 to 5 May"), with the month in small letters.
 
@@ -24,7 +24,7 @@ Small hotels, *hostales* (small, simple hotels) and *casas rurales* (country hou
 | Phrase | Notes |
 |---|---|
 | {stack}`Quiero reservar una habitación doble / individual … \| I want to book a double / single room …` | *doble* for two people, *individual* for one |
-| {stack}`del … al … de … \| from … to … of …` | *del 2 al 5 de mayo*; see [saying the date](#a1-how-to-say-the-date) |
+| {stack}`del … al … de … \| from … to … of …` | *del 2 al 5 de mayo*, as in [saying the date](#a1-how-to-say-the-date) |
 | {stack}`para … personas / … noches \| for … people / … nights` | *para dos personas*, *tres noches* |
 | {stack}`¿Cuánto cuesta la noche? \| How much is a night?` | the price comes after the dates |
 | {stack}`¿El desayuno está incluido? / ¿Hay …? \| Is breakfast included? / Is there …?` | *¿Hay aparcamiento?* asks about anything the place has |
@@ -129,8 +129,8 @@ Miguel Fernández
 :::{admonition} Common mistakes
 :class: caution
 
-- A capital letter on the month: *del 2 al 5 de Mayo* → *del 2 al 5 de mayo* (see [capital letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas))
-- English date order: *mayo 2* → *2 de mayo* (see [saying the date](#a1-how-to-say-the-date))
+- A capital letter on the month: *del 2 al 5 de Mayo* → *del 2 al 5 de mayo*. Learn more in [capital letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas).
+- English date order: *mayo 2* → *2 de mayo*. Learn more in [saying the date](#a1-how-to-say-the-date).
 :::
 
 ## Related articles

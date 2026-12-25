@@ -50,7 +50,7 @@ Asunto: Curso de fotografía
 
 Estimados señores:
 
-Quiero información sobre el curso de fotografía. Vivo en Usera y me gusta hacer fotos de la montaña. Trabajo hasta las siete, por eso necesito una clase por la noche.
+Quiero información sobre el curso de fotografía. Vivo en Usera y me gusta hacer fotos de la montaña. Trabajo hasta las siete y necesito una clase por la noche.
 
 ¿Cuándo es el curso? ¿A qué hora empieza? ¿Cuánto cuesta? ¿Hay que llevar una cámara? ¿Cómo puedo hacer la inscripción?
 
@@ -62,7 +62,7 @@ Ming Chen
 
 : Dear Sirs:
 
-: I want information about the photography course. I live in Usera and I like taking photos of the mountains. I work until seven, so I need a class in the evening.
+: I want information about the photography course. I live in Usera and I like taking photos of the mountains. I work until seven and I need a class in the evening.
 
 : When is the course? What time does it start? How much does it cost? Do I have to bring a camera? How can I sign up?
 
@@ -95,7 +95,7 @@ Buenos días:
 
 Quiero información sobre las clases de baile. Vivo en Legazpi y mi casa está cerca del centro. Me gusta mucho bailar salsa. ¿Tienen clase entre semana por la tarde? ¿Qué días son?
 
-Algunos sábados tengo que trabajar en el centro de salud, por eso el sábado es difícil. ¿Cuánto cuesta al mes?
+Algunos sábados tengo que trabajar en el centro de salud. El sábado es difícil para mí. ¿Cuánto cuesta al mes?
 
 Muchas gracias.
 
@@ -107,7 +107,7 @@ Carolina Mendoza
 
 : I want information about the dance classes. I live in Legazpi and my home is near the centre. I really like dancing salsa. Do you have a class on weekday afternoons? Which days are they?
 
-: Some Saturdays I have to work at the health centre, so Saturday is difficult. How much does it cost per month?
+: Some Saturdays I have to work at the health centre. Saturday is difficult for me. How much does it cost per month?
 
 : Thank you very much.
 
@@ -129,8 +129,8 @@ Carolina Mendoza
 :::{admonition} Common mistakes
 :class: caution
 
-- A question with no opening mark: *Cuánto cuesta el curso?* → *¿Cuánto cuesta el curso?* (see [opening question and exclamation marks](#a1-grammar-sentences-preguntas-signos))
-- No written accent on the question word: *¿Cuando es?* → *¿Cuándo es?* (see [questions](#a1-grammar-sentences-preguntas))
+- A question with no opening mark: *Cuánto cuesta el curso?* → *¿Cuánto cuesta el curso?*. Learn more in [opening question and exclamation marks](#a1-grammar-sentences-preguntas-signos).
+- No written accent on the question word: *¿Cuando es?* → *¿Cuándo es?*. Learn more in [questions](#a1-grammar-sentences-preguntas).
 :::
 
 ## Related articles

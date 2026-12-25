@@ -121,8 +121,8 @@ Patricia Rojas, tutora de primero B
 :::{admonition} Common mistakes
 :class: caution
 
-- *Ir a* without *a*: *Vamos ir al zoo* → *Vamos a ir al zoo* (see [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a))
-- *Tener que* without *que*: *Tienen llevar una gorra* → *Tienen que llevar una gorra* (see [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que))
+- *Ir a* without *a*: *Vamos ir al zoo* → *Vamos a ir al zoo*. Learn more in [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a).
+- *Tener que* without *que*: *Tienen llevar una gorra* → *Tienen que llevar una gorra*. Learn more in [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que).
 :::
 
 ## Related articles

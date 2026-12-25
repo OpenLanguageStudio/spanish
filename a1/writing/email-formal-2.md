@@ -15,7 +15,7 @@ myst:
 (a1-writing-email-formal-2)=
 # Emailing a clinic
 
-To pedir cita por correo ("ask for an appointment by email") in Spanish, a short email to the clinic is enough. The same kind of email cancels an appointment.
+To *pedir cita por correo* ("ask for an appointment by email") in Spanish, a short email to the clinic is enough. The same kind of email cancels an appointment.
 
 Many private clinics, such as dentists, take appointments by email. The reception needs the patient's full name and a phone number. The email uses the [formal email frame](#a1-writing-email-formal-1) and *usted*. *Pedir cita* means "to ask for an appointment" and *tener cita* means "to have an appointment". A cancellation gives the date and time of the old appointment first, so the reception finds it.
 
@@ -26,7 +26,7 @@ Many private clinics, such as dentists, take appointments by email. The receptio
 | {stack}`Quiero pedir una cita para … \| I want to ask for an appointment for …` | *una revisión* ("a check-up") is a good reason |
 | {stack}`¿Tienen hora el … por la tarde? \| Do you have a time on … in the afternoon?` | *el* before the day, and the day in small letters |
 | {stack}`Puedo los … / Prefiero por la tarde. \| I can on … / I prefer the afternoon.` | the times that suit the writer; *los lunes* means every Monday |
-| {stack}`Tengo cita el … a las …, pero no puedo ir. \| I have an appointment on … at …, but I can't come.` | the old date and time first, see [telling the time](#a1-how-to-tell-the-time) |
+| {stack}`Tengo cita el … a las …, pero no puedo ir. \| I have an appointment on … at …, but I can't come.` | the old date and time first; [telling the time](#a1-how-to-tell-the-time) has the clock |
 | {stack}`¿Tienen otro día? \| Do you have another day?` | asks for a new date |
 
 ## Example: Asking for an appointment
@@ -50,7 +50,7 @@ Asunto: Cita para una revisión
 
 Buenos días:
 
-Me llamo Pablo Martín Rojas y quiero pedir una cita para una revisión. Tengo un problema con una muela. Por las mañanas tengo clase en la universidad, por eso prefiero por la tarde. Puedo los lunes y los miércoles a partir de las dos y media. ¿Tienen hora esos días?
+Me llamo Pablo Martín Rojas y quiero pedir una cita para una revisión. Tengo un problema con una muela. Por las mañanas tengo clase en la universidad y prefiero por la tarde. Puedo los lunes y los miércoles a partir de las dos y media. ¿Tienen hora esos días?
 
 Mi número es el seis, cuarenta y cinco, veintitrés, sesenta y siete, ochenta y nueve.
 
@@ -62,7 +62,7 @@ Pablo Martín Rojas
 
 : Good morning:
 
-: My name is Pablo Martín Rojas and I want to ask for an appointment for a check-up. I have a problem with a back tooth. In the mornings I have class at the university, so I prefer the afternoon. I can on Mondays and Wednesdays from half past two. Do you have a time on those days?
+: My name is Pablo Martín Rojas and I want to ask for an appointment for a check-up. I have a problem with a back tooth. In the mornings I have class at the university and I prefer the afternoon. I can on Mondays and Wednesdays from half past two. Do you have a time on those days?
 
 : My number is six, forty-five, twenty-three, sixty-seven, eighty-nine.
 
@@ -134,7 +134,7 @@ Rubén Jiménez
 :class: caution
 
 - No *el* before the day: English says "on Thursday", but Spanish says *el jueves*. *Tengo cita jueves* → *Tengo cita el jueves*
-- A capital letter on the day: *el Jueves* → *el jueves*, because days are written in small letters (see [capital letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas))
+- A capital letter on the day: *el Jueves* → *el jueves*, because days are written in small letters. Learn more in [capital letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas).
 :::
 
 ## Related articles
