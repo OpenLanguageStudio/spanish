@@ -120,8 +120,8 @@ Toco la madera con las manos.
 El vecino toca la guitarra por la tarde.
 : The neighbour plays the guitar in the afternoon.
 
-Tocamos la mesa nueva.
-: We touch the new table.
+Mis amigos y yo tocamos la guitarra los viernes.
+: My friends and I play the guitar on Fridays.
 
 ¿Tocáis un instrumento?
 : Do you play an instrument?

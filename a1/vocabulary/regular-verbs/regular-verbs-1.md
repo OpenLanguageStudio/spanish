@@ -65,8 +65,8 @@ Llego al bar a las siete.
 ¿A qué hora llegas al trabajo?
 : What time do you get to work?
 
-Mi abuela llega siempre pronto.
-: My grandmother always arrives early.
+Nicolás llega al bar a las nueve.
+: Nicolás arrives at the café at nine.
 
 Llegamos a Vallecas en metro.
 : We get to Vallecas by metro.
@@ -92,8 +92,8 @@ Tomamos el autobús a Vallecas.
 ¿Tomáis el metro o el autobús?
 : Do you take the metro or the bus?
 
-Los clientes toman un café y un bollo.
-: The customers have a coffee and a bun.
+Los clientes toman un café y una tostada.
+: The customers have a coffee and a piece of toast.
 
 Esta noche voy a tomar una caña.
 : Tonight I'm going to have a small beer.
@@ -161,8 +161,8 @@ Leo las noticias en el móvil.
 ¿Lees mucho?
 : Do you read a lot?
 
-Mi abuela lee el periódico por la mañana.
-: My grandmother reads the newspaper in the morning.
+Nicolás lee el periódico en la barra.
+: Nicolás reads the newspaper at the counter.
 
 Leemos la carta del bar.
 : We read the bar's menu.
@@ -179,8 +179,8 @@ Uso la máquina de café.
 ¿Usas el ordenador en el trabajo?
 : Do you use a computer at work?
 
-Mi abuela usa un móvil muy viejo.
-: My grandmother uses a very old phone.
+Mi abuelo usa un móvil muy viejo.
+: My grandfather uses a very old phone.
 
 Usamos tazas grandes en el bar.
 : We use big cups in the bar.
