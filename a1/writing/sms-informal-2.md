@@ -66,8 +66,8 @@ Perfecto. ¿Tomamos un café antes del partido?
 : Perfect. Shall we have a coffee before the match?
 
 pablo:
-Vale, pero un café pequeño. Después de comer en casa de mi madre no tengo hambre.
-: OK, but a small coffee. After eating at my mother's I'm not hungry.
+Vale, pero un café pequeño. En casa de mi madre siempre como mucho.
+: OK, but a small coffee. At my mother's I always eat a lot.
 
 ruben:
 ¡Hoy ganamos!
@@ -108,7 +108,7 @@ Sí, hay ceviche. Y hay arroz con pollo. Pero tu hermana tiene mucha hambre.
 : Yes, there is ceviche. And there is rice with chicken. But your sister is very hungry.
 
 patricia:
-Rápido. Hay también flan de postre.
+Rápido. También hay flan de postre.
 : Hurry up. There is also flan for dessert.
 
 pablo:

@@ -69,8 +69,8 @@ Vale. A las siete en la puerta. ¿Tienes hambre? En casa hay arepas.
 : OK. At seven at the gate. Are you hungry? There are arepas at home.
 
 valeria:
-¡Perfecto! Tengo mucha hambre. Hoy jugamos muy bien.
-: Perfect! I'm very hungry. Today we play very well.
+¡Perfecto! Tengo mucha hambre. ¡Hasta las siete!
+: Perfect! I'm very hungry. See you at seven!
 :::
 
 ## Summary
