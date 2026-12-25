@@ -15,7 +15,7 @@ myst:
 (a1-grammar-verbs-ser-y-estar)=
 # *ser* & *estar*
 
-English has one verb for "be", and Spanish has two. *Ser* and *estar* are the two most common Spanish verbs, and learners ask early when to use *ser o estar*.
+English has one verb for "be", and Spanish has two. *Ser* and *estar* are among the most common Spanish verbs, and learners ask early when to use *ser o estar*.
 
 *Ser* says what someone or something is. *Estar* says where someone or something is, and how someone is right now. Both are {term}`irregular verbs <irregular verb>`, so their forms are learned one by one. For example,
 
@@ -196,14 +196,14 @@ Soy de Maracaibo, pero ahora estoy en Madrid.
 Miguel es alto, pero hoy está cansado.
 : Miguel is tall, but today he's tired.
 
-Hola, ¿cómo estás? Estoy bien, gracias.
-: Hello, how are you? I'm well, thank you.
+Estoy bien, gracias.
+: I'm well, thank you.
 :::
 
 (a1-grammar-verbs-ser-y-estar-ser-o-estar)=
 ## Choosing *ser* or *estar*
 
-The choice between ser and estar comes down to two questions. *Ser* is for what someone or something is: identity, origin, job and description. *Estar* is for where someone or something is and how someone is at the moment. The same person can take both verbs in one sentence,
+The choice between *ser* and *estar* comes down to two questions. *Ser* is for what someone or something is: identity, origin, job and description. *Estar* is for where someone or something is and how someone is at the moment. The same person can take both verbs in one sentence,
 
 :::{ol-examples}
 :presenters: carolina
