@@ -188,7 +188,6 @@ El español es bonito, pero a veces es difícil.
 :class: caution
 
 - Writing a language with a capital letter: names of languages are not capitalised in Spanish ([small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas)), so it is *Hablo **i**nglés*.
-- Putting an article after *hablar*: the language follows the verb directly, so it is *Hablo español*, not *Hablo el español*.
 :::
 
 ## Related articles

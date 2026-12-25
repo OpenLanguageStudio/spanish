@@ -101,7 +101,7 @@ Estoy triste.
 : What a pity!
 :::
 
-## Hungry, tired, cold
+## Hungry, sleepy, cold
 
 *Tener* takes a noun here, so nothing changes for a man or a woman. *Hambre* is a {term}`feminine` noun, so it takes *mucha* ("a lot of"): *Tengo mucha hambre*. *Sed* and *prisa* take *mucha* as well. *Frío*, *calor* and *sueño* take *mucho*.
 
