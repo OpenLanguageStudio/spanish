@@ -30,7 +30,7 @@ Me {verb}`gusta` el café.
 :::{subtitle} singular or plural
 :::
 
-Word for word, *Me gusta el café* is close to "coffee pleases me". The coffee is the subject, so the verb agrees with the thing that is liked, not with the person. *Gusta* goes with one thing or with an {term}`infinitive`: *Me gusta el cine*, *Me gusta bailar*. *Gustan* goes with plural things: *Me gustan los perros*. There is no other form at A1, because the thing liked is always "it" or "they".
+Word for word, *Me gusta el café* is close to "coffee pleases me". The coffee is the subject, so the verb agrees with the thing that is liked, not with the person. *Gusta* goes with one thing or with an {term}`infinitive`, as in *Me gusta el cine* and *Me gusta bailar*. *Gustan* goes with plural things: *Me gustan los perros*. There is no other form at A1, because the thing liked is always "it" or "they".
 
 :::{ol-examples}
 :presenters: pablo
@@ -122,7 +122,15 @@ The short word before *gusta* is an {term}`indirect object pronoun`. It says who
 | vosotros, vosotras | **os** |
 | ellos, ellas, ustedes | **les** |
 
-*Le* and *les* cover three persons each, so the sentence needs a name or some context to show who is meant: *Mi madre es enfermera. Le gusta cocinar.* To *usted* and *ustedes*, the question is simply *¿Le gusta ...?* or *¿Les gusta ...?*.
+*Le* and *les* cover three persons each, so the sentence needs a name or some context to show who is meant. For example,
+
+:::{ol-examples}
+:presenters: valeria
+Mi madre es enfermera. Le gusta cocinar.
+: My mother is a nurse. She likes cooking.
+:::
+
+To *usted* and *ustedes*, the question is simply *¿Le gusta ...?* or *¿Les gusta ...?*.
 
 :::{audio-examples}
 :track: a1/grammar/gustar-pronouns
