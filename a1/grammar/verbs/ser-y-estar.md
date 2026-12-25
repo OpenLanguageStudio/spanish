@@ -148,7 +148,7 @@ Estoy en casa.
 Él está en el trabajo.
 : He's at work.
 
-Ella está en el colegio.
+Ella está en el instituto.
 : She's at school.
 
 Estamos en Madrid.
