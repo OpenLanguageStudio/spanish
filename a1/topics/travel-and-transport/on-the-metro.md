@@ -8,7 +8,7 @@ tags: ["transport"]
 myst:
   html_meta:
     description: "Valeria and her stepfather Miguel take the metro on Saturday from Legazpi to Callao: the line, the direction, the stops and where to get off."
-    keywords: "spanish, a1, situations, metro, ¿qué línea va a Callao?, dirección Moncloa, ¿hay que cambiar?, ¿cuántas paradas son?, ¿en qué parada nos bajamos?"
+    keywords: "metro, ¿qué línea va a Callao?, dirección Moncloa, ¿hay que cambiar?, ¿cuántas paradas son?, ¿en qué parada nos bajamos?"
     "property=og:title": "On the metro"
     "property=og:description": "Valeria and her stepfather Miguel take the metro on Saturday from Legazpi to Callao: the line, the direction, the stops and where to get off."
     "property=og:type": "article"
@@ -68,7 +68,7 @@ miguel: En Callao.
 
 - *¿Qué línea va a Callao?* asks which line goes to a place.
 - *La 3, dirección Moncloa* is how lines are signed: by number and by the last stop.
-- *¿Hay que cambiar?* asks if you must change lines, and *No, es directo* says no.
+- *¿Hay que cambiar?* asks if the passengers must change lines, and *No, es directo* says no.
 - *¿En qué parada nos bajamos?* asks where to get off.
 
 ## Related articles
