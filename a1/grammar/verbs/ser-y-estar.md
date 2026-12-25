@@ -52,9 +52,28 @@ Neither verb follows the regular endings. The forms of *estar* that are stressed
 :::{subtitle} be
 :::
 
-*Ser* gives a name, a nationality, an origin with *de*, a job, or a description. It is the verb to [introduce yourself](#a1-how-to-introduce-yourself), and it describes people and things: *Madrid es grande*, *El piso es pequeño*. An [adjective](#a1-grammar-nouns-and-articles-adjetivos) after *ser* takes the gender and number of the person or thing described. A job follows *ser* without *un* or *una*, a point the page on how to [talk about work and study](#a1-how-to-talk-about-work-and-study) explains.
+*Ser* gives a name, a nationality, an origin with *de*, a job, or a description. It is the verb to [introduce yourself](#a1-how-to-introduce-yourself), and it describes people and things. For example,
 
-*Ser*, not *estar*, also gives the day and the clock time: *Hoy es lunes*, *Son las tres*. The phrases for the clock are on the page on how to [tell the time](#a1-how-to-tell-the-time).
+:::{ol-examples}
+:presenters: lucia
+Madrid es grande.
+: Madrid is big.
+
+El piso es pequeño.
+: The flat is small.
+:::
+
+An [adjective](#a1-grammar-nouns-and-articles-adjetivos) after *ser* takes the gender and number of the person or thing described. A job follows *ser* without *un* or *una*, a point the page on how to [talk about work and study](#a1-how-to-talk-about-work-and-study) explains.
+
+*Ser*, not *estar*, also gives the day and the clock time, as in *Son las tres*. For example,
+
+:::{ol-examples}
+:presenters: lucia
+Hoy es lunes.
+: Today is Monday.
+:::
+
+The phrases for the clock are on the page on how to [tell the time](#a1-how-to-tell-the-time).
 
 :::{audio-examples}
 :track: a1/grammar/ser-y-estar
@@ -130,7 +149,21 @@ Pablo es alto.
 :::{subtitle} be
 :::
 
-*Estar* says where someone or something is: *Estoy en casa*, *¿Dónde está la estación?*, *Madrid está en el centro de España*. It also says how someone is at the moment, with words such as *bien*, *mal*, *cansado*, *contento* and *enfermo*. The page on how to [say how you feel](#a1-how-to-say-how-you-feel) has the phrases. The adjective agrees with the person: *cansado* for a man and *cansada* for a woman. Both verbs are on the list of [irregular verbs to learn](#a1-vocabulary-irregular-verbs-irregular-verbs-1).
+*Estar* says where someone or something is. For example,
+
+:::{ol-examples}
+:presenters: carolina
+Estoy en casa.
+: I'm at home.
+
+¿Dónde está la estación?
+: Where is the station?
+
+Madrid está en el centro de España.
+: Madrid is in the centre of Spain.
+:::
+
+It also says how someone is at the moment, with words such as *bien*, *mal*, *cansado*, *contento* and *enfermo*. The page on how to [say how you feel](#a1-how-to-say-how-you-feel) has the phrases. The adjective agrees with the person: *cansado* for a man and *cansada* for a woman. Both verbs are on the list of [irregular verbs to learn](#a1-vocabulary-irregular-verbs-irregular-verbs-1).
 
 :::{audio-examples}
 :track: a1/grammar/ser-y-estar-estar
@@ -235,9 +268,9 @@ To say that something exists in a place, Spanish uses *hay* and not *estar*, a c
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Soy en Madrid.* → **Estoy** en Madrid. (a place takes *estar*)
-- *\*Estoy enfermera.* → **Soy** enfermera. (a job takes *ser*)
-- *\*Soy cansado.* → **Estoy** cansado. (a state takes *estar*)
+- A place takes *estar*: *\*Soy en Madrid.* → **Estoy** en Madrid.
+- A job takes *ser*: *\*Estoy enfermera.* → **Soy** enfermera.
+- A state takes *estar*: *\*Soy cansado.* → **Estoy** cansado.
 :::
 
 ## Related articles
