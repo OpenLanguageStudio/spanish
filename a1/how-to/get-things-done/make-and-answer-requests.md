@@ -15,7 +15,7 @@ myst:
 (a1-how-to-make-and-answer-requests)=
 # Make and answer requests
 
-A request in Spanish is a question with *puede* or *puedes* and an infinitive, such as *¿Puede abrir la ventana?*. *Por favor* makes it polite, and a short answer settles it.
+A request in Spanish is a question with *puede* or *puedes* and an infinitive, such as *¿Puede abrir la ventana, por favor?*. The answer is usually a short yes or no.
 
 *Puede* and *puedes* come from [*poder*](#a1-grammar-verbs-verbos-con-infinitivo-poder), and the second verb stays in the infinitive. The polite form *¿Puede …?* comes first with strangers, with older people and at work. Friends and family hear *¿Puedes …?*. Asking whether *I* may do something, with *¿Puedo …?*, is a different question: [Ask for permission](#a1-how-to-ask-for-permission) covers it.
 
@@ -191,7 +191,7 @@ Gracias, Sam.
 
 ## Saying yes or no
 
-A yes is short and warm: *Sí, claro* and *Claro que sí* are the everyday answers, and *Por supuesto* is a little more formal. A no starts with *No, lo siento* and often gives a reason. *Ahora no puedo* means "not now" and leaves the door open. A thank-you after the answer is in [Say thank you and sorry](#a1-how-to-say-thank-you-and-sorry). Offering help before anyone asks is in [Make and answer offers](#a1-how-to-make-and-answer-offers).
+A yes is short and warm: *Sí, claro* and *Claro que sí* are the everyday answers, and *Por supuesto* is a little more formal. A no starts with *No, lo siento* and often gives a reason. *Ahora no puedo* means "not now". The other person can ask again later. A thank-you after the answer is in [Say thank you and sorry](#a1-how-to-say-thank-you-and-sorry). Offering help before anyone asks is in [Make and answer offers](#a1-how-to-make-and-answer-offers).
 
 | Phrase | Notes |
 |---|---|
@@ -261,7 +261,7 @@ Hoy no puedo, lo siento.
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting *me* after *puede*: in these fixed phrases the {term}`pronoun` stands first. It is **¿Me puedes ayudar?**, not *¿Puedes me ayudar?*.
+- Putting *me* between the two verbs: in these fixed phrases the {term}`pronoun` stands first. It is **¿Me puedes ayudar?**, not *¿Puedes me ayudar?*.
 :::
 
 ## Related articles
