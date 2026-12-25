@@ -45,7 +45,13 @@ One table holds the three groups. The endings are in bold.
 :::{subtitle} Verbos en -ar
 :::
 
-*-ar* is the largest group. Common verbs are *hablar*, *trabajar*, *estudiar*, *escuchar*, *comprar*, *tomar*, *llegar* and *cenar*. The verb *tomar* also means "have" for food and drink: *tomo un café*.
+*-ar* is the largest group. Common verbs are *hablar*, *trabajar*, *estudiar*, *escuchar*, *comprar*, *tomar*, *llegar* and *cenar*. The verb *tomar* also means "have" for food and drink. For example,
+
+:::{ol-examples}
+:presenters: sam
+Tomo un café por la mañana.
+: I have a coffee in the morning.
+:::
 
 :::{audio-examples}
 :track: a1/grammar/presente
@@ -288,7 +294,7 @@ Spanish has one present for both meanings, so *trabajo* is "I work" and "I'm wor
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Yo hablar español.* → **Hablo** español. (the infinitive is never used for a person)
+- The infinitive is never used for a person: *\*Yo hablar español.* → **Hablo** español.
 :::
 
 ## Related articles
