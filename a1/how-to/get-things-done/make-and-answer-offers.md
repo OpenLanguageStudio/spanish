@@ -23,6 +23,16 @@ A first *no* is often only polite. In Spain the host usually asks again, and a g
 
 *¿Quieres …?* is for a friend and *¿Quiere …?* is polite. *¿Queréis …?* is for several friends. The offer of help differs: *¿Te ayudo?* is a fixed phrase for a friend. The polite form is *¿Necesita ayuda?*, with no {term}`pronoun`. *Toma* and *Tome* ("here you are") are fixed forms for handing something over. When someone says no, *¿De verdad?* and *¿Seguro?* check once more.
 
+| Phrase | Notes |
+|---|---|
+| {stack}`¿Quieres un café? \| Would you like a coffee?` | informal (*tú*); the thing offered comes after the verb |
+| {stack}`¿Quiere un café? \| Would you like a coffee?` | polite (*usted*) |
+| {stack}`¿Quieres algo de beber? \| Would you like something to drink?` | *algo de beber* means "something to drink" |
+| {stack}`¿Te ayudo? \| Shall I help you?` | fixed phrase; informal |
+| {stack}`¿Necesita ayuda? \| Do you need help?` | the polite offer of help |
+| {stack}`Toma. / Tome. \| Here you are.` | fixed forms; handing something over; *Toma* to a friend, *Tome* politely |
+| {stack}`¿De verdad? / ¿Seguro? \| Really? / Sure?` | when someone says no; asks once more |
+
 :::::{tab-set}
 
 ::::{tab-item} Formal (usted)
@@ -34,8 +44,8 @@ A first *no* is often only polite. In Spain the host usually asks again, and a g
 ¿Necesita ayuda?
 : Do you need help?
 
-Tome, por favor.
-: Here you are, please.
+Tome.
+: Here you are.
 :::
 ::::
 
@@ -54,16 +64,6 @@ Tome, por favor.
 ::::
 
 :::::
-
-| Phrase | Notes |
-|---|---|
-| {stack}`¿Quieres un café? \| Would you like a coffee?` | informal (*tú*); the thing offered comes after the verb |
-| {stack}`¿Quiere un café? \| Would you like a coffee?` | polite (*usted*) |
-| {stack}`¿Quieres algo de beber? \| Would you like something to drink?` | *algo de beber* means "something to drink" |
-| {stack}`¿Te ayudo? \| Shall I help you?` | fixed phrase; informal |
-| {stack}`¿Necesita ayuda? \| Do you need help?` | the polite offer of help |
-| {stack}`Toma. / Tome. \| Here you are.` | fixed forms; handing something over; *Toma* to a friend, *Tome* politely |
-| {stack}`¿De verdad? / ¿Seguro? \| Really? / Sure?` | when someone says no; asks once more |
 
 :::{audio-examples}
 :track: a1/how-to/make-and-answer-offers
@@ -88,8 +88,8 @@ Tome, por favor.
 ¿Quieren un café?
 : Would you like a coffee?
 
-Tome, por favor.
-: Here you are, please.
+Tome.
+: Here you are.
 
 ¿Quieres un café?
 : Would you like a coffee?
