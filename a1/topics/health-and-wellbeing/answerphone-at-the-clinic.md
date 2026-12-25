@@ -18,7 +18,7 @@ myst:
 (a1-topics-answerphone-at-the-clinic)=
 # Answerphone at the clinic
 
-Someone calls Ming's physiotherapy clinic in Usera outside opening hours and hears the answerphone. It is a recorded message, slow and short, and every line gives one fact about the clinic's opening hours.
+Someone calls Ming's physiotherapy clinic in Usera outside opening hours and hears the answerphone. It is a recorded message, slow and short, and every line gives one fact.
 
 :::{audio-examples}
 :track: a1/topics/answerphone-at-the-clinic
