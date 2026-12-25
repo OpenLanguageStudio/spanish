@@ -7,7 +7,7 @@ tags: ["clothes", "shopping"]
 myst:
   html_meta:
     description: "Valeria and her mother Carolina buy volleyball trainers in a sports shop: the size, the colour, trying them on and the price."
-    keywords: "spanish, a1, situations, new trainers, zapatillas, ¿qué número usas?, me quedan pequeñas, ¿cuánto cuestan?"
+    keywords: "new trainers, zapatillas, ¿qué número usas?, me quedan pequeñas, ¿cuánto cuestan?"
     "property=og:title": "New trainers"
     "property=og:description": "Valeria and her mother Carolina buy volleyball trainers in a sports shop: the size, the colour, trying them on and the price."
     "property=og:type": "article"
@@ -61,7 +61,7 @@ carolina: Vale. Pero son para todos los entrenamientos.
 
 ## What to listen for
 
-- *Busco unas zapatillas* says what you are looking for.
+- *Busco unas zapatillas* says what the customer is looking for.
 - *¿Qué número usas?* asks for a shoe size. For clothes, the word is *talla*.
 - *Me quedan pequeñas* says shoes are too small.
 - *No, prefiero las negras*: *negras* matches *zapatillas*.
