@@ -16,7 +16,7 @@ myst:
 
 An informal email to family or friends has a warm greeting, the news of the week and a hug or a kiss at the end. It needs only a few fixed phrases and the present tense.
 
-The email uses *tú* from the first line to the last, unlike the [formal email](#a1-writing-email-formal-1) to an office or a landlord. The greeting is *Querido* or *Querida* ("dear") plus the name, or a simple *¡Hola!*. The news is in the {term}`present tense`: what the writer does each week. A close such as *Un abrazo* ("a hug") or *Un beso* ("a kiss") ends the email. Verb forms are in [the present tense](#a1-grammar-verbs-presente), and words for the family are in [Family](#a1-topics-family-1). This page explains the frame, and the other informal pages use it too.
+The email uses *tú* from the first line to the last, unlike the [formal email](#a1-writing-email-formal-1) to an office or a landlord. The greeting is *Querido* or *Querida* ("dear") plus the name, or a simple *¡Hola!*. The news is in the [present tense](#a1-grammar-verbs-presente): what the writer does each week. A close such as *Un abrazo* ("a hug") or *Un beso* ("a kiss") ends the email. Words for the family are in [Family](#a1-topics-family-1). This page explains the frame, and the other informal pages use it too.
 
 ## Building blocks
 
@@ -90,7 +90,7 @@ Papá
 :class: caution
 
 - A missing comma before the name in a greeting: the name is spoken to, so it needs a comma. *Hola Nadia* becomes *Hola, Nadia*.
-- A {term}`personal pronoun` before every verb: Spanish drops it, as the email does with *Trabajo mucho*. *Yo trabajo … Yo juego …* sounds heavy. Learn more in [Dropping the pronoun](#a1-grammar-small-words-pronombres-personales-sin-pronombre).
+- A {term}`personal pronoun` before every verb: Spanish [drops the pronoun](#a1-grammar-small-words-pronombres-personales-sin-pronombre), as the email does with *trabajo mucho*. *Yo trabajo … Yo juego …* sounds heavy.
 :::
 
 ## Related articles
