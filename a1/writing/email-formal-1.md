@@ -17,7 +17,7 @@ myst:
 
 A formal email in Spanish, a *correo formal*, to a landlord, the *propietario*, reports a problem in the flat or asks for permission. It follows a fixed frame, and the same frame works for every formal email.
 
-A landlord often owns several flats, so the address and the floor come first. Then come the problem or the question, and the times when the writer is at home. A first email to an office, a landlord, a clinic or a school uses *usted*, the formal "you". The page on [*tú* or *usted*](#a1-how-to-choose-between-tu-and-usted) explains the choice. The formal frame has five parts: *Asunto* (what the email is about), a greeting that ends in a colon, the text, a close and a full name.
+A landlord often owns several flats, so the address and the floor come first. Then come the problem or the question, and the times when the writer is at home. A first email to an office, a landlord, a clinic or a school uses *usted*, the formal "you". The page on [*tú* or *usted*](#a1-how-to-choose-between-tu-and-usted) explains the choice. The formal frame has five parts. *Asunto* says what the email is about. Then come a greeting with a colon, the text, a close and a full name.
 
 ## Building blocks
 
