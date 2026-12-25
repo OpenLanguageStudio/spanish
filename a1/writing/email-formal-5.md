@@ -50,7 +50,7 @@ Asunto: Valeria no puede ir a clase mañana
 
 Estimada señora Gil:
 
-Mi hija Valeria no puede ir a clase mañana, martes, porque tiene cita con el médico a las nueve. Vuelve a las once y media y puede ir a clase después. Valeria está en primero de Bachillerato. ¿Puede Valeria hacer los deberes en casa?
+Mi hija Valeria no puede ir a clase mañana, martes, por la mañana, porque tiene cita con el médico a las nueve. Vuelve al instituto a las doce. Valeria está en primero de Bachillerato. ¿Qué deberes tiene que hacer para el miércoles?
 
 Muchas gracias por su ayuda.
 
@@ -60,7 +60,7 @@ Carolina Mendoza
 
 : Dear Mrs Gil:
 
-: My daughter Valeria can't come to class tomorrow, Tuesday, because she has an appointment with the doctor at nine. She comes back at half past eleven and can go to class after that. Valeria is in the first year of Bachillerato. Can Valeria do the homework at home?
+: My daughter Valeria can't come to class tomorrow, Tuesday, in the morning, because she has an appointment with the doctor at nine. She comes back to school at twelve. Valeria is in the first year of Bachillerato. What homework does she have to do for Wednesday?
 
 : Thank you very much for your help.
 
@@ -121,8 +121,8 @@ Patricia Rojas, tutora de primero B
 :::{admonition} Common mistakes
 :class: caution
 
-- *Ir a* without *a*: *Vamos ir al zoo* → *Vamos a ir al zoo*. Learn more in [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a).
-- *Tener que* without *que*: *Tienen llevar una gorra* → *Tienen que llevar una gorra*. Learn more in [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que).
+- *Ir a* without *a*: a plan needs [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a) before the infinitive. *Vamos ir al zoo* → *Vamos a ir al zoo*
+- *Tener que* without *que*: [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que) always keeps *que*. *Tienen llevar una gorra* → *Tienen que llevar una gorra*
 :::
 
 ## Related articles
