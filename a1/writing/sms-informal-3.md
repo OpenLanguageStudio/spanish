@@ -86,8 +86,8 @@ valeria:
 :::{admonition} Common mistakes
 :class: caution
 
-- *Poder* without the stem change. *¿Podes venir?* should be *¿puedes venir?* Learn more in [Irregular verbs](#a1-grammar-verbs-verbos-irregulares).
-- Missing opening mark. *Puedes venir?* needs ¿ at the start: *¿puedes venir?* Learn more in [Question and exclamation marks](#a1-grammar-sentences-preguntas-signos).
+- *Poder* without the stem change: the *o* of [*poder*](#a1-grammar-verbs-verbos-irregulares) becomes *ue* in *puedo* and *puedes*. *Sí, podo* should be *sí, puedo*.
+- Missing opening mark: every question opens with [*¿*](#a1-grammar-sentences-preguntas-signos). *Puedes venir?* should be *¿puedes venir?*
 :::
 
 ## Related articles
