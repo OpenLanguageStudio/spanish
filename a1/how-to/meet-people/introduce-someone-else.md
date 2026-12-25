@@ -106,8 +106,8 @@ Carolina, te presento a mi hijo Pablo.
 Pablo, te presento a Karim.
 : Pablo, let me introduce Karim.
 
-Karim, te presento a mi amiga Marta.
-: Karim, let me introduce my friend Marta.
+Karim, te presento a mi compañera Marta.
+: Karim, let me introduce my colleague Marta.
 
 Esta es Marta, mi compañera del colegio.
 : This is Marta, my colleague from school.
