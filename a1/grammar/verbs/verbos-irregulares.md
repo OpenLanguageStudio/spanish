@@ -17,7 +17,7 @@ myst:
 
 Most Spanish irregular verbs follow a pattern, so they can be learned in groups. Many change the vowel of the stem, such as *quiero* from *querer*, and some change only the *yo* form, such as *hago* from *hacer*.
 
-These verbs are {term}`stem-changing verbs <stem-changing verb>` or have a special *yo* form, and they keep the regular endings. A change of the {term}`verb stem` happens in four forms and skips *nosotros* and *vosotros*. Their {term}`word stress` falls on the ending, not the stem, and the tables show the change in bold. For example,
+These verbs are {term}`stem-changing verbs <stem-changing verb>` or have a special *yo* form, and they keep the regular endings. A change of the {term}`verb stem` happens in four forms and skips *nosotros* and *vosotros*. In those two forms the {term}`word stress` falls on the ending, not the stem. The tables show the change in bold. For example,
 
 :::{ol-examples}
 :presenters: valeria
@@ -78,8 +78,8 @@ Ellas prefieren el voleibol.
 Prefiero el voleibol.
 : I prefer volleyball.
 
-Empiezo la clase a las ocho.
-: I start class at eight.
+Empiezo las clases a las ocho.
+: I start classes at eight.
 
 La clase empieza a las ocho.
 : The class starts at eight.
@@ -126,11 +126,11 @@ Duermo por la mañana.
 ¿Puedes venir hoy?
 : Can you come today?
 
+Ming juega al baloncesto.
+: Ming plays basketball.
+
 Carolina duerme por la noche.
 : Carolina sleeps at night.
-
-Ella juega en el equipo del colegio.
-: She plays in the school team.
 
 Podemos hablar ahora.
 : We can talk now.
@@ -255,7 +255,7 @@ Salimos a las nueve.
 :::{subtitle} come & say
 :::
 
-*Venir* and *decir* combine both patterns: *-go* in the *yo* form and a stem change in four other forms. *Venir* changes *e* to *ie*, and *decir* changes *e* to *i*. *Tener* follows the same pattern as *venir*, as the page on [*tener*](#a1-grammar-verbs-tener) shows.
+*Venir* and *decir* combine both patterns: *-go* in the *yo* form and a stem change in three other forms. *Venir* changes *e* to *ie*, and *decir* changes *e* to *i*. *Tener* follows the same pattern as *venir*, as the page on [*tener*](#a1-grammar-verbs-tener) shows.
 
 | | *venir* | *decir* |
 |---|---|---|
@@ -328,7 +328,18 @@ Decimos gracias.
 :::{subtitle} go
 :::
 
-*Ir* follows no pattern at all: *voy*, *vas*, *va*, *vamos*, *vais*, *van*. With a place it takes *a*, as in *Voy al trabajo en metro*, and the [prepositions](#a1-grammar-small-words-preposiciones) page covers the small word *a*. With an infinitive it means a plan, which [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a) covers.
+*Ir* follows no pattern at all, so its six forms are learned as they are.
+
+| | *ir* |
+|---|---|
+| yo | voy |
+| tú | vas |
+| él, ella, usted | va |
+| nosotros, nosotras | vamos |
+| vosotros, vosotras | vais |
+| ellos, ellas, ustedes | van |
+
+With a place it takes *a*, as in *Voy al trabajo en metro*, and the [prepositions](#a1-grammar-small-words-preposiciones) page covers the small word *a*. With an infinitive it means a plan, which [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a) covers.
 
 :::{audio-examples}
 :track: a1/grammar/verbos-irregulares-ir
@@ -382,7 +393,7 @@ Voy a la cafetería.
 Vamos a Lavapiés.
 : We're going to Lavapiés.
 
-Voy a beber un café.
+Voy a tomar un café.
 : I'm going to have a coffee.
 
 Mañana voy a cocinar con mi abuela.
