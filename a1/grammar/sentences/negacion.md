@@ -17,7 +17,7 @@ myst:
 
 Spanish negation is simple: one word, *no*, goes straight before the verb. There is no helper like the English "don't".
 
-The {term}`negation` takes the place of nothing else in the sentence, and the verb keeps its ending. For example,
+In {term}`negation`, nothing else in the sentence moves, and the verb keeps its ending. For example,
 
 :::{ol-examples}
 :presenters: pablo
@@ -35,7 +35,7 @@ Trabajo hoy.
 
 *No* stands directly before the verb: *No soy de aquí*, *No hablo alemán*. When *me*, *te*, *se* or *le* stands before the verb, *no* goes before them: *No me llamo Ana*, *No se llama Pablo*. The same holds for [*gustar*](#a1-grammar-sentences-gustar): *No me gusta el café*. Nothing comes between *no* and the little word.
 
-The {term}`subject` is dropped as it is in a positive sentence. Only a third person needs a name or a {term}`pronoun`: *Ella no vive en Madrid.*
+The {term}`subject` is dropped as it is in a positive sentence. A third person often has a name or a {term}`pronoun` to show who is meant: *Ella no vive en Madrid.*
 
 :::{audio-examples}
 :track: a1/grammar/negacion
@@ -171,8 +171,8 @@ Sí, tengo hambre.
 Sí, vivo en Madrid.
 : Yes, I live in Madrid.
 
-No, no tengo bicicleta nueva.
-: No, I don't have a new bicycle.
+No, no tengo una bici nueva.
+: No, I don't have a new bike.
 
 No, no pesco en Madrid.
 : No, I don't fish in Madrid.
@@ -184,7 +184,7 @@ No, no pesco en Madrid.
 :::{subtitle} also & neither
 :::
 
-*También* adds something to a positive statement: *Hablo inglés y también hablo alemán.* *Tampoco* adds something to a negative one: *No bebo café y tampoco bebo té.* *Tampoco* stands before the verb and replaces *no*, so a sentence never has both: *Pablo tampoco bebe café.*
+*También* adds something to a positive statement: *Hablo inglés y también hablo alemán.* *Tampoco* adds something to a negative one: *No bebo café y tampoco bebo té.* Before the verb, *tampoco* takes the place of *no*: *Pablo tampoco bebe café.*
 
 :::{ol-examples}
 :presenters: sarah
@@ -269,10 +269,10 @@ In this fixed phrase, Spanish keeps both negative words: *no* before the verb an
 
 :::{ol-examples}
 :presenters: sarah
-{adv}`No` tengo {adv}`nada`.
+{adv}`No` tengo {pronoun}`nada`.
 : I don't have anything.
 
-{adv}`No` hay {adv}`nada` en la nevera.
+{adv}`No` hay {pronoun}`nada` en la nevera.
 : There is nothing in the fridge.
 :::
 
@@ -283,7 +283,7 @@ In this fixed phrase, Spanish keeps both negative words: *no* before the verb an
 
 - *no* goes straight before the verb: *No soy de aquí*. With *me*, *te*, *se* or *le*, it goes before them: *No me gusta*.
 - *No, no ...* answers a question: the first *no* is the answer and the second makes the verb negative.
-- *también* adds to a positive statement and *tampoco* to a negative one. *tampoco* stands before the verb, with no *no*.
+- *también* adds to a positive statement and *tampoco* to a negative one. Before the verb, *tampoco* takes the place of *no*.
 - *no ... nada* keeps both negative words: *No tengo nada*.
 :::
 
