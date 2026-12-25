@@ -90,7 +90,9 @@ Quería una chaqueta azul, por favor.
 
 ## Trying on and deciding
 
-The fitting room is *el probador*, and a shop has several: *los probadores*. In the fitting room the question is whether the size is right. *Me queda grande* and *Me queda pequeño* are fixed phrases here and mean "it is too big" and "it is too small on me". *Es grande* describes the garment itself. The decision is *Me lo llevo* ("I'll take it") or *Lo voy a pensar* ("I'll think about it"), both fixed phrases. For the price and the payment, see [Shop and pay](#a1-how-to-shop-and-pay).
+The fitting room is *el probador*, and a shop has several: *los probadores*. *Me queda grande* ("it's too big on me") is about the fit. *Es grande* ("it's big") only describes the garment.
+
+Paying for clothes works as in [Shop and pay](#a1-how-to-shop-and-pay).
 
 | Phrase | Notes |
 |---|---|
@@ -184,7 +186,7 @@ Vale, gracias.
 :::{admonition} Common mistakes
 :class: caution
 
-- A colour that does not agree: *camiseta* takes *una*, so it is *una camiseta **negra***, not **una camiseta negro**. See [adjectives](#a1-grammar-nouns-and-articles-adjetivos).
+- A colour that does not agree: *camiseta* takes *una*, so it is *una camiseta **negra***, not *una camiseta negro* (learn more in [Adjectives](#a1-grammar-nouns-and-articles-adjetivos)).
 :::
 
 ## Related articles
