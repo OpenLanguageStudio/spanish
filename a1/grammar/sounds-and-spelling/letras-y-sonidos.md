@@ -382,10 +382,12 @@ Each letter has a name, which is needed to spell a word aloud. The page on how t
 | v | uve¹ |
 | w | uve doble |
 | x | equis |
-| y | i griega |
+| y | i griega, ye² |
 | z | zeta |
 
 ¹ In much of Latin America *v* is *ve* or *ve corta*, and *b* is *be larga*.
+
+² The RAE recommends *ye*; *i griega* is still the name most people use.
 
 :::{audio-examples}
 :track: a1/grammar/letras-y-sonidos-letters
