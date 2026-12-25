@@ -30,7 +30,7 @@ Celebrations usually take *feliz* (*¡Feliz cumpleaños!*). Wishes for something
 | {stack}`¡Enhorabuena! \| Congratulations!` | for an achievement: an exam, a new job; Spain |
 | {stack}`¡Salud! \| Cheers!` | a toast, when the glasses meet |
 | {stack}`¡Feliz Navidad! \| Merry Christmas!` | said from mid December |
-| {stack}`¡Feliz Año Nuevo! \| Happy New Year!` | capital letters, as with *Navidad* |
+| {stack}`¡Feliz año nuevo! \| Happy New Year!` | small letters in a greeting; *Navidad* keeps its capital |
 | {stack}`¡Suerte! / ¡Mucha suerte! \| Good luck! / Lots of luck!` | before an exam, an interview or a trip |
 
 :::{ol-examples}
@@ -46,7 +46,7 @@ Celebrations usually take *feliz* (*¡Feliz cumpleaños!*). Wishes for something
 :::
 
 :::{culture-note}
-On New Year's Eve many people in Spain eat twelve grapes at midnight, one for each bell of the clock. The bells are often shown on television. Many people also raise a glass and say *¡Feliz Año Nuevo!* and *¡Salud!*
+On New Year's Eve many people in Spain eat twelve grapes at midnight, one for each bell of the clock. The bells are often shown on television. Many people also raise a glass and say *¡Feliz año nuevo!* and *¡Salud!*
 :::
 
 :::{audio-examples}
@@ -99,10 +99,10 @@ On New Year's Eve many people in Spain eat twelve grapes at midnight, one for ea
 ¡Feliz Navidad, Miguel!
 : Merry Christmas, Miguel!
 
-¡Feliz Año Nuevo!
+¡Feliz año nuevo!
 : Happy New Year!
 
-¡Feliz Año Nuevo a todos!
+¡Feliz año nuevo a todos!
 : Happy New Year, everyone!
 :::
 
