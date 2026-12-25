@@ -266,8 +266,8 @@ La tienda de mis padres es pequeña, pero bonita.
 :::{admonition} Common mistakes
 :class: caution
 
-- A possessive that agrees with the owner: *\*sus coche* for "their car" → **su** coche. (*su* agrees with the one car, not with the owners)
-- *'s* for the owner: *\*Ana's coche* → el coche **de** Ana. (Spanish uses *de*)
+- *Su* agrees with the one car, not with the owners: *\*sus coche* for "their car" → **su** coche.
+- Spanish uses *de* for the owner, not *'s*: *\*Ana's coche* → el coche **de** Ana.
 :::
 
 ## Related articles
