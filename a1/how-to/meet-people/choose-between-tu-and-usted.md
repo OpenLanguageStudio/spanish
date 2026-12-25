@@ -15,11 +15,11 @@ myst:
 (a1-how-to-choose-between-tu-and-usted)=
 # Choose between tú and usted
 
-To choose between tú and usted in Spanish, the speaker looks at the other person's age, role and place. *Tú* is informal and *usted* is formal. In Spain *tú* is very common, even with strangers of the same age.
+To choose between *tú* and *usted* in Spanish, the speaker looks at the other person's age, role and place. In Spain the informal *tú* is very common, even with strangers of the same age.
 
-Spanish has two words for "you" to one person, *tú* and *usted*, and two for more than one person, *vosotros* and *ustedes*. The forms are on [Personal pronouns](#a1-grammar-small-words-pronombres-personales-tu-o-usted). This page covers who gets which. *Usted* takes the same verb form as *él* and *ella* ([Present tense](#a1-grammar-verbs-presente)): *¿Cómo se llama?*.
+Spanish has two words for "you" to one person, *tú* and *usted*, and two for more than one person, *vosotros* and *ustedes*. The forms are on [Personal pronouns](#a1-grammar-small-words-pronombres-personales-tu-o-usted). This page covers who gets which. *Usted* takes the same verb form as *él* and *ella* in the [present tense](#a1-grammar-verbs-presente), so *¿Cómo se llama?* asks a person's name formally.
 
-## Tú or usted
+## *Tú* or *usted*
 
 *Tú* fits friends, family, children, people of the speaker's age and colleagues. *Usted* fits older people, officials, a doctor or a teacher the speaker does not know, and staff in formal places. When unsure, *usted* is the safe choice. Most people in Spain move to *tú* quickly, so the other person's form is a good guide.
 
@@ -165,19 +165,19 @@ Señores Pérez, ¿ustedes son de Lima?
 ¿Quieren pasar a la clase?
 : Would you like to come into the classroom?
 
-¿De dónde sois, Lucía y Pablo?
-: Where are you from, Lucía and Pablo?
+Lucía y Pablo, ¿estáis bien?
+: Lucía and Pablo, are you all right?
 :::
 
-## Offering and asking for tú
+## Offering and asking for *tú*
 
 A change from *usted* to *tú* is usually offered by the older person or the one in the more senior role. Either side can ask. *Sí, claro* is the usual answer.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Nos tuteamos? \| Shall we use *tú* with each other?` | fixed phrase; offers or asks for *tú* |
-| {stack}`Puedes tutearme. \| You can call me *tú*.` | fixed phrase; offers *tú* |
-| {stack}`Tutéame. \| Call me *tú*.` | fixed phrase; offers *tú*, more direct |
+| {stack}`¿Nos tuteamos? \| Shall we use tú with each other?` | fixed phrase; offers or asks for *tú* |
+| {stack}`Puedes tutearme. \| You can call me tú.` | fixed phrase; offers *tú* |
+| {stack}`Tutéame. \| Call me tú.` | fixed phrase; offers *tú*, more direct |
 | {stack}`Sí, claro. \| Yes, of course.` | the usual answer to the offer |
 
 :::{audio-examples}
@@ -239,7 +239,7 @@ Tutéame, Marta.
 :::{admonition} Common mistakes
 :class: caution
 
-- Mixing the two in one sentence: *usted* takes the *él* / *ella* verb form ([Present tense](#a1-grammar-verbs-presente)), so it is **¿Usted tiene …?**, not *¿Usted tienes …?*.
+- Mixing the two in one sentence: *usted* takes the *él* / *ella* verb form of the [present tense](#a1-grammar-verbs-presente), so it is **¿Usted tiene …?**, not *¿Usted tienes …?*.
 - Calling a group of friends *ustedes* in Spain: *vosotros* is the plural of *tú*, so it is **¿Vosotros sois …?**.
 :::
 
