@@ -8,7 +8,7 @@ tags: ["shopping", "numbers"]
 myst:
   html_meta:
     description: "Patricia buys tomatoes, lemons, mandarins and cilantro by the kilo at Ming's parents' grocery shop in Usera, asks the prices and pays by card."
-    keywords: "spanish, a1, situations, grocery shop, ¿qué desea?, ¿cuánto cuestan?, ¿cuánto es todo?, medio kilo, ¿puedo pagar con tarjeta?"
+    keywords: "grocery shop, ¿qué desea?, ¿cuánto cuestan?, ¿cuánto es todo?, medio kilo, ¿puedo pagar con tarjeta?"
     "property=og:title": "Saturday at the shop"
     "property=og:description": "Patricia buys tomatoes, lemons, mandarins and cilantro by the kilo at Ming's parents' grocery shop in Usera, asks the prices and pays by card."
     "property=og:type": "article"
@@ -65,7 +65,7 @@ ming: Aquí tiene. ¡Hasta el sábado!
 
 ## What to listen for
 
-- *¿Qué desea?* is how shop staff ask what you want.
+- *¿Qué desea?* is how shop staff ask what a customer wants.
 - *Un kilo de tomates y medio kilo de limones* gives quantities.
 - *¿Cuánto cuestan las mandarinas?* uses the plural, *cuestan*, for more than one thing.
 - *Son siete euros con ochenta* says the total: 2.30 + 2.20 + 0.80 + 2.50.
