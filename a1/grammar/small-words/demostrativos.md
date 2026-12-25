@@ -15,7 +15,7 @@ myst:
 (a1-grammar-small-words-demostrativos)=
 # *este, ese & aquel*
 
-Spanish has three words for pointing where English has two. Learners who look for "this and that in Spanish" find *este*, *ese* and *aquel*, and the choice depends on distance.
+To say this and that in Spanish, there are three words where English has two: *este*, *ese* and *aquel*. The choice depends on distance.
 
 *Este* is for what is near the speaker. *Ese* is for what is near the listener or a little away, and *aquel* is for what is far from both. {term}`Demonstrative adjectives <demonstrative adjective>` agree with the noun in {term}`gender` and number, and they take no article. For example,
 
@@ -50,7 +50,7 @@ Este café es muy bueno.
 Esta mesa es para dos.
 : This table is for two.
 
-Estos cafés son calientes.
+Estos cafés están calientes.
 : These coffees are hot.
 
 Estas tazas son grandes.
@@ -68,7 +68,7 @@ Estos bocadillos son muy grandes.
 Estas galletas son muy buenas.
 : These biscuits are very good.
 
-Este zumo es muy frío.
+Este zumo está muy frío.
 : This juice is very cold.
 
 Quiero este café.
@@ -134,7 +134,7 @@ Esa mesa está libre.
 : That table is free.
 
 Esos chicos son mis compañeros.
-: Those boys are my colleagues.
+: Those guys are my colleagues.
 
 Esas chicas son de Perú.
 : Those girls are from Peru.
@@ -285,8 +285,8 @@ Aquello es muy grande.
 ¿Es esto un libro?
 : Is this a book?
 
-Esto es mi cocina.
-: This is my kitchen.
+Esto es para mi madre.
+: This is for my mother.
 
 Eso es una buena idea.
 : That is a good idea.
@@ -306,7 +306,7 @@ Aquello es la plaza.
 :::{subtitle} here & there
 :::
 
-These three place words belong here because they follow the same three distances as *este*, *ese* and *aquel*. *Aquí* is near the speaker, *ahí* is near the listener and *allí* is far from both. Each has one form, so a verb such as *estar* can use it alone.
+These three place words belong here because they follow the same three distances as *este*, *ese* and *aquel*. *Aquí* is near the speaker, *ahí* is near the listener and *allí* is far from both. Each has one form and stands alone, often after *estar*.
 
 :::{ol-examples}
 :presenters: lucia
@@ -391,7 +391,6 @@ Mi móvil está aquí.
 :class: caution
 
 - *esto* before a noun: *\*esto libro* → **este** libro. (*esto* stands alone, and *este* goes with a noun)
-- An article with the demonstrative: *\*el este piso* → **este** piso. (the demonstrative replaces the article)
 :::
 
 ## Related articles
