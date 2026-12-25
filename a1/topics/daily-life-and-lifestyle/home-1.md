@@ -157,7 +157,7 @@ Hay una ventana en la cocina y otra en el baño.
 Las ventanas del salón dan al balcón.
 : The living room windows open onto the balcony.
 
-El baño es pequeño, y en la mañana siempre hay cola.
+El baño es pequeño, y por la mañana siempre hay cola.
 : The bathroom is small, and in the morning there is always a queue.
 
 Los baños del instituto están muy sucios.
@@ -197,12 +197,12 @@ Mi madre y Miguel limpian el piso con música.
 : My mother and Miguel clean the flat with music.
 
 En mi casa no hay sitio para el taller de Miguel.
-: In our home there is no room for Miguel's workshop.
+: In my home there is no room for Miguel's workshop.
 
 Miguel quiere un piso con un cuarto grande para su taller.
 : Miguel wants a flat with a big room for his workshop.
 
-Mi piso favorito es el de mi abuela.
+Mi casa favorita es la de mi abuela.
 : My favourite home is my grandmother's.
 
 Mi casa está cerca del metro de Legazpi.
