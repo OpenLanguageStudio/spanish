@@ -10,7 +10,10 @@
 
 terms:
   # Parts of speech
+  - adjective
+  - question word
   - reflexive pronoun
+  - indirect object pronoun
   - contraction
 
   # Articles and determiners
@@ -24,7 +27,13 @@ terms:
   - masculine
   - feminine
 
-  # Spelling
+  # Sounds and spelling
+  - vowel
+  - consonant
+  - syllable
+  - term: word stress
+    forms: [stress]
+  - intonation
   - written accent
 
   # Verbs
@@ -34,3 +43,7 @@ terms:
   - irregular verb
   - stem-changing verb
   - reflexive verb
+  - present tense
+
+  # Sentences
+  - personal a
