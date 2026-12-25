@@ -179,8 +179,8 @@ El Prado es un museo muy famoso de Madrid.
 Hay muchos museos en Madrid.
 : There are lots of museums in Madrid.
 
-Voy al Prado una tarde gratis.
-: I go to the Prado on a free evening.
+Voy al Prado por la tarde, cuando es gratis.
+: I go to the Prado in the evening, when it's free.
 
 En el museo hay una exposición de fotografía.
 : At the museum there's a photography exhibition.
