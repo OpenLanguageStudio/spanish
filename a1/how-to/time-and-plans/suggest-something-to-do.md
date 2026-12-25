@@ -136,7 +136,7 @@ Vale, mejor el sábado.
 
 ## Meeting up
 
-*Quedar* fixes where and when people meet. *¿Quedamos?* asks "Shall we meet?". *¿A qué hora quedamos?* and *¿Dónde quedamos?* ask the time and the place. The answer is *Quedamos a las diez en …*. Friends end with *Vale, hasta luego*, as in [Say hello and goodbye](#a1-how-to-say-hello-and-goodbye).
+*Quedar* fixes where and when people meet. Friends end with *Vale, hasta luego*, as in [Say hello and goodbye](#a1-how-to-say-hello-and-goodbye).
 
 | Phrase | Notes |
 |---|---|
