@@ -3,7 +3,7 @@ menu_hidden: true
 myst:
   html_meta:
     description: "Spanish sentence building at A1: word order in statements and questions, how to ask questions, negation, hay and gustar."
-    keywords: "spanish word order, spanish sentence structure, spanish questions, spanish negation, how to build a spanish sentence"
+    keywords: "word order, spanish statement, questions, negation, subject"
 html_theme.sidebar_secondary.remove:
 ---
 (a1-grammar-sentences-index)=
@@ -23,7 +23,7 @@ Ana no vive en Madrid.
 : Ana doesn't live in Madrid.
 :::
 
-The subject is often left out, because the verb ending already shows who is meant, and [questions](#a1-grammar-sentences-preguntas), [negation](#a1-grammar-sentences-negacion), [*hay*](#a1-grammar-sentences-hay) and [*gustar*](#a1-grammar-sentences-gustar) all build on this order.
+The subject is often left out, because the verb ending already shows who is meant. The pages on [questions](#a1-grammar-sentences-preguntas) and [negation](#a1-grammar-sentences-negacion) build on this order.
 
 ```{toctree}
 :maxdepth: 1
