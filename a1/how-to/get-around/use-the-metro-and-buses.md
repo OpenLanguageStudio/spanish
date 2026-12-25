@@ -224,7 +224,7 @@ Tenemos que cambiar de autobús.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-verbs-verbos-con-infinitivo-tener-que
+a1-grammar-verbs-verbos-con-infinitivo
 a1-grammar-verbs-verbos-reflexivos
 a1-how-to-tell-the-time
 :::

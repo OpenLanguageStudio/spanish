@@ -207,5 +207,5 @@ El tren sale en cinco minutos.
 
 :::{related-articles}
 a1-how-to-tell-the-time
-a1-how-to-shop-and-pay-prices
+a1-how-to-shop-and-pay
 :::
