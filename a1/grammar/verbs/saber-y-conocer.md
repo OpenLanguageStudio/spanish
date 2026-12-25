@@ -51,7 +51,7 @@ Both are {term}`irregular verbs <irregular verb>`, but only the *yo* form is irr
 :::{subtitle} know
 :::
 
-*Saber* is for facts and information: *No sé*, *Sé su número*. It is also the verb for a skill, when it is followed by an {term}`infinitive`: *Sé jugar al ajedrez*. A {term}`question word` such as *dónde*, *cómo* or *qué* can follow *saber* as well.
+*Saber* is for facts and information. It is also the verb for a skill, when it is followed by an {term}`infinitive`. A {term}`question word` such as *dónde*, *cómo* or *qué* can follow *saber* as well. For example,
 
 :::{ol-examples}
 :presenters: karim
@@ -135,7 +135,7 @@ Sé dónde está el museo.
 :::{subtitle} know, be familiar with
 :::
 
-*Conocer* is for places and for people. It says that someone has been there or has met the person: *Conozco Madrid muy bien*, *¿Conoces Gijón?*, *No conozco Valencia*. The same verb is used for a person, with a small word before the name, explained in the section on the [personal *a*](#a1-grammar-verbs-saber-y-conocer-a-personal).
+*Conocer* is for places and for people. It says that someone has been there or has met the person. For example, is used for a person, with a small word before the name, explained in the section on the [personal *a*](#a1-grammar-verbs-saber-y-conocer-a-personal).
 
 :::{ol-examples}
 :presenters: lucia
@@ -145,6 +145,8 @@ Sé dónde está el museo.
 No {verb}`conozco` Valencia.
 : I don't know Valencia.
 :::
+
+The same verb is used for a person, with a small word before the name, explained in the section on the [personal *a*](#a1-grammar-verbs-saber-y-conocer-a-personal).
 
 :::{audio-examples}
 :track: a1/grammar/saber-y-conocer-conocer
@@ -208,18 +210,23 @@ Conozco un bar muy bonito en Lavapiés.
 :::{subtitle} La a personal
 :::
 
-The {term}`personal a` is a special case, because English has nothing to translate it. After *conocer*, and after other verbs such as *buscar*, a small *a* goes before the name of a person or a word for a person. Places and things take none: *Conozco Madrid*, *Conozco Usera*. *Buscar* works in the same way: *Busco a mi madre*. When *a* meets *el*, the two join into *al*, a change explained under [*al* & *del*](#a1-grammar-nouns-and-articles-articulos-al-y-del).
+The {term}`personal a` is a special case, because English has nothing to translate it. After *conocer*, a small *a* goes before the name of a person or a word for a person. Places and things take none. When *a* meets *el*, the two join into *al*, a change explained under [*al* & *del*](#a1-grammar-nouns-and-articles-articulos-al-y-del). For example,
 
 :::{ol-examples}
 :presenters: ming
 Conozco {prep}`a` Lucía.
 : I know Lucía.
 
-¿{verb}`Conoces` {prep}`a` mi madre?
-: Do you know my mother?
-
 Conozco {prep}`al` señor García.
 : I know Mr García.
+:::
+
+Other verbs about a person, such as *buscar*, take the *a* in the same way,
+
+:::{ol-examples}
+:presenters: ming
+Busco {prep}`a` mi madre.
+: I'm looking for my mother.
 :::
 
 :::{audio-examples}
@@ -283,7 +290,7 @@ Busco a mi padre en la tienda.
 
 ## Choosing *saber* or *conocer*
 
-*Saber* is for facts, information and skills. It goes with an infinitive, or with a question word such as *dónde*, *cómo* or *qué*. *Conocer* is for people, and for places and things that someone has met or visited. The same sentence frame can take either verb, and the meaning changes with it,
+*Saber* is for facts, information and skills. It goes with an infinitive, or with a question word such as *dónde*, *cómo* or *qué*. *Conocer* is for people, and for places and things that someone has met or visited. Both sentences below are about a museum. The first is a fact that can be told to someone, and the second says that the museum is familiar,
 
 :::{ol-examples}
 :presenters: karim
@@ -298,8 +305,6 @@ and
 {verb}`Conozco` el museo.
 : I know the museum.
 :::
-
-because the first is a fact that can be told to someone, and the second says that the museum is familiar.
 
 ## Summary
 
