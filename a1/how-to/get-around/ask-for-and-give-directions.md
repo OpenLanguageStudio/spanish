@@ -15,13 +15,13 @@ myst:
 (a1-how-to-ask-for-and-give-directions)=
 # Ask for and give directions
 
-To ask for directions in Spanish, start with one polite question, *Perdone, ¿dónde está …?* The answer is a few short words: *todo recto*, *a la derecha*, *a la izquierda*.
+To ask for directions in Spanish, one polite question is enough: *Perdone, ¿dónde está …?* The answer is usually a few short words for straight on, right and left.
 
 *¿Dónde está …?* asks for a place the speaker knows exists. *¿Hay un … por aquí?* asks whether there is one nearby at all. The difference is the one in [hay or está](#a1-grammar-sentences-hay-hay-o-esta). Directions come in the {term}`present tense` (*Sigues todo recto*) or with *tener que*.
 
 ## Asking the way
 
-A stranger gets *usted*: *Perdone* opens the question. A friend gets *tú*. With a place that has a name or an article, *a* and *el* join into *al*: *¿Para ir al museo?* The contraction is in [*al* and *del*](#a1-grammar-nouns-and-articles-articulos-al-y-del).
+A stranger gets *usted*: *Perdone* opens the question. A friend gets *tú*. Before *el*, the word *a* joins with it into *al*: *¿Para ir al museo?* The contraction is in [*al* and *del*](#a1-grammar-nouns-and-articles-articulos-al-y-del).
 
 | Phrase | Notes |
 |---|---|
@@ -105,16 +105,30 @@ Muchas gracias, es muy amable.
 
 ## Giving directions
 
-Directions in the present tense are simple. A stranger hears *Sigue todo recto y gira a la derecha* (*usted*). A friend hears *Sigues todo recto y giras a la derecha* (*tú*). Each is one short step, joined with *y*. To count streets, *la primera* or *la segunda calle* is enough. *Tiene que …* or *Tienes que …* (see [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que)) names what must be done, and *Hay que cruzar la plaza* says it for everyone.
+Directions use the present tense. A stranger hears *Sigue todo recto y gira a la derecha* (*usted*). A friend hears *Sigues todo recto y giras a la derecha* (*tú*). Each step is one short sentence, and *y* joins the steps.
+
+*Tiene que …* or *Tienes que …* names what has to be done, with [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que). *Hay que cruzar la plaza* says the same without *usted* or *tú*.
 
 Place words work as short chunks, for example *al lado de*, *enfrente de* and *en la esquina*. The small words are in [prepositions](#a1-grammar-small-words-preposiciones).
+
+| Phrase | Notes |
+|---|---|
+| {stack}`todo recto \| straight on` | often after *seguir*: *sigue* (usted) or *sigues* (tú) |
+| {stack}`a la derecha \| to the right` | with *girar*: *gira a la derecha* |
+| {stack}`a la izquierda \| to the left` | the opposite of *a la derecha* |
+| {stack}`la primera / la segunda calle \| the first / the second street` | feminine, because *calle* is feminine |
+| {stack}`al lado de … \| next to …` | chunk; *al lado del banco* uses *del* |
+| {stack}`enfrente de … \| opposite …` | chunk |
+| {stack}`en la esquina \| on the corner` | chunk |
+| {stack}`al final de la calle \| at the end of the street` | chunk |
+| {stack}`Hay que cruzar la plaza. \| You have to cross the square.` | *hay que* + infinitive: for anyone, no *usted* or *tú* |
 
 :::::{tab-set}
 ::::{tab-item} Formal (usted)
 :::{ol-examples}
 :presenters: patricia
 Sigue todo recto y gira a la derecha.
-: Go straight on and turn right.
+: You go straight on and turn right.
 
 Tiene que cruzar la plaza.
 : You have to cross the square.
@@ -138,18 +152,6 @@ Está a cinco minutos a pie.
 ::::
 :::::
 
-| Phrase | Notes |
-|---|---|
-| {stack}`todo recto \| straight on` | always after *seguir*; *seguir* is *sigue* (usted) or *sigues* (tú) |
-| {stack}`a la derecha \| to the right` | with *girar*: *gira a la derecha* |
-| {stack}`a la izquierda \| to the left` | the opposite of *a la derecha* |
-| {stack}`la primera / la segunda calle \| the first / the second street` | feminine, because *calle* is feminine |
-| {stack}`al lado de … \| next to …` | chunk; *al lado del banco* uses *del* |
-| {stack}`enfrente de … \| opposite …` | chunk |
-| {stack}`en la esquina \| on the corner` | chunk |
-| {stack}`al final de la calle \| at the end of the street` | chunk |
-| {stack}`Hay que cruzar la plaza. \| You have to cross the square.` | *hay que* + infinitive: for anyone, no *usted* or *tú* |
-
 :::{note}
 People may also answer with commands: *siga*, *gire*, *cruce* ("go on", "turn", "cross"). These are polite orders from the *usted* form. They are only for understanding at this level.
 :::
@@ -163,13 +165,13 @@ People may also answer with commands: *siga*, *gire*, *cruce* ("go on", "turn", 
 :tags: directions
 
 Sigue todo recto.
-: Go straight on.
+: You go straight on.
 
 Sigue todo recto y gira a la derecha.
-: Go straight on and turn right.
+: You go straight on and turn right.
 
 Gira a la izquierda en la esquina.
-: Turn left on the corner.
+: You turn left at the corner.
 
 Sigues todo recto y giras a la derecha.
 : You go straight on and turn right.
