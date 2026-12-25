@@ -23,14 +23,13 @@ In Spain the waiter does not bring the bill until someone asks for it. The staff
 
 *La cuenta, por favor* works everywhere. At a bar, one person says *¿Me cobra?* to be polite. A table of several says *¿Nos trae la cuenta?* to the waiter. A young waiter gets the *tú* forms: *¿Me cobras?* and *¿Nos traes la cuenta?*
 
-*¿Cuánto es?* asks for the total. [Shop and pay](#a1-how-to-shop-and-pay) owns that phrase, and [prices](#a1-how-to-shop-and-pay-prices) shows how to say the amount.
+*¿Cuánto es?* ("How much is it?") asks for the total. The amount is said as in [prices](#a1-how-to-shop-and-pay-prices), with the numbers from [Count and give numbers](#a1-how-to-count-and-give-numbers).
 
 | Phrase | Notes |
 |---|---|
 | {stack}`La cuenta, por favor. \| The bill, please.` | fine in any bar or restaurant |
 | {stack}`¿Me cobra? / ¿Me cobras? \| Can I pay?` | what people say at a bar in Spain; fixed phrase |
 | {stack}`¿Nos trae la cuenta? / ¿Nos traes la cuenta? \| Can you bring us the bill?` | a table of several; fixed phrase |
-| {stack}`¿Cuánto es? \| How much is it?` | asks for the total |
 
 :::::{tab-set}
 
@@ -63,8 +62,6 @@ Nicolás, ¿pedimos la cuenta?
 ::::
 
 :::::
-
-The numbers in the amount are in [Count and give numbers](#a1-how-to-count-and-give-numbers).
 
 :::{audio-examples}
 :track: a1/how-to/pay-the-bill
@@ -122,7 +119,9 @@ Gracias. Hasta luego.
 
 ## Paying together or separately
 
-At a table, the waiter often asks *¿Juntos o por separado?* ("Together or separately?"). *Juntos* means one bill for everybody. *Por separado* means one bill for each person. A friend who pays for everyone says *Pago yo*. To say that the change is a tip, *Quédese con el cambio* and *Está bien así* both mean "keep the change". *Quédese con el cambio* is a fixed form here, and nothing else about it is taught. Card payments are in [Shop and pay](#a1-how-to-shop-and-pay).
+At a table, the waiter often asks *¿Juntos o por separado?* ("Together or separately?"). The answer is one word.
+
+*Quédese con el cambio* and *Está bien así* both leave the change as a tip. Paying by card is taught in [Shop and pay](#a1-how-to-shop-and-pay).
 
 | Phrase | Notes |
 |---|---|
@@ -131,7 +130,6 @@ At a table, the waiter often asks *¿Juntos o por separado?* ("Together or separ
 | {stack}`Pago yo. \| I'll pay.` | one person pays for everybody |
 | {stack}`Quédese con el cambio. \| Keep the change.` | polite, to the waiter; fixed form |
 | {stack}`Está bien así. \| That's fine as it is.` | the same idea: no change needed |
-| {stack}`¿Puedo pagar con tarjeta? \| Can I pay by card?` | owned by [Shop and pay](#a1-how-to-shop-and-pay) |
 | {stack}`la propina \| the tip` | a small extra amount for the waiter |
 
 :::{culture-note}
