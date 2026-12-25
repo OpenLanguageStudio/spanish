@@ -106,8 +106,8 @@ Cuando llego a casa me quito el abrigo y la chaqueta.
 Me quito los zapatos en la puerta.
 : I take off my shoes at the door.
 
-Los zapatos del instituto son de piel.
-: The school shoes are leather.
+Mis zapatos de fiesta son de piel.
+: My party shoes are leather.
 
 Para jugar al voleibol llevo zapatillas de deporte.
 : To play volleyball I wear trainers.
@@ -130,8 +130,8 @@ Los calcetines de deporte son cortos.
 Un calcetín siempre desaparece en la lavadora.
 : One sock always disappears in the washing machine.
 
-Los pantalones del equipo son muy cortos.
-: The team's trousers are short.
+Para el voleibol llevo pantalones cortos.
+: For volleyball I wear shorts.
 
 Quiero unos pantalones nuevos.
 : I want some new trousers.
@@ -196,8 +196,8 @@ Me pruebo la chaqueta y me gusta mucho.
 Mi madre se prueba un vestido en el probador.
 : My mother tries on a dress in the fitting room.
 
-Miguel nunca se prueba nada, siempre compra la misma talla.
-: Miguel never tries anything on, he always buys the same size.
+Miguel siempre compra la misma talla y no se prueba nada.
+: Miguel always buys the same size and doesn't try anything on.
 
 La ropa de deporte está en el fondo.
 : The sports clothes are at the back.
