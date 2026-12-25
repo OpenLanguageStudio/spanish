@@ -39,7 +39,7 @@ The most common verbs with an irregular present, ten to a pack.
 :link: reflexive-verbs-1
 :link-type: doc
 
-Ten reflexive verbs for your day, from llamarse to ducharse.
+Ten reflexive verbs for the day, from *llamarse* to *peinarse*.
 :::
 
 :::{grid-item-card} Adjectives
