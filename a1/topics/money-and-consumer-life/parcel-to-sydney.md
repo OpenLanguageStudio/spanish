@@ -45,8 +45,8 @@ Dentro hay un libro y una camiseta del Atlético.
 ¿Y cuándo llega?
 : And when does it arrive?
 
-¿Diez días? Perfecto. Su cumpleaños es el día veinte.
-: Ten days? Perfect. Her birthday is on the twentieth.
+¿Diez días? Perfecto. El cumpleaños de mi madre es el día veinte.
+: Ten days? Perfect. My mother's birthday is on the twentieth.
 
 La dirección está aquí, en el paquete.
 : The address is here, on the parcel.
