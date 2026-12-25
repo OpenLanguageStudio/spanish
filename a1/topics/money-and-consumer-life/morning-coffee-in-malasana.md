@@ -43,15 +43,11 @@ nicolas: En Buenos Aires desayuno mucho. Tostadas, jamón, queso…
 : In Buenos Aires I eat a big breakfast. Toast, ham, cheese…
 ruben: Aquí desayunamos poco y comemos a las dos, ¿no?
 : Here we have a small breakfast and eat lunch at two, right?
-nicolas: Sí, es verdad, pero a las diez ya tengo hambre.
-: Yes, that's true, but by ten I'm already hungry.
+nicolas: Sí, es verdad, pero a las diez ya tengo hambre. ¿Tú qué crees? ¿Una tostada es poco?
+: Yes, that's true, but by ten I'm already hungry. What do you think? Is one tostada too little?
 
-ruben: ¿Tú qué crees? ¿Una tostada es poco?
-: What do you think? Is one tostada too little?
-nicolas: Creo que sí. Es poco para mí.
-: I think so. It's too little for me.
-ruben: Creo que tienes hambre, Nico.
-: I think you're hungry, Nico.
+ruben: Para mí, no. Creo que tienes hambre, Nico.
+: Not for me. I think you're hungry, Nico.
 nicolas: Tienes razón. Para mí, otra tostada, por favor.
 : You're right. Another tostada for me, please.
 ruben: Muy bien.
