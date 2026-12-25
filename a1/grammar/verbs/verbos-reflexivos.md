@@ -50,7 +50,7 @@ The reflexive pronouns are the only new part, and they change with the person. T
 :::{subtitle} be called
 :::
 
-*Llamarse* is the verb for names. *Me llamo* is the usual way to give a name, and the page on how to [introduce yourself](#a1-how-to-introduce-yourself) has the phrases for meeting someone. For another person the verb takes *se*: *Mi amigo se llama Pablo*.
+*Llamarse* is the verb for names. *Me llamo* is the usual way to give a name, and the page on how to [introduce yourself](#a1-how-to-introduce-yourself) has the phrases for meeting someone. For another person the verb takes *se*,
 
 :::{ol-examples}
 :presenters: ruben
@@ -58,7 +58,7 @@ Mi amigo {verb}`se llama` Pablo.
 : My friend is called Pablo.
 :::
 
-The question to ask a name changes with the register. *Usted* takes the *se* form, like *él* and *ella*, and *tú* takes *te*. The plural forms follow the same split: *¿Cómo se llaman ustedes?* and *¿Cómo os llamáis?*
+The question to ask a name changes with the register. *Usted* takes the *se* form, like *él* and *ella*, and *tú* takes *te*. The plural forms follow the same split: *ustedes* takes *se* and *vosotros* takes *os*.
 
 :::::{tab-set}
 
@@ -133,8 +133,8 @@ Mi amigo se llama Pablo.
 Mi abuela se llama Rosa.
 : My grandmother is called Rosa.
 
-Mi cafetería se llama Luna.
-: My café is called Luna.
+Mi equipo de fútbol se llama Rayo Vallecano.
+: My football team is called Rayo Vallecano.
 
 ¿Cómo se llama esta calle?
 : What's this street called?
