@@ -17,7 +17,7 @@ myst:
 
 To ask for directions in Spanish, one polite question is enough: *Perdone, ¿dónde está …?* The answer is usually a few short words for straight on, right and left.
 
-*¿Dónde está …?* asks for a place the speaker knows exists. *¿Hay un … por aquí?* asks whether there is one nearby at all. The difference is the one in [hay or está](#a1-grammar-sentences-hay-hay-o-esta). Directions come in the {term}`present tense` (*Sigues todo recto*) or with *tener que*.
+*¿Dónde está …?* asks for a place the speaker knows exists. *¿Hay un … por aquí?* asks whether there is one nearby at all. The difference is the one in [hay or está](#a1-grammar-sentences-hay-hay-o-esta). Things in a room, such as keys on a table, are in [Say where things are](#a1-how-to-say-where-things-are). Directions come in the {term}`present tense` (*Sigues todo recto*) or with *tener que*.
 
 ## Asking the way
 
