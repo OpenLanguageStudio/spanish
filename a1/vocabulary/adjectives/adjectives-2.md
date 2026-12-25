@@ -87,8 +87,8 @@ Mi hermano y yo somos jóvenes.
 Hoy estoy muy feliz.
 : I'm very happy today.
 
-Mi madre está feliz el domingo.
-: My mother is happy on Sunday.
+Mi madre está feliz los domingos.
+: My mother is happy on Sundays.
 
 Mis amigos están felices en la fiesta.
 : My friends are happy at the party.
@@ -135,8 +135,8 @@ Hay un tren rápido a Barcelona.
 La tortuga es lenta.
 : The tortoise is slow.
 
-Mi ordenador es muy lento hoy.
-: My computer is very slow today.
+Mi ordenador es muy lento.
+: My computer is very slow.
 
 Las tortugas son lentas.
 : Tortoises are slow.
