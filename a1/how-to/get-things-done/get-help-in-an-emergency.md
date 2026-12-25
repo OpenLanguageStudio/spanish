@@ -28,7 +28,7 @@ To get help in an emergency in Spanish, the first words are short: *¡Socorro!*,
 | {stack}`¡Socorro! / ¡Ayuda! \| Help!` | to people nearby; loud and short |
 | {stack}`¡Llame al 112! \| Call 112!` | fixed form; to one person; *ciento doce* aloud |
 | {stack}`¡Llamen a una ambulancia! \| Call an ambulance!` | fixed form; to several people |
-| {stack}`Necesito un médico. \| I need a doctor.` | also *una ambulancia*, *la policía* |
+| {stack}`Necesito un médico. \| I need a doctor.` | also *una ambulancia*; with the police, *a la policía* |
 | {stack}`Hay un accidente. \| There's an accident.` | also *Hay un incendio* ("There's a fire") |
 | {stack}`Me han robado el móvil. \| Someone has stolen my phone.` | fixed phrase; also *la cartera* ("wallet") |
 
@@ -70,7 +70,7 @@ Necesito un médico.
 Necesito una ambulancia.
 : I need an ambulance.
 
-Necesito la policía.
+Necesito a la policía.
 : I need the police.
 
 Hay un accidente.
@@ -103,7 +103,7 @@ Gracias.
 
 ## What and where
 
-The operator asks two things: *¿Qué ha pasado?* ("What has happened?") and *¿Dónde está?* ("Where are you?"). Both are for understanding only. The answers are short. *Estoy en …* gives a street or a place. *Está en el suelo* is a fixed phrase for a person who has fallen. A person who feels ill says *Estoy enfermo* or *Estoy enferma*, as in [Say how you feel](#a1-how-to-say-how-you-feel). To find a hospital, a police station or a pharmacy, ask *¿Dónde está …?*. [Ask for and give directions](#a1-how-to-ask-for-and-give-directions) covers the answers. A person nearby can be asked for more help: [Make and answer requests](#a1-how-to-make-and-answer-requests).
+The operator asks two things: *¿Qué ha pasado?* ("What has happened?") and *¿Dónde está?* ("Where are you?"). Both are for understanding only. The answers are short. *Estoy en …* gives a street or a place. *Está en el suelo* is a fixed phrase for a person who has fallen. A person who feels ill says *Estoy enfermo* or *Estoy enferma*. Other symptoms are in [Say how you feel](#a1-how-to-say-how-you-feel). *¿Dónde está …?* asks the way to a hospital, a police station or a pharmacy. [Ask for and give directions](#a1-how-to-ask-for-and-give-directions) covers the answers. A person nearby can be asked for more help: [Make and answer requests](#a1-how-to-make-and-answer-requests).
 
 :::{culture-note}
 A *farmacia de guardia* stays open at night and on holidays. A list of the pharmacies on duty usually hangs on the door of every pharmacy. The list changes from day to day and from town to town.
