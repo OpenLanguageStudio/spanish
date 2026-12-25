@@ -21,7 +21,7 @@ The staff ask the questions in a fixed order too. *¿Qué desea?* comes first, a
 
 ## Asking for things
 
-To point at something, *este* and *ese* ("this" and "that") say which one, and [*este, ese* and *aquel*](#a1-grammar-small-words-demostrativos) explains them. To order in a shop, *Quería …* works as it does in a bar, and [Order food and drink](#a1-how-to-order-food-and-drink) owns it.
+To point at something, *este* and *ese* ("this" and "that") say which one, and [*este, ese* and *aquel*](#a1-grammar-small-words-demostrativos) explains them. To ask for something in a shop, *Quería …* ("I'd like …") works the same way as when [ordering food and drink](#a1-how-to-order-food-and-drink).
 
 | Phrase | Notes |
 |---|---|
@@ -53,8 +53,8 @@ Ese, por favor.
 ::::{tab-item} Informal (tú)
 :::{ol-examples}
 :presenters: patricia
-Hola, Ming. ¿Tienes naranjas?
-: Hello, Ming. Do you have oranges?
+Hola. ¿Tienes naranjas?
+: Hello. Do you have oranges?
 
 ¿Tienes aguacates?
 : Do you have avocados?
@@ -98,8 +98,8 @@ Nada más, gracias.
 Eso es todo, gracias.
 : That's all, thanks.
 
-Hola, Ming. ¿Tienes naranjas?
-: Hello, Ming. Do you have oranges?
+Hola. ¿Tienes naranjas?
+: Hello. Do you have oranges?
 
 ¿Tienes aguacates?
 : Do you have avocados?
@@ -208,7 +208,7 @@ Esta botella cuesta tres euros con cuarenta.
 
 ## Paying
 
-At the till, the staff ask how the customer pays: *¿Con tarjeta o en efectivo?* The customer can ask first: *¿Puedo pagar con tarjeta?*. A bag costs a little in many shops, and *¿Me da una bolsa?* asks for one. The receipt is *el tique*. Clothes shops follow the same steps, with more questions about size: [Shop for clothes](#a1-how-to-shop-for-clothes). In a bar, [Pay the bill](#a1-how-to-pay-the-bill) has the phrases.
+At the till, the staff ask how the customer pays, or the customer asks first. A bag costs a little in many shops. Clothes shops follow the same steps, with more questions about size: [Shop for clothes](#a1-how-to-shop-for-clothes). In a bar, [Pay the bill](#a1-how-to-pay-the-bill) has the phrases.
 
 | Phrase | Notes |
 |---|---|
