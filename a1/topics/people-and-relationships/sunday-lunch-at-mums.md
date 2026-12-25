@@ -49,10 +49,10 @@ lucia: A mí también.
 patricia: Ya sé, ya sé. Los picarones son para el postre.
 : I know, I know. The picarones are for dessert.
 
-pablo: ¿Qué hay de postre, entonces?
-: So what's for dessert?
-patricia: Picarones, claro. Pero primero el ceviche.
-: Picarones, of course. But first the ceviche.
+pablo: ¿Puedo comer picarones primero?
+: Can I eat picarones first?
+patricia: ¡No! Primero el ceviche.
+: No! The ceviche first.
 pablo: Vale. Muchas gracias, mamá. Yo friego los platos.
 : Okay. Thank you very much, Mum. I'll wash the dishes.
 patricia: No hay de qué, hijo.
@@ -63,7 +63,7 @@ lucia: Y yo seco.
 
 ## What to listen for
 
-- *Lo siento, llego tarde* is a quick apology. *No pasa nada* is the usual kind reply.
+- *Perdón, lo siento. Llego tarde* is a quick apology. *No pasa nada* is the usual kind reply.
 - *Me gusta el ceviche* but *me gustan los picarones*: the verb agrees with the thing that is liked.
 - *¿Os gusta el ceviche?* asks two people at once. *Os* is the *vosotros* form.
 
@@ -71,5 +71,4 @@ lucia: Y yo seco.
 
 :::{related-articles}
 a1-topics-food-and-drink-1
-a1-topics-family-1
 :::
