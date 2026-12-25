@@ -21,7 +21,7 @@ Rooms are listed with *hay* or *tiene*, and the place is given with *estar*. [*H
 
 ## The flat
 
-*Vivo en …* names the kind of home: *un piso*, *una casa*, *un piso compartido* ("a shared flat"). *Tiene …* gives the size, and *hay* lists the rooms. An {term}`adjective` agrees with the home: *grande* and *pequeño*, *bonito* and *bonita*, *luminoso* and *luminosa*. [Adjectives](#a1-grammar-nouns-and-articles-adjetivos) covers the agreement. In a block of flats, *Vivo en el tercero* means "I live on the third floor", with no noun. The numbers for floors and rooms are in [Count and give numbers](#a1-how-to-count-and-give-numbers).
+*Vivo en …* names the kind of home: *un piso*, *una casa*, *un piso compartido* ("a shared flat"). *Tiene …* gives the size, and *hay* lists the rooms. An {term}`adjective` agrees with the home: *pequeño* and *pequeña*, *bonito* and *bonita*, *luminoso* and *luminosa*. *Grande* has one form for both. [Adjectives](#a1-grammar-nouns-and-articles-adjetivos) covers the agreement. In a block of flats, *Vivo en el tercero* means "I live on the third floor", with no noun. The numbers for floors and rooms are in [Count and give numbers](#a1-how-to-count-and-give-numbers).
 
 | Phrase | Notes |
 |---|---|
@@ -109,7 +109,7 @@ El baño es muy pequeño.
 
 ## The neighbourhood
 
-A *barrio* is a neighbourhood. *Está en …* gives its place in the city (*Está en el centro*, *Está en Vallecas*). *En mi barrio hay …* lists what is there. *Cerca de* means "near", *lejos de* means "far from" and *al lado de* means "next to". They are chunks here, and [Prepositions of place](#a1-vocabulary-prepositions-of-place-1) has more. *De* and *el* join: *cerca del metro*, not *cerca de el metro*. For a street or a stop, [Ask for and give directions](#a1-how-to-ask-for-and-give-directions) comes next.
+A *barrio* is a neighbourhood. *Está en …* gives its place in the city (*Está en el centro*, *Está en Vallecas*). *En mi barrio hay …* lists what is there. *Cerca de* means "near", *lejos de* means "far from" and *al lado de* means "next to". They are chunks here, and [Prepositions of place](#a1-vocabulary-prepositions-of-place-1) has more. *De* and *el* join: *cerca del metro*, not *cerca de el metro*. For a street or a stop, [Ask for and give directions](#a1-how-to-ask-for-and-give-directions) has the phrases.
 
 | Phrase | Notes |
 |---|---|
