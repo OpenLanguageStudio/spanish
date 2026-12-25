@@ -155,8 +155,8 @@ Los gatos son blancos.
 Las gatas son blancas.
 : The female cats are white.
 
-Mi hija es simpática y mi hijo es tranquilo.
-: My daughter is nice and my son is calm.
+Mi hija es tranquila y mi hijo es simpático.
+: My daughter is calm and my son is nice.
 
 Mi cocina es pequeña, pero bonita.
 : My kitchen is small, but pretty.
@@ -313,7 +313,7 @@ Las turistas alemanas están en el hotel.
 *Muy* "very" goes before an adjective and never changes: *muy bonito*, *muy cansada*. *Mucho* "a lot" goes after a verb and never changes there: *Trabajo mucho*. Before a noun *mucho* agrees with it, like an adjective: *mucho tiempo*, *mucha gente*, *muchos amigos*, *muchas tiendas*.
 
 :::{note}
-*Poco* "little" and *bastante* "quite" work in the same way: *poco tiempo*, *bastante bien*.
+*Poco* "little, not much" works in the same way as *mucho*: *Duermo poco*, *poco tiempo*. *Bastante* "quite" can stand before an adjective, like *muy*: *bastante grande*.
 :::
 
 :::{audio-examples}
