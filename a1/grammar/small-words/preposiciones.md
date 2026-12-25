@@ -30,7 +30,15 @@ Llego {prep}`a` casa.
 :::{subtitle} to
 :::
 
-*A* shows direction. It follows verbs of movement, above all [*ir*](#a1-grammar-verbs-verbos-irregulares-ir) "to go" and *llegar* "to arrive": *Voy a Madrid*, *Llego a casa*. Before *el* it joins into *al*, a {term}`contraction` explained in the section on [*al* & *del*](#a1-grammar-nouns-and-articles-articulos-al-y-del), so "to the cinema" is *al cine*.
+*A* shows direction. It follows verbs of movement, above all [*ir*](#a1-grammar-verbs-verbos-irregulares-ir) "to go" and *llegar* "to arrive", as in *Voy a Madrid*. For example,
+
+:::{ol-examples}
+:presenters: pablo
+Llego a casa.
+: I'm getting home.
+:::
+
+Before *el* it joins into *al*, a {term}`contraction` explained in the section on [*al* & *del*](#a1-grammar-nouns-and-articles-articulos-al-y-del), so "to the cinema" is *al cine*.
 
 :::{ol-examples}
 :presenters: pablo
@@ -261,7 +269,7 @@ Es un libro de cocina.
 :::{subtitle} with & without
 :::
 
-*Con* "with" and *sin* "without" stand before the noun: *café con leche*, *un café sin azúcar*. After *hablar* "to talk", *con* is "to": *Hablo con mi madre*.
+*Con* "with" and *sin* "without" stand before the noun: *café con leche*, *un café sin azúcar*. After *hablar* "to talk", *con* is "to", as in *Hablo con mi madre*.
 
 :::{ol-examples}
 :presenters: ming
@@ -412,8 +420,8 @@ Trabajo mucho para viajar.
 :::{admonition} Common mistakes
 :class: caution
 
-- *en* for direction: *\*Voy en Madrid.* → Voy **a** Madrid. (movement to a place takes *a*)
-- *a* for a place: *\*Estoy a casa.* → Estoy **en** casa. (being in a place takes *en*)
+- Movement to a place takes *a*: *\*Voy en Madrid.* → Voy **a** Madrid.
+- Being in a place takes *en*: *\*Estoy a casa.* → Estoy **en** casa.
 :::
 
 ## Related articles
