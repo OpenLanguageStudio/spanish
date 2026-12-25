@@ -72,8 +72,8 @@ Trabajo en las estaciones y en los túneles.
 Soy de Gijón, pero trabajo en Madrid.
 : I'm from Gijón, but I work in Madrid.
 
-Mi trabajo es la electricidad.
-: My job is electricity.
+Trabajo con la electricidad.
+: I work with electricity.
 
 Mi mujer es enfermera.
 : My wife is a nurse.
