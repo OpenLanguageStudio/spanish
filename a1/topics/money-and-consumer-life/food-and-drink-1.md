@@ -229,7 +229,6 @@ Esta noche como en casa de mi abuela.
 ## Related articles
 
 :::{related-articles}
-a1-topics-bars-and-restaurants-1
 a1-topics-kitchen-1
 a1-how-to-order-food-and-drink
 a1-how-to-shop-and-pay
