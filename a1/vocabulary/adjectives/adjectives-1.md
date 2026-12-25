@@ -19,8 +19,8 @@ myst:
 |---|---|
 | {stack}`nuevo \| new` | El móvil todavía está en la caja. Es {adj}`nuevo`. |
 | {stack}`viejo \| old` | Ese coche tiene cuarenta años. Es {adj}`viejo`. |
-| {stack}`bueno \| good` | Hoy hace sol. El tiempo es {adj}`bueno`. |
-| {stack}`malo \| bad` | Llueve y hace frío. El tiempo es {adj}`malo`. |
+| {stack}`bueno \| good` | La fruta es {adj}`buena` para la salud. |
+| {stack}`malo \| bad` | Fumar es {adj}`malo` para la salud. |
 | {stack}`grande \| big` | El elefante es {adj}`grande`. |
 | {stack}`pequeño \| small` | El ratón es {adj}`pequeño`. |
 | {stack}`alto \| tall, high` | El jugador de baloncesto es muy {adj}`alto`. |
@@ -60,8 +60,8 @@ Mis zapatillas de baloncesto son viejas.
 Tenemos un gato muy viejo en la tienda.
 : We have a very old cat in the shop.
 
-Hoy hace sol. El tiempo es bueno.
-: It's sunny today. The weather is good.
+La fruta es buena para la salud.
+: Fruit is good for your health.
 
 La sopa de mi madre es muy buena.
 : My mother's soup is very good.
@@ -72,8 +72,8 @@ Los fideos de mi madre son buenos.
 Cerca de la tienda hay un restaurante bueno.
 : Near the shop there's a good restaurant.
 
-Hoy llueve y hace frío. El tiempo es malo.
-: It's raining and cold today. The weather is bad.
+Fumar es malo para la salud.
+: Smoking is bad for your health.
 
 La noticia es mala.
 : The news is bad.

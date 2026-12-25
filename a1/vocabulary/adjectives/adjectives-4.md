@@ -123,8 +123,8 @@ Miguel llega cansado del trabajo.
 Mi madre es muy amable.
 : My mother is very kind.
 
-La profesora de música es amable.
-: The music teacher is kind.
+La profesora de biología es amable.
+: The biology teacher is kind.
 
 Mis vecinos son amables.
 : My neighbours are kind.
@@ -132,8 +132,8 @@ Mis vecinos son amables.
 Es una chica amable.
 : She's a kind girl.
 
-Mi profesor de historia es simpático.
-: My history teacher is nice.
+Mi profesor de matemáticas es simpático.
+: My maths teacher is nice.
 
 La camarera del bar es muy simpática.
 : The waitress at the bar is very friendly.
