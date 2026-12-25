@@ -100,8 +100,8 @@ Como todos los domingos. Tu hermana ya está aquí.
 : Like every Sunday. Your sister is already here.
 
 pablo:
-Lo siento. Estoy en la estación de Vallecas. Llego en diez minutos. ¿Hay ceviche?
-: I'm sorry. I'm at Vallecas station. I arrive in ten minutes. Is there ceviche?
+Lo siento. Estoy en Puente de Vallecas. Llego en diez minutos. ¿Hay ceviche?
+: I'm sorry. I'm at Puente de Vallecas. I arrive in ten minutes. Is there ceviche?
 
 patricia:
 Sí, hay ceviche. Y hay arroz con pollo. Pero tu hermana tiene mucha hambre.
@@ -129,8 +129,8 @@ pablo:
 :::{admonition} Common mistakes
 :class: caution
 
-- Missing *a* before the time. *Quedamos las cuatro* should be *quedamos a las cuatro*. Learn more in [Tell the time](#a1-how-to-tell-the-time).
-- Capital letter on a day. *El Domingo* should be *el domingo*. Learn more in [Capital letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas).
+- Missing *a* before the time: [a clock time](#a1-how-to-tell-the-time) takes *a las*. *Quedamos las cuatro* should be *quedamos a las cuatro*.
+- Capital letter on a day: days are written in [small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas). *El Domingo* should be *el domingo*.
 :::
 
 ## Related articles
