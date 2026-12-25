@@ -101,11 +101,8 @@ Hoy hace sol.
 Hace sol y voy al trabajo en bici.
 : It's sunny and I'm cycling to work.
 
-Hoy el día es soleado.
-: Today the day is sunny.
-
-En Sídney diciembre es un mes soleado.
-: In Sydney December is a sunny month.
+Hoy es un día soleado.
+: Today is a sunny day.
 
 La Navidad en Sídney es soleada: voy a la playa.
 : Christmas in Sydney is sunny: I go to the beach.
@@ -113,8 +110,8 @@ La Navidad en Sídney es soleada: voy a la playa.
 Las nubes son blancas o grises.
 : Clouds are white or grey.
 
-Hoy el cielo está nublado.
-: The sky is cloudy today.
+Cuando llueve, el cielo está nublado.
+: When it rains, the sky is cloudy.
 
 La mañana está nublada.
 : The morning is cloudy.
@@ -152,8 +149,8 @@ Hoy nieva en la montaña.
 En Sídney nunca nieva.
 : In Sydney it never snows.
 
-En Madrid no hay nieve en la ciudad.
-: In Madrid there's no snow in the city.
+En la ciudad de Madrid casi nunca hay nieve.
+: In the city of Madrid there's almost never any snow.
 
 El viento es fuerte hoy.
 : The wind is strong today.
