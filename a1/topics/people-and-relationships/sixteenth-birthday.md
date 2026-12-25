@@ -9,7 +9,7 @@ tags: [celebrations, family]
 myst:
   html_meta:
     description: "Valeria turns sixteen at home in Legazpi: birthday wishes, counting the candles, ages, the date and a toast with Carolina and Miguel."
-    keywords: "birthday wishes, feliz cumpleaños, felicidades, cuántos años tengo, qué día es hoy, salud, el doce de marzo"
+    keywords: "birthday wishes, feliz cumpleaños, felicidades, cuántos años tengo, qué día es hoy, salud, el nueve de julio"
     "property=og:title": "Sixteenth birthday"
     "property=og:description": "Valeria turns sixteen at home in Legazpi: birthday wishes, counting the candles, ages, the date and a toast with Carolina and Miguel."
     "property=og:type": "article"
@@ -48,8 +48,8 @@ valeria: ¡Cuarenta y cinco!
 
 carolina: ¿Qué día es hoy, Valeria?
 : What day is it today, Valeria?
-valeria: El doce de marzo. ¡Es mi cumpleaños!
-: The twelfth of March. It's my birthday!
+valeria: El nueve de julio. ¡Es mi cumpleaños!
+: The ninth of July. It's my birthday!
 miguel: Y el veinte de mayo es mi cumpleaños.
 : And the twentieth of May is my birthday.
 carolina: Ya está en mi calendario. Y ahora, ¡salud! ¡Por Valeria!
@@ -71,7 +71,7 @@ valeria: ¡Qué bien!
 
 - *¡Feliz cumpleaños!* and *¡Felicidades!* are the two usual birthday wishes.
 - *Tengo dieciséis años* gives an age with *tener*, and the number comes before *años*.
-- *El doce de marzo* says a date with *el* and a plain number.
+- *El nueve de julio* says a date with *el* and a plain number.
 - *Papá, ¿hay más tarta?* is the only time Valeria says *papá*: she wants something.
 
 ## Related articles
