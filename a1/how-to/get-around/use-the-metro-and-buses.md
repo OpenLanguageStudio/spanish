@@ -21,7 +21,7 @@ A journey on the metro is a line, a direction, a change and a stop. A bus journe
 
 ## Metro lines and changes
 
-*Coger el metro* and *tomar el metro* both mean "take the metro". In Spain *coger* is the everyday word. *Ir en metro* says how a person travels, and *a pie* says it is on foot. Lines are named by their last station, so *dirección Moncloa* tells which way the train goes. The signs inside the station are in [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements).
+*Coger el metro* and *tomar el metro* both mean "take the metro". *Ir en metro* says how a person travels, and *a pie* says it is on foot. Each direction of a line is named after its last station, so *dirección Moncloa* tells which way the train goes. The signs inside the station are in [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements).
 
 :::{important}
 *Coger* is the everyday word in Spain for taking a train or a bus. In much of Latin America it is vulgar, so *tomar* is the safe choice anywhere.
@@ -30,7 +30,7 @@ A journey on the metro is a line, a direction, a change and a stop. A bus journe
 | Phrase | Notes |
 |---|---|
 | {stack}`Cojo el metro. / Tomo el metro. \| I take the metro.` | *coger* in Spain; *tomar* works everywhere |
-| {stack}`Voy en metro. / Voy a pie. \| I go by metro. / I go on foot.` | *en* with a vehicle, never *con* |
+| {stack}`Voy en metro. / Voy a pie. \| I go by metro. / I go on foot.` | *en* with a vehicle, never *por* |
 | {stack}`¿Qué línea va a …? \| Which line goes to …?` | the answer is a number: *la línea tres* |
 | {stack}`la línea circular \| the circle line` | line six, which goes round the centre |
 | {stack}`dirección … \| towards …` | the last station of the line, not the stop wanted |
@@ -154,8 +154,8 @@ Me bajo en la próxima.
 :title-en: Buses and stops
 :tags: transport, directions
 
-Cojo el autobús para ir a un reportaje.
-: I take the bus to go to a report.
+Cojo el autobús para hacer un reportaje.
+: I take the bus to do a story.
 
 Tomo el autobús en la plaza.
 : I take the bus in the square.
@@ -163,11 +163,11 @@ Tomo el autobús en la plaza.
 Perdone, ¿este autobús va a Vallecas?
 : Excuse me, does this bus go to Vallecas?
 
-¿Este autobús va al centro?
-: Does this bus go to the centre?
-
 Sí, va a Vallecas.
 : Yes, it goes to Vallecas.
+
+¿Este autobús va al centro?
+: Does this bus go to the centre?
 
 ¿Para en la plaza?
 : Does it stop at the square?
@@ -190,17 +190,17 @@ Me bajo en la próxima.
 Son veinte minutos.
 : It's twenty minutes.
 
-La parada está enfrente.
-: The stop is opposite.
-
 ¿Dónde está la parada?
 : Where is the stop?
+
+La parada está enfrente.
+: The stop is opposite.
 
 Vamos en autobús.
 : We go by bus.
 
 Tenemos que cambiar de autobús.
-: We have to change bus.
+: We have to change buses.
 :::
 
 ## Summary
@@ -217,7 +217,7 @@ Tenemos que cambiar de autobús.
 :::{admonition} Common mistakes
 :class: caution
 
-- Saying *ir con el metro*: a vehicle after *ir* takes *en*, so it is **ir en metro**.
+- Saying *ir por metro* for "go by metro": a vehicle after *ir* takes *en*, not *por*, so it is **ir en metro**.
 - Saying *coger el autobús* in Latin America: *coger* is vulgar there, so it is **tomar el autobús**.
 :::
 
