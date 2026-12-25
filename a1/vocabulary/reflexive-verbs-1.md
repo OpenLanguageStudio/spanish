@@ -99,14 +99,14 @@ Hoy me siento muy cansada.
 ¿Cómo te sientes?
 : How do you feel?
 
-Mi madre se siente cansada después del turno.
-: My mother feels tired after her shift.
+Mi madre se siente cansada por la noche.
+: My mother feels tired in the evening.
 
 Nos sentimos muy bien en casa.
 : We feel very good at home.
 
-¿Cómo os sentís después del partido?
-: How do you feel after the match?
+¿Cómo os sentís hoy?
+: How do you feel today?
 
 Mis amigas se sienten mal por el examen.
 : My friends feel bad about the exam.
@@ -192,11 +192,11 @@ Mis amigas se despiertan tarde en vacaciones.
 Me ducho por la mañana.
 : I have a shower in the morning.
 
-¿Te duchas antes del entrenamiento?
-: Do you have a shower before training?
+¿Te duchas por la noche?
+: Do you have a shower in the evening?
 
-Mi madre se ducha después del turno.
-: My mother has a shower after her shift.
+Mi madre se ducha a las seis y media.
+: My mother has a shower at half past six.
 
 Nos duchamos en el gimnasio.
 : We have a shower at the gym.
@@ -204,23 +204,23 @@ Nos duchamos en el gimnasio.
 ¿Os ducháis por la noche?
 : Do you have a shower at night?
 
-Mis amigas se duchan antes de cenar.
-: My friends have a shower before dinner.
+Mis amigas se duchan en el gimnasio del instituto.
+: My friends have a shower at the school gym.
 
-Me peino antes de salir.
-: I comb my hair before going out.
+Me peino en el baño.
+: I comb my hair in the bathroom.
 
-¿Te peinas todos los días?
-: Do you comb your hair every day?
+¿Te peinas por la mañana?
+: Do you comb your hair in the morning?
 
 Miguel se peina en dos minutos.
 : Miguel combs his hair in two minutes.
 
-Mi amiga y yo nos peinamos antes del partido.
-: My friend and I comb our hair before the match.
+Mi amiga y yo nos peinamos para el partido.
+: My friend and I comb our hair for the match.
 
-¿Os peináis antes de la foto?
-: Do you comb your hair before the photo?
+¿Os peináis para la foto?
+: Do you comb your hair for the photo?
 
 Mis amigas se peinan delante del espejo.
 : My friends comb their hair in front of the mirror.

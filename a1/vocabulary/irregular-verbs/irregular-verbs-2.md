@@ -95,8 +95,8 @@ Los clientes vuelven cada mañana.
 Tengo que volver a casa pronto.
 : I have to go home soon.
 
-Conozco a todos los clientes del bar.
-: I know all the customers at the café.
+Conozco a muchos clientes del bar.
+: I know a lot of the customers at the café.
 
 ¿Conoces Vallecas?
 : Do you know Vallecas?
@@ -185,8 +185,8 @@ Los domingos dormimos hasta tarde.
 ¿Dormís mucho los fines de semana?
 : Do you sleep a lot at weekends?
 
-Los gatos duermen todo el día.
-: Cats sleep all day.
+Los gatos duermen mucho.
+: Cats sleep a lot.
 
 Hoy quiero dormir mucho.
 : Today I want to sleep a lot.
