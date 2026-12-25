@@ -58,7 +58,7 @@ myst:
 :title-en: Animals
 :tags: animals, nature
 
-Soy fisioterapeuta, y los animales me gustan mucho.
+Soy fisioterapeuta y los animales me gustan mucho.
 : I'm a physiotherapist, and I like animals a lot.
 
 Los domingos voy a la Sierra de Guadarrama con mi amigo Karim.
@@ -67,14 +67,14 @@ Los domingos voy a la Sierra de Guadarrama con mi amigo Karim.
 En la sierra hay muchos animales.
 : In the mountains there are lots of animals.
 
-Un animal es una vaca, un caballo o un pájaro.
-: An animal is a cow, a horse or a bird.
+La vaca, el caballo y el pájaro son animales.
+: The cow, the horse and the bird are animals.
 
 En el campo hay una vaca grande.
 : In the countryside there is a big cow.
 
-La vaca da leche.
-: The cow gives milk.
+Las vacas dan leche.
+: Cows give milk.
 
 Las vacas comen hierba todo el día.
 : The cows eat grass all day.
@@ -88,8 +88,8 @@ El caballo corre mucho.
 Los caballos tienen cuatro patas.
 : Horses have four legs.
 
-Karim dice que no hay un toro en el campo.
-: Karim says there is no bull in the field.
+Karim dice que en ese campo hay un toro.
+: Karim says there is a bull in that field.
 
 Los toros viven en el campo y comen hierba.
 : Bulls live in the countryside and eat grass.
@@ -97,11 +97,11 @@ Los toros viven en el campo y comen hierba.
 Las ovejas dan lana.
 : Sheep give wool.
 
-Una oveja tiene dos crías en primavera.
-: A sheep has two young in spring.
+Una oveja come hierba al lado del camino.
+: A sheep eats grass beside the path.
 
-En la montaña hay una cabra con un pastor.
-: In the mountains there is a goat with a shepherd.
+La cabra también da leche para el queso.
+: The goat also gives milk for cheese.
 
 Las cabras suben a las rocas.
 : The goats climb the rocks.
@@ -127,7 +127,7 @@ Las gallinas viven en una granja cerca de Toledo.
 Mi madre vende los huevos de las gallinas del pueblo.
 : My mother sells the eggs of the village hens.
 
-El cerdo es un animal de la granja.
+El cerdo es un animal de granja.
 : The pig is a farm animal.
 
 Los cerdos comen mucho.
@@ -160,7 +160,7 @@ El gato duerme en el sofá.
 Los gatos beben agua y duermen mucho.
 : Cats drink water and sleep a lot.
 
-Un niño de la clínica me pregunta: ¿Tienes un gato?
+Un niño de la clínica me pregunta: «¿Tienes un gato?»
 : A boy at the clinic asks me: "Do you have a cat?"
 
 Yo no tengo mascota, pero quiero un perro.
@@ -193,8 +193,8 @@ Vosotros tenéis un pez en casa, ¿verdad?
 Los peces viven en el agua.
 : Fish live in the water.
 
-Mi amigo tiene tres peces rojos en una pecera.
-: My friend has three red fish in a fish tank.
+Mi amigo tiene tres peces rojos en casa.
+: My friend has three red fish at home.
 
 El ratón es muy pequeño.
 : The mouse is very small.
@@ -211,8 +211,8 @@ Los patos nadan y buscan comida.
 Ellos tienen dos perros y un gato en su casa.
 : They have two dogs and a cat in their home.
 
-Mi mascota ideal es un gato tranquilo.
-: My ideal pet is a calm cat.
+Mi mascota ideal es un perro tranquilo.
+: My ideal pet is a calm dog.
 
 Karim dice: «Yo doy comida a los patos del parque».
 : Karim says: "I give food to the ducks in the park."
