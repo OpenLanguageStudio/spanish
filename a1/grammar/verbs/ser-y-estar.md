@@ -243,6 +243,7 @@ To say that something exists in a place, Spanish uses *hay* and not *estar*, a c
 ## Related articles
 
 :::{related-articles}
-a1-grammar-verbs-tener
-a1-grammar-verbs-verbos-irregulares
+a1-grammar-sentences-hay
+a1-grammar-nouns-and-articles-adjetivos
+a1-vocabulary-irregular-verbs-irregular-verbs-1
 :::
