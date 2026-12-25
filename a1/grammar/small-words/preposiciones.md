@@ -15,7 +15,7 @@ myst:
 (a1-grammar-small-words-preposiciones)=
 # Prepositions
 
-Spanish prepositions are small words such as *a*, *en* and *de* that give place, direction and company. English learners search for "Spanish prepositions" because each Spanish word covers several English ones.
+Spanish prepositions are small words such as *a*, *en* and *de* that give place, direction and company. Each Spanish word covers several English ones.
 
 A {term}`preposition` stands before a noun and shows where, to where or with whom. A1 needs only a handful, and each has a few fixed uses instead of one English match. For example,
 
@@ -234,11 +234,11 @@ Tomo un café de Colombia.
 El libro de español es nuevo.
 : The Spanish book is new.
 
-Tengo una clase de árabe.
-: I have an Arabic class.
+Mi mujer es profesora de árabe.
+: My wife is an Arabic teacher.
 
-Mi profesor de francés es de Marruecos.
-: My French teacher is from Morocco.
+Soy traductor de árabe y francés.
+: I'm an Arabic and French translator.
 
 La comida de Marruecos es muy buena.
 : Moroccan food is very good.
@@ -249,8 +249,8 @@ El tren va de Madrid a Toledo.
 El autobús va de Atocha a Sol.
 : The bus goes from Atocha to Sol.
 
-Mi oficina está en el centro.
-: My office is in the centre.
+Mi oficina está cerca de la Plaza de España.
+: My office is near Plaza de España.
 
 Es un libro de cocina.
 : It's a cookbook.
@@ -261,7 +261,7 @@ Es un libro de cocina.
 :::{subtitle} with & without
 :::
 
-*Con* "with" and *sin* "without" have one meaning each and no exceptions. They stand before the noun: *café con leche*, *un café sin azúcar*.
+*Con* "with" and *sin* "without" stand before the noun: *café con leche*, *un café sin azúcar*. After *hablar* "to talk", *con* is "to": *Hablo con mi madre*.
 
 :::{ol-examples}
 :presenters: ming
@@ -325,7 +325,7 @@ Voy a la playa con Carolina.
 : I'm going to the beach with Carolina.
 
 Estoy sin dinero.
-: I'm without money.
+: I have no money.
 :::
 
 ## *para* + infinitive
@@ -381,8 +381,8 @@ Mis padres vienen a Madrid para visitar la ciudad.
 Vamos a la playa para nadar.
 : We go to the beach to swim.
 
-Estudio medicina para ser médica.
-: I study medicine to be a doctor.
+Llamo a Karim para hablar con un paciente.
+: I call Karim to talk to a patient.
 
 Voy al mercado para comprar fruta.
 : I go to the market to buy fruit.
