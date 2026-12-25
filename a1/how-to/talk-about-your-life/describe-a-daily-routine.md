@@ -15,7 +15,7 @@ myst:
 (a1-how-to-describe-a-daily-routine)=
 # Describe a daily routine
 
-A daily routine in Spanish is told in order, with times and a few words for how often. Many of the verbs are reflexive: *me levanto*, "I get up".
+A daily routine in Spanish is told in order, with times and a few words for how often. Many of its verbs, such as *me levanto* ("I get up"), are reflexive.
 
 A routine uses [reflexive verbs](#a1-grammar-verbs-verbos-reflexivos) such as *me levanto*, *me ducho* and *me acuesto*. The *me* is part of the verb and stays before it. Times use *a las …*, and the words for how often go before the verb.
 
