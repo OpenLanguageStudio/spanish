@@ -119,14 +119,14 @@ Las llegadas están en la planta de abajo.
 Los aseos están al fondo, a la izquierda.
 : The toilets are at the back, on the left.
 
-El aseo está ocupado.
-: The toilet is occupied.
+Los dos aseos están ocupados.
+: Both toilets are occupied.
 
 Ahora el aseo está libre.
 : Now the toilet is free.
 
-¿Está libre este asiento?
-: Is this seat free?
+¿Está libre esta mesa?
+: Is this table free?
 
 En el horario pone: lunes a viernes, de seis a once.
 : On the timetable it says: Monday to Friday, from six to eleven.
@@ -158,8 +158,8 @@ La mesa del bar está ocupada.
 La entrada con bicis está prohibida.
 : Entry with bikes is forbidden.
 
-La farmacia está abierta hasta las diez.
-: The pharmacy is open until ten.
+La oficina de información está abierta de siete a nueve.
+: The information office is open from seven to nine.
 
 En la puerta pone «Prohibido fumar».
 : On the door it says "No smoking".
@@ -176,8 +176,8 @@ Los ascensores de esta estación son nuevos.
 Esta es la vía 3.
 : This is track 3.
 
-Las vías están debajo del andén.
-: The tracks are below the platform.
+Las vías están al lado del andén.
+: The tracks are next to the platform.
 
 Mi tren sale del andén 5.
 : My train leaves from platform 5.
