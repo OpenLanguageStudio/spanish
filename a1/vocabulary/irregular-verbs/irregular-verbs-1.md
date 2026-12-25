@@ -83,8 +83,8 @@ Tengo veinticinco años.
 ¿Tienes hermanos?
 : Do you have any brothers or sisters?
 
-Mi hermana tiene un piso en Lavapiés.
-: My sister has a flat in Lavapiés.
+Mi hermana tiene mucho trabajo.
+: My sister has a lot of work.
 
 Tenemos un partido el domingo.
 : We have a match on Sunday.
@@ -101,8 +101,8 @@ Hoy tengo que estudiar mucho.
 Siempre digo hola a todos.
 : I always say hello to everyone.
 
-¿Qué dices? No te oigo.
-: What are you saying? I can't hear you.
+¿Qué dices? No entiendo.
+: What are you saying? I don't understand.
 
 Rubén dice que el café es bueno.
 : Rubén says the coffee is good.
@@ -159,7 +159,7 @@ Voy a la universidad en metro.
 : Where are you going now?
 
 Rubén va a su trabajo en Malasaña.
-: Rubén goes to his work in Malasaña.
+: Rubén goes to work in Malasaña.
 
 Vamos al campo los domingos.
 : We go to the pitch on Sundays.
