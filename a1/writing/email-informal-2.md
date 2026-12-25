@@ -50,7 +50,7 @@ Asunto: Barbacoa el sábado
 
 ¡Hola, Nicolás!
 
-El sábado Sarah y yo vamos a hacer una barbacoa en la terraza de casa. Es a las dos. Vivimos en la calle Canarias, número doce. También vienen Pablo y Lucía. Hay bebidas, pan y ensalada. ¿Quieres venir?
+El sábado Sarah y yo vamos a hacer una barbacoa en la terraza de casa. Es a las dos. Vivimos en el paseo de las Delicias, número veinte. También vienen Pablo y Lucía. Hay bebidas, pan y ensalada. ¿Quieres venir?
 
 Un abrazo,
 Sam
@@ -58,7 +58,7 @@ Sam
 
 : Hi, Nicolás!
 
-: On Saturday Sarah and I are going to have a barbecue on the terrace at home. It is at two o'clock. We live on Calle Canarias, number twelve. Pablo and Lucía are coming too. There are drinks, bread and salad. Do you want to come?
+: On Saturday Sarah and I are going to have a barbecue on the terrace at home. It is at two o'clock. We live at Paseo de las Delicias, number twenty. Pablo and Lucía are coming too. There are drinks, bread and salad. Do you want to come?
 
 : A hug,
 : Sam
@@ -96,8 +96,8 @@ Nicolás
 :::{admonition} Common mistakes
 :class: caution
 
-- *Ir a* without *a*: a plan needs the small word *a* before the infinitive. *Vamos hacer una barbacoa* becomes *Vamos a hacer una barbacoa*. Learn more in [Verbs with *ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a).
-- A missing opening exclamation mark: *Qué bien!* becomes *¡Qué bien!*. Learn more in [Question and exclamation marks](#a1-grammar-sentences-preguntas-signos).
+- *Ir a* without *a*: a plan with [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a) needs the small word *a* before the infinitive. *Vamos hacer una barbacoa* becomes *Vamos a hacer una barbacoa*.
+- A missing opening exclamation mark: every exclamation opens with [*¡*](#a1-grammar-sentences-preguntas-signos). *Qué bien!* becomes *¡Qué bien!*
 :::
 
 ## Related articles
