@@ -90,8 +90,8 @@ Mi oficina está cerca de la Plaza de España.
 Mi dirección es calle Argumosa, número ocho, en Lavapiés.
 : My address is calle Argumosa, number eight, in Lavapiés.
 
-Mucha gente tiene la misma dirección en la oficina y en casa.
-: Many people have the same address at the office and at home.
+Necesito la dirección de cada cliente.
+: I need each client's address.
 
 Las direcciones de los clientes están en una lista.
 : The clients' addresses are on a list.
@@ -186,8 +186,8 @@ Ella rellena el formulario despacio.
 Yo firmo la traducción al final.
 : I sign the translation at the end.
 
-Mi cliente firma aquí, por favor.
-: My client signs here, please.
+Mi cliente firma aquí, en la última página.
+: My client signs here, on the last page.
 
 Mi firma es muy pequeña.
 : My signature is very small.
@@ -213,8 +213,8 @@ El NIE tiene una letra, siete cifras y otra letra.
 Muchos clientes preguntan por el NIE.
 : Many clients ask about the NIE.
 
-Mi pasaporte es marroquí y es de color rojo.
-: My passport is Moroccan and it is red.
+Mi pasaporte es marroquí y es de color verde.
+: My passport is Moroccan and it is green.
 
 Los pasaportes de mis clientes son de países diferentes.
 : My clients' passports are from different countries.
