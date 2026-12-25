@@ -21,7 +21,7 @@ Likes and dislikes in Spanish start with *Me gusta …* and *No me gusta …*. *
 
 ## Likes and dislikes
 
-A noun after *gusta* or *gustan* keeps its article: *Me gusta **la** paella*. A verb in the {term}`infinitive` is always singular: *Me gusta leer*, *Me gusta cantar y bailar*. *Prefiero* ("I prefer") comes from *preferir*, one of the [irregular verbs](#a1-grammar-verbs-verbos-irregulares).
+A noun after *gusta* or *gustan* keeps its article: *Me gusta **la** paella*. With a verb in the {term}`infinitive`, *gusta* is always singular: *Me gusta leer*, *Me gusta cantar y bailar*. *Prefiero* ("I prefer") comes from *preferir*, one of the [irregular verbs](#a1-grammar-verbs-verbos-irregulares).
 
 | Phrase | Notes |
 |---|---|
@@ -195,6 +195,9 @@ Me gusta el café con leche.
 A mí también.
 : Me too.
 
+A mí no.
+: I don't.
+
 No me gusta el café sin azúcar.
 : I don't like coffee without sugar.
 
@@ -203,9 +206,6 @@ A mí tampoco.
 
 A mí sí.
 : I do.
-
-A mí no.
-: I don't.
 :::
 
 ## Summary
