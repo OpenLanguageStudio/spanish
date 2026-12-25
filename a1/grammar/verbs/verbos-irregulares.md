@@ -102,7 +102,7 @@ Pienso en mis amigos.
 
 ## *o* → *ue*
 
-*Poder*, *dormir* and *jugar* change the {term}`vowel` of the stem in the same four forms. *Jugar* changes *u* to *ue*, and it is the only verb that does. *Volver* and *costar* also change *o* to *ue*: *¿Cuánto cuesta?* is the question for a price.
+*Poder*, *dormir* and *jugar* change the {term}`vowel` of the stem in the same four forms. *Jugar* changes *u* to *ue*, and it is the only verb that does. *Volver* and *costar* also change *o* to *ue*, so *¿Cuánto cuesta?* is the question for a price.
 
 | | *poder* | *dormir* | *jugar* |
 |---|---|---|---|
@@ -415,8 +415,8 @@ El domingo voy a casa de mi abuela.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Quieremos* and *\*Puedemos* → **Queremos** and **Podemos**. (*nosotros* keeps the plain stem)
-- *\*Haco* → **Hago**. (*hacer* has *-go* in the *yo* form)
+- *Nosotros* keeps the plain stem: *\*Quieremos* and *\*Puedemos* → **Queremos** and **Podemos**.
+- *Hacer* has *-go* in the *yo* form: *\*Haco* → **Hago**.
 :::
 
 ## Related articles
