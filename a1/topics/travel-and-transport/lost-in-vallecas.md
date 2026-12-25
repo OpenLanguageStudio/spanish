@@ -76,8 +76,3 @@ patricia: De nada.
 - *¿La segunda a la derecha o a la izquierda?* checks the part he is unsure of.
 - *Está a cinco minutos a pie* answers "Is it far?" with a time.
 
-## Related articles
-
-:::{related-articles}
-a1-topics-in-town-1
-:::

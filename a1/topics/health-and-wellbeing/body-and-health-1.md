@@ -218,6 +218,5 @@ Para mí, escuchar es muy importante en mi trabajo.
 
 :::{related-articles}
 a1-how-to-say-how-you-feel
-a1-topics-at-the-health-centre
 a1-how-to-get-help-in-an-emergency
 :::

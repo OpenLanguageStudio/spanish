@@ -70,9 +70,3 @@ ming: Aquí tiene. ¡Hasta el sábado!
 - *¿Cuánto cuestan las mandarinas?* uses the plural, *cuestan*, for more than one thing.
 - *Son siete euros con ochenta* says the total: 2.30 + 2.20 + 0.80 + 2.50.
 
-## Related articles
-
-:::{related-articles}
-a1-topics-shopping-1
-a1-topics-food-and-drink-1
-:::

@@ -80,5 +80,4 @@ nicolas: ¡Nos vemos mañana en el periódico!
 
 :::{related-articles}
 a1-topics-work-1
-a1-topics-countries-and-nationalities-1
 :::

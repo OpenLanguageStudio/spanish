@@ -64,6 +64,5 @@ ruben: Muy bien.
 ## Related articles
 
 :::{related-articles}
-a1-topics-bars-and-restaurants-1
 a1-topics-daily-routine-1
 :::

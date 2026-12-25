@@ -219,6 +219,5 @@ Mis alumnos preguntan mucho, y yo aprendo con ellos.
 
 :::{related-articles}
 a1-how-to-talk-about-learning-spanish
-a1-topics-languages-over-coffee
 a1-how-to-say-you-dont-understand
 :::

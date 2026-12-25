@@ -65,8 +65,3 @@ Muchas gracias. Hasta el viernes.
 - *Martín, con tilde en la i* says an accent aloud while spelling a name.
 - *Lucía Martín Rojas* shows two surnames, as most Spanish people have.
 
-## Related articles
-
-:::{related-articles}
-a1-topics-holidays-1
-:::

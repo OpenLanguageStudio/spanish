@@ -67,8 +67,3 @@ pablo: Vale. Gracias, Sarah.
 - *Perdona, no te entiendo. ¿Puedes repetir? Más despacio, por favor* is the full request for a repeat.
 - *Tienes que descansar* gives advice with *tener que*.
 
-## Related articles
-
-:::{related-articles}
-a1-topics-body-and-health-1
-:::

@@ -216,6 +216,5 @@ Quiero mucho a mi familia.
 
 :::{related-articles}
 a1-how-to-talk-about-family
-a1-topics-family-photos
 a1-grammar-small-words-posesivos
 :::

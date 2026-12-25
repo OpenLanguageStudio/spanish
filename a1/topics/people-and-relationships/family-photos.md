@@ -68,9 +68,3 @@ carolina: ¡Claro! Este domingo llama mi madre.
 - *Aquí tiene cinco años* gives an age with *tener*, not *ser*.
 - *Es baja y tiene el pelo blanco* describes a person: *ser* for height, *tener* for hair.
 
-## Related articles
-
-:::{related-articles}
-a1-topics-family-1
-a1-topics-people-1
-:::

@@ -65,8 +65,3 @@ Gracias. Adiós.
 - *¿Cuánto tarda el taxi?* asks how long the wait is.
 - *¿Cuánto cuesta ir a Atocha?* asks the price before the ride.
 
-## Related articles
-
-:::{related-articles}
-a1-topics-transport-1
-:::

@@ -69,5 +69,4 @@ sarah: ¡Claro! Llevo el pan.
 
 :::{related-articles}
 a1-topics-countries-and-nationalities-1
-a1-topics-school-and-classes-1
 :::

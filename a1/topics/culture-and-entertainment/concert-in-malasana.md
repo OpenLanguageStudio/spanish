@@ -65,6 +65,5 @@ nicolas: ¡Ja! Siempre llegas a las once.
 ## Related articles
 
 :::{related-articles}
-a1-topics-culture-1
 a1-topics-free-time-1
 :::

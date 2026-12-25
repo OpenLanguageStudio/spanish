@@ -225,6 +225,4 @@ Los domingos no trabajo: juego al fútbol.
 
 :::{related-articles}
 a1-how-to-talk-about-work-and-study
-a1-topics-monday-at-pachanga
-a1-topics-night-shift-on-the-metro
 :::

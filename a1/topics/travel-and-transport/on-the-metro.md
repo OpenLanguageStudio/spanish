@@ -71,9 +71,3 @@ miguel: En Callao.
 - *¿Hay que cambiar?* asks if the passengers must change lines, and *No, es directo* says no.
 - *¿En qué parada nos bajamos?* asks where to get off.
 
-## Related articles
-
-:::{related-articles}
-a1-topics-transport-1
-a1-topics-signs-and-announcements-1
-:::

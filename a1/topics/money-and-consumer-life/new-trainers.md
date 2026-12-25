@@ -69,6 +69,5 @@ carolina: Vale. Pero son para todos los entrenamientos.
 ## Related articles
 
 :::{related-articles}
-a1-topics-clothes-1
 a1-vocabulary-adjectives-colours-1
 :::

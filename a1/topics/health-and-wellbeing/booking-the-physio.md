@@ -73,6 +73,5 @@ patricia: Hasta el jueves. Adiós.
 ## Related articles
 
 :::{related-articles}
-a1-topics-body-and-health-1
 a1-topics-days-and-months-1
 :::

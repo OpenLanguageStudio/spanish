@@ -65,6 +65,5 @@ Vale, espero aquí con él. Muchas gracias.
 ## Related articles
 
 :::{related-articles}
-a1-topics-body-and-health-1
 a1-topics-sport-1
 :::

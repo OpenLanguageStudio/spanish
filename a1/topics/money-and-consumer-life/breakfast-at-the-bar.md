@@ -69,9 +69,3 @@ karim: Hasta mañana, Rubén.
 - *¿Me cobra, por favor?* asks to pay. Prices use *con*: *tres euros con veinte*.
 - *Quédese con el cambio* leaves the change as a tip.
 
-## Related articles
-
-:::{related-articles}
-a1-topics-bars-and-restaurants-1
-a1-topics-food-and-drink-1
-:::

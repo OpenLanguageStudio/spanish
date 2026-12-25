@@ -78,5 +78,4 @@ sam: Sí, juego los domingos con unos amigos.
 
 :::{related-articles}
 a1-topics-personal-details-1
-a1-topics-body-and-health-1
 :::

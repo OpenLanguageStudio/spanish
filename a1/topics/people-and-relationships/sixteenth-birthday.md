@@ -77,6 +77,5 @@ valeria: ¡Qué bien!
 ## Related articles
 
 :::{related-articles}
-a1-topics-family-1
 a1-topics-days-and-months-1
 :::

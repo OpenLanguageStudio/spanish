@@ -83,6 +83,5 @@ ming: Eso dices todos los domingos.
 ## Related articles
 
 :::{related-articles}
-a1-topics-signs-and-announcements-1
 a1-topics-weather-and-seasons-1
 :::
