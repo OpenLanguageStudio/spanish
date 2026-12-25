@@ -242,6 +242,6 @@ Mucho gusto.
 
 :::{related-articles}
 a1-how-to-talk-about-learning-spanish
+a1-how-to-talk-about-work-and-study
 a1-writing-email-informal-3
-a1-how-to-choose-between-tu-and-usted
 :::

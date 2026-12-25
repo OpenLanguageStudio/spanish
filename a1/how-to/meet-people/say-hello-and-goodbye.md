@@ -295,7 +295,6 @@ Buenas noches, mamá. Hasta mañana.
 ## Related articles
 
 :::{related-articles}
-a1-how-to-choose-between-tu-and-usted
 a1-how-to-say-how-you-feel
-a1-how-to-give-good-wishes
+a1-grammar-small-words-pronombres-personales
 :::

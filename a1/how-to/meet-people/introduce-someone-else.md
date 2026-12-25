@@ -222,5 +222,5 @@ Mamá, te presento a Nicolás.
 :::{related-articles}
 a1-how-to-talk-about-family
 a1-how-to-talk-about-work-and-study
-a1-how-to-choose-between-tu-and-usted
+a1-grammar-small-words-demostrativos
 :::
