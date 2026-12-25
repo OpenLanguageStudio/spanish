@@ -21,7 +21,7 @@ Native speakers often talk fast, and asking is normal. Nobody is offended by *¿
 
 ## Not understanding
 
-*No entiendo* works in every situation. *No le entiendo* ("I don't understand you", polite) and *No te entiendo* (to a friend) are fixed phrases here. *Hablo poco español* tells the other person to use simple words. The same phrases help on the phone, where there are no gestures: [Make a phone call](#a1-how-to-make-a-phone-call). *No comprendo* is correct, but people say *No entiendo*.
+*No entiendo* works in every situation. *No le entiendo* ("I don't understand you", polite) and *No te entiendo* (to a friend) are fixed phrases here. *Hablo poco español* tells the other person to use simple words. The same phrases help on the phone, where there are no gestures: [Make a phone call](#a1-how-to-make-a-phone-call). *No comprendo* is correct too, but *No entiendo* is much more common in speech.
 
 :::{important}
 A bare *¿Qué?* sounds abrupt. *¿Cómo?* or *¿Perdón?* asks for a repeat politely. To a friend, *¿Perdona?* is also common.
@@ -133,11 +133,11 @@ Sí, gracias, ahora entiendo.
 
 ## Checking a word
 
-One unknown word can stop a whole sentence. *¿Qué significa …?* asks for the meaning, and *¿Cómo se dice … en español?* asks for the Spanish word. To check an answer, *¿Quieres decir …?* (to a friend) and *¿Quiere decir …?* (polite) offer a guess: "Do you mean …?". Two possible answers can be checked in one question, such as *¿Lunes o martes?*. *Ah, vale, ya entiendo* ends the check. For spelling a word aloud, see [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud).
+One unknown word can stop a whole sentence. *¿Qué significa …?* asks for the meaning, and *¿Cómo se dice … en español?* asks for the Spanish word. To check an answer, *¿Quieres decir …?* (to a friend) and *¿Quiere decir …?* (polite) offer a guess: "Do you mean …?". Two possible answers can be checked in one question, such as *¿Lunes o martes?*. *Ah, vale, ya entiendo* ends the check. Spelling a word letter by letter is taught in [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Qué significa …? \| What does … mean?` | the word follows, in quotation marks when spoken |
+| {stack}`¿Qué significa …? \| What does … mean?` | the unknown word goes in the gap |
 | {stack}`¿Cómo se dice … en español? \| How do you say … in Spanish?` | the English word goes in the gap |
 | {stack}`¿Quieres decir …? \| Do you mean …?` | informal (*tú*); a guess to check |
 | {stack}`¿Quiere decir …? \| Do you mean …?` | polite (*usted*) |
@@ -173,8 +173,8 @@ No entiendo esta palabra.
 Perdón, ¿cómo se dice «charger» en español?
 : Sorry, how do you say "charger" in Spanish?
 
-Sí, es «cargador».
-: Yes, it's "cargador".
+Se dice «cargador».
+: You say "cargador".
 
 ¿Quieres decir «martes»?
 : Do you mean "Tuesday"?
