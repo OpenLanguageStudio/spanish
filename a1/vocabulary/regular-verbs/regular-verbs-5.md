@@ -108,8 +108,8 @@ Contestamos las preguntas del examen.
 Los alumnos contestan en clase.
 : The students answer in class.
 
-Limpio mi habitación los sábados.
-: I clean my room on Saturdays.
+Limpio el salón los sábados.
+: I clean the living room on Saturdays.
 
 ¿Limpias el piso?
 : Do you clean the flat?
@@ -138,8 +138,8 @@ Enseño a Sam a pedir la comida.
 Mi profesora enseña informática.
 : My teacher teaches computer science.
 
-Enseñamos el piso a los amigos.
-: We show the flat to our friends.
+Enseñamos el piso a unos amigos.
+: We show the flat to some friends.
 
 ¿Enseñáis español?
 : Do you teach Spanish?
