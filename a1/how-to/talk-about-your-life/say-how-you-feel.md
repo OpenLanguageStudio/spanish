@@ -89,7 +89,7 @@ Estoy triste.
 : What's the matter?
 
 ¿Está enfermo?
-: Is he ill?
+: Are you ill?
 
 ¡Qué bien!
 : How good!
@@ -103,7 +103,7 @@ Estoy triste.
 
 ## Hungry, tired, cold
 
-*Tener* takes a noun here, so nothing changes for a man or a woman. *Hambre* is a {term}`feminine` noun, but it takes *mucha* ("a lot of"): *Tengo mucha hambre*. *Sed* and *prisa* take *mucha* as well. *Frío*, *calor* and *sueño* take *mucho*.
+*Tener* takes a noun here, so nothing changes for a man or a woman. *Hambre* is a {term}`feminine` noun, so it takes *mucha* ("a lot of"): *Tengo mucha hambre*. *Sed* and *prisa* take *mucha* as well. *Frío*, *calor* and *sueño* take *mucho*.
 
 | Phrase | Notes |
 |---|---|
