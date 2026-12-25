@@ -57,7 +57,7 @@ Vale, espero aquí con él. Muchas gracias.
 
 ## What to listen for
 
-- *Necesito una ambulancia* says what he needs in four words, before anything else.
+- *Necesito una ambulancia* says what he needs in three words, before anything else.
 - *Estoy en Madrid Río* answers the question "Where are you?"
 - *No puede levantarse* says what is true now, with no past tense.
 - *Seis, cuarenta y dos, diecisiete…* reads a phone number in pairs.
