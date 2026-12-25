@@ -43,8 +43,8 @@ karim: Sí, por favor.
 
 ruben: Aquí tiene. ¿Va a la oficina?
 : Here you are. Are you going to the office?
-karim: Sí, trabajo aquí cerca. Mi oficina está en la plaza de España.
-: Yes, I work near here. My office is in Plaza de España.
+karim: Sí, trabajo aquí cerca, al lado de la plaza de España.
+: Yes, I work near here, next to Plaza de España.
 ruben: Hoy hace mucho frío, ¿no?
 : It's very cold today, isn't it?
 karim: Sí, mucho. Por eso el café con leche.
