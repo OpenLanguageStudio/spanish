@@ -89,7 +89,7 @@ Vives en Usera, ¿verdad?
 ¿Vienes mañana?
 : Are you coming tomorrow?
 
-¿Es lejos?
+¿Está lejos?
 : Is it far?
 
 Trabajas mañana, ¿verdad?
