@@ -15,9 +15,9 @@ myst:
 (a1-grammar-verbs-saber-y-conocer)=
 # *saber* & *conocer*
 
-English has one verb for "know", and Spanish splits it into *saber* and *conocer*. Learners ask early about *saber o conocer*, and the answer depends on what is known.
+English has one verb for "know", and Spanish splits it into *saber* and *conocer*.
 
-*Saber* is for facts and skills. *Conocer* is for people and places that someone is familiar with. For example,
+The choice between *saber o conocer* depends on what is known. *Saber* is for facts and skills. *Conocer* is for people and places that someone is familiar with. For example,
 
 :::{ol-examples}
 :presenters: karim
@@ -311,7 +311,7 @@ and
 :::{admonition} Key points
 :class: note
 
-- *saber*: *sé*, *sabes*, *sabe*, *sabemos*, *sabéis*, *saben*. *conocer*: *conozco*, *conoces*, *conoce*, *conocemos*, *conocéis*, *conocen*.
+- Only the *yo* forms are irregular: *sé*, *conozco*.
 - *saber* is for facts, information and skills (with an {term}`infinitive`). *conocer* is for people and places.
 - A person after *conocer* takes the {term}`personal a`: *Conozco a Lucía*. A place takes none: *Conozco Madrid*.
 :::
