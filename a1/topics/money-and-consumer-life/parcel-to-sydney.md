@@ -17,7 +17,7 @@ myst:
 (a1-topics-parcel-to-sydney)=
 # Parcel to Sydney
 
-Sam is at the counter in the Correos office near his flat. He wants to send a birthday parcel to his mother in Sydney. We hear only Sam, so his answers show what the clerk asks.
+Sam is at the counter in the Correos office near his flat, sending a parcel to his mother in Sydney for her birthday. We hear only Sam, so his answers show what the clerk asks.
 
 :::{audio-examples}
 :track: a1/topics/parcel-to-sydney
@@ -67,7 +67,7 @@ Muchas gracias. Adiós.
 ## What to listen for
 
 - *Quiero enviar este paquete a Australia* names the thing to send and where it goes.
-- *Treinta y cuatro euros con cincuenta* reads a price aloud: *con* stands where English says "and" or a point.
+- *Treinta y cuatro euros con cincuenta* reads a price aloud: *con* joins the euros and the cents.
 - *¿Y cuándo llega?* asks how long the parcel takes.
 - *Un sello para esta tarjeta* asks for a stamp and says what it is for.
 
