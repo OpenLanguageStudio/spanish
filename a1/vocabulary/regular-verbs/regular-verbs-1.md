@@ -50,8 +50,8 @@ Mi abuela habla mucho con los vecinos.
 Hablamos muy rápido en Vallecas.
 : We talk very fast in Vallecas.
 
-¿Habláis francés en tu clase?
-: Do you speak French in your class?
+¿Habláis francés en clase?
+: Do you speak French in class?
 
 Mis amigos hablan de fútbol.
 : My friends talk about football.
