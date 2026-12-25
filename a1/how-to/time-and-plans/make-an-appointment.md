@@ -114,7 +114,7 @@ Muchas gracias. Adiós.
 
 ## Receptionist questions
 
-The questions come in the same order: which day, which time, whose name, which number. The phrase *¿Le va bien el martes?* is fixed, and only needs to be understood. *¿A nombre de quién?* asks for the surname. A friend who comes to the clinic gets *tú*, as in *¿Te va bien el jueves?*.
+The questions come in the same order: which day, which time, whose name, which number. The phrase *¿Le va bien el martes?* is fixed, and only needs to be understood. *¿A nombre de quién?* asks for the surname. A friend who comes to the clinic gets *tú*, as in *¿Te va bien el jueves?*. *¿Me dice su teléfono?* and *¿Me das tu teléfono?* are fixed phrases here. The answer needs only the digits, one by one.
 
 :::::{tab-set}
 
@@ -150,8 +150,6 @@ Karim, ¿te va bien el jueves a las cinco?
 ::::
 
 :::::
-
-*¿Me dice su teléfono?* and *¿Me das tu teléfono?* are fixed phrases here. The answer needs only the digits, one by one.
 
 :::{audio-examples}
 :track: a1/how-to/make-an-appointment-reception
