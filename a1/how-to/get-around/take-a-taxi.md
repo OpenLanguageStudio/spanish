@@ -15,19 +15,21 @@ myst:
 (a1-how-to-take-a-taxi)=
 # Take a taxi
 
-To take a taxi in Spanish, say where to go and ask about the price or the time. The driver needs an address, and the passenger needs one phrase to stop: *Aquí está bien*.
+To take a taxi in Spanish, the passenger gives an address and asks about the price or the time. One short phrase stops the taxi at the right place.
 
-Taxis in Madrid are white with a red stripe, and a green light on the roof usually means the taxi is free. The trip is an address, a question about price or time, and the stop. *Coger un taxi* and *tomar un taxi* both mean "take a taxi". The warning about *coger* is in the note on [Use the metro and buses](#a1-how-to-use-the-metro-and-buses).
+Taxis in Madrid are white with a red stripe, and a green light on the roof usually means the taxi is free. The trip is an address, a question about price or time, and the stop.
 
 ## Getting a taxi
 
-At a taxi rank, or on the street, *¿Está libre?* asks whether the taxi is free. The address comes as *A la calle …, número …*, with the number said as words. For a big place, the name is enough: *Al aeropuerto*. All the phrases use *usted* with the driver, because the driver is a stranger.
+*Coger un taxi* and *tomar un taxi* both mean "take a taxi". The warning about *coger* is in the note on [Use the metro and buses](#a1-how-to-use-the-metro-and-buses).
+
+At a taxi rank, or on the street, *¿Está libre?* asks whether the taxi is free. In an address the street comes first and the number after it, the other way round from English: *A la calle …, número …*. For a big place, the name is enough: *Al aeropuerto*. Passenger and driver say *usted* to each other, because they are strangers.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`¡Taxi! \| Taxi!` | to call one on the street |
 | {stack}`¿Está libre? \| Is it free?` | asked at the window |
-| {stack}`A la calle …, número …, por favor. \| To … Street, number …, please.` | the address, with the number in words |
+| {stack}`A la calle …, número …, por favor. \| To … Street, number …, please.` | the street first, then the number |
 | {stack}`Al aeropuerto, por favor. \| To the airport, please.` | *a* and *el* join into *al* |
 | {stack}`A la estación de Atocha. \| To Atocha station.` | the name of the place is enough |
 | {stack}`¿Cuánto cuesta ir a …? \| How much does it cost to go to …?` | asked before or at the start of the ride |
@@ -62,8 +64,8 @@ Al aeropuerto, por favor.
 Buenas noches. ¿Está libre?
 : Good evening. Is it free?
 
-Sí, suba. ¿Adónde va?
-: Yes, get in. Where are you going?
+Sí. ¿Adónde va?
+: Yes. Where are you going?
 
 A la calle de Embajadores, número ocho, por favor.
 : To Calle de Embajadores, number eight, please.
@@ -89,11 +91,11 @@ Vivo en Arganzuela.
 ¿Cuánto cuesta ir al aeropuerto?
 : How much does it cost to go to the airport?
 
-¿Cuánto cuesta ir a Arganzuela?
-: How much does it cost to go to Arganzuela?
-
 Cuesta unos treinta euros.
 : It costs about thirty euros.
+
+¿Cuánto cuesta ir a Arganzuela?
+: How much does it cost to go to Arganzuela?
 
 ¿Cuánto cuesta ir a la estación de Atocha?
 : How much does it cost to go to Atocha station?
