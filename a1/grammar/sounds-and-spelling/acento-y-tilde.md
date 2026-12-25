@@ -197,7 +197,7 @@ A few short words are spelled the same and are told apart by the accent alone. T
 | {stack}`sé \| I know` | {stack}`se \| himself, herself, themselves` |
 | {stack}`qué \| what` | {stack}`que \| that` |
 
-The [question words](#a1-grammar-sentences-preguntas) always carry the accent, in a question and in a statement: *¿Qué quieres?*, *No sé qué quieres*. *Si* "if" begins clauses that come later, so it only appears here as a word to recognise.
+The [question words](#a1-grammar-sentences-preguntas) always carry the accent, in a question and in a statement, as in *¿Qué quieres?* and *No sé qué quieres*. *Si* "if" begins clauses that come later, so it only appears here as a word to recognise.
 
 :::{audio-examples}
 :track: a1/grammar/acento-y-tilde-pairs
