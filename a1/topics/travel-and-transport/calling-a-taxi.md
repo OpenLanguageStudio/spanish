@@ -31,10 +31,10 @@ Buenos días. Quería un taxi, por favor.
 : Good morning. I'd like a taxi, please.
 
 Para ahora, sí.
-: For now, yes.
+: Right now, yes.
 
 Estoy en Lavapiés, en la calle Argumosa, número doce.
-: I'm in Lavapiés, on Argumosa street, number twelve.
+: I'm in Lavapiés, on Argumosa Street, number twelve.
 
 Voy a la estación de Atocha. Tengo un tren a Córdoba a las ocho y media.
 : I'm going to Atocha station. I have a train to Córdoba at half past eight.
