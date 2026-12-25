@@ -28,7 +28,7 @@ Someone calls Ming's physiotherapy clinic in Usera outside opening hours and hea
 :presenters: ming
 :tags: appointments, phone calls, formal
 
-Hola, buenas tardes. Esta es la clínica de fisioterapia de Ming Chen, en Usera.
+Hola. Esta es la clínica de fisioterapia de Ming Chen, en Usera.
 : Hello, good afternoon. This is Ming Chen's physiotherapy clinic, in Usera.
 
 En este momento la clínica está cerrada.
@@ -43,8 +43,8 @@ Los sábados y los domingos la clínica está cerrada.
 Para pedir cita, puede llamar de lunes a viernes por la mañana.
 : To ask for an appointment, you can call from Monday to Friday in the morning.
 
-También puede enviar un correo electrónico.
-: You can also send an email.
+También puede enviar un correo electrónico. La dirección está en nuestra página web.
+: You can also send an email. The address is on our website.
 
 Muchas gracias y hasta pronto.
 : Thank you very much and see you soon.

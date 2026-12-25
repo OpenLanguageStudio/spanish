@@ -8,7 +8,7 @@ tags: ["holidays", "phone calls"]
 myst:
   html_meta:
     description: "Lucía phones a small hotel in Salamanca to book a double room for a long weekend. Listen to her side of the call: dates, price, breakfast and her name."
-    keywords: "booking a room, una habitación doble, ¿tienen habitaciones libres?, del nueve al once de mayo, ¿el desayuno está incluido?, con tilde, a nombre de"
+    keywords: "booking a room, una habitación doble, ¿tienen habitaciones libres?, del siete al nueve de mayo, ¿el desayuno está incluido?, con tilde, a nombre de"
     "property=og:title": "Booking a room in Salamanca"
     "property=og:description": "Lucía phones a small hotel in Salamanca to book a double room for a long weekend. Listen to her side of the call: dates, price, breakfast and her name."
     "property=og:type": "article"
@@ -30,8 +30,8 @@ Lucía is booking a room in a small hotel in Salamanca for a long weekend with a
 Hola, buenos días. Quería una habitación doble, por favor.
 : Hello, good morning. I'd like a double room, please.
 
-Es para el fin de semana, del nueve al once de mayo. Dos noches.
-: It's for the weekend, from the ninth to the eleventh of May. Two nights.
+Es para el fin de semana, del siete al nueve de mayo. Dos noches.
+: It's for the weekend, from the seventh to the ninth of May. Two nights.
 
 ¿Tienen habitaciones libres?
 : Do you have any rooms free?
@@ -61,7 +61,7 @@ Muchas gracias. Hasta el viernes.
 ## What to listen for
 
 - *Quería una habitación doble* is the soft, polite way to ask for a room.
-- *Del nueve al once de mayo* gives the dates as a span.
+- *Del siete al nueve de mayo* gives the dates as a span.
 - *Martín, con tilde en la i* says an accent aloud while spelling a name.
 - *Lucía Martín Rojas* shows two surnames, as most Spanish people have.
 

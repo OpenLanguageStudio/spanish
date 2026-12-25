@@ -8,7 +8,7 @@ tags: ["transport"]
 myst:
   html_meta:
     description: "Nicolás and Lucía wait at a bus stop in Madrid. He says colectivo, she says autobús, and a noisy street makes him ask her to repeat."
-    keywords: "at the bus stop, colectivo, autobús, ¿este autobús va a atocha?, ¿cuántas paradas son?, ¿cómo?, no te entiendo, tomar"
+    keywords: "at the bus stop, colectivo, autobús, ¿hay un autobús a atocha?, ¿cuántas paradas son?, ¿cómo?, no te entiendo, tomar"
     "property=og:title": "At the bus stop"
     "property=og:description": "Nicolás and Lucía wait at a bus stop in Madrid. He says colectivo, she says autobús, and a noisy street makes him ask her to repeat."
     "property=og:type": "article"
@@ -33,11 +33,11 @@ nicolas: ¿Qué colectivo tomamos, Lucía?
 lucia: ¿Colectivo? En Madrid es «autobús», Nico.
 : Colectivo? In Madrid it's "autobús", Nico.
 
-nicolas: Vale, vale. ¿Este autobús va a Atocha?
-: OK, OK. Does this bus go to Atocha?
+nicolas: Vale, vale. ¿Hay un autobús a Atocha en esta parada?
+: OK, OK. Is there a bus to Atocha at this stop?
 
-lucia: Sí, para en Atocha.
-: Yes, it stops at Atocha.
+lucia: Sí, este autobús para en Atocha.
+: Yes, this bus stops at Atocha.
 
 nicolas: ¿Cuántas paradas son?
 : How many stops is it?
@@ -73,7 +73,7 @@ lucia: Venga, que ya viene.
 ## What to listen for
 
 - *¿Colectivo? En Madrid es «autobús»* corrects one word: *colectivo* is the Argentine bus, *autobús* the Spanish one.
-- *¿Este autobús va a Atocha?* asks where a bus goes.
+- *¿Hay un autobús a Atocha en esta parada?* asks which buses stop here.
 - *¿Cómo? No te entiendo* asks for a repeat politely. A bare *¿Qué?* can sound rude.
 - *Decimos «tomar»* names the safe verb: *coger* is normal in Spain but rude in much of Latin America.
 
