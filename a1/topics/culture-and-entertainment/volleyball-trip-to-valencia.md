@@ -18,7 +18,7 @@ myst:
 (a1-topics-volleyball-trip-to-valencia)=
 # Volleyball trip to Valencia
 
-Valeria wants to travel to Valencia with her volleyball team in March. Her mother, Carolina, plans everything, so she asks about the dates, the trip and the hotel before she answers.
+Valeria wants to go on a volleyball trip to Valencia with her team in March. Her mother, Carolina, plans everything, so she asks about the dates, the trip and the hotel before she answers.
 
 :::{audio-examples}
 :track: a1/topics/volleyball-trip-to-valencia
@@ -32,8 +32,8 @@ valeria: Mamá, ¿puedo ir a Valencia con el equipo de voleibol?
 : Mum, can I go to Valencia with the volleyball team?
 carolina: Mmm, a ver. ¿Cuándo es?
 : Hmm, let's see. When is it?
-valeria: Del sábado 14 al domingo 15 de marzo.
-: From Saturday 14 to Sunday 15 March.
+valeria: El fin de semana del 14 y 15 de marzo.
+: The weekend of 14 and 15 March.
 carolina: ¿Qué vais a hacer?
 : What are you going to do?
 
@@ -63,11 +63,10 @@ valeria: Bueno, también voy a estudiar el sábado por la noche. Un poco.
 - *¿Puedo ir a Valencia?* is how Valeria asks permission. Carolina answers *Sí, puedes ir*.
 - *Vamos a jugar dos partidos* says what the team is going to do, with *ir a* and a verb.
 - *¿Qué vais a hacer?* asks two or more people. *Vais* is the *vosotros* form.
-- *Del sábado 14 al domingo 15 de marzo* gives dates with a number after the day.
+- *El fin de semana del 14 y 15 de marzo* gives the dates as numbers, with *del* before them.
 
 ## Related articles
 
 :::{related-articles}
-a1-topics-sport-1
 a1-topics-days-and-months-1
 :::
