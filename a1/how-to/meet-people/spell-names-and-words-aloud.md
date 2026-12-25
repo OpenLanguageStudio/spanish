@@ -21,14 +21,14 @@ Spanish words are mostly written as they sound, so the words people spell aloud 
 
 ## Letter names
 
-Only the letters that cause trouble are listed here. The other letters sound close to their English names. *Ele*, *eme*, *ene* and *ese* rarely need a second try.
+Only the letters that cause trouble are listed here. *Ele*, *eme*, *ene* and *ese* sound close to their English names and rarely need a second try.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`be \| b` | sounds the same as *uve*, so people add a city: *be de Barcelona*; some say *be alta* or *be larga* |
-| {stack}`uve \| v` | *uve de Valencia*; some say *uve baja* or *uve corta* |
-| {stack}`ce, ge \| c, g` | *ge* is a different letter from *jota*, but before *e* and *i* they often sound alike (*gente*, *jefe*): *ge de Granada* |
-| {stack}`jota \| j` | *jota de Jaén*; the name never changes |
+| {stack}`be \| b` | the letters *b* and *v* sound the same in a word, so the names matter; on the phone people add a city: *be de Barcelona* |
+| {stack}`uve \| v` | *uve de Valencia* |
+| {stack}`ce, ge \| c, g` | *ge* is a different letter from *jota*, but before *e* and *i* they sound the same (*gente*, *jefe*): *ge de Granada* |
+| {stack}`jota \| j` | *jota de Jaén*; the same sound as *ge* before *e* and *i* |
 | {stack}`hache \| h` | silent in speech, but always written: *Hola* is *hache, o, ele, a* |
 | {stack}`i, e \| i, e` | English speakers swap them: *i* sounds like English "ee", *e* like "eh" |
 | {stack}`i griega \| y` | the name has two words: *i griega* |
@@ -99,8 +99,8 @@ Madrid: eme, a, de, erre, i, de.
 Lucía: ele, u, ce, i con tilde, a.
 : Lucía: L, U, C, I with an accent, A.
 
-Mi nombre se escribe con ele, u, ce, i y a.
-: My name is written with an L, U, C, I and A.
+Lucía lleva tilde en la i.
+: Lucía has an accent on the i.
 :::
 
 ## Spelling a name or an email
@@ -198,7 +198,7 @@ Hay un guion entre las dos palabras.
 - Spelling aloud uses the Spanish letter names: *be*, *uve*, *jota*, *hache*, *i griega*, *uve doble*, *eñe*.
 - Add a city to separate *be* and *uve*: *be de Barcelona*, *uve de Valencia*.
 - Ask with *¿Cómo se escribe?* or *¿Me lo puedes deletrear?*, and say an accent as *con tilde*.
-- In an email address, say *arroba* for @, *punto* for the dot and *guion bajo* for the low hyphen.
+- In an email address, say *arroba* for @, *punto* for the dot and *guion bajo* for the _ sign.
 :::
 
 :::{admonition} Common mistakes
