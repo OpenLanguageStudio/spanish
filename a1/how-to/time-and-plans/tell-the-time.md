@@ -232,7 +232,6 @@ Mi hermano llega a las siete de la tarde.
 ## Related articles
 
 :::{related-articles}
-a1-how-to-make-an-appointment
 a1-how-to-ask-about-opening-times
-a1-how-to-say-the-date
+a1-how-to-count-and-give-numbers
 :::
