@@ -64,8 +64,8 @@ Me llamo Sam y vivo en Arganzuela con mi mujer, Sarah.
 Mi día empieza con el despertador a las siete.
 : My day starts with the alarm clock at seven.
 
-Los despertadores de mi casa suenan todos a la vez.
-: The alarm clocks in my house all ring at once.
+En casa tenemos dos despertadores, uno para Sarah y uno para mí.
+: At home we have two alarm clocks, one for Sarah and one for me.
 
 Me despierto, pero no me levanto todavía.
 : I wake up, but I don't get up yet.
@@ -94,8 +94,8 @@ Sarah se ducha por la noche.
 Me lavo los dientes después del desayuno.
 : I brush my teeth after breakfast.
 
-Los dentistas dicen que los dientes necesitan tres minutos.
-: Dentists say that teeth need three minutes.
+Los dentistas dicen que los dientes necesitan dos minutos.
+: Dentists say that teeth need two minutes.
 
 Me lavo la cara con agua fría.
 : I wash my face with cold water.
@@ -127,8 +127,8 @@ Sarah desayuna fruta y yogur.
 Voy en bici a Malasaña, al trabajo.
 : I cycle to Malasaña, to work.
 
-A las diez tomo otro café con Pablo.
-: At ten I have another coffee with Pablo.
+A las diez tomo otro café en la oficina.
+: At ten I have another coffee at the office.
 
 Trabajo en una empresa pequeña de aplicaciones.
 : I work at a small app company.
@@ -143,7 +143,7 @@ Las comidas largas me gustan mucho.
 : I really like long lunches.
 
 Sarah come en el centro de salud, y yo como cerca del trabajo.
-: Sarah eats at the hospital, and I eat near work.
+: Sarah eats at the health centre, and I eat near work.
 
 Después de comer no duermo la siesta.
 : After lunch I don't have a nap.
