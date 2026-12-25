@@ -225,7 +225,6 @@ Vivo de noche: conciertos, cine y librerías.
 ## Related articles
 
 :::{related-articles}
-a1-topics-concert-in-malasana
 a1-how-to-talk-about-likes-and-dislikes
 a1-topics-free-time-1
 :::

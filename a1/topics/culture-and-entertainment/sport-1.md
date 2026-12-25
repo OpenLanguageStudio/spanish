@@ -226,7 +226,6 @@ Mi equipo pierde el partido y yo no estoy contento.
 ## Related articles
 
 :::{related-articles}
-a1-topics-volleyball-trip-to-valencia
 a1-how-to-say-what-you-can-do
 a1-topics-free-time-1
 :::

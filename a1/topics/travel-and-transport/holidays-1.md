@@ -230,6 +230,5 @@ Este verano voy a visitar un pueblo pequeño.
 
 :::{related-articles}
 a1-how-to-book-a-room
-a1-topics-booking-a-room-in-salamanca
 a1-writing-postcard-1
 :::

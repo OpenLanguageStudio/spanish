@@ -259,7 +259,6 @@ Gracias por su visita.
 
 :::{related-articles}
 a1-how-to-understand-signs-and-announcements
-a1-topics-train-to-the-sierra
 a1-topics-answerphone-at-the-clinic
 a1-how-to-ask-about-opening-times
 :::

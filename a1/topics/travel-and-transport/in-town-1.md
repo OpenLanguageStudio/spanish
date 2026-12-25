@@ -224,6 +224,5 @@ La ciudad es grande, pero mi barrio es como un pueblo.
 
 :::{related-articles}
 a1-how-to-ask-for-and-give-directions
-a1-topics-lost-in-vallecas
 a1-vocabulary-prepositions-of-place-1
 :::

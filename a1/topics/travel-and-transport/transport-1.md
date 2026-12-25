@@ -235,6 +235,5 @@ Yo no voy en avión: voy en coche y en tren.
 :::{related-articles}
 a1-how-to-use-the-metro-and-buses
 a1-how-to-buy-a-ticket
-a1-topics-on-the-metro
 a1-topics-latin-american-words-1
 :::
