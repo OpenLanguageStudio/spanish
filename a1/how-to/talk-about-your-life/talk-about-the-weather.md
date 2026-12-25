@@ -110,7 +110,7 @@ Hace sol y no hace viento.
 
 ## Seasons in Madrid
 
-Season words follow *en* without an article: *en verano*, *en invierno*, *en primavera*, *en otoño*. The words for the seasons and the months are in [Weather and seasons](#a1-topics-weather-and-seasons-1).
+The seasons in Spanish follow *en* without an article: *en verano*, *en invierno*, *en primavera*, *en otoño*. The words for the seasons and the months are in [Weather and seasons](#a1-topics-weather-and-seasons-1).
 
 | Phrase | Notes |
 |---|---|
@@ -192,7 +192,7 @@ En primavera hace buen tiempo.
 :class: caution
 
 - Using *ser* or *estar* for hot and cold weather: Spanish takes *hacer* for these, so it is **Hace frío**, not *Es frío* or *Está frío*.
-- Mixing the weather and a feeling: **Hace calor** describes the day, and a person who feels hot says **Tengo calor**, as in [Say how you feel](#a1-how-to-say-how-you-feel).
+- Mixing the weather and a feeling: **Hace calor** describes the day. A person who feels hot [says how they feel](#a1-how-to-say-how-you-feel) with **Tengo calor**.
 :::
 
 ## Related articles
