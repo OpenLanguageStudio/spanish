@@ -33,7 +33,7 @@ myst:
 | {stack}`el vecino \| the neighbour` | {stack}`los vecinos \| the neighbours` |
 | {stack}`la vecina \| the neighbour` | {stack}`las vecinas \| the neighbours` |
 
-¹ *Los niños* is also "the children", boys and girls together.
+¹ Also "the boys". *Los niños* is a group of boys, or of boys and girls together.
 
 ### Adjectives
 
