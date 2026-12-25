@@ -144,8 +144,8 @@ Valeria juega al voleibol en un equipo.
 El voleibol es un deporte muy bonito.
 : Volleyball is a very nice sport.
 
-No juego al tenis, pero me gusta verlo.
-: I don't play tennis, but I like watching it.
+No juego al tenis, pero me gusta ver el tenis en la tele.
+: I don't play tennis, but I like watching tennis on TV.
 
 El tenis es un deporte individual.
 : Tennis is an individual sport.
@@ -198,8 +198,8 @@ Los gimnasios de mi barrio son baratos.
 Los sábados monto en bici por el parque.
 : On Saturdays I ride my bike in the park.
 
-Sam monta en bici al trabajo.
-: Sam cycles to work.
+Sam monta en bici para ir al trabajo.
+: Sam rides his bike to work.
 
 Hoy no voy a perder.
 : Today I'm not going to lose.
