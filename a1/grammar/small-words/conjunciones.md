@@ -30,12 +30,12 @@ Tengo una hija {conj}`y` un piso en Madrid.
 :::{subtitle} and, or & but
 :::
 
-*Y* "and" adds one thing to another, *o* "or" gives a choice and *pero* "but" sets two things against each other. They join words (*té o café*) and whole sentences (*Es pequeño pero bonito*). In a question with *o*, the voice rises on the first choice and falls on the last.
+*Y* "and" adds one thing to another, *o* "or" gives a choice and *pero* "but" sets two things against each other. They join words (*té o café*, *pequeño pero bonito*) and whole sentences (*Soy de Venezuela y vivo en Madrid*). In a question with *o*, the voice rises on the first choice and falls on the last.
 
 :::{ol-examples}
 :presenters: carolina
-Tengo una hija {conj}`y` un piso en Madrid.
-: I have a daughter and a flat in Madrid.
+Soy de Venezuela {conj}`y` vivo en Madrid.
+: I'm from Venezuela and I live in Madrid.
 
 ¿Té {conj}`o` café?
 : Tea or coffee?
@@ -60,8 +60,8 @@ Tengo una hija y un piso en Madrid.
 Es pequeño pero bonito.
 : It's small but pretty.
 
-Soy enfermera y trabajo en un hospital.
-: I'm a nurse and I work in a hospital.
+Soy enfermera y trabajo en un centro de salud.
+: I'm a nurse and I work in a health centre.
 
 Soy de Venezuela y vivo en Madrid.
 : I'm from Venezuela and I live in Madrid.
@@ -87,8 +87,8 @@ Estoy cansada pero contenta.
 El piso es pequeño pero tranquilo.
 : The flat is small but quiet.
 
-Trabajo en un hospital, pero hoy estoy en casa.
-: I work in a hospital, but today I'm at home.
+Trabajo en un centro de salud, pero hoy estoy en casa.
+: I work in a health centre, but today I'm at home.
 
 Valeria es joven pero muy lista.
 : Valeria is young but very clever.
@@ -156,8 +156,8 @@ Bebo café porque estoy cansado.
 Estudio español porque trabajo con gente de Madrid.
 : I study Spanish because I work with people from Madrid.
 
-Vivo cerca del trabajo porque me gusta ir a pie.
-: I live near work because I like walking.
+Llamo a mis padres por la mañana porque viven en Sídney.
+: I call my parents in the morning because they live in Sydney.
 
 Voy al bar porque tengo hambre.
 : I go to the bar because I'm hungry.
