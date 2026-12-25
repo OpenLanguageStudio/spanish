@@ -3,7 +3,7 @@ menu_hidden: true
 myst:
   html_meta:
     description: "Spanish nouns and articles at A1: how gender and number run through the article, the noun and the adjective, with links to each page."
-    keywords: "spanish nouns, spanish articles, spanish gender, spanish plural, spanish adjectives agree"
+    keywords: "spanish noun, masculine or feminine, gender and number, singular or plural, article, adjective"
 html_theme.sidebar_secondary.remove:
 ---
 (a1-grammar-nouns-and-articles-index)=
@@ -13,14 +13,14 @@ Every Spanish noun is {term}`masculine` or {term}`feminine`, and it is singular 
 
 :::{ol-examples}
 :presenters: lucia
-El piso {adj}`pequeño`.
-: The flat is small.
+El piso {adj}`pequeño`
+: the small flat
 
-La casa {adj}`pequeña`.
-: The house is small.
+La casa {adj}`pequeña`
+: the small house
 
-Los pisos {adj}`pequeños`.
-: The flats are small.
+Los pisos {adj}`pequeños`
+: the small flats
 :::
 
 ## Which page holds what
