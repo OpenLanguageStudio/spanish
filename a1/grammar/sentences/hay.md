@@ -30,7 +30,7 @@ myst:
 
 ## What comes after *hay*
 
-*Hay* is followed by something new to the listener. The noun takes *un*, *una* or a number. A plural can stand with no article at all: *Hay una farmacia aquí*, *Hay dos habitaciones*, *Hay tiendas en mi barrio*. A thing that cannot be counted needs no article either: *Hay leche*. The articles *el*, *la*, *los* and *las* never follow *hay*. The [articles](#a1-grammar-nouns-and-articles-articulos) page explains the difference between *un* and *el*.
+*Hay* is followed by something new to the listener. The noun takes *un*, *una* or a number. A plural can stand with no article at all, as in *Hay una farmacia aquí*, *Hay dos habitaciones* and *Hay tiendas en mi barrio*. A thing that cannot be counted needs no article either, as in *Hay leche*. The articles *el*, *la*, *los* and *las* never follow *hay*. The [articles](#a1-grammar-nouns-and-articles-articulos) page explains the difference between *un* and *el*.
 
 :::{ol-examples}
 :presenters: miguel
@@ -117,7 +117,7 @@ El museo está en la plaza.
 
 ## Questions & negatives with *hay*
 
-To ask whether something exists, *hay* keeps its place and the voice rises: *¿Hay un supermercado cerca?* The answer needs no other word. *Sí, hay* means "yes, there is" or "yes, there are", and *No, no hay* means "no, there isn't". A thing that is missing goes after *no hay*, with no article: *No hay leche.*
+To ask whether something exists, *hay* keeps its place and the voice rises, as in *¿Hay un supermercado cerca?* The answer needs no other word. *Sí, hay* means "yes, there is" or "yes, there are", and *No, no hay* means "no, there isn't". A thing that is missing goes after *no hay*, with no article, as in *No hay leche.*
 
 :::{ol-examples}
 :presenters: ming
@@ -227,8 +227,8 @@ El museo {verb}`está` en la plaza.
 :::{admonition} Common mistakes
 :class: caution
 
-- *hay* with *el* or *la*: *\*Hay el museo en la plaza.* → **El museo está** en la plaza. (a known thing takes *estar*)
-- A plural verb for several things: *\*Están dos camas.* → **Hay** dos camas. (new things take *hay*, with one form)
+- A known thing takes *estar*, not *hay*: *\*Hay el museo en la plaza.* → **El museo está** en la plaza.
+- New things take *hay*, with one form: *\*Están dos camas.* → **Hay** dos camas.
 :::
 
 ## Related articles
