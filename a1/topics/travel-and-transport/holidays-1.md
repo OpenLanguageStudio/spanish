@@ -204,8 +204,8 @@ En la playa nado todas las mañanas.
 El mar está muy tranquilo hoy.
 : The sea is very calm today.
 
-Los mares del sur son cálidos.
-: The southern seas are warm.
+En verano el mar Mediterráneo es cálido.
+: In summer the Mediterranean Sea is warm.
 
 La montaña está cerca del pueblo.
 : The mountain is near the village.

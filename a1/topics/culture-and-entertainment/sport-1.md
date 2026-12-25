@@ -37,7 +37,7 @@ myst:
 
 ¹ The pitch. It also means "the countryside".
 
-² For football people also say *el balón*.
+² For football the usual word is *el balón*.
 
 ### Verbs
 

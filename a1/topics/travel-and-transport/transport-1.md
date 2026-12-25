@@ -124,8 +124,8 @@ La línea 3 pasa por Sol.
 En Sol cambio de línea y tomo la 1.
 : At Sol I change lines and take the 1.
 
-Para ir al aeropuerto, cambio de línea en Nuevos Ministerios.
-: To go to the airport, I change lines at Nuevos Ministerios.
+Para ir al aeropuerto, la gente cambia de línea en Nuevos Ministerios.
+: To go to the airport, people change lines at Nuevos Ministerios.
 
 Las líneas de metro tienen colores y números.
 : The metro lines have colours and numbers.
@@ -181,8 +181,8 @@ Arreglo bicis los fines de semana.
 Las bicis de mis amigos están en el taller.
 : My friends' bikes are in the workshop.
 
-Vamos al aeropuerto en taxi.
-: We're going to the airport by taxi.
+Mis amigos van al aeropuerto en taxi.
+: My friends go to the airport by taxi.
 
 Los taxis de Madrid son blancos.
 : The taxis in Madrid are white.
