@@ -103,8 +103,8 @@ Me llamo Rubén.
 Ella se llama Lucía.
 : She's called Lucía.
 
-Mi primo y yo nos llamamos Rubén.
-: My cousin and I are both called Rubén.
+Nos llamamos Jiménez.
+: We're called Jiménez.
 
 ¿Cómo os llamáis?
 : What are your names?
@@ -233,7 +233,6 @@ Nos levantamos a las ocho los domingos.
 :class: caution
 
 - Leaving out the reflexive pronoun: without it, *llamar* means "call someone". *\*Llamo Ana.* → **Me** llamo Ana.
-- Using a pronoun that does not match the person: the pronoun follows the {term}`subject`. *\*Me levantas.* → **Te** levantas.
 :::
 
 ## Related articles
