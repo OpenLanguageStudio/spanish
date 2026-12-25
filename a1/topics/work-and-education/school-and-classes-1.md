@@ -184,8 +184,8 @@ Los niños aprenden a leer en mi clase.
 Valeria es estudiante de instituto.
 : Valeria is a secondary school student.
 
-Mi hijo y mi hija son estudiantes.
-: My son and my daughter are students.
+Mi hijo Pablo es estudiante.
+: My son Pablo is a student.
 
 Los estudiantes de la universidad estudian mucho en junio.
 : The university students study a lot in June.
