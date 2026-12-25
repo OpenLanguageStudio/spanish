@@ -29,7 +29,7 @@ At a door or in a classroom, people say *¿Puedo pasar?*. To take a seat, they s
 | {stack}`¿Puedo abrir la ventana? \| Can I open the window?` | *¿Puedo …?* + infinitive; works with any action |
 | {stack}`¿Puedo sentarme aquí? \| Can I sit here?` | fixed phrase; at a table, a bench or a seat |
 | {stack}`¿Está libre esta silla? \| Is this chair free?` | also asks to sit; *libre* means "free, not taken" |
-| {stack}`¿Se puede entrar? \| Is it allowed to go in?` | fixed phrase; asks about a rule |
+| {stack}`¿Se puede entrar? \| Is it OK to go in?` | fixed phrase; asks about a rule |
 | {stack}`No se puede fumar aquí. \| You can't smoke here.` | fixed phrase; states a rule |
 | {stack}`¿Te importa si me siento aquí? \| Do you mind if I sit here?` | understand only; the answer *No* means "go ahead" |
 
@@ -69,13 +69,13 @@ Buenos días, ¿puedo pasar?
 : Can I open the window?
 
 ¿Se puede entrar?
-: Is it allowed to go in?
+: Is it OK to go in?
 
 ¿Se puede usar el móvil aquí?
-: Is it allowed to use the phone here?
+: Is it OK to use the phone here?
 
 ¿Se puede comer en clase?
-: Is it allowed to eat in class?
+: Is it OK to eat in class?
 
 No se puede comer en clase.
 : You can't eat in class.
@@ -92,7 +92,7 @@ Gracias, mamá.
 
 ## Answers
 
-A yes is short: *Sí, claro* or *Sí, sí, pase*. *Pase* ("come in") and *siéntese* ("sit down") are fixed forms here, for the polite register, and *pasa* and *siéntate* are the same for a friend. A no is soft: *No, mejor no* ("better not") or *Aquí no, lo siento*. A parent can add a condition: *Sí, puedes ir, pero primero tienes que estudiar*.
+A yes is short: *Sí, claro* or *Sí, sí, pase*. *Pase* ("come in") and *siéntese* ("sit down") are fixed forms here, for the polite register. *Pasa* and *siéntate* are the same for a friend. A no is soft: *No, mejor no* ("better not") or *Aquí no, lo siento*. A parent can add a condition, such as *Primero tienes que estudiar* ("First you have to study").
 
 :::::{tab-set}
 
