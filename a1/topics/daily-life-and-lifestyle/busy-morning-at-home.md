@@ -53,8 +53,8 @@ sam: Sí, como siempre. Luego vemos una serie.
 : Yes, as always. Then we watch a series.
 sarah: Vale. Bueno, me voy. ¡Hasta luego!
 : Okay. Right, I'm off. See you later!
-sam: ¡Hasta luego! ¡Buen día!
-: See you later! Have a good day!
+sam: ¡Hasta luego, cariño!
+: See you later, love!
 :::
 
 ## What to listen for
@@ -63,10 +63,3 @@ sam: ¡Hasta luego! ¡Buen día!
 - *Yo me levanto a las siete y media* uses a {term}`reflexive verb` for the morning routine.
 - *Voy en bici a la oficina* says how Sam gets to work.
 - *¿Cenamos a las diez?* shows that dinner in Madrid is late.
-
-## Related articles
-
-:::{related-articles}
-a1-topics-daily-routine-1
-a1-topics-days-and-months-1
-:::
