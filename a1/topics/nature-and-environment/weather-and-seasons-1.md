@@ -116,6 +116,9 @@ Las nubes son blancas o grises.
 Hoy el cielo está nublado.
 : The sky is cloudy today.
 
+La mañana está nublada.
+: The morning is cloudy.
+
 Hay muchas nubes y no hay sol.
 : There are lots of clouds and no sun.
 

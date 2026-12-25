@@ -132,6 +132,9 @@ Giro en la primera esquina a la derecha.
 Hay un banco en cada esquina.
 : There's a bank on every corner.
 
+Hay semáforos en las esquinas de la avenida.
+: There are traffic lights on the corners of the avenue.
+
 Los bancos abren a las ocho y media.
 : The banks open at half past eight.
 

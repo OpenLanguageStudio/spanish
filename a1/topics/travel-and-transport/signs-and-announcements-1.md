@@ -149,6 +149,18 @@ En el hotel pone «Completo».
 Hoy el hotel está completo.
 : Today the hotel is full.
 
+La sala del museo está completa.
+: The museum room is full.
+
+La mesa del bar está ocupada.
+: The bar table is taken.
+
+La entrada con bicis está prohibida.
+: Entry with bikes is forbidden.
+
+La farmacia está abierta hasta las diez.
+: The pharmacy is open until ten.
+
 En la puerta pone «Prohibido fumar».
 : On the door it says "No smoking".
 
@@ -163,6 +175,9 @@ Los ascensores de esta estación son nuevos.
 
 Esta es la vía 3.
 : This is track 3.
+
+Las vías están debajo del andén.
+: The tracks are below the platform.
 
 Mi tren sale del andén 5.
 : My train leaves from platform 5.
