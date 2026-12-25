@@ -45,8 +45,8 @@ Cambio la hora de la cita.
 Mi padre cambia el cartel de la tienda.
 : My father changes the sign of the shop.
 
-Cambiamos la música del bar los sábados.
-: We change the music in the café on Saturdays.
+Cambiamos la música de la clínica los sábados.
+: We change the music in the clinic on Saturdays.
 
 ¿Cambiáis el día del partido?
 : Are you changing the day of the match?
