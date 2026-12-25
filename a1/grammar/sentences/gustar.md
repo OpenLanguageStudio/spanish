@@ -228,12 +228,15 @@ To ask someone what they like, the small word changes with the register and with
 :presenters: sarah
 ¿{verb}`Te gusta` Madrid?
 : Do you like Madrid?
+
+¿{verb}`Os gusta` la ciudad?
+: Do you like the city?
 :::
 ::::
 
 :::::
 
-The answer repeats the verb. *Sí, me gusta mucho* says "yes, a lot", and *mucho* comes after the verb. In a negative answer, *no* stands before *me*: *No, no me gusta*. The first *no* answers the question and the second makes the verb negative, as [negation](#a1-grammar-sentences-negacion) shows.
+The answer repeats the verb. *Sí, me gusta mucho* means "yes, I like it a lot", and *mucho* comes after the verb. In a negative answer, *no* stands before *me*: *No, no me gusta*. The first *no* answers the question and the second makes the verb negative, as [negation](#a1-grammar-sentences-negacion) shows.
 
 :::{audio-examples}
 :track: a1/grammar/gustar-questions
