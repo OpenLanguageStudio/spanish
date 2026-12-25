@@ -100,8 +100,8 @@ En España decimos coger el autobús, pero tomar el autobús sirve en todas part
 Mi mujer toma el autobús para ir al centro de salud.
 : My wife takes the bus to the health centre.
 
-Los autobuses de Madrid son rojos y azules.
-: The buses in Madrid are red and blue.
+Los autobuses de Madrid son azules.
+: The buses in Madrid are blue.
 
 La parada del autobús está en mi calle.
 : The bus stop is in my street.
@@ -160,8 +160,8 @@ Los domingos cojo el cercanías con mi mujer.
 Este tren llega a las once.
 : This train arrives at eleven.
 
-El tren de Madrid a Gijón tarda unas cinco horas.
-: The train from Madrid to Gijón takes about five hours.
+El tren de Madrid a Gijón tarda unas cuatro horas.
+: The train from Madrid to Gijón takes about four hours.
 
 Los trenes son cómodos y no hay tráfico.
 : Trains are comfortable and there is no traffic.
@@ -169,8 +169,8 @@ Los trenes son cómodos y no hay tráfico.
 Mi mujer llega a casa a las siete.
 : My wife gets home at seven.
 
-Yo llego tarde cuando trabajo de noche.
-: I get home late when I work at night.
+Cuando trabajo de noche, llego a casa por la mañana.
+: When I work at night, I get home in the morning.
 
 Mi bici está en el balcón.
 : My bike is on the balcony.
