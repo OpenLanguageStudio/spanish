@@ -228,7 +228,6 @@ Aquí pedimos, compartimos y pagamos rápido.
 ## Related articles
 
 :::{related-articles}
-a1-topics-breakfast-at-the-bar
 a1-how-to-order-food-and-drink
 a1-how-to-pay-the-bill
 :::
