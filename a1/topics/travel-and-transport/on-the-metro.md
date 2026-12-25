@@ -28,14 +28,14 @@ On Saturday Valeria and Miguel go by metro from Legazpi to Callao. Miguel works 
 :presenters: valeria, miguel
 :tags: transport, informal
 
-valeria: Miguel, ¿vamos en metro a Callao?
-: Miguel, are we going to Callao by metro?
-miguel: Sí. ¿Qué línea va a Callao?
-: Yes. Which line goes to Callao?
-valeria: Tú sabes, trabajas en el metro.
-: You know, you work on the metro.
-miguel: Es verdad. La 3, dirección Moncloa.
-: True. Line 3, towards Moncloa.
+valeria: Miguel, vamos en metro a Callao, ¿no?
+: Miguel, we're going to Callao by metro, aren't we?
+miguel: Sí, en metro.
+: Yes, by metro.
+valeria: ¿Qué línea va a Callao?
+: Which line goes to Callao?
+miguel: La 3, dirección Moncloa.
+: Line 3, towards Moncloa.
 
 valeria: ¿Hay que cambiar?
 : Do we have to change?
@@ -50,10 +50,10 @@ valeria: ¿Cuánto se tarda?
 miguel: Quince minutos, más o menos.
 : Fifteen minutes, more or less.
 
-valeria: Nuestro piso está muy cerca de la estación, ¿no?
-: Our flat is very near the station, isn't it?
-miguel: Sí, y en nuestro barrio hay un parque muy grande.
-: Yes, and in our neighbourhood there's a very big park.
+miguel: Es fácil. Nuestro piso está muy cerca de la estación.
+: It's easy. Our flat is very near the station.
+valeria: Sí, a cinco minutos. Y en nuestro barrio hay un parque muy grande.
+: Yes, five minutes away. And in our neighbourhood there's a very big park.
 valeria: Tú conoces todas las estaciones, ¿no?
 : You know all the stations, don't you?
 miguel: Sí, y todos los cables.

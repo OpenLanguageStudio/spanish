@@ -31,14 +31,14 @@ Nicolás has his morning coffee at Rubén's bar every day, and every day he says
 ruben: ¡Buenas, Nico! ¿Lo de siempre?
 : Morning, Nico! The usual?
 nicolas: Sí, un cortado, por favor. Y una tostada.
-: Yes, a cortado, please. And a tostada.
+: Yes, a cortado, please. And some toast.
 ruben: Marchando. ¿Con tomate?
 : Coming up. With tomato?
 nicolas: Con tomate, sí. Oye, creo que el desayuno español es muy pequeño.
 : With tomato, yes. Hey, I think the Spanish breakfast is very small.
 
 ruben: ¿Pequeño? No estoy de acuerdo. Un café y una tostada, ¡es perfecto!
-: Small? I don't agree. A coffee and a tostada, it's perfect!
+: Small? I don't agree. A coffee and toast, it's perfect!
 nicolas: En Buenos Aires desayuno mucho. Tostadas, jamón, queso…
 : In Buenos Aires I eat a big breakfast. Toast, ham, cheese…
 ruben: Aquí desayunamos poco y comemos a las dos, ¿no?

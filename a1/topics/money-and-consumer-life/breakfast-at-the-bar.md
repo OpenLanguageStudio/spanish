@@ -35,7 +35,7 @@ karim: Buenos días. ¿Me pone un café con leche, por favor?
 ruben: Marchando. ¿Algo de comer?
 : Coming right up. Anything to eat?
 karim: Sí, una tostada con tomate.
-: Yes, a tostada with tomato.
+: Yes, toast with tomato.
 ruben: ¿Con aceite?
 : With oil?
 karim: Sí, por favor.
@@ -47,8 +47,8 @@ karim: Sí, trabajo aquí cerca, al lado de la plaza de España.
 : Yes, I work near here, next to Plaza de España.
 ruben: Hoy hace mucho frío, ¿no?
 : It's very cold today, isn't it?
-karim: Sí, mucho. Por eso el café con leche.
-: Yes, very. That's why the coffee with milk.
+karim: Sí, mucho. Un café con leche, ¡perfecto!
+: Yes, very. A coffee with milk, perfect!
 
 karim: ¿Me cobra, por favor?
 : Could I pay, please?

@@ -38,8 +38,8 @@ patricia: ¿Tiene algo para el jueves?
 ming: El jueves… ¿Le va bien a las cinco y media?
 : Thursday… Does half past five suit you?
 
-patricia: A las cinco y media no puedo, tengo clase en el colegio. ¿Puede ser más tarde?
-: I can't at half past five, I have class at school. Can it be later?
+patricia: A las cinco y media no puedo, tengo coro. ¿Puede ser más tarde?
+: I can't at half past five, I have choir. Can it be later?
 ming: ¿A las siete?
 : At seven?
 patricia: Sí, me va bien.
@@ -51,8 +51,8 @@ patricia: Patricia Rojas.
 
 ming: ¿Y su número de teléfono?
 : And your phone number?
-patricia: Seis, uno, dos, tres, cuatro, cinco, seis, siete, ocho.
-: Six, one, two, three, four, five, six, seven, eight.
+patricia: Seis, doce, treinta y cuatro, cincuenta y seis, setenta y ocho.
+: Six, twelve, thirty-four, fifty-six, seventy-eight.
 ming: Perfecto. Oiga, ¿usted compra en la tienda de mis padres, en Usera?
 : Perfect. Listen, do you shop at my parents' shop, in Usera?
 patricia: ¡Sí! El cilantro, los sábados.
