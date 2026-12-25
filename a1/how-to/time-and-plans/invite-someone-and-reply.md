@@ -36,7 +36,7 @@ The present is enough to name the event: *El viernes hago una cena en casa*. *Te
 | {stack}`Le invito a la cena. \| I'm inviting you to the dinner.` | fixed phrase; polite |
 | {stack}`El viernes hago una cena en casa. \| On Friday I'm having a dinner at home.` | the present for a plan |
 | {stack}`¿Llevo algo? \| Shall I bring anything?` | a guest asks; *llevar* means "to carry, to bring" |
-| {stack}`¿A qué hora es? \| What time is it?` | here: "What time is the event?" |
+| {stack}`¿A qué hora es? \| What time is it at?` | here: "What time is the event?" |
 
 :::::{tab-set}
 
@@ -124,7 +124,7 @@ Es en casa, en Arganzuela.
 : Shall we bring anything?
 
 ¿A qué hora es?
-: What time is it?
+: What time is it at?
 
 Es a las diez.
 : It's at ten.
@@ -178,7 +178,7 @@ Sí, voy a comer a tu casa, Patricia.
 : Shall I bring anything?
 
 ¿A qué hora es?
-: What time is it?
+: What time is it at?
 
 Lo siento, no puedo.
 : I'm sorry, I can't.
