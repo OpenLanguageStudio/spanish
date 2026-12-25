@@ -108,8 +108,8 @@ Los códigos postales de Madrid empiezan por veintiocho.
 ¿Cuál es su número de teléfono?
 : What is your phone number?
 
-Mi número de teléfono es seis, uno, dos, tres, cuatro, cinco, seis, siete, ocho.
-: My phone number is six, one, two, three, four, five, six, seven, eight.
+Mi número de teléfono es el seis, cuarenta y cinco, setenta y dos, dieciocho, treinta.
+: My phone number is six, forty-five, seventy-two, eighteen, thirty.
 
 Los números de teléfono tienen nueve cifras.
 : Phone numbers have nine digits.

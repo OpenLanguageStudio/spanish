@@ -186,8 +186,8 @@ Los niños van al médico con su madre.
 Un paciente tiene que tomar una pastilla.
 : A patient has to take a pill.
 
-Tome una pastilla por la mañana y otra por la noche.
-: Take one pill in the morning and another at night.
+El paciente tiene que tomar una pastilla por la mañana y otra por la noche.
+: The patient has to take one pill in the morning and another at night.
 
 Mi paciente toma tres pastillas al día.
 : My patient takes three pills a day.
