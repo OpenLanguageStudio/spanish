@@ -228,9 +228,6 @@ To ask someone what they like, the small word changes with the register and with
 :presenters: sarah
 ¿{verb}`Te gusta` Madrid?
 : Do you like Madrid?
-
-¿{verb}`Os gusta` la ciudad?
-: Do you like the city?
 :::
 ::::
 
