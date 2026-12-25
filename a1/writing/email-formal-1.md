@@ -96,7 +96,7 @@ Estimada señora Ortega:
 
 Vivo en la calle de la Palma, número diez, segundo A. Soy argentino, y en Argentina muchas personas hacen un asado los domingos. Un asado es una barbacoa con carne. Me gusta mucho.
 
-¿Puedo hacer una barbacoa pequeña en el balcón? Es una barbacoa eléctrica y pequeña. No hay humo para los vecinos.
+¿Puedo hacer una barbacoa pequeña en el balcón? Es eléctrica y no hace humo.
 
 Muchas gracias por su respuesta.
 
@@ -108,7 +108,7 @@ Nicolás Romano
 
 : I live at Calle de la Palma, number ten, second floor, A. I am Argentinian, and in Argentina many people have an asado on Sundays. An asado is a barbecue with meat. I like it a lot.
 
-: May I have a small barbecue on the balcony? It is an electric barbecue and a small one. There is no smoke for the neighbours.
+: May I have a small barbecue on the balcony? It is electric and does not make smoke.
 
 : Thank you very much for your reply.
 
@@ -131,7 +131,7 @@ Nicolás Romano
 :class: caution
 
 - A comma after the greeting: English uses one, but Spanish uses a colon. *Estimada señora Ortega,* → *Estimada señora Ortega:*
-- Mixing [*tú* and *usted*](#a1-how-to-choose-between-tu-and-usted): one email keeps one register. *¿Puede venir a tu piso?* → *¿Puede venir a su piso?*
+- Mixing [*tú* and *usted*](#a1-how-to-choose-between-tu-and-usted): one email keeps one register. *Muchas gracias por tu respuesta.* → *Muchas gracias por su respuesta.*
 :::
 
 ## Related articles
