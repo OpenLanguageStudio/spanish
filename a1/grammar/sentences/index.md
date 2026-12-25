@@ -9,7 +9,7 @@ html_theme.sidebar_secondary.remove:
 (a1-grammar-sentences-index)=
 # Sentence building
 
-A Spanish statement, question and negative sentence share one word order: subject, verb, then the rest. Only the question marks, the intonation or *no* change.
+A Spanish statement, question and negative sentence share one word order: subject, verb, then the rest. Only the question marks, the intonation or *no* change, as the pages on [questions](#a1-grammar-sentences-preguntas) and [negation](#a1-grammar-sentences-negacion) show.
 
 :::{ol-examples}
 :presenters: lucia
@@ -23,7 +23,7 @@ Ana no vive en Madrid.
 : Ana doesn't live in Madrid.
 :::
 
-The subject is often left out, because the verb ending already shows who is meant. The pages on [questions](#a1-grammar-sentences-preguntas) and [negation](#a1-grammar-sentences-negacion) build on this order.
+The subject is often left out, because the verb ending already shows who is meant.
 
 ```{toctree}
 :maxdepth: 1
