@@ -57,7 +57,7 @@ Food and drink, bars, shops, prices and clothes.
 :link: nature-and-environment/index
 :link-type: doc
 
-The weather and the seasons.
+The weather, the seasons and animals.
 :::
 
 :::{grid-item-card} People and relationships
