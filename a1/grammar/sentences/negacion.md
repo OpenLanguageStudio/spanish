@@ -33,9 +33,21 @@ Trabajo hoy.
 :::{subtitle} «No» delante del verbo
 :::
 
-*No* stands directly before the verb: *No soy de aquí*, *No hablo alemán*. When *me*, *te*, *se* or *le* stands before the verb, *no* goes before them: *No me llamo Ana*, *No se llama Pablo*. The same holds for [*gustar*](#a1-grammar-sentences-gustar): *No me gusta el café*. Nothing comes between *no* and the little word.
+*No* stands directly before the verb, as in *No hablo alemán.* When *me*, *te*, *se* or *le* stands before the verb, *no* goes before them, and nothing comes between *no* and the little word. For example,
 
-The {term}`subject` is dropped as it is in a positive sentence. A third person often has a name or a {term}`pronoun` to show who is meant: *Ella no vive en Madrid.*
+:::{ol-examples}
+:presenters: pablo
+No soy de aquí.
+: I'm not from here.
+
+No me llamo Pedro.
+: My name isn't Pedro.
+
+No me gusta el café.
+: I don't like coffee.
+:::
+
+The same holds for [*gustar*](#a1-grammar-sentences-gustar). The {term}`subject` is dropped as it is in a positive sentence. A third person often has a name or a {term}`pronoun` to show who is meant, as in *Ella no vive en Madrid.*
 
 :::{audio-examples}
 :track: a1/grammar/negacion
@@ -104,17 +116,26 @@ No les gusta el ruido.
 
 ## Answering with *no, no*
 
-The first *no* answers the question, and the second makes the verb negative: *¿Eres de Madrid?* *No, no soy de Madrid.* A full answer repeats the verb, as the page on [questions](#a1-grammar-sentences-preguntas) shows.
-
-:::{note}
-A negative question is answered by the facts. When the answer is "yes, I do", Spanish says *sí* with a positive verb: *¿No tienes hambre?* *Sí, tengo hambre.*
-:::
+The first *no* answers the question, and the second makes the verb negative. A full answer repeats the verb, as the page on [questions](#a1-grammar-sentences-preguntas) shows. For example,
 
 :::{ol-examples}
 :presenters: miguel
 No, no soy de Madrid. Soy de Gijón.
 : No, I'm not from Madrid. I'm from Gijón.
 :::
+
+::::{note}
+A negative question is answered by the facts. When the answer is "yes, I do", Spanish says *sí* with a positive verb, as in
+
+:::{ol-examples}
+:presenters: miguel
+¿No tienes hambre?
+: Aren't you hungry?
+
+Sí, tengo hambre.
+: Yes, I'm hungry.
+:::
+::::
 
 :::{audio-examples}
 :track: a1/grammar/negacion-answers
@@ -184,7 +205,7 @@ No, no pesco en Madrid.
 :::{subtitle} also & neither
 :::
 
-*También* adds something to a positive statement: *Hablo inglés y también hablo alemán.* *Tampoco* adds something to a negative one: *No bebo café y tampoco bebo té.* Before the verb, *tampoco* takes the place of *no*: *Pablo tampoco bebe café.*
+*También* adds something to a positive statement, and *tampoco* adds something to a negative one. Before the verb, *tampoco* takes the place of *no*. For example,
 
 :::{ol-examples}
 :presenters: sarah
