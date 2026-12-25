@@ -7,7 +7,7 @@ tags: [home]
 myst:
   html_meta:
     description: "Ming visits Miguel's flat in Legazpi for the first time. Miguel shows him the rooms and says where things are in the flat."
-    keywords: "flat in legazpi, piso, habitaciones, salón, luminoso, Madrid Río, vivo con"
+    keywords: "flat in legazpi, piso, habitaciones, salón, luminoso, Madrid Río, en mi barrio hay"
     "property=og:title": "Flat in Legazpi"
     "property=og:description": "Ming visits Miguel's flat in Legazpi for the first time. Miguel shows him the rooms and says where things are in the flat."
     "property=og:type": "article"
@@ -52,14 +52,14 @@ ming: ¿Y tu taller? ¿Está aquí?
 : And your workshop? Is it here?
 miguel: No, en casa no hay sitio. Mi taller está en Carabanchel.
 : No, there's no room at home. My workshop is in Carabanchel.
-ming: Es muy bonito y luminoso. ¿Está cerca del metro?
-: It's very nice and bright. Is it near the metro?
+ming: Tu piso es muy luminoso. ¿Está cerca del metro?
+: Your flat is very bright. Is it near the metro?
 miguel: Sí, la estación de Legazpi está a cinco minutos.
 : Yes, Legazpi station is five minutes away.
-ming: En tu barrio hay un parque muy grande, Madrid Río.
-: In your neighbourhood there's a very big park, Madrid Río.
-miguel: Sí, vivo con Carolina y Valeria, y tenemos el parque cerca.
-: Yes, I live with Carolina and Valeria, and we have the park nearby.
+ming: Y Madrid Río está muy cerca, ¿no?
+: And Madrid Río is very close, isn't it?
+miguel: Sí. En mi barrio hay un parque muy grande. Carolina corre allí.
+: Yes. In my neighbourhood there's a very big park. Carolina runs there.
 :::
 
 ## What to listen for
@@ -71,6 +71,5 @@ miguel: Sí, vivo con Carolina y Valeria, y tenemos el parque cerca.
 ## Related articles
 
 :::{related-articles}
-a1-topics-home-1
 a1-vocabulary-prepositions-of-place-1
 :::
