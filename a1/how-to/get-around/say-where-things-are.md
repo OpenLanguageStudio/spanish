@@ -15,7 +15,7 @@ myst:
 (a1-how-to-say-where-things-are)=
 # Say where things are
 
-To say where things are in Spanish, *¿Dónde está …?* ("Where is …?") asks for a thing the speaker knows exists. *Está* plus a place word answers it. The same pair works for a phone, the keys and a chair.
+To say where things are in Spanish, *¿Dónde está …?* ("Where is …?") asks for a thing the speaker knows exists. *Está* plus a place word answers it.
 
 With more than one thing, the question and the answer both turn plural: *¿Dónde están las llaves? Están en la mesa.* Whether a thing exists at all takes *hay* instead, and [hay or está](#a1-grammar-sentences-hay-hay-o-esta) explains the difference. Streets and the way to a place are on [Ask for and give directions](#a1-how-to-ask-for-and-give-directions).
 
