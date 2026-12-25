@@ -17,7 +17,7 @@ myst:
 
 To say thank you in Spanish, *gracias* is enough, and *de nada* answers it. To say sorry in Spanish, two words share the work: *perdón* for a small thing and *lo siento* for real regret.
 
-A few short words do most of the work in everyday politeness. The same words also get attention or clear a way through a crowd. They are said with the right greeting from [Say hello and goodbye](#a1-how-to-say-hello-and-goodbye).
+A few short words do most of the work in everyday politeness. The same words also get attention or clear a way through a crowd.
 
 ## Thanking
 
@@ -37,8 +37,8 @@ A few short words do most of the work in everyday politeness. The same words als
 Muchas gracias por la ayuda, Karim.
 : Thank you very much for the help, Karim.
 
-De nada, Karim.
-: You're welcome, Karim.
+De nada, Lucía.
+: You're welcome, Lucía.
 
 No hay de qué.
 : Don't mention it.
@@ -80,13 +80,13 @@ Muchas gracias por la ayuda, Karim.
 : Thank you very much for the help, Karim.
 
 Gracias a vosotros.
-: Thanks to you all.
+: Thank you all.
 
 De nada.
 : You're welcome.
 
-De nada, Karim.
-: You're welcome, Karim.
+De nada, Lucía.
+: You're welcome, Lucía.
 
 No hay de qué.
 : Don't mention it.
@@ -230,13 +230,13 @@ Oye, Álvaro, ¿tienes un momento?
 :presenters: miguel
 :title: Perdone, disculpe, oiga
 :title-en: Excuse me
-:tags: politeness, formal, informal
+:tags: politeness
 
 Perdone, ¿dónde está la salida?
 : Excuse me, where is the exit?
 
-Disculpe, ¿esta es la línea tres?
-: Excuse me, is this line three?
+Disculpe, ¿está libre este asiento?
+: Excuse me, is this seat free?
 
 Disculpe, ¿puedo pasar?
 : Excuse me, can I get past?
@@ -259,8 +259,8 @@ Disculpe, ¿hay un baño por aquí?
 Perdona, ¿dónde está la salida?
 : Excuse me, where is the exit?
 
-Disculpa, ¿esta es la línea tres?
-: Excuse me, is this line three?
+Disculpa, ¿está libre este asiento?
+: Excuse me, is this seat free?
 
 Disculpa, ¿puedo pasar?
 : Excuse me, can I get past?
