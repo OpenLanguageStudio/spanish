@@ -9,6 +9,85 @@
 # writing block only; a :duplicate: block carries none. Add a tag here before
 # using it, and never rename one that is in use.
 
-grammar: []
+grammar:
+  - adjective
+  - conjunction
+  - consonant
+  - contraction
+  - definite article
+  - demonstrative adjective
+  - gender
+  - indefinite article
+  - indirect object pronoun
+  - infinitive
+  - intonation
+  - irregular verb
+  - negation
+  - personal a
+  - personal pronoun
+  - plural
+  - possessive adjective
+  - preposition
+  - present tense
+  - pronoun
+  - question word
+  - reflexive pronoun
+  - reflexive verb
+  - regular verb
+  - stem-changing verb
+  - syllable
+  - vowel
+  - word order
+  - word stress
+  - written accent
 
-themes: []
+themes:
+  - animals
+  - appointments
+  - asking for help
+  - bars
+  - card
+  - celebrations
+  - clothes
+  - countries
+  - culture
+  - daily routine
+  - describing people
+  - directions
+  - education
+  - email
+  - emergencies
+  - family
+  - feelings
+  - food and drink
+  - formal
+  - greetings
+  - health
+  - holidays
+  - home
+  - informal
+  - introductions
+  - languages and learning
+  - leisure
+  - likes and dislikes
+  - message
+  - money
+  - nature
+  - note
+  - numbers
+  - opinions
+  - people
+  - personal details
+  - phone calls
+  - plans and invitations
+  - politeness
+  - postcard
+  - shopping
+  - signs and announcements
+  - social media
+  - sport
+  - time and dates
+  - transport
+  - travel
+  - weather
+  - work

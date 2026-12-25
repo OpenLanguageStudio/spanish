@@ -27,6 +27,9 @@ Personal pronoun : pronombre personal
 Reflexive pronoun : pronombre reflexivo
   A pronoun that points back to the subject of the sentence, like myself or herself in English. *Example: Ana se mira en el espejo. (Ana looks at herself in the mirror.)*
 
+Indirect object pronoun : pronombre de objeto indirecto
+  A short word for the person something is for or to, and at A1 it comes with *gustar*: *me*, *te*, *le*, *nos*, *os*, *les*. *Example: Me gusta el café. (I like coffee.)*
+
 Verb : verbo
   A word for an action or a state, such as to live, to sleep or to be. *Example: Vivo en Madrid. (I live in Madrid.)*
 
@@ -84,9 +87,24 @@ Plural : plural
   The form for more than one person or thing, made with -s after a vowel and -es after a consonant. *Example: libros (books), ciudades (cities).*
 ```
 
-## Spelling
+## Sounds & spelling
 
 ```{glossary}
+Vowel : vocal
+  A sound made with the mouth open and nothing in the way, and Spanish has five: *a*, *e*, *i*, *o*, *u*, each always said the same way. *Example: casa, mesa, libro.*
+
+Consonant : consonante
+  A sound where the lips, teeth or tongue stop or narrow the air, such as *b*, *m* or *s*, and every letter that is not a vowel. *Example: the m and the s in mesa.*
+
+Syllable : sílaba
+  A part of a word with one vowel sound in it, and a word has as many syllables as it has vowel sounds. *Example: me-sa has two syllables, te-lé-fo-no has four.*
+
+Word stress : acento
+  The syllable in a word that is said louder and longer than the others. *Example: in casa the stress is on ca, in café it is on fé.*
+
+Intonation : entonación
+  How the voice goes up and down in a sentence, and in Spanish it shows whether a sentence is a question. *Example: ¿Eres de Madrid? goes up at the end.*
+
 Written accent : tilde
   A small line over a vowel (á, é, í, ó, ú) that shows which syllable is stressed or tells two words apart. *Example: el (the) and él (he).*
 ```
@@ -161,4 +179,7 @@ Relative clause : oración de relativo
 
 Negation : negación
   Making a sentence say no or not, which Spanish does with *no* in front of the verb. *Example: No hablo alemán. (I don't speak German.)*
+
+Personal a : a personal
+  The small word *a* that Spanish puts after a verb and before the person it acts on, where English has no word at all. *Example: Conozco a Lucía. (I know Lucía.)*
 ```

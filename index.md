@@ -51,6 +51,7 @@ To report a problem or suggest a change, open an issue on the [Spanish courseboo
 :maxdepth: 2
 :hidden:
 
+a1/index
 glossary
 ```
 

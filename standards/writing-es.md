@@ -43,4 +43,6 @@ as the German grammar pages, and plain ASCII for URLs.
 ## Notes
 
 - Presenters live in the Open Language app only. `open-language.yml` holds none.
-- Model articles: none yet. Add one per category here once it is merged.
+- Model articles. Grammar: `a1/grammar/verbs/ser-y-estar.md`. How to: `a1/how-to/meet-people/introduce-yourself.md`.
+  Writing: `a1/writing/email-informal-1.md`. Vocabulary: `a1/vocabulary/irregular-verbs/irregular-verbs-1.md`.
+  Topics pack: `a1/topics/daily-life-and-lifestyle/kitchen-1.md`. Situation: `a1/topics/health-and-wellbeing/at-the-health-centre.md`.
