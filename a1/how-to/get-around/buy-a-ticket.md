@@ -15,13 +15,13 @@ myst:
 (a1-how-to-buy-a-ticket)=
 # Buy a ticket
 
-To buy a ticket in Spanish, name the place and the kind: *Un billete para Córdoba, de ida y vuelta, por favor*. A machine or a desk asks the same things.
+To buy a ticket in Spanish, the traveller names the place and the kind: *Un billete para Córdoba, de ida y vuelta, por favor*. A machine or a desk asks the same things.
 
 A ticket is a destination and a kind: one way or return, a single trip or ten. After that come the time and the platform.
 
 ## At the ticket office
 
-*Un billete* is a ticket. At the desk the traveller says where the ticket goes with *para*: *un billete para Córdoba*. *De ida* means "one way", and *de ida y vuelta* means "return". In the metro, *un billete sencillo* is a single trip, and *un billete de diez viajes* gives ten. The card for the metro and buses is *la tarjeta de transporte*. A monthly pass is *un abono*. Names and prices change, so the machine or the desk has the current ones. For the prices themselves, see [prices](#a1-how-to-shop-and-pay-prices).
+*Un billete* is a ticket. *Para* names where the ticket goes: *un billete para Córdoba*. In the metro, the tickets and the card have their own names. Names and prices change, so the machine or the desk has the current ones. Saying and understanding a price is taught with [prices](#a1-how-to-shop-and-pay-prices).
 
 | Phrase | Notes |
 |---|---|
@@ -114,7 +114,7 @@ After the ticket, three questions matter: when the train leaves, when it arrives
 | {stack}`¿A qué hora sale el próximo tren? \| What time does the next train leave?` | *sale* from *salir*; *próximo* is "next" |
 | {stack}`¿A qué hora llega? \| What time does it arrive?` | *llegar*, "to arrive" |
 | {stack}`¿De qué andén sale? \| Which platform does it leave from?` | *andén* is the platform |
-| {stack}`¿De qué vía sale? \| Which track does it leave from?` | *vía* is the track; people use *andén* and *vía* for the same place |
+| {stack}`¿De qué vía sale? \| Which track does it leave from?` | *vía* is the track; boards in train stations show the *vía* number |
 | {stack}`¿Es directo? \| Is it direct?` | a train with no change |
 | {stack}`salidas \| departures` | on the board; understand only |
 | {stack}`llegadas \| arrivals` | on the board; understand only |
@@ -201,12 +201,6 @@ El tren sale en cinco minutos.
 - In the metro, *un billete sencillo* is one trip and *un billete de diez viajes* is ten. *La tarjeta de transporte* is the card.
 - Ask *¿A qué hora sale el próximo tren?* and *¿De qué andén sale?* The answers are a time and a number.
 - Prices and card names change. The machine or the desk has the current ones.
-:::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- Using *a* for the place of a ticket: the ticket goes *para* a place, so it is **Un billete para Córdoba**.
 :::
 
 ## Related articles
