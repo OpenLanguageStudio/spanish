@@ -82,8 +82,8 @@ El español es mi tercer idioma.
 El francés es la lengua de mi madre.
 : French is my mother's language.
 
-Francia está cerca de Marruecos y de España.
-: France is close to Morocco and to Spain.
+Francia está cerca de España.
+: France is close to Spain.
 
 Muchos clientes son franceses.
 : Many clients are French.
@@ -94,8 +94,8 @@ Una clienta francesa viene mañana a mi oficina.
 Mi amiga Sarah es alemana, de Berlín.
 : My friend Sarah is German, from Berlin.
 
-Alemania es un país muy grande.
-: Germany is a very big country.
+Alemania está en el centro de Europa.
+: Germany is in the centre of Europe.
 
 Muchos alemanes visitan Madrid en verano.
 : Many Germans visit Madrid in summer.
