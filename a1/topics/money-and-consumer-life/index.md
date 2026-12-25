@@ -24,5 +24,6 @@ shopping-1
 breakfast-at-the-bar
 morning-coffee-in-malasana
 new-trainers
+parcel-to-sydney
 saturday-at-the-shop
 ```

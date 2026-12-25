@@ -2,6 +2,7 @@
 target-title: "Un piso en Legazpi"
 how-to:
   - /a1/how-to/talk-about-your-life/describe-where-you-live.md
+  - /a1/how-to/get-around/say-where-things-are.md
 skills: [a1-talk-about-life, a1-get-around]
 tags: [home]
 myst:

@@ -3,6 +3,7 @@ target-title: "Tren a la Sierra"
 how-to:
   - /a1/how-to/get-around/buy-a-ticket.md
   - /a1/how-to/get-around/understand-signs-and-announcements.md
+  - /a1/how-to/talk-about-your-life/talk-about-the-weather.md
 skills: ["a1-get-around", "a1-talk-about-life"]
 tags: ["transport", "signs and announcements"]
 myst:
