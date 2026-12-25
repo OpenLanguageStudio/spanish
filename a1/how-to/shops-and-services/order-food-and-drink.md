@@ -21,13 +21,15 @@ The order is short and direct in a Spanish bar. *¿Me pone …?* means literally
 
 ## Giving the order
 
-The drink or the dish comes with *un* or *una*: *un café*, *una caña*. The article follows the gender of the word, as explained in [Definite and indefinite articles](#a1-grammar-nouns-and-articles-articulos). A *caña* is a small draught beer. In Spain, *un zumo de naranja* is an orange juice.
+The drink or the dish comes with *un* or *una*: *un café*, *una caña*. The article follows the gender of the word, as explained in [Definite and indefinite articles](#a1-grammar-nouns-and-articles-articulos).
+
+Asking for the bill at the end is taught in [Pay the bill](#a1-how-to-pay-the-bill).
 
 | Phrase | Notes |
 |---|---|
 | {stack}`¿Me pone …? \| Can I have …?` | to the person serving, a stranger or an older person; fixed phrase |
 | {stack}`¿Me pones …? \| Can I have …?` | the same to a young waiter or a regular; fixed phrase |
-| {stack}`Quería … \| I'd like …` | softer than *quiero*; fixed phrase, not explained here |
+| {stack}`Quería … \| I'd like …` | softer than *quiero*; fixed phrase |
 | {stack}`Para mí … \| … for me` | ordering at a table of several: *Para mí, una caña* |
 | {stack}`Un café, por favor. \| A coffee, please.` | the shortest order: the thing, then *por favor* |
 | {stack}`Una caña, por favor. \| A small beer, please.` | *caña* is a small draught beer; feminine |
@@ -35,14 +37,16 @@ The drink or the dish comes with *un* or *una*: *un café*, *una caña*. The art
 | {stack}`el menú del día \| the set lunch menu` | a fixed-price lunch with several courses; usually on weekdays, but check |
 | {stack}`De primero, … \| For the first course, …` | *de segundo* is the second course, *de postre* the dessert |
 | {stack}`café solo / con leche / cortado \| black coffee / coffee with milk / coffee with a little milk` | the three coffees every bar has |
-| {stack}`vino tinto / blanco \| red wine / white wine` | small letters for the colour, and *vino* is masculine |
+| {stack}`vino tinto / blanco \| red wine / white wine` | *tinto* is only for wine; the usual word for "red" is *rojo* |
 | {stack}`agua con gas / sin gas \| sparkling water / still water` | *sin gas* is "without gas" |
 
 :::{note}
 *Quiero …* is not rude in Spain. It is the direct way to order, and *por favor* softens it. *¿Me pone …?* and *Quería …* are the more polite choices.
 :::
 
-In Latin America the word for orange juice is *jugo*, not *zumo*.
+:::{note}
+*Zumo* ("juice") is the word in Spain. In Latin America it is *jugo*.
+:::
 
 :::{ol-examples}
 :presenters: karim
@@ -56,8 +60,6 @@ Para mí, el menú del día.
 : For me, the set menu.
 :::
 
-The set menu is *el menú del día*. Each course has a name: *de primero*, *de segundo*, *de postre*. A bar that offers it usually writes the price on a board. To pay, see [Pay the bill](#a1-how-to-pay-the-bill).
-
 :::{audio-examples}
 :track: a1/how-to/order-food-and-drink
 :mode: examples
@@ -70,7 +72,7 @@ Buenos días. ¿Me pone un café con leche, por favor?
 : Good morning. Can I have a coffee with milk, please?
 
 Y una tostada con tomate, por favor.
-: And a toast with tomato, please.
+: And toast with tomato, please.
 
 Quería un café solo.
 : I'd like a black coffee.
@@ -129,13 +131,13 @@ Un agua con gas, por favor.
 
 ## Asking about the food
 
-One short question about a dish is often enough before ordering. *¿Qué lleva …?* asks what is in it. An allergy is best said before ordering, so that the kitchen can check the dish. The ending follows the speaker: *alérgico* for a man, *alérgica* for a woman.
+One short question about a dish is often enough before ordering. *¿Qué lleva …?* asks what is in it. An allergy is best said before ordering, so that the kitchen can check the dish.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`¿Qué lleva …? \| What's in …?` | *llevar* here means "to contain": *¿Qué lleva la tortilla?* |
 | {stack}`¿Qué me recomienda? \| What do you recommend?` | polite, lets the staff choose; fixed phrase |
-| {stack}`Soy alérgico / alérgica a … \| I'm allergic to …` | *a*, never *de*: *Soy alérgica a los frutos secos* |
+| {stack}`Soy alérgico / alérgica a … \| I'm allergic to …` | *alérgico* for a man, *alérgica* for a woman: *Soy alérgica a los frutos secos* |
 | {stack}`¿Lleva gluten? \| Does it contain gluten?` | works for any ingredient: *¿Lleva huevo?* |
 | {stack}`sin gluten \| gluten-free` | *sin* is "without": *una ensalada sin queso* |
 | {stack}`Soy vegetariano / vegetariana. \| I'm vegetarian.` | said before ordering |
@@ -194,7 +196,7 @@ Quería una ensalada sin queso, por favor.
 
 ## Staff questions
 
-The staff's questions are the same in both registers. Only the verb ending changes, and the word *le* becomes *te*. *¿Qué le pongo?* ("What can I get you?", literally "What do I put for you?") is the one heard most. [Choose between tú and usted](#a1-how-to-choose-between-tu-and-usted) says which to use.
+Each staff question has an *usted* form and a *tú* form. Only the verb ending changes, and the word *le* becomes *te*. *¿Qué le pongo?* ("What can I get you?", literally "What do I put for you?") is the one heard most. [Choose between tú and usted](#a1-how-to-choose-between-tu-and-usted) says which to use.
 
 | Phrase | Notes |
 |---|---|
@@ -281,7 +283,7 @@ Buenos días.
 : To have here or to take away?
 
 Un café con leche y una tostada. Enseguida.
-: A coffee with milk and a toast. Right away.
+: A coffee with milk and toast. Right away.
 
 ¿Algo más?
 : Anything else?
@@ -314,8 +316,7 @@ Son tres euros con diez.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using the wrong article for a drink: *caña* takes *una*, so it is *una caña*, not **un caña**. See [Definite and indefinite articles](#a1-grammar-nouns-and-articles-articulos).
-- Saying *de* after *alérgico*: it is **Soy alérgico a** los frutos secos, not **de**.
+- Using the wrong article for a drink: *caña* takes *una*, so it is *una caña*, not *un caña*. The article follows the noun (learn more in [Definite and indefinite articles](#a1-grammar-nouns-and-articles-articulos)).
 :::
 
 ## Related articles
