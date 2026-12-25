@@ -9,7 +9,7 @@ tags: ["appointments", "phone calls"]
 myst:
   html_meta:
     description: "Patricia phones Ming's physio clinic in Usera about her back and agrees a day and a time for an appointment, with her name and phone number."
-    keywords: "spanish, a1, situations, physio appointment, ¿dígame?, quería pedir cita, ¿le va bien?, ¿puede ser más tarde?, ¿a nombre de quién?"
+    keywords: "physio appointment, ¿dígame?, quería pedir cita, ¿le va bien?, ¿puede ser más tarde?, ¿a nombre de quién?"
     "property=og:title": "Booking the physio"
     "property=og:description": "Patricia phones Ming's physio clinic in Usera about her back and agrees a day and a time for an appointment, with her name and phone number."
     "property=og:type": "article"
