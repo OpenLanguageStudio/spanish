@@ -17,7 +17,7 @@ myst:
 
 To book a room in Spanish, a hotel needs only a short list: the room, the nights, breakfast and the price. *Quería una habitación doble* ("I'd like a double room") starts the call.
 
-Hotel staff use *usted* with every guest, so this page has no informal forms. The same phrases work by phone and at the desk.
+Hotel staff normally use *usted* with guests, so this page has no informal forms. The same phrases work by phone and at the desk.
 
 ## Booking
 
@@ -192,12 +192,6 @@ Muchas gracias. Buenas noches.
 - *Con baño* and *con desayuno* say what the room includes. *¿El desayuno está incluido?* checks it.
 - At the desk, say *Tengo una reserva a nombre de …*. Expect to hand over a DNI or a passport.
 - A hotel uses *usted*.
-:::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- Using *por* for the length of the stay: the nights take *para*, so it is *una habitación **para** dos noches*, not **por dos noches**. *Por noche* is only the price per night.
 :::
 
 ## Related articles
