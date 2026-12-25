@@ -17,7 +17,7 @@ myst:
 
 To *pedir cita por correo* ("ask for an appointment by email") in Spanish, a short email to the clinic is enough. The same kind of email cancels an appointment.
 
-Many private clinics, such as dentists, take appointments by email. The reception needs the patient's full name and a phone number. The email uses the [formal email frame](#a1-writing-email-formal-1) and *usted*. *Pedir cita* means "to ask for an appointment" and *tener cita* means "to have an appointment". A cancellation gives the date and time of the old appointment first, so the reception finds it.
+Many private clinics, such as dentists, take appointments by email. The reception needs the patient's full name and a phone number. The email uses the [formal email frame](#a1-writing-email-formal-1). It speaks to the whole clinic, so the verb takes *ustedes*: *¿Tienen …?* *Pedir cita* means "to ask for an appointment" and *tener cita* means "to have an appointment". A cancellation gives the date and time of the old appointment first, so the reception finds it.
 
 ## Building blocks
 
@@ -35,7 +35,7 @@ Many private clinics, such as dentists, take appointments by email. The receptio
 Pablo has a problem with a back tooth. He writes to a dental clinic in Vallecas to ask for a check-up.
 :::
 
-Pablo gives a reason for the mornings, *tengo clase en la universidad*, and then the times that suit him. The clinic can answer with one email. The full name and the number let the reception find him.
+Pablo gives his reasons, *tengo clase* and *trabajo hasta las seis*, and then the times that suit him. The clinic can answer with one email. The full name and the number let the reception find him.
 
 :::{audio-examples}
 :track: a1/writing/email-formal-2
@@ -50,7 +50,7 @@ Asunto: Cita para una revisión
 
 Buenos días:
 
-Me llamo Pablo Martín Rojas y quiero pedir una cita para una revisión. Tengo un problema con una muela. Por las mañanas tengo clase en la universidad y prefiero por la tarde. Puedo los lunes y los miércoles a partir de las dos y media. ¿Tienen hora esos días?
+Me llamo Pablo Martín Rojas y quiero pedir una cita para una revisión. Tengo un problema con una muela. Por las mañanas tengo clase en la universidad y por las tardes trabajo hasta las seis. Puedo los lunes y los miércoles a partir de las seis y media. ¿Tienen hora esos días?
 
 Mi número es el seis, cuarenta y cinco, veintitrés, sesenta y siete, ochenta y nueve.
 
@@ -62,7 +62,7 @@ Pablo Martín Rojas
 
 : Good morning:
 
-: My name is Pablo Martín Rojas and I want to ask for an appointment for a check-up. I have a problem with a back tooth. In the mornings I have class at the university and I prefer the afternoon. I can on Mondays and Wednesdays from half past two. Do you have a time on those days?
+: My name is Pablo Martín Rojas and I want to ask for an appointment for a check-up. I have a problem with a back tooth. In the mornings I have class at the university and in the afternoons I work until six. I can on Mondays and Wednesdays from half past six. Do you have a time on those days?
 
 : My number is six, forty-five, twenty-three, sixty-seven, eighty-nine.
 
@@ -127,14 +127,14 @@ Rubén Jiménez
 - Give your full name and a phone number.
 - *Prefiero …* and *Puedo …* tell the clinic which times suit you.
 - To cancel, give the old date and time first, then the reason, then ask for a new day.
-- *Usted* all through: *¿Tienen …?* to the clinic.
+- *Ustedes* all through: *¿Tienen …?* to the clinic.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
 - No *el* before the day: English says "on Thursday", but Spanish says *el jueves*. *Tengo cita jueves* → *Tengo cita el jueves*
-- A capital letter on the day: *el Jueves* → *el jueves*, because days are written in small letters. Learn more in [capital letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas).
+- A capital letter on the day: days are written in [small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas). *el Jueves* → *el jueves*
 :::
 
 ## Related articles
