@@ -15,13 +15,13 @@ myst:
 (a1-how-to-give-good-wishes)=
 # Give good wishes
 
-Good wishes in Spanish are short set phrases with *¡…!*: one word for a birthday, a toast, a meal, a trip. The answer to most of them is *Gracias, igualmente* ("thanks, you too").
+Good wishes in Spanish are short set phrases with *¡…!*, one for a birthday, a toast, a meal or a trip. The answer to most of them is *Gracias, igualmente* ("thanks, you too").
 
-Spanish uses *feliz* for celebrations (*¡Feliz cumpleaños!*) and *buen* for things that are about to happen (*¡Buen viaje!*). Written wishes for a birthday or for Christmas are on [Birthday card](#a1-writing-postcard-2) and [Christmas card](#a1-writing-postcard-3).
+Celebrations usually take *feliz* (*¡Feliz cumpleaños!*). Wishes for something about to happen usually take *buen* (*¡Buen viaje!*). Written wishes for a birthday or for Christmas are on [Birthday card](#a1-writing-postcard-2) and [Christmas card](#a1-writing-postcard-3).
 
 ## Celebrations
 
-*¡Felicidades!* fits any celebration. Happy birthday in Spanish is *¡Feliz cumpleaños!* *¡Enhorabuena!* is the usual word in Spain for an achievement, such as an exam or a new job. Dates and holidays are on [Say the date](#a1-how-to-say-the-date).
+*¡Felicidades!* fits any celebration. Happy birthday in Spanish is *¡Feliz cumpleaños!* *¡Enhorabuena!* is the usual word in Spain for an achievement, such as an exam or a new job.
 
 | Phrase | Notes |
 |---|---|
@@ -116,7 +116,7 @@ For bad news, *Lo siento mucho* says that the speaker is sorry. [Say thank you a
 |---|---|
 | {stack}`¡Buen provecho! \| Enjoy your meal!` | to someone eating; also said to people at the next table |
 | {stack}`¡Que aproveche! \| Enjoy your meal!` | the same; fixed phrase |
-| {stack}`¡Buen viaje! \| Have a good trip!` | to someone leaving; not *feliz viaje* |
+| {stack}`¡Buen viaje! \| Have a good trip!` | to someone leaving |
 | {stack}`¡Buen fin de semana! \| Have a good weekend!` | on a Friday, or before a weekend |
 | {stack}`¡Buenas vacaciones! \| Have a good holiday!` | *vacaciones* is plural, so *buenas* |
 | {stack}`Gracias, igualmente. \| Thanks, you too.` | the reply to almost any good wish |
@@ -179,15 +179,14 @@ Un abrazo fuerte.
 :class: note
 
 - Good wishes are short set phrases: *¡Felicidades!*, *¡Feliz cumpleaños!*, *¡Enhorabuena!*, *¡Salud!*.
-- Use *feliz* for celebrations and *buen* for what is coming: *¡Buen viaje!*, *¡Buen fin de semana!*.
+- Celebrations usually take *feliz*, and what is coming usually takes *buen*: *¡Buen viaje!*, *¡Buen fin de semana!*.
 - Say *¡Buen provecho!* to someone eating, and answer a wish with *Gracias, igualmente*.
-- For bad news, *Lo siento mucho* is enough. Invite someone to a party with [Invite someone and reply](#a1-how-to-invite-someone-and-reply).
+- For bad news, *Lo siento mucho* is enough.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *feliz* for a trip or a weekend: *feliz* goes with celebrations, so it is **¡Buen viaje!** and **¡Buen fin de semana!**.
 - Dropping the opening mark: Spanish [exclamations](#a1-grammar-sentences-preguntas-signos) start with *¡*, so it is **¡Felicidades!**.
 :::
 
