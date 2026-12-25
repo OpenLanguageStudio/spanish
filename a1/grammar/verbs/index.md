@@ -3,7 +3,7 @@ menu_hidden: true
 myst:
   html_meta:
     description: "Spanish verbs at A1: the six persons, the three verb groups -ar, -er and -ir, and which page covers ser, estar, tener and the irregular verbs."
-    keywords: "spanish verbs, spanish verb endings, spanish conjugation, -ar -er -ir verbs, spanish verb persons"
+    keywords: "spanish verb, six persons, present tense, irregular verbs, infinitive"
 html_theme.sidebar_secondary.remove:
 ---
 (a1-grammar-verbs-index)=
