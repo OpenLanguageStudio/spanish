@@ -37,10 +37,10 @@ myst:
 Hay {article}`una` farmacia aquí.
 : There is a pharmacy here.
 
-Hay {article}`dos` habitaciones en mi piso.
+Hay {noun}`dos habitaciones` en mi piso.
 : There are two rooms in my flat.
 
-Hay {article}`tiendas` en mi barrio.
+Hay {noun}`tiendas` en mi barrio.
 : There are shops in my neighbourhood.
 :::
 
@@ -202,7 +202,7 @@ Sí, hay metro.
 (a1-grammar-sentences-hay-hay-o-esta)=
 ## Choosing *hay* or *está*
 
-*Hay* introduces something new: it is followed by *un*, *una*, a number or no article. *Está* and *están* say where something known is: they go with *el*, *la*, a name or a *mi*. The first sentence says that a museum exists in the square, and the second tells where the museum that is already known stands. [*Estar*](#a1-grammar-verbs-ser-y-estar-estar) has its own page, and the page on how to [ask for and give directions](#a1-how-to-ask-for-and-give-directions) uses both words.
+*Hay* introduces something new: it is followed by *un*, *una*, a number or no article. *Está* and *están* say where something known is: they go with *el*, *la*, a name or a *mi*. The first sentence says that a museum exists in the square, and the second tells where the museum that is already known stands. *Estar* is explained on the [*ser* & *estar*](#a1-grammar-verbs-ser-y-estar-estar) page, and the page on how to [ask for and give directions](#a1-how-to-ask-for-and-give-directions) uses both words.
 
 :::{ol-examples}
 :presenters: miguel
