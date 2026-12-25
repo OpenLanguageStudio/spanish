@@ -34,7 +34,7 @@ myst:
 | {stack}`la sartén \| the frying pan` | {stack}`las sartenes \| the frying pans` |
 | {stack}`la olla \| the pot, the saucepan` | {stack}`las ollas \| the pots, the saucepans` |
 
-¹ A glass on a foot, for wine.
+¹ A tall glass for wine.
 
 ² Also *el frigorífico*.
 
@@ -117,7 +117,7 @@ Los hornos viejos tardan en calentar.
 : Old ovens take a long time to heat up.
 
 En la nevera hay leche, huevos y verdura.
-: In the fridge there are milk, eggs and vegetables.
+: In the fridge there is milk, eggs and vegetables.
 
 La nevera de mi casa es vieja, pero funciona bien.
 : The fridge in my home is old, but it works well.
@@ -150,7 +150,7 @@ Los platos están en el armario de la cocina.
 : The plates are in the kitchen cupboard.
 
 Los platos de la harira son hondos.
-: The harira bowls are deep.
+: The plates for the harira are deep.
 
 El vaso de agua está a la derecha del plato.
 : The glass of water is to the right of the plate.
@@ -197,8 +197,8 @@ Después de comer, Amal y yo fregamos los platos.
 Yo friego y mi mujer lava las copas.
 : I wash up and my wife washes the wine glasses.
 
-Mi amigo Sam friega los platos, pero rompe un vaso.
-: My friend Sam washes the dishes, but he breaks a glass.
+Mi amigo Sam friega los platos y siempre rompe un vaso.
+: My friend Sam washes the dishes and always breaks a glass.
 
 Lavo las ollas en la cocina.
 : I wash the pots in the kitchen.
