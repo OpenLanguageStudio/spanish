@@ -29,7 +29,15 @@ Spanish greetings depend on the time of day, and Spain's day runs late. Lunch is
 | {stack}`Buenas noches. \| Good evening. / Good night.` | in the evening, and also when going to bed |
 | {stack}`Buenas. \| Hello.` | casual short form of the three; any time of day |
 
-A name can follow the greeting: *Buenos días, Karim*. *Hola* and *buenas* are the same for everyone, so they are safe when the time of day is unclear.
+A name often follows the greeting,
+
+:::{ol-examples}
+:presenters: ruben
+Buenos días, Karim.
+: Good morning, Karim.
+:::
+
+*Hola* and *buenas* fit any hour, so they are safe when the time of day is unclear.
 
 :::{culture-note}
 People who meet socially usually kiss twice (*dos besos*), one on each cheek. This is common between two women and between a man and a woman who have just been introduced. Two men usually shake hands, and so does everyone in a formal setting.
@@ -91,7 +99,7 @@ Buenas tardes, Patricia.
 
 ## Asking how someone is
 
-People ask how the other person is straight after the greeting. The answer is short. *¿Qué tal?* works with everyone. *¿Cómo estás?* is informal (*tú*) and *¿Cómo está?* is formal (*usted*). [Choose between tú and usted](#a1-how-to-choose-between-tu-and-usted) explains which one fits a person. [Say how you feel](#a1-how-to-say-how-you-feel) gives longer answers.
+People ask how the other person is straight after the greeting. The answer is short. *¿Qué tal?* works with everyone. *¿Cómo estás?* is informal (*tú*) and *¿Cómo está?* is formal (*usted*). [Choose between tú and usted](#a1-how-to-choose-between-tu-and-usted) explains which one fits a person. [Say how you feel](#a1-how-to-say-how-you-feel) gives longer answers. To a group, the questions are *¿Cómo están?* (formal, *ustedes*) and *¿Cómo estáis?* (informal, *vosotros*).
 
 | Phrase | Notes |
 |---|---|
@@ -101,7 +109,7 @@ People ask how the other person is straight after the greeting. The answer is sh
 | {stack}`Bien, gracias, ¿y tú? \| Fine, thank you, and you?` | informal answer that returns the question |
 | {stack}`Bien, gracias, ¿y usted? \| Fine, thank you, and you?` | formal answer that returns the question |
 | {stack}`Muy bien. \| Very well.` | a warmer answer |
-| {stack}`Regular. \| So-so.` | fixed phrase; neither good nor bad |
+| {stack}`Regular. \| So-so.` | neither good nor bad |
 
 :::::{tab-set}
 
@@ -140,8 +148,6 @@ Bien, gracias. ¿Y vosotros?
 ::::
 
 :::::
-
-The plural forms are *¿Cómo están?* (formal, *ustedes*) and *¿Cómo estáis?* (informal, *vosotros*).
 
 :::{audio-examples}
 :track: a1/how-to/say-hello-and-goodbye-asking
