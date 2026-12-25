@@ -129,8 +129,8 @@ Carolina Mendoza
 :::{admonition} Common mistakes
 :class: caution
 
-- A question with no opening mark: *Cuánto cuesta el curso?* → *¿Cuánto cuesta el curso?*. Learn more in [opening question and exclamation marks](#a1-grammar-sentences-preguntas-signos).
-- No written accent on the question word: *¿Cuando es?* → *¿Cuándo es?*. Learn more in [questions](#a1-grammar-sentences-preguntas).
+- A question with no opening mark: every Spanish question opens with [*¿*](#a1-grammar-sentences-preguntas-signos). *Cuánto cuesta el curso?* → *¿Cuánto cuesta el curso?*
+- No written accent on the question word: [question words](#a1-grammar-sentences-preguntas) carry an accent. *¿Cuando es?* → *¿Cuándo es?*
 :::
 
 ## Related articles
