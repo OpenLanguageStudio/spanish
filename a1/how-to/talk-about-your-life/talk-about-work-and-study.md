@@ -28,7 +28,7 @@ A job after *ser* takes no article: *Soy enfermera*, not *Soy una enfermera*. Th
 | {stack}`Soy ingeniero. / Soy ingeniera. \| I'm an engineer.` | no article; the ending shows whether the speaker is a man or a woman |
 | {stack}`Soy periodista. \| I'm a journalist.` | one form for both; the same for *Soy dentista* |
 | {stack}`Trabajo en un hospital. \| I work in a hospital.` | *en* with a place or a company; *Trabajo en el metro* |
-| {stack}`Trabajo de camarero. \| I work as a waiter.` | *de* for the job done, often a first or short job |
+| {stack}`Trabajo de camarero. \| I work as a waiter.` | *de* for the job done |
 | {stack}`Trabajo por las noches. \| I work at night.` | *por las mañanas*, *por las tardes* work the same way |
 | {stack}`Trabajo a tiempo parcial. \| I work part-time.` | fixed phrase, no article |
 | {stack}`Estoy en paro. \| I'm unemployed.` | *estar*; a person out of work who is looking |
@@ -174,7 +174,7 @@ Mi compañero de mesa es australiano.
 
 ## Asking about work
 
-*¿A qué te dedicas?* is the usual question about someone's work. It does not ask about free time. For *usted* the question is *¿A qué se dedica?* *¿Trabajas o estudias?* is a good first question with a younger person. [Describe a daily routine](#a1-how-to-describe-a-daily-routine) covers the hours of a working day. [Introduce yourself](#a1-how-to-introduce-yourself) covers the first meeting.
+*¿A qué te dedicas?* is the usual question about someone's work. For *usted* the question is *¿A qué se dedica?* *¿Trabajas o estudias?* is a good first question with a younger person. [Describe a daily routine](#a1-how-to-describe-a-daily-routine) covers the hours of a working day. [Introduce yourself](#a1-how-to-introduce-yourself) covers the first meeting.
 
 :::::{tab-set}
 ::::{tab-item} Formal (usted)
@@ -184,7 +184,7 @@ Mi compañero de mesa es australiano.
 : What do you do for a living?
 
 ¿En qué trabaja?
-: What do you work in?
+: What line of work are you in?
 
 ¿Trabaja o estudia?
 : Do you work or do you study?
@@ -198,7 +198,7 @@ Mi compañero de mesa es australiano.
 : What do you do for a living?
 
 ¿En qué trabajas?
-: What do you work in?
+: What line of work are you in?
 
 ¿Trabajas o estudias?
 : Do you work or do you study?
@@ -220,7 +220,7 @@ Mi compañero de mesa es australiano.
 : What do you do for a living?
 
 ¿En qué trabaja?
-: What do you work in?
+: What line of work are you in?
 
 ¿Dónde trabaja?
 : Where do you work?
@@ -232,7 +232,7 @@ Mi compañero de mesa es australiano.
 : What do you do for a living?
 
 ¿En qué trabajas?
-: What do you work in?
+: What line of work are you in?
 
 ¿Dónde trabajas?
 : Where do you work?

@@ -35,7 +35,7 @@ A family is described with [*tener*](#a1-grammar-verbs-tener) (*Tengo dos hijos*
 | {stack}`Estoy casada. / Estoy casado. \| I'm married.` | *estar* in Spain; *Soy casado* is also heard, above all in Latin America |
 | {stack}`Soy soltera. / Soy soltero. \| I'm single.` | *ser* with *soltero*; the ending shows the speaker |
 | {stack}`Tengo pareja. \| I have a partner.` | no article; *pareja* is for any partner, married or not |
-| {stack}`Soy viuda. / Soy viudo. \| I'm a widow. / I'm a widower.` | a plain statement, said without more explanation |
+| {stack}`Soy viuda. / Soy viudo. \| I'm a widow. / I'm a widower.` | *viuda* for a woman, *viudo* for a man |
 
 :::{ol-examples}
 :presenters: patricia
@@ -111,7 +111,7 @@ Mi vecina tiene pareja.
 
 ## Asking about family
 
-The questions use the same words in two forms. *Usted* is for a person who is not a friend, and *tú* is for a friend. A question about marriage is natural among friends and on forms. With someone met only once, questions about children and brothers and sisters come first. Family members also come up in writing to a school, as in [Emails about school](#a1-writing-email-formal-5). The answer to *¿Cuántos años tiene?* is *Tiene … años*, with the number as a word in the audio.
+The questions use the same words in two forms. *Usted* is for a person who is not a friend, and *tú* is for a friend. Family members also come up in writing to a school, as in [Emails about school](#a1-writing-email-formal-5). The answer to *¿Cuántos años tiene?* is *Tiene … años*.
 
 :::::{tab-set}
 ::::{tab-item} Formal (usted)

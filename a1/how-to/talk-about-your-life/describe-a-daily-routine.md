@@ -122,7 +122,7 @@ The questions use the same verbs. A question with *a qué hora* asks for a time.
 : What time do you get up?
 
 ¿Cómo va al trabajo?
-: How do you go to work?
+: How do you get to work?
 
 ¿Qué hace los fines de semana?
 : What do you do at weekends?
@@ -136,7 +136,7 @@ The questions use the same verbs. A question with *a qué hora* asks for a time.
 : What time do you get up?
 
 ¿Cómo vas al trabajo?
-: How do you go to work?
+: How do you get to work?
 
 ¿Qué haces los fines de semana?
 : What do you do at weekends?
@@ -159,7 +159,7 @@ The questions use the same verbs. A question with *a qué hora* asks for a time.
 : What time do you have lunch?
 
 ¿Cómo va al trabajo?
-: How do you go to work?
+: How do you get to work?
 
 ¿Qué hace los fines de semana?
 : What do you do at weekends?
@@ -171,7 +171,7 @@ The questions use the same verbs. A question with *a qué hora* asks for a time.
 : What time do you have lunch?
 
 ¿Cómo vas al trabajo?
-: How do you go to work?
+: How do you get to work?
 
 ¿Qué haces los fines de semana?
 : What do you do at weekends?

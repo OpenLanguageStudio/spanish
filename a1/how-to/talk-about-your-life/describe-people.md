@@ -21,7 +21,7 @@ What someone looks like and what someone is like both use [*ser*](#a1-grammar-ve
 
 ## Looks
 
-*¿Cómo es …?* is the question for both looks and character. The answer gives height, build and hair with *es*. [Talk about family](#a1-how-to-talk-about-family) has the words for the relatives described. Hair and eyes use *tiene*, with *el pelo* and *los ojos*: *Tiene el pelo largo*, *Tiene los ojos azules*. They are fixed phrases here, with the article. *Lleva gafas* and *Tiene barba* say what a person wears or has. [Adjectives](#a1-grammar-nouns-and-articles-adjetivos) explains the agreement.
+*¿Cómo es …?* is the question for both looks and character. The answer gives height, build and hair with *es*. [Talk about family](#a1-how-to-talk-about-family) has the phrases for relatives. Hair and eyes use *tiene*, with *el pelo* and *los ojos*: *Tiene el pelo largo*, *Tiene los ojos azules*. They are fixed phrases here, with the article. *Lleva gafas* and *Tiene barba* say what a person wears or has. [Adjectives](#a1-grammar-nouns-and-articles-adjetivos) explains the agreement.
 
 | Phrase | Notes |
 |---|---|
@@ -106,7 +106,7 @@ Character words use *es* and agree like the looks words: *simpático* and *simp�
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Es simpático. / Es simpática. \| He's nice. / She's nice.` | friendly and pleasant; the most common praise |
+| {stack}`Es simpático. / Es simpática. \| He's nice. / She's nice.` | friendly and pleasant |
 | {stack}`Es muy amable. \| He's very kind. / She's very kind.` | *amable* is the same for a man and a woman |
 | {stack}`Es tímido. / Es tímida. \| He's shy. / She's shy.` | the ending follows the person |
 | {stack}`Es divertido. / Es divertida. \| He's funny. / She's funny.` | someone who makes people laugh |
