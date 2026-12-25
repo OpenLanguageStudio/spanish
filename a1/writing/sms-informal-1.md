@@ -83,8 +83,8 @@ Gracias. Nos vemos el domingo que viene.
 :::{admonition} Common mistakes
 :class: caution
 
-- Missing opening mark. *Qué pena!* needs ¡ at the start: *¡Qué pena!* Learn more in [Question and exclamation marks](#a1-grammar-sentences-preguntas-signos).
-- *Tener* without *que*. *Tengo ayudar en la tienda* should be *tengo que ayudar en la tienda*. Learn more in [Verbs with an infinitive](#a1-grammar-verbs-verbos-con-infinitivo-tener-que).
+- Missing opening mark: every exclamation opens with [*¡*](#a1-grammar-sentences-preguntas-signos). *Qué pena!* should be *¡Qué pena!*
+- *Tener* without *que*: [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que) always keeps *que*. *Tengo ayudar en la tienda* should be *tengo que ayudar en la tienda*.
 :::
 
 ## Related articles
