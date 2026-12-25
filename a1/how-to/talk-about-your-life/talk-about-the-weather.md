@@ -191,7 +191,7 @@ En primavera hace buen tiempo.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *ser* or *estar* for hot and cold weather: Spanish takes *hacer* for these, so it is **Hace frío**, not *Es frío* or *Está frío*.
+- Using *ser* for hot and cold weather: Spanish takes *hacer* for these, so it is **Hace frío**, not *Es frío*.
 - Mixing the weather and a feeling: **Hace calor** describes the day. A person who feels hot [says how they feel](#a1-how-to-say-how-you-feel) with **Tengo calor**.
 :::
 
