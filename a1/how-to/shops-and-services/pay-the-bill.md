@@ -55,9 +55,6 @@ La cuenta, por favor.
 
 ¿Nos traes la cuenta, por favor?
 : Can you bring us the bill, please?
-
-Nicolás, ¿pedimos la cuenta?
-: Nicolás, shall we ask for the bill?
 :::
 ::::
 

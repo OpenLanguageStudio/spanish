@@ -138,6 +138,9 @@ Me queda grande.
 Me queda pequeño.
 : It's too small on me.
 
+Me quedan grandes.
+: They're too big on me.
+
 La camiseta es grande.
 : The T-shirt is big.
 

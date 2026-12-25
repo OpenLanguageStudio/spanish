@@ -133,11 +133,14 @@ Buenas tardes. Tengo una reserva a nombre de Karim Benali.
 :title-en: Arriving at the hotel
 :tags: travel, formal
 
-Buenas tardes. Tengo una reserva a nombre de Karim Benali.
-: Good afternoon. I have a booking in the name of Karim Benali.
+Buenas tardes. Tengo una reserva.
+: Good afternoon. I have a booking.
 
 ¿A nombre de quién?
 : In whose name?
+
+A nombre de Karim Benali.
+: In the name of Karim Benali.
 
 ¿Me deja su DNI o su pasaporte?
 : May I have your ID or your passport?
