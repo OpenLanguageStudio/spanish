@@ -18,7 +18,7 @@ myst:
 (a1-topics-night-shift-on-the-metro)=
 # Night shift on the metro
 
-Lucía is writing a story about people who work at night in Madrid. At midnight she interviews a stranger, Miguel, an engineer at the Metro. He tells her who he is, what he does and how his day runs backwards.
+Lucía is writing about people who work at night in Madrid, and at midnight she interviews a stranger, Miguel, an engineer at the Metro. He tells her who he is, what he does and how his day runs backwards.
 
 :::{audio-examples}
 :track: a1/topics/night-shift-on-the-metro
