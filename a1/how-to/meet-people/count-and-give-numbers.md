@@ -32,7 +32,7 @@ Spanish numbers go with the noun they count, and *uno* changes shape there. The 
 | {stack}`veinte \| twenty` | 20; the first number of the *veinti-* group |
 | {stack}`veintiuno … veintinueve \| twenty-one … twenty-nine` | one word, 21 to 29; accents on *veintidós*, *veintitrés* and *veintiséis* |
 | {stack}`treinta y uno \| thirty-one` | three words from 31: *treinta y dos*, *cuarenta y cinco*; the tens are *treinta*, *cuarenta*, *cincuenta*, *sesenta*, *setenta*, *ochenta*, *noventa* |
-| {stack}`cien \| one hundred` | exactly 100: *cien euros*; *ciento* is for 101 and above |
+| {stack}`cien \| one hundred` | exactly 100: *cien euros*; *ciento* is for 101 to 199 |
 | {stack}`veintiún años, veintiuna personas \| twenty-one years, twenty-one people` | *uno* becomes *un* or *una* before a noun; the same for *treinta y un euros* |
 | {stack}`¿Cuántos años tienes? \| How old are you?` | informal; *¿Cuántos años tiene?* is formal; *cuántos* agrees with the noun |
 | {stack}`¿Cuántas personas hay? \| How many people are there?` | *personas* is feminine, so *cuántas* |
@@ -123,7 +123,7 @@ Years are said as ordinary numbers, in full. Floors use the ordinals *primero* t
 
 | Phrase | Notes |
 |---|---|
-| {stack}`ciento uno, ciento veinte \| one hundred and one, one hundred and twenty` | *ciento* before any further number; *cien* only alone or before a noun |
+| {stack}`ciento uno, ciento veinte \| one hundred and one, one hundred and twenty` | *ciento* before any further number; *cien* only alone, before a noun or before *mil* |
 | {stack}`doscientos euros, doscientas personas \| two hundred euros, two hundred people` | *-cientos* agrees with the noun: *-cientas* for feminine; the same up to *novecientos* |
 | {stack}`quinientos \| five hundred` | irregular: not *cincocientos*; also *setecientos* and *novecientos* |
 | {stack}`mil, dos mil \| a thousand, two thousand` | *mil* never takes *un*: *mil euros*; 1000 and 2000 |
@@ -196,7 +196,7 @@ Vivo en el tercero.
 (a1-how-to-count-and-give-numbers-phone-numbers)=
 ## Phone numbers
 
-A Spanish phone number has nine digits. People read it in pairs or in small groups, and a pair such as 05 is *cero cinco*. Mobile numbers start with 6 or 7 and Madrid landlines with 91. Speakers read numbers in different ways, so listeners often repeat the number back.
+A Spanish phone number has nine digits. People read it in pairs or in small groups, and a pair such as 05 is *cero cinco*. Mobile numbers usually start with 6 or 7, and Madrid landlines with 91. Speakers read numbers in different ways, so listeners often repeat the number back.
 
 | Phrase | Notes |
 |---|---|
