@@ -43,7 +43,16 @@ The {term}`definite article` points to something known or particular: *la casa d
 | Masculine | el | los |
 | Feminine | la | las |
 
-A thing that someone likes also takes the definite article after [*gustar*](#a1-grammar-sentences-gustar): *Me gusta el café*, *Me gustan los gatos*.
+A thing that someone likes also takes the definite article after [*gustar*](#a1-grammar-sentences-gustar), as in
+
+:::{ol-examples}
+:presenters: sarah
+Me gusta el café.
+: I like coffee.
+
+Me gustan los gatos.
+: I like cats.
+:::
 
 :::{audio-examples}
 :track: a1/grammar/articulos
@@ -112,7 +121,7 @@ El lunes trabajo en el centro de salud.
 :::{subtitle} a, an & some
 :::
 
-The {term}`indefinite article` introduces something new, or something not named before: *Tengo un hermano*. *Unos* and *unas* mean "some". The four forms follow the same pattern as the definite article.
+The {term}`indefinite article` introduces something new, or something not named before, as in *Tengo un hermano*. *Unos* and *unas* mean "some". The four forms follow the same pattern as the definite article.
 
 | | Singular | Plural |
 |---|---|---|
@@ -183,7 +192,26 @@ Tengo unos libros en casa.
 :::{subtitle} to the & of the
 :::
 
-Two small words join with *el* into one, a {term}`contraction`: *a* + *el* = *al*, and *de* + *el* = *del*. It is *Voy al cine* and *Salgo del instituto*, never *a el* or *de el*. The other forms stay apart: *a la*, *a los*, *a las*, *de la*, *de los*, *de las*. The contraction is only for the article, so *a* and *de* stay apart before *él* "he": *El libro es de él*. The page on [prepositions](#a1-grammar-small-words-preposiciones) covers *a* and *de*.
+Two small words join with *el* into one, a {term}`contraction`: *a* + *el* = *al*, and *de* + *el* = *del*. For example,
+
+:::{ol-examples}
+:presenters: valeria
+Voy al cine con mis amigos.
+: I go to the cinema with my friends.
+
+Salgo del instituto a las dos.
+: I leave school at two.
+:::
+
+It is never *a el* or *de el*. The other forms stay apart: *a la*, *a los*, *a las*, *de la*, *de los*, *de las*. The contraction is only for the article, so *a* and *de* stay apart before *él* "he", as in
+
+:::{ol-examples}
+:presenters: valeria
+El libro es de él.
+: The book is his.
+:::
+
+The page on [prepositions](#a1-grammar-small-words-preposiciones) covers *a* and *de*.
 
 :::{audio-examples}
 :track: a1/grammar/articulos-al-del
@@ -246,7 +274,7 @@ Voy al parque con mi madre.
 :::{subtitle} Mr & Mrs
 :::
 
-Talking about someone takes the article: *El señor García es mi paciente*. Talking to someone does not: *Buenos días, señor García*.
+Talking about someone takes the article, and talking to someone does not. For example,
 
 :::{ol-examples}
 :presenters: sarah
