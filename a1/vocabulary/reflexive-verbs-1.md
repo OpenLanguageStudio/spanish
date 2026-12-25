@@ -133,7 +133,7 @@ Mañana me voy a levantar tarde.
 : Tomorrow I'm going to get up late.
 
 Ahora me dedico a estudiar.
-: Right now I devote myself to studying.
+: At the moment what I do is study.
 
 ¿A qué te dedicas?
 : What do you do for a living?
@@ -141,8 +141,8 @@ Ahora me dedico a estudiar.
 Mi madre se dedica a la enfermería.
 : My mother works in nursing.
 
-Mis amigas y yo nos dedicamos al voleibol.
-: My friends and I devote ourselves to volleyball.
+Mis amigas y yo nos dedicamos a estudiar.
+: What my friends and I do is study.
 
 ¿A qué os dedicáis vosotros?
 : What do you do for a living?
