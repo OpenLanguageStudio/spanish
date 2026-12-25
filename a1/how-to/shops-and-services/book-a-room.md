@@ -115,8 +115,11 @@ At the desk, the receptionist asks for a name and a document. The request for th
 
 :::{ol-examples}
 :presenters: karim
-Buenas tardes. Tengo una reserva a nombre de Karim Benali.
-: Good afternoon. I have a booking in the name of Karim Benali.
+Buenas tardes. Tengo una reserva.
+: Good afternoon. I have a booking.
+
+A nombre de Karim Benali.
+: In the name of Karim Benali.
 
 ¿Cuál es la contraseña del wifi?
 : What is the wifi password?
