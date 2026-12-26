@@ -17,7 +17,9 @@ Spanish: *vosotros* is taught as the informal plural, and the audio uses standar
 pronunciation. Where a word or form differs in Latin America and a learner will meet it often,
 a short note names it once (*el coche*, Latin America *el carro*; *vosotros*, Latin America
 *ustedes* for both registers). Where a word is used everywhere, it is preferred over a word only
-Spain uses. Regional slang, regional words for things and regional grammar stay out. Reason: the
+Spain uses. Regional slang, regional words for things and regional grammar stay out. No leísmo, including
+*le* for *usted* as a direct object (*¿Necesita ayuda?*, *Perdone, no entiendo*). *Le* as an
+indirect object stays (*¿Le pongo algo más?*). Reason: the
 course follows the Instituto Cervantes level descriptions, which are based on peninsular
 Spanish, while a learner from anywhere must still be understood.
 
