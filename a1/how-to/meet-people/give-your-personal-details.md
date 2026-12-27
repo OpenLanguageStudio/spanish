@@ -285,7 +285,7 @@ El pasaporte, por favor.
 :class: caution
 
 - *\*Soy veinticinco años.* → **Tengo** veinticinco años: age takes [*tener*](#a1-grammar-verbs-tener-edad-y-estados), not *ser*.
-- *\*Segundo apellido: García* → **Primer** apellido: García: *apellidos* is plural, so a person with one surname writes it under the first.
+- *\*Segundo apellido: García* → **Primer** apellido: García: a single surname goes under *primer apellido*.
 :::
 
 ## Related articles
