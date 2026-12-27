@@ -17,7 +17,7 @@ myst:
 (a1-topics-new-trainers)=
 # New trainers
 
-Valeria needs new trainers for volleyball, and her mother Carolina has come to the sports shop with her. Valeria knows her size and her colour, but the first pair is too small and the price is a shock.
+Valeria needs new trainers for volleyball and her mother Carolina has come to the sports shop with her. Valeria knows her size and her colour, but the first pair is too small and the price is a shock.
 
 :::{audio-examples}
 :track: a1/topics/new-trainers

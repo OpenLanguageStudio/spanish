@@ -21,7 +21,7 @@ A skill that someone has learned is [*saber*](#a1-grammar-verbs-saber-y-conocer)
 
 ## Skills
 
-*Un poco*, *bastante bien* and *muy bien* come after the infinitive: *Sé nadar un poco*. A sport or an instrument that someone plays often needs no *saber*. A sport takes *jugar al* + sport (*Juego al fútbol*), and an instrument takes *tocar* + instrument (*Toco la guitarra*). Languages are on [Talk about learning Spanish](#a1-how-to-talk-about-learning-spanish).
+*Un poco*, *bastante bien* and *muy bien* come after the infinitive: *Sé nadar un poco*. A sport or an instrument that someone plays often needs no *saber*. A sport takes *jugar al* + sport (*Juego al fútbol*) and an instrument takes *tocar* + instrument (*Toco la guitarra*). Languages are on [Talk about learning Spanish](#a1-how-to-talk-about-learning-spanish).
 
 | Phrase | Notes |
 |---|---|
@@ -99,7 +99,7 @@ No toco la guitarra.
 
 ## Saber or poder
 
-*Saber* is for a skill, and *poder* is for what is possible now. *Sé nadar, pero hoy no puedo* means "I can swim, but today I can't": the skill is there, and something stops it today. Declining an invitation is in [Invite someone and reply](#a1-how-to-invite-someone-and-reply): *No puedo, tengo que estudiar* is one line of it.
+*Saber* is for a skill and *poder* is for what is possible now. *Sé nadar, pero hoy no puedo* means "I can swim, but today I can't": the skill is there and something stops it today. Declining an invitation is in [Invite someone and reply](#a1-how-to-invite-someone-and-reply): *No puedo, tengo que estudiar* is one line of it.
 
 :::{note}
 In Latin America, *Puedo nadar* is often heard for a skill too. In Spain, *Sé nadar* is the usual way.
@@ -179,14 +179,14 @@ Sí, mañana puedo.
 - *Sé* + infinitive is a learned skill: *Sé nadar*, *No sé cocinar*. *Un poco*, *bastante bien* and *muy bien* come after it.
 - *Puedo* + infinitive is what is possible now: *Hoy no puedo*.
 - Sports take *jugar al* (*Juego al fútbol*) and instruments take *tocar* (*Toco la guitarra*).
-- *¿Sabes …?* asks a friend about a skill, and *¿Sabe …?* asks someone older or a stranger.
+- *¿Sabes …?* asks a friend about a skill and *¿Sabe …?* asks someone older or a stranger.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Saying *Puedo nadar* for a learned skill: *poder* means it is possible now ([*poder*](#a1-grammar-verbs-verbos-con-infinitivo-poder)), so a skill is **Sé** nadar.
-- Using *jugar* for an instrument: only a game takes *jugar*, so it is **Toco** la guitarra.
+- *\*Puedo nadar* → **Sé** nadar: *poder* means it is possible now ([*poder*](#a1-grammar-verbs-verbos-con-infinitivo-poder)), so a learned skill takes *saber*.
+- *\*Juego la guitarra* → **Toco** la guitarra: only a game takes *jugar*.
 :::
 
 ## Related articles

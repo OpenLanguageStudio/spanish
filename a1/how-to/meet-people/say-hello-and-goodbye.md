@@ -17,7 +17,7 @@ myst:
 
 To say hello and goodbye in Spanish, a speaker picks the greeting that fits the time of day and closes with *hasta luego* or *adiós*. A short question about the other person usually follows the greeting.
 
-Spanish greetings depend on the time of day, and Spain's day runs late. Lunch is usually at about two and dinner at nine or ten. So *buenas tardes* lasts until dinner time, not only until the evening starts.
+Spanish greetings depend on the time of day and Spain's day runs late. Lunch is usually at about two and dinner at nine or ten. So *buenas tardes* lasts until dinner time, not only until the evening starts.
 
 ## Greeting someone
 
@@ -40,7 +40,7 @@ Buenos días, Karim.
 *Hola* and *buenas* fit any hour, so they are safe when the time of day is unclear.
 
 :::{culture-note}
-People who meet socially usually kiss twice (*dos besos*), one on each cheek. This is common between two women and between a man and a woman who have just been introduced. Two men usually shake hands, and so does everyone in a formal setting.
+People who meet socially usually kiss twice (*dos besos*), one on each cheek. This is common between two women and between a man and a woman who have just been introduced. Two men usually shake hands and so does everyone in a formal setting.
 :::
 
 :::{audio-examples}
@@ -191,7 +191,7 @@ Hola, Pablo. ¿Qué tal?
 : Hello, Pablo. How are you?
 
 Muy bien, ¿y tú?
-: Very well, and you?
+: Very well and you?
 
 Buenos días, niños. ¿Cómo estáis?
 : Good morning, children. How are you?
@@ -294,7 +294,7 @@ Buenas noches, mamá. Hasta mañana.
 :::{admonition} Common mistakes
 :class: caution
 
-- Saying *buenas noches* at six in the evening: *buenas tardes* lasts until dinner time in Spain, so it is **Buenas tardes**.
+- *\*Buenas noches.* (at six in the evening) → **Buenas tardes**: *buenas tardes* lasts until dinner time in Spain.
 :::
 
 ## Related articles

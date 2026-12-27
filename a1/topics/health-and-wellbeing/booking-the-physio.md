@@ -67,7 +67,7 @@ patricia: Hasta el jueves. Adiós.
 
 - *¿Dígame?* is how a business answers the phone.
 - *Quería pedir cita* is the polite way to start an appointment request.
-- *¿Le va bien a las cinco y media?* proposes a time, and *Me va bien* accepts it.
+- *¿Le va bien a las cinco y media?* proposes a time and *Me va bien* accepts it.
 - *¿Puede ser más tarde?* asks for another time when the first one does not work.
 
 ## Related articles

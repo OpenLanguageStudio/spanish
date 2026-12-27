@@ -21,7 +21,7 @@ A job after *ser* takes no article: *Soy enfermera*, not *Soy una enfermera*. Th
 
 ## Jobs and workplaces
 
-*Soy* and the job say what someone does. *Trabajo en …* names the place or the company, and *trabajo de …* means "I work as …". Many job words have two forms: *ingeniero* and *ingeniera*, *profesor* and *profesora*. Some have one form for both, such as *periodista*. The [present tense](#a1-grammar-verbs-presente) is used for all of it.
+*Soy* and the job say what someone does. *Trabajo en …* names the place or the company and *trabajo de …* means "I work as …". Many job words have two forms: *ingeniero* and *ingeniera*, *profesor* and *profesora*. Some have one form for both, such as *periodista*. The [present tense](#a1-grammar-verbs-presente) is used for all of it.
 
 | Phrase | Notes |
 |---|---|
@@ -102,7 +102,7 @@ No trabajo en una oficina.
 
 ## Studies
 
-*Estudio* is followed by the field (*estudio informática*) or by *en* and the place (*estudio en la universidad*). *Estoy en la universidad* says the same without the field. *Hago un máster en …* is "I'm doing a master's in …". Many people study and work at the same time, and *Estudio y trabajo* says so.
+*Estudio* is followed by the field (*estudio informática*) or by *en* and the place (*estudio en la universidad*). *Estoy en la universidad* says the same without the field. *Hago un máster en …* is "I'm doing a master's in …". Many people study and work at the same time and *Estudio y trabajo* says so.
 
 | Phrase | Notes |
 |---|---|
@@ -273,15 +273,15 @@ Mucho gusto.
 - A job after *ser* has no article: *Soy ingeniero*, *Soy enfermera*.
 - Job words change for a man or a woman: *enfermero*, *enfermera*. Some stay the same, such as *periodista*.
 - *Trabajo en …* gives the place or company. *Trabajo de …* gives the job done.
-- *Estudio …* gives the field, and *Estoy en la universidad* says where.
+- *Estudio …* gives the field and *Estoy en la universidad* says where.
 - Ask with *¿A qué te dedicas?* among friends and *¿A qué se dedica?* with a stranger.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Adding an article after *ser*: a job takes none. It is **Soy ingeniero**, not *Soy un ingeniero*.
-- Using the man's form for a woman: the job word agrees with the person. A woman says **Soy enfermera**, not *Soy enfermero*.
+- *\*Soy un ingeniero* → Soy **ingeniero**: a job takes no article.
+- *\*Soy enfermero* (said by a woman) → Soy **enfermera**: the job word agrees with the person.
 :::
 
 ## Related articles

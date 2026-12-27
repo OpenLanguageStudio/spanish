@@ -30,7 +30,7 @@ small-words/index
 :link: sounds-and-spelling/index
 :link-type: doc
 
-The letters and their sounds, and where the written accent goes.
+The letters and their sounds and where the written accent goes.
 :::
 
 :::{grid-item-card} Nouns & articles

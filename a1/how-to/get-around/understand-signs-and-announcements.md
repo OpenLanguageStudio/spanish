@@ -15,9 +15,9 @@ myst:
 (a1-how-to-understand-signs-and-announcements)=
 # Understand signs and announcements
 
-To understand signs in Spanish, a short list of fixed words is enough. Loudspeaker announcements use the same kind of words, and they repeat the key facts: where, when and which platform.
+To understand signs in Spanish, a short list of fixed words is enough. Loudspeaker announcements use the same kind of words and they repeat the key facts: where, when and which platform.
 
-A sign is one or two words, and the same ones appear on doors, in stations and in shops. An announcement is read slowly and in a fixed order. The listener needs only the place, the time and the number.
+A sign is one or two words and the same ones appear on doors, in stations and in shops. An announcement is read slowly and in a fixed order. The listener needs only the place, the time and the number.
 
 ## Signs
 
@@ -111,7 +111,7 @@ Aquí pone «Cerrado».
 
 ## Announcements
 
-Announcements follow a fixed order, so a few words are enough to follow them. The metro says *Próxima estación* with the name, and *Correspondencia con línea …* when a change is possible. The station says which train leaves from which track: *El tren con destino … sale de la vía …*. For a delay it adds *con un retraso de diez minutos*. The tickets and platforms are in [Buy a ticket](#a1-how-to-buy-a-ticket), and the metro itself in [Use the metro and buses](#a1-how-to-use-the-metro-and-buses). Times are said in words, as in [Tell the time](#a1-how-to-tell-the-time).
+Announcements follow a fixed order, so a few words are enough to follow them. The metro says *Próxima estación* with the name and *Correspondencia con línea …* when a change is possible. The station says which train leaves from which track: *El tren con destino … sale de la vía …*. For a delay it adds *con un retraso de diez minutos*. The tickets and platforms are in [Buy a ticket](#a1-how-to-buy-a-ticket) and the metro itself in [Use the metro and buses](#a1-how-to-use-the-metro-and-buses). Times are said in words, as in [Tell the time](#a1-how-to-tell-the-time).
 
 In a shop, *Atención, por favor* and *Señores clientes* start an announcement. *Les informamos que …* ("we inform you that …") is a fixed phrase, for understanding only.
 

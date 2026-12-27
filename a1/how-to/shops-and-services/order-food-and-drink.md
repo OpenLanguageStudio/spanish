@@ -15,7 +15,7 @@ myst:
 (a1-how-to-order-food-and-drink)=
 # Order food and drink
 
-To order food in Spanish, in a bar or a restaurant, a few short phrases are enough. *¿Me pone un café?* ("Can I have a coffee?") is what people really say, and *por favor* makes any order polite.
+To order food in Spanish, in a bar or a restaurant, a few short phrases are enough. *¿Me pone un café?* ("Can I have a coffee?") is what people really say and *por favor* makes any order polite.
 
 The order is short and direct in a Spanish bar. *¿Me pone …?* means literally "Will you put me …?". The staff ask most of the other questions, so ordering is mostly answering them. Bar staff use *usted* with strangers and *tú* with young people and regulars.
 
@@ -41,7 +41,7 @@ Asking for the bill at the end is taught in [Pay the bill](#a1-how-to-pay-the-bi
 | {stack}`agua con gas / sin gas \| sparkling water / still water` | *sin gas* is "without gas" |
 
 :::{note}
-*Quiero …* is not rude in Spain. It is the direct way to order, and *por favor* softens it. *¿Me pone …?* and *Quería …* are the more polite choices.
+*Quiero …* is not rude in Spain. It is the direct way to order and *por favor* softens it. *¿Me pone …?* and *Quería …* are the more polite choices.
 :::
 
 :::{note}
@@ -196,7 +196,7 @@ Quería una ensalada sin queso, por favor.
 
 ## Staff questions
 
-Each staff question has an *usted* form and a *tú* form. Only the verb ending changes, and the word *le* becomes *te*. *¿Qué le pongo?* ("What can I get you?", literally "What do I put for you?") is the one heard most. [Choose between tú and usted](#a1-how-to-choose-between-tu-and-usted) says which to use.
+Each staff question has an *usted* form and a *tú* form. Only the verb ending changes and the word *le* becomes *te*. *¿Qué le pongo?* ("What can I get you?", literally "What do I put for you?") is the one heard most. [Choose between tú and usted](#a1-how-to-choose-between-tu-and-usted) says which to use.
 
 | Phrase | Notes |
 |---|---|
@@ -238,7 +238,7 @@ Each staff question has an *usted* form and a *tú* form. Only the verb ending c
 :::::
 
 :::{culture-note}
-In many Spanish bars people order at the bar and pay at the end. In some cities a small free tapa comes with a drink. This is rarer in Madrid, and it changes from bar to bar.
+In many Spanish bars people order at the bar and pay at the end. In some cities a small free tapa comes with a drink. This is rarer in Madrid and it changes from bar to bar.
 :::
 
 :::{audio-examples}
@@ -316,7 +316,7 @@ Son tres euros con diez.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using the wrong article for a drink: *caña* takes *una*, so it is *una caña*, not *un caña*. The article follows the noun (learn more in [Definite and indefinite articles](#a1-grammar-nouns-and-articles-articulos)).
+- *\*Un caña* → **Una** caña: *caña* is feminine, so the article is *una* (learn more in [Definite and indefinite articles](#a1-grammar-nouns-and-articles-articulos)).
 :::
 
 ## Related articles

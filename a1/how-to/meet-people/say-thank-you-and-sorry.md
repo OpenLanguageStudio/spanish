@@ -21,7 +21,7 @@ A few short words do most of the work in everyday politeness. The same words als
 
 ## Thanking
 
-*Gracias* works everywhere. *Muchas gracias* and *mil gracias* ("a thousand thanks") are warmer. The usual answer is *De nada*, and *No hay de qué* is a little more formal. *Por* names what the thanks is for: *gracias por venir*.
+*Gracias* works everywhere. *Muchas gracias* and *mil gracias* ("a thousand thanks") are warmer. The usual answer is *De nada* and *No hay de qué* is a little more formal. *Por* names what the thanks is for: *gracias por venir*.
 
 | Phrase | Notes |
 |---|---|
@@ -183,7 +183,7 @@ Tranquila, mamá. No pasa nada.
 
 Four short words attract attention or clear a way. *Perdone* and *perdona* come from the verb *perdonar*. *Disculpe* and *disculpa* are a little more formal. *Oiga* and *oye* call someone. All of these are fixed forms here, used as whole words. *Perdone*, *disculpe* and *oiga* go with *usted*. *Perdona*, *disculpa* and *oye* go with *tú*. [Choose between tú and usted](#a1-how-to-choose-between-tu-and-usted) covers the choice.
 
-*Oiga* can sound abrupt alone, so it is softer after *perdone*. *Con permiso* asks to get past someone, and it works for everyone.
+*Oiga* can sound abrupt alone, so it is softer after *perdone*. *Con permiso* asks to get past someone and it works for everyone.
 
 | Phrase | Notes |
 |---|---|
@@ -295,8 +295,8 @@ Con permiso, ¿puedo pasar?
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *lo siento* for every small bump, as English uses "sorry": the phrase carries real regret, so for a bump it is **Perdón**.
-- Answering an apology with *De nada*: *de nada* only answers thanks, so the answer to *Perdón* is **No pasa nada**.
+- *\*Lo siento.* (after a small bump) → **Perdón**: *lo siento* carries real regret.
+- *\*De nada.* (to *Perdón*) → **No pasa nada**: *de nada* only answers thanks.
 :::
 
 ## Related articles

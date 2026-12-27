@@ -17,11 +17,11 @@ myst:
 
 To describe where you live in Spanish, the speaker names the kind of home, lists the rooms and then says where it is. Most people in Madrid live in a *piso*, a flat in a building.
 
-Rooms are listed with *hay* or *tiene*, and the place is given with *estar*. [*Hay* or *está*](#a1-grammar-sentences-hay-hay-o-esta) explains the difference, and [*estar*](#a1-grammar-verbs-ser-y-estar-estar) covers the place. The words for rooms and furniture are in [Home](#a1-topics-home-1).
+Rooms are listed with *hay* or *tiene* and the place is given with *estar*. [*Hay* or *está*](#a1-grammar-sentences-hay-hay-o-esta) explains the difference and [*estar*](#a1-grammar-verbs-ser-y-estar-estar) covers the place. The words for rooms and furniture are in [Home](#a1-topics-home-1).
 
 ## The flat
 
-*Vivo en …* names the kind of home: *un piso*, *una casa*, *un piso compartido* ("a shared flat"). *Tiene …* gives the size, and *hay* lists the rooms. An {term}`adjective` agrees with the home: *pequeño* and *pequeña*, *bonito* and *bonita*, *luminoso* and *luminosa*. *Grande* has one form for both. [Adjectives](#a1-grammar-nouns-and-articles-adjetivos) covers the agreement. In a block of flats, *Vivo en el tercero* means "I live on the third floor", with no noun. The numbers for floors and rooms are in [Count and give numbers](#a1-how-to-count-and-give-numbers).
+*Vivo en …* names the kind of home: *un piso*, *una casa*, *un piso compartido* ("a shared flat"). *Tiene …* gives the size and *hay* lists the rooms. An {term}`adjective` agrees with the home: *pequeño* and *pequeña*, *bonito* and *bonita*, *luminoso* and *luminosa*. *Grande* has one form for both. [Adjectives](#a1-grammar-nouns-and-articles-adjetivos) covers the agreement. In a block of flats, *Vivo en el tercero* means "I live on the third floor", with no noun. The numbers for floors and rooms are in [Count and give numbers](#a1-how-to-count-and-give-numbers).
 
 | Phrase | Notes |
 |---|---|
@@ -109,7 +109,7 @@ El baño es muy pequeño.
 
 ## The neighbourhood
 
-A *barrio* is a neighbourhood. *Está en …* gives its place in the city (*Está en el centro*, *Está en Vallecas*). *En mi barrio hay …* lists what is there. *Cerca de* means "near", *lejos de* means "far from" and *al lado de* means "next to". They are chunks here, and [Prepositions of place](#a1-vocabulary-prepositions-of-place-1) has more. *De* and *el* join: *cerca del metro*, not *cerca de el metro*. For a street or a stop, [Ask for and give directions](#a1-how-to-ask-for-and-give-directions) has the phrases.
+A *barrio* is a neighbourhood. *Está en …* gives its place in the city (*Está en el centro*, *Está en Vallecas*). *En mi barrio hay …* lists what is there. *Cerca de* means "near", *lejos de* means "far from" and *al lado de* means "next to". They are chunks here and [Prepositions of place](#a1-vocabulary-prepositions-of-place-1) has more. *De* and *el* join: *cerca del metro*, not *cerca de el metro*. For a street or a stop, [Ask for and give directions](#a1-how-to-ask-for-and-give-directions) has the phrases.
 
 | Phrase | Notes |
 |---|---|
@@ -200,8 +200,8 @@ El estadio del Rayo está en Vallecas.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *ser* for a place: where something is takes [*estar*](#a1-grammar-verbs-ser-y-estar-estar). It is **Mi piso está en el centro**, not *Mi piso es en el centro*.
-- Putting *el* after *hay*: *hay* introduces something new, so it takes *un* or *una*. It is **Hay un salón**, not *Hay el salón*.
+- *\*Mi piso es en el centro* → Mi piso **está** en el centro: where something is takes [*estar*](#a1-grammar-verbs-ser-y-estar-estar).
+- *\*Hay el salón* → Hay **un** salón: *hay* introduces something new, so it takes *un* or *una*.
 :::
 
 ## Related articles

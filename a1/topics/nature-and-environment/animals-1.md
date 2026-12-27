@@ -59,7 +59,7 @@ myst:
 :tags: animals, nature
 
 Soy fisioterapeuta y los animales me gustan mucho.
-: I'm a physiotherapist, and I like animals a lot.
+: I'm a physiotherapist and I like animals a lot.
 
 Los domingos voy a la Sierra de Guadarrama con mi amigo Karim.
 : On Sundays I go to the Sierra de Guadarrama with my friend Karim.

@@ -199,12 +199,12 @@ Soy traductor jurado.
 (a1-grammar-small-words-pronombres-personales-sin-pronombre)=
 ## Leaving the pronoun out
 
-The verb ending shows the person, so Spanish drops the subject pronoun unless it is needed. *Trabajo en un hospital* needs no *yo*, because *-o* already says "I". The pronoun stays to set one person against another or to point to who does something, and *usted* is often kept to sound polite. For example,
+The verb ending shows the person, so Spanish drops the subject pronoun unless it is needed. *Trabajo en un hospital* needs no *yo*, because *-o* already says "I". The pronoun stays to set one person against another or to point to who does something and *usted* is often kept to sound polite. For example,
 
 :::{ol-examples}
 :presenters: sarah
 Soy médica, ¿y {pronoun}`tú`?
-: I'm a doctor, and you?
+: I'm a doctor and you?
 
 {pronoun}`Yo` trabajo y {pronoun}`él` estudia.
 : I work and he studies.
@@ -232,10 +232,10 @@ Hablo alemán y español.
 : I speak German and Spanish.
 
 Soy de Berlín, ¿y tú?
-: I'm from Berlin, and you?
+: I'm from Berlin and you?
 
 Soy médica, ¿y tú?
-: I'm a doctor, and you?
+: I'm a doctor and you?
 
 ¿Vives en Madrid?
 : Do you live in Madrid?
@@ -288,8 +288,8 @@ Hoy estoy en casa.
 :::{admonition} Common mistakes
 :class: caution
 
-- A pronoun in every sentence: it is not wrong, but it sounds heavy and insistent, because the ending already says "I". *Yo me llamo Sarah. Yo soy alemana. Yo vivo en Madrid.* sounds better as **Me llamo** Sarah. **Soy** alemana. **Vivo** en Madrid.
-- There is no pronoun for "it": *\*Él es caro.* said of a coffee → **Es** caro.
+- *\*Yo me llamo Sarah. Yo soy alemana. Yo vivo en Madrid.* → **Me llamo** Sarah. **Soy** alemana. **Vivo** en Madrid: a pronoun in every sentence sounds heavy because the ending already says "I".
+- *\*Él es caro.* said of a coffee → **Es** caro: Spanish has no pronoun for "it".
 :::
 
 ## Related articles

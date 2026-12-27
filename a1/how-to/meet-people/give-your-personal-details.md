@@ -275,7 +275,7 @@ El pasaporte, por favor.
 :class: note
 
 - Age takes *tener*: *Tengo treinta y tres años*.
-- Phone numbers come in short groups, and an email address uses *arroba* and *punto*.
+- Phone numbers come in short groups and an email address uses *arroba* and *punto*.
 - Desk staff ask *¿Cuál es su …?*. A friend asks *¿Cuál es tu …?*.
 - *Nací en …* (a place) and *Nací el …* (a date) are fixed phrases for the place and date of birth.
 - A form asks for *apellidos*, two surnames. A person with one surname writes it under *primer apellido*.
@@ -284,8 +284,8 @@ El pasaporte, por favor.
 :::{admonition} Common mistakes
 :class: caution
 
-- Giving age with *ser*, as English does with "I am": age takes [*tener*](#a1-grammar-verbs-tener-edad-y-estados), so it is **Tengo** veinticinco años.
-- Writing one surname where the form asks for two: *apellidos* is plural, so a person with one surname writes it under **primer apellido**.
+- *\*Soy veinticinco años.* → **Tengo** veinticinco años: age takes [*tener*](#a1-grammar-verbs-tener-edad-y-estados), not *ser*.
+- *\*Segundo apellido: García* → **Primer** apellido: García: *apellidos* is plural, so a person with one surname writes it under the first.
 :::
 
 ## Related articles

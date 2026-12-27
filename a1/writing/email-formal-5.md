@@ -17,7 +17,7 @@ myst:
 
 A *correo al colegio* ("email to the school") in Spanish explains why a child misses class. It can also tell families what is going to happen. Both texts are short and use a few fixed phrases.
 
-Spanish schools write to families often. Families write to the class tutor, *el tutor* or *la tutora* (the teacher in charge of a class), when a child misses school. The email uses the [formal email frame](#a1-writing-email-formal-1). A parent writes to the tutor with *usted*. A teacher writes to all the families with *ustedes* or with plain statements. [*Ir a* + infinitive](#a1-grammar-verbs-verbos-con-infinitivo-ir-a) says what is going to happen, and [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que) says what people have to do.
+Spanish schools write to families often. Families write to the class tutor, *el tutor* or *la tutora* (the teacher in charge of a class), when a child misses school. The email uses the [formal email frame](#a1-writing-email-formal-1). A parent writes to the tutor with *usted*. A teacher writes to all the families with *ustedes* or with plain statements. [*Ir a* + infinitive](#a1-grammar-verbs-verbos-con-infinitivo-ir-a) says what is going to happen and [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que) says what people have to do.
 
 ## Building blocks
 
@@ -74,7 +74,7 @@ Carolina Mendoza
 Patricia teaches five- and six-year-olds in Puente de Vallecas. She writes to all the families about a trip to the zoo.
 :::
 
-*Vamos a ir al zoo* is a plan. *Tienen que llevar* and *hay que pagar* say what the families must do. The times are in words, and the price is clear, so there are few questions.
+*Vamos a ir al zoo* is a plan. *Tienen que llevar* and *hay que pagar* say what the families must do. The times are in words and the price is clear, so there are few questions.
 
 :::{audio-examples}
 :track: a1/writing/email-formal-5-trip
@@ -114,15 +114,15 @@ Patricia Rojas, tutora de primero B
 
 - To the tutor, give the day, the reason and the time the child is back.
 - *Estimadas familias:* greets a group of families.
-- *Vamos a …* says what is going to happen, and *tienen que …* says what to do.
+- *Vamos a …* says what is going to happen and *tienen que …* says what to do.
 - Use *usted* to the tutor, from the greeting to the close.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Ir a* without *a*: a plan needs [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a) before the infinitive. *Vamos ir al zoo* → *Vamos a ir al zoo*
-- *Tener que* without *que*: [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que) always keeps *que*. *Tienen llevar una gorra* → *Tienen que llevar una gorra*
+- *\*Vamos ir al zoo* → Vamos **a** ir al zoo: a plan needs [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a) before the infinitive.
+- *\*Tienen llevar una gorra* → Tienen **que** llevar una gorra: [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que) always keeps *que*.
 :::
 
 ## Related articles

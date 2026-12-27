@@ -23,7 +23,7 @@ An office call is polite and follows a pattern: a greeting, a name, the reason a
 
 An office or a clinic answers with *¿Dígame?* or *¿Diga?*. *¿Dígame?* means "tell me" and *¿Diga?* means "say". Both are fixed forms, heard from staff and older people. The caller gives a name with *Buenos días, soy …* and the reason with *Llamo por …*. *Llamo por una cita* means "I'm calling about an appointment". It is a fixed phrase here. To ask for a person, *¿Está …, por favor?* is enough.
 
-The other side asks short questions. *¿De parte de quién?* asks who is calling, and the answer is *Soy …*. *Un momento* and *Ahora se pone* mean that the person comes to the phone. *No está. ¿Quiere dejar un mensaje?* offers to take a message. *Se ha equivocado* means "wrong number". These four phrases are for understanding only. If a word is lost, [Say you don't understand](#a1-how-to-say-you-dont-understand) has the phrases to ask again.
+The other side asks short questions. *¿De parte de quién?* asks who is calling and the answer is *Soy …*. *Un momento* and *Ahora se pone* mean that the person comes to the phone. *No está. ¿Quiere dejar un mensaje?* offers to take a message. *Se ha equivocado* means "wrong number". These four phrases are for understanding only. If a word is lost, [Say you don't understand](#a1-how-to-say-you-dont-understand) has the phrases to ask again.
 
 | Phrase | Notes |
 |---|---|
@@ -96,7 +96,7 @@ Muchas gracias, adiós.
 
 ## Calling a friend
 
-A friend or a family member answers with a plain *¿Sí?* or by name, and the caller says *Hola, soy …*. A short *¿Qué tal?* follows, and *¿Tienes un momento?* checks that it is a good time. The end of the call is warm: *Te llamo luego* ("I'll call you later") and *Un beso, adiós* ("a kiss, bye"). Both are fixed phrases here, and *un beso* is for family and close friends.
+A friend or a family member answers with a plain *¿Sí?* or by name and the caller says *Hola, soy …*. A short *¿Qué tal?* follows and *¿Tienes un momento?* checks that it is a good time. The end of the call is warm: *Te llamo luego* ("I'll call you later") and *Un beso, adiós* ("a kiss, bye"). Both are fixed phrases here and *un beso* is for family and close friends.
 
 | Phrase | Notes |
 |---|---|
@@ -184,7 +184,7 @@ Hasta luego, Pablo.
 :::{admonition} Key points
 :class: note
 
-- The person who answers says *¿Sí?*, or *¿Dígame?* / *¿Diga?* in an office. The caller says *Buenos días, soy …* or *Hola, soy …*.
+- The person who answers says *¿Sí?* or *¿Dígame?* / *¿Diga?* in an office. The caller says *Buenos días, soy …* or *Hola, soy …*.
 - *Llamo por …* gives the reason. *¿Está …, por favor?* asks for a person.
 - Understand *¿De parte de quién?*, *Un momento* and *No está. ¿Quiere dejar un mensaje?*.
 - End an office call with *Gracias, adiós*. End a call to a friend with *Te llamo luego* or *Un beso, adiós*.
@@ -193,8 +193,8 @@ Hasta luego, Pablo.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *Me llamo* with someone who already knows the caller: to a friend it is **Hola, soy Lucía**, not *Me llamo Lucía*.
-- Translating "It's Lucía" word for word: the caller says **Soy Lucía**, not *Es Lucía*.
+- *\*Hola, me llamo Lucía.* → Hola, **soy** Lucía: to a friend who already knows the caller, *soy* is the phone phrase.
+- *\*Es Lucía.* → **Soy** Lucía: the caller names themselves with *soy*, not *es*.
 :::
 
 ## Related articles

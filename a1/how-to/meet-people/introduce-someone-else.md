@@ -130,7 +130,7 @@ Esta es Lucía. Es periodista.
 
 ## Replying to an introduction
 
-Among friends the reply is short: *Hola, ¿qué tal?* [Introduce yourself](#a1-how-to-introduce-yourself) covers *encantado*, *encantada* and *mucho gusto*, which fit here too. *¿Conoces a …?* is a question to understand. It asks whether two people already know each other, and the *a* is the personal *a* again.
+Among friends the reply is short: *Hola, ¿qué tal?* [Introduce yourself](#a1-how-to-introduce-yourself) covers *encantado*, *encantada* and *mucho gusto*, which fit here too. *¿Conoces a …?* is a question to understand. It asks whether two people already know each other and the *a* is the personal *a* again.
 
 | Phrase | Notes |
 |---|---|
@@ -213,8 +213,8 @@ Mamá, te presento a Nicolás.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *este* for a woman: the word agrees with the person, so it is **Esta** es María.
-- Leaving out the *a* after *presento*: the [personal *a*](#a1-grammar-verbs-saber-y-conocer-a-personal) stays before a person, so it is **Te presento a** Ana.
+- *\*Este es María.* → **Esta** es María: the word agrees with the person.
+- *\*Te presento Ana.* → Te presento **a** Ana: the [personal *a*](#a1-grammar-verbs-saber-y-conocer-a-personal) stays before a person.
 :::
 
 ## Related articles

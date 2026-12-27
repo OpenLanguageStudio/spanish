@@ -17,7 +17,7 @@ myst:
 
 Shopping in Spanish is a short exchange at a market stall or a small shop: what, how much, the price, how to pay. *¿Tiene tomates?* ("Do you have tomatoes?") starts most of it.
 
-The staff ask the questions in a fixed order too. *¿Qué desea?* comes first, and *¿Algo más?* follows each item. Shopkeepers say *usted* to strangers and *tú* to regulars, so the page has two forms where it matters.
+The staff ask the questions in a fixed order too. *¿Qué desea?* comes first and *¿Algo más?* follows each item. Shopkeepers say *usted* to strangers and *tú* to regulars, so the page has two forms for each question.
 
 ## Asking for things
 
@@ -279,8 +279,8 @@ Gracias. Adiós.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *cuesta* with several things: the verb agrees with the thing, so it is *¿Cuánto **cuestan** las manzanas?*.
-- Leaving *euros* without an *s* after *dos* or more: it is *dos **euros***, not **dos euro**.
+- *\*¿Cuánto cuesta las manzanas?* → ¿Cuánto **cuestan** las manzanas?: the verb agrees with the thing.
+- *\*dos euro* → dos **euros**: after *dos* the noun is plural.
 :::
 
 ## Related articles

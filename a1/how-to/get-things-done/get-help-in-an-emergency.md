@@ -17,11 +17,11 @@ myst:
 
 To get help in an emergency in Spanish, the first words are short: *¡Socorro!*, *¡Ayuda!* and *Necesito un médico*. After that come two facts: what happened and where.
 
-112 is the emergency number in Spain and in the rest of the EU. It is said *ciento doce* aloud, and the call is usually free from any phone. The operator asks what happened and where the caller is. Short answers are enough, and the operator stays on the line.
+112 is the emergency number in Spain and in the rest of the EU. It is said *ciento doce* aloud and the call is usually free from any phone. The operator asks what happened and where the caller is. Short answers are enough and the operator stays on the line.
 
 ## Calling for help
 
-*¡Socorro!* and *¡Ayuda!* call people nearby. *¡Llame al 112!* ("Call 112!") and *¡Llamen a una ambulancia!* ("Call an ambulance!") are fixed forms here, said to one person and to several people. *Necesito …* names what is needed, and *Hay …* names what is there. *Me han robado …* means "someone has stolen my …". It is a fixed phrase here. The same phrases work when the call is on the phone: [Make a phone call](#a1-how-to-make-a-phone-call).
+*¡Socorro!* and *¡Ayuda!* call people nearby. *¡Llame al 112!* ("Call 112!") and *¡Llamen a una ambulancia!* ("Call an ambulance!") are fixed forms here, said to one person and to several people. *Necesito …* names what is needed and *Hay …* names what is there. *Me han robado …* means "someone has stolen my …". It is a fixed phrase here. The same phrases work when the call is on the phone: [Make a phone call](#a1-how-to-make-a-phone-call).
 
 | Phrase | Notes |
 |---|---|

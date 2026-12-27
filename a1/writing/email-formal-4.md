@@ -129,8 +129,8 @@ Miguel Fernández
 :::{admonition} Common mistakes
 :class: caution
 
-- A capital letter on the month: months are written in [small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas). *del 2 al 5 de Mayo* → *del 2 al 5 de mayo*
-- American date order: [the date](#a1-how-to-say-the-date) puts the day first, then *de* and the month. *mayo 2* → *2 de mayo*
+- *\*del 2 al 5 de Mayo* → del 2 al 5 de **mayo**: months are written in [small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas).
+- *\*mayo 2* → **2 de mayo**: [the date](#a1-how-to-say-the-date) puts the day first, then *de* and the month.
 :::
 
 ## Related articles

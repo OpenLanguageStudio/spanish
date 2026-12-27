@@ -62,8 +62,8 @@ myst:
 Me llamo Karim y me gusta cocinar.
 : My name is Karim and I like cooking.
 
-Vivo en Lavapiés, y mi cocina es pequeña pero muy práctica.
-: I live in Lavapiés, and my kitchen is small but very practical.
+Vivo en Lavapiés y mi cocina es pequeña pero muy práctica.
+: I live in Lavapiés and my kitchen is small but very practical.
 
 Hoy cocino harira para mis amigos.
 : Today I am cooking harira for my friends.
@@ -74,8 +74,8 @@ La harira es una sopa marroquí.
 Mi mujer, Amal, prepara el pan en casa.
 : My wife, Amal, makes the bread at home.
 
-Yo preparo la sopa, y ella prepara el té.
-: I make the soup, and she makes the tea.
+Yo preparo la sopa y ella prepara el té.
+: I make the soup and she makes the tea.
 
 Preparo la harira en una olla grande.
 : I make the harira in a big pot.
@@ -185,8 +185,8 @@ Para la sopa pongo una cuchara.
 Las cucharas de madera son para cocinar.
 : Wooden spoons are for cooking.
 
-Las servilletas son de tela, y mi mujer lava las servilletas a mano.
-: The napkins are cloth, and my wife washes the napkins by hand.
+Las servilletas son de tela y mi mujer lava las servilletas a mano.
+: The napkins are cloth and my wife washes the napkins by hand.
 
 En casa tenemos muchas servilletas de papel.
 : At home we have lots of paper napkins.

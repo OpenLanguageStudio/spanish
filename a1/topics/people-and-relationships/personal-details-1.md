@@ -78,8 +78,8 @@ Los nombres de mis clientes son de muchos países.
 En España todos tenemos dos apellidos.
 : In Spain we all have two surnames.
 
-El primer apellido es el del padre, y el segundo es el de la madre.
-: The first surname is the father's, and the second is the mother's.
+El primer apellido es el del padre y el segundo es el de la madre.
+: The first surname is the father's and the second is the mother's.
 
 Hay muchos apellidos árabes en mi oficina.
 : There are many Arabic surnames in my office.

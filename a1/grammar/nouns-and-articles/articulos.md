@@ -121,7 +121,7 @@ El lunes trabajo en el centro de salud.
 :::{subtitle} a, an & some
 :::
 
-The {term}`indefinite article` introduces something new, or something not named before, as in *Tengo un hermano*. *Unos* and *unas* mean "some". The four forms follow the same pattern as the definite article.
+The {term}`indefinite article` introduces something new or something not named before, as in *Tengo un hermano*. *Unos* and *unas* mean "some". The four forms follow the same pattern as the definite article.
 
 | | Singular | Plural |
 |---|---|---|
@@ -192,7 +192,7 @@ Tengo unos libros en casa.
 :::{subtitle} to the & of the
 :::
 
-Two small words join with *el* into one, a {term}`contraction`: *a* + *el* = *al*, and *de* + *el* = *del*. For example,
+Two small words join with *el* into one, a {term}`contraction`: *a* + *el* = *al* and *de* + *el* = *del*. For example,
 
 :::{ol-examples}
 :presenters: valeria
@@ -274,7 +274,7 @@ Voy al parque con mi madre.
 :::{subtitle} Mr & Mrs
 :::
 
-Talking about someone takes the article, and talking to someone does not. For example,
+Talking about someone takes the article and talking to someone does not. For example,
 
 :::{ol-examples}
 :presenters: sarah
@@ -295,15 +295,16 @@ La señora Rojas está en la consulta.
 
 - The {term}`definite article` is *el*, *la*, *los*, *las*. The {term}`indefinite article` is *un*, *una*, *unos*, *unas*.
 - The article agrees with the gender and number of its noun.
-- *a* + *el* = *al*, and *de* + *el* = *del*. No other article joins, and *él* never does.
-- Talking about *el señor García* takes the article, and talking to *señor García* does not.
+- *a* + *el* = *al* and *de* + *el* = *del*. No other article joins and *él* never does.
+- Talking about *el señor García* takes the article and talking to *señor García* does not.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Writing the two words apart before *el*: the contraction is compulsory. *Voy a el cine* is wrong: Voy **al** cine. *Salgo de el instituto* is wrong: Salgo **del** instituto.
-- Using the article when speaking to someone: it belongs to talking about the person. *Hola, la señora Rojas* is wrong: Hola, señora Rojas.
+- *\*Voy a el cine.* → Voy **al** cine: the contraction is compulsory.
+- *\*Salgo de el instituto.* → Salgo **del** instituto: the contraction is compulsory.
+- *\*Hola, la señora Rojas.* → Hola, señora Rojas: the article belongs to talking about the person, not to them.
 :::
 
 ## Related articles

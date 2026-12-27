@@ -15,13 +15,13 @@ myst:
 (a1-how-to-suggest-something-to-do)=
 # Suggest something to do
 
-To suggest something to do in Spanish, ask a short question: *¿Vamos al cine?* or *¿Te apetece un café?*. A friend answers *Vale*, and *¿Quedamos?* fixes the meeting.
+To suggest something to do in Spanish, ask a short question: *¿Vamos al cine?* or *¿Te apetece un café?*. A friend answers *Vale* and *¿Quedamos?* fixes the meeting.
 
-A suggestion in Spanish is a question, and a meeting is fixed with *quedar* ("to meet, to arrange to meet"). The verb *ir* in *¿Vamos …?* is in [*ir*](#a1-grammar-verbs-verbos-irregulares-ir). The plan itself is in [Talk about your plans](#a1-how-to-talk-about-your-plans), and the clock times are in [Tell the time](#a1-how-to-tell-the-time).
+A suggestion in Spanish is a question and a meeting is fixed with *quedar* ("to meet, to arrange to meet"). The verb *ir* in *¿Vamos …?* is in [*ir*](#a1-grammar-verbs-verbos-irregulares-ir). The plan itself is in [Talk about your plans](#a1-how-to-talk-about-your-plans) and the clock times are in [Tell the time](#a1-how-to-tell-the-time).
 
 ## Suggesting
 
-*¿Te apetece …?* means "Do you feel like …?". It is followed by a noun (*un café*) or an {term}`infinitive` (*jugar al baloncesto*). The polite form is *¿Le apetece …?*, and the plural is *¿Os apetece …?* for friends or *¿Les apetece …?* for strangers. Declining a suggestion is in [Invite someone and reply](#a1-how-to-invite-someone-and-reply).
+*¿Te apetece …?* means "Do you feel like …?". It is followed by a noun (*un café*) or an {term}`infinitive` (*jugar al baloncesto*). The polite form is *¿Le apetece …?* and the plural is *¿Os apetece …?* for friends or *¿Les apetece …?* for strangers. Declining a suggestion is in [Invite someone and reply](#a1-how-to-invite-someone-and-reply).
 
 :::{note}
 Latin America often says *¿Tienes ganas de …?* for *¿Te apetece …?*.
@@ -225,8 +225,8 @@ Hasta el sábado.
 :class: note
 
 - A suggestion is a question: *¿Vamos al cine?*, *¿Por qué no vamos a …?*, *¿Te apetece …?*.
-- *¿Le apetece …?* is polite, and *¿Os apetece …?* is for friends in the plural.
-- *Vale* is the common yes in Spain, and *de acuerdo* works everywhere.
+- *¿Le apetece …?* is polite and *¿Os apetece …?* is for friends in the plural.
+- *Vale* is the common yes in Spain and *de acuerdo* works everywhere.
 - *Mejor el sábado* offers another day.
 - *Quedar* fixes the meeting: *¿A qué hora quedamos?*, *¿Dónde quedamos?*, *Quedamos a las … en …*.
 :::

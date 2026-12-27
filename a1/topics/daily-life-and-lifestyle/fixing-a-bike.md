@@ -17,7 +17,7 @@ myst:
 (a1-topics-fixing-a-bike)=
 # Fixing a bike
 
-Valeria's bike has a flat tyre, and she has volleyball training this afternoon. She asks Miguel for help, and he says what he can and cannot do today.
+Valeria's bike has a flat tyre and she has volleyball training this afternoon. She asks Miguel for help and he says what he can and cannot do today.
 
 :::{audio-examples}
 :track: a1/topics/fixing-a-bike

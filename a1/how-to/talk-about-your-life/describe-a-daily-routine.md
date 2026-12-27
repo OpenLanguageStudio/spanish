@@ -17,7 +17,7 @@ myst:
 
 A daily routine in Spanish is told in order, with times and a few words for how often. Many of its verbs, such as *me levanto* ("I get up"), are reflexive.
 
-A routine uses [reflexive verbs](#a1-grammar-verbs-verbos-reflexivos) such as *me levanto*, *me ducho* and *me acuesto*. The *me* is part of the verb and stays before it. Times use *a las …*, and the words for how often go before the verb.
+A routine uses [reflexive verbs](#a1-grammar-verbs-verbos-reflexivos) such as *me levanto*, *me ducho* and *me acuesto*. The *me* is part of the verb and stays before it. Times use *a las …* and the words for how often go before the verb.
 
 ## The day
 
@@ -215,7 +215,7 @@ Siempre me acuesto tarde.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *me* in a reflexive verb: the verb needs its *me*. It is **Me levanto a las siete**, not *Levanto a las siete*.
+- *\*Levanto a las siete* → **Me** levanto a las siete: a reflexive verb keeps its *me*.
 :::
 
 ## Related articles

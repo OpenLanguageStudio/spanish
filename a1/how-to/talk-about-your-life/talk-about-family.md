@@ -21,7 +21,7 @@ A family is described with [*tener*](#a1-grammar-verbs-tener) (*Tengo dos hijos*
 
 ## Family members
 
-*Mi* and *tu* are the same for a man and a woman (*mi padre*, *mi madre*) and add *s* for several people (*mis padres*). *Nuestro* and *nuestra* ("our") change like most describing words: *nuestra familia*. *Hermano* means "brother", and *hermanos* can also mean "brothers and sisters". *Hijos* works the same way: "children" as well as "sons". What someone looks like is in [Describe people](#a1-how-to-describe-people).
+*Mi* and *tu* are the same for a man and a woman (*mi padre*, *mi madre*) and add *s* for several people (*mis padres*). *Nuestro* and *nuestra* ("our") change like most describing words: *nuestra familia*. *Hermano* means "brother" and *hermanos* can also mean "brothers and sisters". *Hijos* works the same way: "children" as well as "sons". What someone looks like is in [Describe people](#a1-how-to-describe-people).
 
 | Phrase | Notes |
 |---|---|
@@ -111,7 +111,7 @@ Mi vecina tiene pareja.
 
 ## Asking about family
 
-The questions use the same words in two forms. *Usted* is for a person who is not a friend, and *tú* is for a friend. Family members also come up in writing to a school, as in [Emails about school](#a1-writing-email-formal-5). The answer to *¿Cuántos años tiene?* is *Tiene … años*.
+The questions use the same words in two forms. *Usted* is for a person who is not a friend and *tú* is for a friend. Family members also come up in writing to a school, as in [Emails about school](#a1-writing-email-formal-5). The answer to *¿Cuántos años tiene?* is *Tiene … años*.
 
 :::::{tab-set}
 ::::{tab-item} Formal (usted)
@@ -217,8 +217,8 @@ Mi madre vive en Maracaibo.
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting an article after *no tengo*: the noun follows with no article. *No tengo un hermano* sounds like "I don't have one brother". Say **No tengo hermanos**.
-- Using *ser* for being married: in Spain it is **Estoy casado** and **Estoy casada**, with [*estar*](#a1-grammar-verbs-ser-y-estar-estar). *Soy casado* is also heard, especially in Latin America.
+- *\*No tengo un hermano* → No tengo **hermanos**: *un hermano* sounds like "one brother".
+- *\*Soy casado* → **Estoy** casado: Spain uses [*estar*](#a1-grammar-verbs-ser-y-estar-estar) here, though *soy casado* is also heard in Latin America.
 :::
 
 ## Related articles

@@ -142,8 +142,8 @@ En España la comida es a las dos o a las tres.
 Las comidas largas me gustan mucho.
 : I really like long lunches.
 
-Sarah come en el centro de salud, y yo como cerca del trabajo.
-: Sarah eats at the health centre, and I eat near work.
+Sarah come en el centro de salud y yo como cerca del trabajo.
+: Sarah eats at the health centre and I eat near work.
 
 Después de comer no duermo la siesta.
 : After lunch I don't have a nap.
@@ -181,8 +181,8 @@ Cenamos en el salón y vemos una serie.
 Siempre me lavo los dientes antes de dormir.
 : I always brush my teeth before sleeping.
 
-Me acuesto a las doce, o a la una.
-: I go to bed at twelve, or at one.
+Me acuesto a las doce o a la una.
+: I go to bed at twelve or at one.
 
 Sarah se acuesta a las once.
 : Sarah goes to bed at eleven.

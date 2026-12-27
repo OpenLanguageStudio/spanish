@@ -15,9 +15,9 @@ myst:
 (a1-how-to-talk-about-likes-and-dislikes)=
 # Talk about likes and dislikes
 
-Likes and dislikes in Spanish start with *Me gusta …* and *No me gusta …*. *¿Te gusta …?* asks a friend the same, and *A mí también* agrees.
+Likes and dislikes in Spanish start with *Me gusta …* and *No me gusta …*. *¿Te gusta …?* asks a friend the same and *A mí también* agrees.
 
-*Gustar* works the other way round from "like". The thing that is liked comes after the verb, and the verb agrees with it: *Me gusta el fútbol*, *Me gustan los perros*. The whole system is on [*gustar*](#a1-grammar-sentences-gustar). This page uses it for the everyday cases. A short written version is in [Social media post](#a1-writing-post-1).
+*Gustar* works the other way round from "like". The thing that is liked comes after the verb and the verb agrees with it: *Me gusta el fútbol*, *Me gustan los perros*. The whole system is on [*gustar*](#a1-grammar-sentences-gustar). This page uses it for the everyday cases. A short written version is in [Social media post](#a1-writing-post-1).
 
 ## Likes and dislikes
 
@@ -222,10 +222,10 @@ A mí sí.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out the article: *gustar* needs it before a noun, so it is *Me gusta **la** paella*, not *Me gusta paella*.
-- Keeping *gusta* with a plural noun: the verb agrees with the thing liked, as in [*gustar*](#a1-grammar-sentences-gustar), so it is *Me gust**an** los perros*.
-- Saying *Yo gusto el cine*: the person who likes is *me*, so it is **Me gusta** el cine.
-- Answering a no with *A mí también*: after a negative sentence the agreeing answer is **A mí tampoco**.
+- *\*Me gusta paella* → Me gusta **la** paella: *gustar* needs the article before a noun.
+- *\*Me gusta los perros* → Me **gustan** los perros: the verb agrees with the thing liked, as in [*gustar*](#a1-grammar-sentences-gustar).
+- *\*Yo gusto el cine* → **Me gusta** el cine: the person who likes is *me*.
+- *\*A mí también* → **A mí tampoco**: after a negative sentence the agreeing answer is *tampoco*.
 :::
 
 ## Related articles
