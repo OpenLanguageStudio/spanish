@@ -1,0 +1,7 @@
+# Names, places and the like that the Spanish tracks use. Source file for `lexctl wordlist build`; the engine reads a1.txt only.
+# People and presenters
+ming, chen, sarah, sam, amal, nico, neumann, jiménez, fernández, antonio, mendoza, leyva, irene
+# Places
+madrid, lavapiés, malasaña, arganzuela, rastro, delicias, latina, embajadores, príncipe, pío, carabanchel, argumosa, retiro, salamanca
+barcelona, berlín, granada, sevilla, segovia, cádiz, málaga, jaén, caracas, asturias, rioja, guadarrama, cercedilla, alhambra, prado
+américa, europa, aires, rayo, vallecano
