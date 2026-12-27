@@ -133,8 +133,8 @@ Rubén Jiménez
 :::{admonition} Common mistakes
 :class: caution
 
-- No *el* before the day: English says "on Thursday", but Spanish says *el jueves*. *Tengo cita jueves* → *Tengo cita el jueves*
-- A capital letter on the day: days are written in [small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas). *el Jueves* → *el jueves*
+- *\*Tengo cita jueves* → Tengo cita **el** jueves: English says "on Thursday", but Spanish needs *el* before the day.
+- *\*el Jueves* → el **jueves**: days are written in [small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas).
 :::
 
 ## Related articles

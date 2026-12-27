@@ -16,7 +16,7 @@ myst:
 
 Making plans by message in Spanish means fixing a time and a place in one short question. A second message tells a friend that the writer is late.
 
-*Quedar* is Spain's everyday verb for meeting friends: *¿quedamos?* means "shall we meet?". *Vale* means "OK" in Spain. A message gives the time and the place together, and the answer changes only what does not fit. To say "I'm late", a message gives the place and the arrival time. The clock times follow [Tell the time](#a1-how-to-tell-the-time).
+*Quedar* is Spain's everyday verb for meeting friends: *¿quedamos?* means "shall we meet?". *Vale* means "OK" in Spain. A message gives the time and the place together and the answer changes only what does not fit. To say "I'm late", a message gives the place and the arrival time. The clock times follow [Tell the time](#a1-how-to-tell-the-time).
 
 ## Building blocks
 
@@ -77,7 +77,7 @@ ruben:
 ## Example: Late for lunch
 
 :::{scene}
-On Sunday Pablo eats at his mother's flat, and he is late again. He writes to Patricia from the metro.
+On Sunday Pablo eats at his mother's flat and he is late again. He writes to Patricia from the metro.
 :::
 
 Pablo says where he is and when he arrives, in two short lines. Patricia answers with a joke and tells him what there is for lunch.
@@ -129,8 +129,8 @@ pablo:
 :::{admonition} Common mistakes
 :class: caution
 
-- Missing *a* before the time: [a clock time](#a1-how-to-tell-the-time) takes *a las*. *Quedamos las cuatro* should be *quedamos a las cuatro*.
-- Capital letter on a day: days are written in [small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas). *El Domingo* should be *el domingo*.
+- *\*Quedamos las cuatro* → Quedamos **a** las cuatro: [a clock time](#a1-how-to-tell-the-time) takes *a las*.
+- *\*El Domingo* → El **domingo**: days are written in [small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas).
 :::
 
 ## Related articles

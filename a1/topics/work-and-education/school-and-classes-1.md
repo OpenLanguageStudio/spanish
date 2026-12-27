@@ -211,8 +211,8 @@ Los deberes de mis alumnos son muy cortos.
 Los deberes de Valeria son largos.
 : Valeria's homework is long.
 
-Mis alumnos preguntan mucho, y yo aprendo con ellos.
-: My pupils ask a lot of questions, and I learn with them.
+Mis alumnos preguntan mucho y yo aprendo con ellos.
+: My pupils ask a lot of questions and I learn with them.
 :::
 
 ## Related articles

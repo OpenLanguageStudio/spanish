@@ -17,7 +17,7 @@ myst:
 
 To say this and that in Spanish, there are three words where English has two: *este*, *ese* and *aquel*. The choice depends on distance.
 
-*Este* is for what is near the speaker. *Ese* is for what is near the listener or a little away, and *aquel* is for what is far from both. {term}`Demonstrative adjectives <demonstrative adjective>` agree with the noun in {term}`gender` and number, and they take no article. For example,
+*Este* is for what is near the speaker. *Ese* is for what is near the listener or a little away and *aquel* is for what is far from both. {term}`Demonstrative adjectives <demonstrative adjective>` agree with the noun in {term}`gender` and number and they take no article. For example,
 
 :::{ol-examples}
 :presenters: ruben
@@ -98,7 +98,7 @@ Esta leche es muy buena.
 :::{subtitle} that
 :::
 
-*Ese* points at what is near the listener, or at something a little way off. It has the same four forms as *este*, with *-s-* in place of *-st-*.
+*Ese* points at what is near the listener or at something a little way off. It has the same four forms as *este*, with *-s-* in place of *-st-*.
 
 | | Singular | Plural |
 |---|---|---|
@@ -390,7 +390,7 @@ Mi móvil está aquí.
 :::{admonition} Common mistakes
 :class: caution
 
-- *Esto* stands alone, and *este* goes with a noun: *\*esto libro* → **este** libro.
+- *\*esto libro* → **este** libro: *esto* stands alone and *este* goes with a noun.
 :::
 
 ## Related articles

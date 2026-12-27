@@ -15,7 +15,7 @@ myst:
 (a1-how-to-invite-someone-and-reply)=
 # Invite someone and reply
 
-To invite someone in Spanish, ask *¿Quieres venir a …?*. The answer is a thank-you and a yes, or *Lo siento, no puedo* with a reason.
+To invite someone in Spanish, ask *¿Quieres venir a …?*. The answer is a thank-you and a yes or *Lo siento, no puedo* with a reason.
 
 *¿Quieres venir a …?* is the everyday invitation. *Te invito* means "I'm inviting you" and often "I'm paying". A guest can ask *¿Llevo algo?* ("Shall I bring anything?") and *¿A qué hora es?*. An invitation for an activity, not an event, is in [Suggest something to do](#a1-how-to-suggest-something-to-do). The plans themselves are in [Talk about your plans](#a1-how-to-talk-about-your-plans).
 
@@ -212,7 +212,7 @@ Gracias por todo.
 :::{admonition} Key points
 :class: note
 
-- *¿Quieres venir a …?* invites a friend, and *¿Quiere venir a …?* invites politely.
+- *¿Quieres venir a …?* invites a friend and *¿Quiere venir a …?* invites politely.
 - *Te invito* often means "I'm paying".
 - Accept with *Sí, me apetece mucho* and thank for the invitation.
 - Decline with *Lo siento, no puedo*, a reason with *tengo que* + infinitive, and *Otro día*.
@@ -222,7 +222,7 @@ Gracias por todo.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *que* after *tengo*: the obligation is [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que), so it is **No puedo, tengo que trabajar**, not *tengo trabajar*.
+- *\*No puedo, tengo trabajar* → No puedo, tengo **que** trabajar: the obligation is [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que).
 :::
 
 ## Related articles

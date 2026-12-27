@@ -17,13 +17,13 @@ myst:
 
 To take a taxi in Spanish, the passenger gives an address and asks about the price or the time. One short phrase stops the taxi at the right place.
 
-Taxis in Madrid are white with a red stripe, and a green light on the roof usually means the taxi is free. The trip is an address, a question about price or time, and the stop.
+Taxis in Madrid are white with a red stripe and a green light on the roof usually means the taxi is free. The trip is an address, a question about price or time, and the stop.
 
 ## Getting a taxi
 
 *Coger un taxi* and *tomar un taxi* both mean "take a taxi". The warning about *coger* is in the note on [Use the metro and buses](#a1-how-to-use-the-metro-and-buses).
 
-At a taxi rank, or on the street, *¿Está libre?* asks whether the taxi is free. In an address the street comes first and the number after it, the other way round from English: *A la calle …, número …*. For a big place, the name is enough: *Al aeropuerto*. Passenger and driver say *usted* to each other, because they are strangers.
+At a taxi rank or on the street, *¿Está libre?* asks whether the taxi is free. In an address the street comes first and the number after it, the other way round from English: *A la calle …, número …*. For a big place, the name is enough: *Al aeropuerto*. Passenger and driver say *usted* to each other, because they are strangers.
 
 | Phrase | Notes |
 |---|---|
@@ -106,7 +106,7 @@ Buenas noches.
 
 ## During the ride
 
-*¿Cuánto tarda?* asks how long the trip takes, and *¿Tardamos mucho?* asks whether it will be long. To stop, *Aquí está bien* is polite and easy. *Pare aquí, por favor* is a fixed phrase: it is learned as one piece and not explained here. Paying is in [Pay the bill](#a1-how-to-pay-the-bill), and the numbers in [Count and give numbers](#a1-how-to-count-and-give-numbers).
+*¿Cuánto tarda?* asks how long the trip takes and *¿Tardamos mucho?* asks whether it will be long. To stop, *Aquí está bien* is polite and easy. *Pare aquí, por favor* is a fixed phrase: it is learned as one piece and not explained here. Paying is in [Pay the bill](#a1-how-to-pay-the-bill) and the numbers in [Count and give numbers](#a1-how-to-count-and-give-numbers).
 
 | Phrase | Notes |
 |---|---|

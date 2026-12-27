@@ -67,8 +67,8 @@ Mi empresa hace una aplicación para reservar campos de fútbol.
 En Madrid hay muchas empresas grandes.
 : In Madrid there are many big companies.
 
-Mi trabajo es muy bueno, y me gusta mucho.
-: My job is very good, and I like it a lot.
+Mi trabajo es muy bueno y me gusta mucho.
+: My job is very good and I like it a lot.
 
 Los trabajos de mis amigos son muy diferentes.
 : My friends' jobs are very different.

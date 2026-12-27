@@ -15,13 +15,13 @@ myst:
 (a1-how-to-use-the-metro-and-buses)=
 # Use the metro and buses
 
-To use the metro in Spanish, and the bus too, a few questions are enough: which line, where to change, which stop. In Madrid the answers are short, because every line has a number and a colour.
+To use the metro in Spanish and the bus too, a few questions are enough: which line, where to change, which stop. In Madrid the answers are short, because every line has a number and a colour.
 
 A journey on the metro is a line, a direction, a change and a stop. A bus journey is a bus, a stop and a time. Tickets are in [Buy a ticket](#a1-how-to-buy-a-ticket).
 
 ## Metro lines and changes
 
-*Coger el metro* and *tomar el metro* both mean "take the metro". *Ir en metro* says how a person travels, and *a pie* says it is on foot. Each direction of a line is named after its last station, so *dirección Moncloa* tells which way the train goes. The signs inside the station are in [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements).
+*Coger el metro* and *tomar el metro* both mean "take the metro". *Ir en metro* says how a person travels and *a pie* says it is on foot. Each direction of a line is named after its last station, so *dirección Moncloa* tells which way the train goes. The signs inside the station are in [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements).
 
 :::{important}
 *Coger* is the everyday word in Spain for taking a train or a bus. In much of Latin America it is vulgar, so *tomar* is the safe choice anywhere.
@@ -117,7 +117,7 @@ Voy a pie hasta la estación.
 
 ## Buses and stops
 
-A bus is *un autobús*, and the place where it stops is *la parada*. *Bajarse* ("to get off") is a [reflexive verb](#a1-grammar-verbs-verbos-reflexivos). *Me bajo en la próxima* means "I get off at the next one". *¿Cuánto se tarda?* asks how long the trip takes.
+A bus is *un autobús* and the place where it stops is *la parada*. *Bajarse* ("to get off") is a [reflexive verb](#a1-grammar-verbs-verbos-reflexivos). *Me bajo en la próxima* means "I get off at the next one". *¿Cuánto se tarda?* asks how long the trip takes.
 
 | Phrase | Notes |
 |---|---|
@@ -131,7 +131,7 @@ A bus is *un autobús*, and the place where it stops is *la parada*. *Bajarse* (
 | {stack}`la parada \| the stop` | *la parada de autobús* |
 
 :::{note}
-In Argentina a bus is *un colectivo*, and in Mexico it is often *un camión*. In Spain the word is *autobús*.
+In Argentina a bus is *un colectivo* and in Mexico it is often *un camión*. In Spain the word is *autobús*.
 :::
 
 :::{ol-examples}
@@ -217,8 +217,8 @@ Tenemos que cambiar de autobús.
 :::{admonition} Common mistakes
 :class: caution
 
-- Saying *ir por metro* for "go by metro": a vehicle after *ir* takes *en*, not *por*, so it is **ir en metro**.
-- Saying *coger el autobús* in Latin America: *coger* is vulgar there, so it is **tomar el autobús**.
+- *\*ir por metro* → ir **en** metro: a vehicle after *ir* takes *en*, not *por*.
+- *\*coger el autobús* → **tomar** el autobús: *coger* is vulgar in Latin America.
 :::
 
 ## Related articles

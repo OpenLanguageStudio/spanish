@@ -105,7 +105,7 @@ Muchas gracias, es muy amable.
 
 ## Giving directions
 
-Directions use the present tense. A stranger hears *Sigue todo recto y gira a la derecha* (*usted*). A friend hears *Sigues todo recto y giras a la derecha* (*tú*). Each step is one short sentence, and *y* joins the steps.
+Directions use the present tense. A stranger hears *Sigue todo recto y gira a la derecha* (*usted*). A friend hears *Sigues todo recto y giras a la derecha* (*tú*). Each step is one short sentence and *y* joins the steps.
 
 *Tiene que …* or *Tienes que …* names what has to be done, with [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que). *Hay que cruzar la plaza* says the same without *usted* or *tú*.
 
@@ -236,8 +236,8 @@ Cruce la plaza.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *hay* for a known place: a place both people know takes *está*, so it is **¿Dónde está el metro?**, not *¿Dónde hay el metro?*.
-- Writing *a el museo*: *a* and *el* always join into *al*, so it is **¿Para ir al museo?**.
+- *\*¿Dónde hay el metro?* → ¿Dónde **está** el metro?: a place both people know takes *está*.
+- *\*¿Para ir a el museo?* → ¿Para ir **al** museo?: *a* and *el* always join into *al*.
 :::
 
 ## Related articles

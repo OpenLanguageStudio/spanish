@@ -15,7 +15,7 @@ myst:
 (a1-grammar-small-words-posesivos)=
 # Possessives
 
-Spanish possessives such as *mi* "my" say whose something is, and they work differently from English. They have a form for each person, and they change with the thing owned.
+Spanish possessives such as *mi* "my" say whose something is and they work differently from English. They have a form for each person and they change with the thing owned.
 
 {term}`Possessive adjectives <possessive adjective>` stand before the noun and take no article. They match the [personal pronouns](#a1-grammar-small-words-pronombres-personales) but agree with the thing owned, not with the owner: *mis hijos* means "my children" whoever says it. For example,
 
@@ -266,8 +266,8 @@ La tienda de mis padres es pequeña, pero bonita.
 :::{admonition} Common mistakes
 :class: caution
 
-- *Su* agrees with the one car, not with the owners: *\*sus coche* for "their car" → **su** coche.
-- Spanish uses *de* for the owner, not *'s*: *\*Ana's coche* → el coche **de** Ana.
+- *\*sus coche* → **su** coche: *su* agrees with the one car, not with the owners.
+- *\*Ana's coche* → el coche **de** Ana: Spanish uses *de* for the owner, not *'s*.
 :::
 
 ## Related articles

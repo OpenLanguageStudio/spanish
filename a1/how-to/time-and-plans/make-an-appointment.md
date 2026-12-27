@@ -17,7 +17,7 @@ myst:
 
 To make an appointment in Spanish, ask for *cita* and offer a day. The same few phrases work at a doctor, a physio, a hairdresser or an office, by phone or at the desk.
 
-*Pedir cita* ("to ask for an appointment") is the phrase for all of them. The conversation is a day, a time and a name. The receptionist says *usted*, and so does the caller. A friend who comes to a clinic is treated with *tú*. The numbers and times are in [Tell the time](#a1-how-to-tell-the-time), and a call opens as in [Make a phone call](#a1-how-to-make-a-phone-call).
+*Pedir cita* ("to ask for an appointment") is the phrase for all of them. The conversation is a day, a time and a name. The receptionist says *usted* and so does the caller. A friend who comes to a clinic is treated with *tú*. The numbers and times are in [Tell the time](#a1-how-to-tell-the-time) and a call opens as in [Make a phone call](#a1-how-to-make-a-phone-call).
 
 ## Asking for an appointment
 
@@ -114,7 +114,7 @@ Muchas gracias. Adiós.
 
 ## Receptionist questions
 
-The questions come in the same order: which day, which time, whose name, which number. The phrase *¿Le va bien el martes?* is fixed, and only needs to be understood. *¿A nombre de quién?* asks for the surname. A friend who comes to the clinic gets *tú*, as in *¿Te va bien el jueves?*.
+The questions come in the same order: which day, which time, whose name, which number. The phrase *¿Le va bien el martes?* is fixed and only needs to be understood. *¿A nombre de quién?* asks for the surname. A friend who comes to the clinic gets *tú*, as in *¿Te va bien el jueves?*.
 
 *¿Me dice su teléfono?* and *¿Me das tu teléfono?* are fixed phrases here. The answer needs only the digits, one by one.
 

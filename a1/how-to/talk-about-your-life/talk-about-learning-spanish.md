@@ -15,7 +15,7 @@ myst:
 (a1-how-to-talk-about-learning-spanish)=
 # Talk about learning Spanish
 
-Learning Spanish comes up in most first conversations. *Hablo alemán* says which languages someone speaks, and *Estudio español para trabajar* says why they study.
+Learning Spanish comes up in most first conversations. *Hablo alemán* says which languages someone speaks and *Estudio español para trabajar* says why they study.
 
 Languages are written with [small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas): *inglés*, *español*, *alemán*. They go straight after *hablar*, with no article: *Hablo alemán*. At the start of a sentence, a language takes an article: *El español es fácil*.
 
@@ -187,7 +187,7 @@ El español es bonito, pero a veces es difícil.
 :::{admonition} Common mistakes
 :class: caution
 
-- Writing a language with a capital letter: names of languages are not capitalised in Spanish ([small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas)), so it is *Hablo **i**nglés*.
+- *\*Hablo Inglés* → Hablo **inglés**: names of languages are not capitalised ([small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas)).
 :::
 
 ## Related articles

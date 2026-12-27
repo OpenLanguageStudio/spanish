@@ -21,7 +21,7 @@ The hour decides the verb: *Es la una* for one o'clock and *Son las …* for eve
 
 ## The time now
 
-Up to the half hour, Spain adds minutes with *y*: *las tres y diez*. After the half hour it counts down to the next hour with *menos*: *las diez menos veinte* for 9:40. People usually say a quarter or a half hour, not exact minutes. A stranger is asked *¿Tiene hora?* ("Do you have the time?"), and a friend *¿Tienes hora?*.
+Up to the half hour, Spain adds minutes with *y*: *las tres y diez*. After the half hour it counts down to the next hour with *menos*: *las diez menos veinte* for 9:40. People usually say a quarter or a half hour, not exact minutes. A stranger is asked *¿Tiene hora?* ("Do you have the time?") and a friend *¿Tienes hora?*.
 
 *Es la una y cinco* and *Es la una menos cuarto* stay singular too, because the hour is one. From two on, the sentence is plural: *Son las dos y media*.
 
@@ -121,7 +121,7 @@ Perdone, ¿qué hora es?
 
 ## At what time
 
-*¿A qué hora …?* asks for the time of an event, and the answer starts with *a las* (*a la una* for one o'clock). With a clock time, *de la mañana*, *de la tarde* or *de la noche* names the part of the day. Example: *a las ocho de la tarde*. Without a clock time, Spain says *por la mañana*, *por la tarde* and *por la noche*. Timetables and shop hours use the 24-hour clock. *Las 18:30* is read *las dieciocho treinta*, but in speech people say *las seis y media de la tarde*.
+*¿A qué hora …?* asks for the time of an event and the answer starts with *a las* (*a la una* for one o'clock). With a clock time, *de la mañana*, *de la tarde* or *de la noche* names the part of the day. Example: *a las ocho de la tarde*. Without a clock time, Spain says *por la mañana*, *por la tarde* and *por la noche*. Timetables and shop hours use the 24-hour clock. *Las 18:30* is read *las dieciocho treinta*, but in speech people say *las seis y media de la tarde*.
 
 | Phrase | Notes |
 |---|---|
@@ -227,7 +227,7 @@ Mi hermano llega a las siete de la tarde.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *es* for every hour: only one o'clock is singular, so it is **Son las dos** and **Es la una**.
+- *\*Es las dos* → **Son** las dos: only one o'clock is singular, as in *Es la una*.
 :::
 
 ## Related articles

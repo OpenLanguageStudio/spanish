@@ -17,7 +17,7 @@ myst:
 (a1-topics-calling-an-ambulance)=
 # Calling an ambulance
 
-On a Tuesday evening a man falls on the basketball court in Madrid Río, and Rubén is calling an ambulance on 112. This is a phone call and we hear only Rubén, so his answers show the operator's questions.
+On a Tuesday evening a man falls on the basketball court in Madrid Río and Rubén is calling an ambulance on 112. This is a phone call and we hear only Rubén, so his answers show the operator's questions.
 
 :::{audio-examples}
 :track: a1/topics/calling-an-ambulance

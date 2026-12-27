@@ -15,7 +15,7 @@ myst:
 (a1-grammar-verbs-saber-y-conocer)=
 # *saber* & *conocer*
 
-English has one verb for "know", and Spanish splits it into *saber* and *conocer*.
+English has one verb for "know" and Spanish splits it into *saber* and *conocer*.
 
 The choice between *saber o conocer* depends on what is known. *Saber* is for facts and skills. *Conocer* is for people and places that someone is familiar with. For example,
 
@@ -290,7 +290,7 @@ Busco a mi padre en la tienda.
 
 ## Choosing *saber* or *conocer*
 
-*Saber* is for facts, information and skills. It goes with an infinitive, or with a question word such as *dónde*, *cómo* or *qué*. *Conocer* is for people, and for places and things that someone has met or visited. Both sentences below are about a museum. The first is a fact that can be told to someone, and the second says that the museum is familiar,
+*Saber* is for facts, information and skills. It goes with an infinitive or with a question word such as *dónde*, *cómo* or *qué*. *Conocer* is for people and for places and things that someone has met or visited. Both sentences below are about a museum. The first is a fact that can be told to someone and the second says that the museum is familiar,
 
 :::{ol-examples}
 :presenters: karim
@@ -319,9 +319,9 @@ and
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *conocer* for a skill: a skill takes *saber*. *\*Conozco nadar.* → **Sé** nadar.
-- Using *saber* for a place: a place takes *conocer*. *\*Sé Madrid.* → **Conozco** Madrid.
-- Leaving out the *a* before a person: a person after *conocer* takes the personal *a*. *\*Conozco Lucía.* → Conozco **a** Lucía.
+- *\*Conozco nadar.* → **Sé** nadar: a skill takes *saber*.
+- *\*Sé Madrid.* → **Conozco** Madrid: a place takes *conocer*.
+- *\*Conozco Lucía.* → Conozco **a** Lucía: a person after *conocer* takes the personal *a*.
 :::
 
 ## Related articles

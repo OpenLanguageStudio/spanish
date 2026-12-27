@@ -18,7 +18,7 @@ myst:
 (a1-topics-monday-at-pachanga)=
 # Monday at Pachanga
 
-Sam is at his desk in the Pachanga office in Malasaña on a Monday afternoon. Pablo arrives half asleep, and Sam asks him for help with a problem in the app.
+Sam is at his desk in the Pachanga office in Malasaña on a Monday afternoon. Pablo arrives half asleep and Sam asks him for help with a problem in the app.
 
 :::{audio-examples}
 :track: a1/topics/monday-at-pachanga

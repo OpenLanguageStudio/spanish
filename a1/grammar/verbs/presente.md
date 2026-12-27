@@ -17,7 +17,7 @@ myst:
 
 The Spanish present tense says what happens now and what is generally true. Regular verbs form it with three sets of verb endings, one for each group of verbs.
 
-Every verb has an {term}`infinitive` that ends in *-ar*, *-er* or *-ir*. Taking off that ending leaves the {term}`verb stem`, and in the {term}`present tense` the ending for the person is added to it. The ending shows who does the action, so the [pronoun is usually left out](#a1-grammar-small-words-pronombres-personales-sin-pronombre). For example,
+Every verb has an {term}`infinitive` that ends in *-ar*, *-er* or *-ir*. Taking off that ending leaves the {term}`verb stem` and in the {term}`present tense` the ending for the person is added to it. The ending shows who does the action, so the [pronoun is usually left out](#a1-grammar-small-words-pronombres-personales-sin-pronombre). For example,
 
 :::{ol-examples}
 :presenters: sam
@@ -294,7 +294,7 @@ Spanish has one present for both meanings, so *trabajo* is "I work" and "I'm wor
 :::{admonition} Common mistakes
 :class: caution
 
-- The infinitive is never used for a person: *\*Yo hablar español.* → **Hablo** español.
+- *\*Yo hablar español.* → **Hablo** español: the infinitive is never used for a person.
 :::
 
 ## Related articles

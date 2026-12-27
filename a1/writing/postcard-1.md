@@ -14,7 +14,7 @@ myst:
 (a1-writing-postcard-1)=
 # Postcard from a trip
 
-A postcard, or *postal*, is short: where the writer is, what it is like, what the writer does and what comes next. A few fixed phrases are enough.
+A postcard or *postal*, is short: where the writer is, what it is like, what the writer does and what comes next. A few fixed phrases are enough.
 
 The place and the date go at the top right: *Granada, 4 de mayo*. The greeting and the close follow the [informal frame](#a1-writing-email-informal-1). *Estoy en* says where the writer is, as [*estar* gives a place](#a1-grammar-verbs-ser-y-estar), and *Es* says what the place is like. *Hace calor* and *hace sol* are fixed phrases for the weather, as in [Weather and seasons](#a1-topics-weather-and-seasons-1). The plan uses *voy a* and the infinitive, as in [Verbs with *ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a).
 
@@ -81,8 +81,8 @@ Lucía
 :::{admonition} Common mistakes
 :class: caution
 
-- *Ser* for a place: where someone is takes [*estar*](#a1-grammar-verbs-ser-y-estar). *Soy en Granada* becomes *Estoy en Granada*.
-- *Es* for the weather: Spanish uses the [fixed phrase with *hace*](#a1-topics-weather-and-seasons-1). *Es calor* becomes *Hace calor*.
+- *\*Soy en Granada* → **Estoy** en Granada: where someone is takes [*estar*](#a1-grammar-verbs-ser-y-estar).
+- *\*Es calor* → **Hace** calor: Spanish uses the [fixed phrase with *hace*](#a1-topics-weather-and-seasons-1).
 :::
 
 ## Related articles

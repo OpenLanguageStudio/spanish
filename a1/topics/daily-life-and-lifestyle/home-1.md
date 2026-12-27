@@ -157,14 +157,14 @@ Hay una ventana en la cocina y otra en el baño.
 Las ventanas del salón dan al balcón.
 : The living room windows open onto the balcony.
 
-El baño es pequeño, y por la mañana siempre hay cola.
-: The bathroom is small, and in the morning there is always a queue.
+El baño es pequeño y por la mañana siempre hay cola.
+: The bathroom is small and in the morning there is always a queue.
 
 Los baños del instituto están muy sucios.
 : The school bathrooms are very dirty.
 
-Tengo un balcón pequeño, y no hay sitio para una silla.
-: I have a small balcony, and there is no room for a chair.
+Tengo un balcón pequeño y no hay sitio para una silla.
+: I have a small balcony and there is no room for a chair.
 
 En el balcón hay muchas plantas.
 : On the balcony there are lots of plants.

@@ -17,7 +17,7 @@ myst:
 
 Most Spanish irregular verbs follow a pattern, so they can be learned in groups. Many change the vowel of the stem, such as *quiero* from *querer*, and some change only the *yo* form, such as *hago* from *hacer*.
 
-These verbs are {term}`stem-changing verbs <stem-changing verb>` or have a special *yo* form, and they keep the regular endings. A change of the {term}`verb stem` happens in four forms and skips *nosotros* and *vosotros*. In those two forms the {term}`word stress` falls on the ending, not the stem. The tables show the change in bold. For example,
+These verbs are {term}`stem-changing verbs <stem-changing verb>` or have a special *yo* form and they keep the regular endings. A change of the {term}`verb stem` happens in four forms and skips *nosotros* and *vosotros*. In those two forms the {term}`word stress` falls on the ending, not the stem. The tables show the change in bold. For example,
 
 :::{ol-examples}
 :presenters: valeria
@@ -102,7 +102,7 @@ Pienso en mis amigos.
 
 ## *o* → *ue*
 
-*Poder*, *dormir* and *jugar* change the {term}`vowel` of the stem in the same four forms. *Jugar* changes *u* to *ue*, and it is the only verb that does. *Volver* and *costar* also change *o* to *ue*, so *¿Cuánto cuesta?* is the question for a price.
+*Poder*, *dormir* and *jugar* change the {term}`vowel` of the stem in the same four forms. *Jugar* changes *u* to *ue* and it is the only verb that does. *Volver* and *costar* also change *o* to *ue*, so *¿Cuánto cuesta?* is the question for a price.
 
 | | *poder* | *dormir* | *jugar* |
 |---|---|---|---|
@@ -255,7 +255,7 @@ Salimos a las nueve.
 :::{subtitle} come & say
 :::
 
-*Venir* and *decir* combine both patterns: *-go* in the *yo* form and a stem change in three other forms. *Venir* changes *e* to *ie*, and *decir* changes *e* to *i*. *Tener* follows the same pattern as *venir*, as the page on [*tener*](#a1-grammar-verbs-tener) shows.
+*Venir* and *decir* combine both patterns: *-go* in the *yo* form and a stem change in three other forms. *Venir* changes *e* to *ie* and *decir* changes *e* to *i*. *Tener* follows the same pattern as *venir*, as the page on [*tener*](#a1-grammar-verbs-tener) shows.
 
 | | *venir* | *decir* |
 |---|---|---|
@@ -415,8 +415,9 @@ El domingo voy a casa de mi abuela.
 :::{admonition} Common mistakes
 :class: caution
 
-- *Nosotros* keeps the plain stem: *\*Quieremos* and *\*Puedemos* → **Queremos** and **Podemos**.
-- *Hacer* has *-go* in the *yo* form: *\*Haco* → **Hago**.
+- *\*Quieremos.* → **Queremos**: *nosotros* keeps the plain stem.
+- *\*Puedemos.* → **Podemos**: *nosotros* keeps the plain stem.
+- *\*Haco.* → **Hago**: *hacer* has *-go* in the *yo* form.
 :::
 
 ## Related articles

@@ -15,7 +15,7 @@ myst:
 (a1-how-to-say-how-you-feel)=
 # Say how you feel
 
-Feelings in Spanish come in two patterns. *Estoy cansado* and *Estoy bien* use *estar*, and *Tengo hambre* and *Tengo frío* use *tener*.
+Feelings in Spanish come in two patterns. *Estoy cansado* and *Estoy bien* use *estar* and *Tengo hambre* and *Tengo frío* use *tener*.
 
 How someone feels right now takes *estar*. The choice between *estar* and *ser* is on [*ser* or *estar*](#a1-grammar-verbs-ser-y-estar-ser-o-estar). Some feelings that English says with "be" take *tener* in Spanish: *Tengo hambre* is "I'm hungry", word for word "I have hunger". They are on [*tener* with a noun](#a1-grammar-verbs-tener-edad-y-estados). Asking *¿Cómo estás?* in a greeting is in [Say hello and goodbye](#a1-how-to-say-hello-and-goodbye).
 
@@ -193,9 +193,9 @@ Estoy cansado y tengo hambre.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *ser* for a feeling now: a state of the moment takes *estar* ([*ser* or *estar*](#a1-grammar-verbs-ser-y-estar-ser-o-estar)), so it is **Estoy** cansado.
-- Translating "I'm hungry" or "I'm cold" with *estar* or *ser*: these feelings take [*tener*](#a1-grammar-verbs-tener-edad-y-estados), so it is **Tengo** hambre and **Tengo** frío.
-- Saying *Tengo mucho hambre*: *hambre* takes **mucha**, so it is *Tengo mucha hambre*.
+- *\*Soy cansado* → **Estoy** cansado: a state of the moment takes *estar* ([*ser* or *estar*](#a1-grammar-verbs-ser-y-estar-ser-o-estar)).
+- *\*Estoy hambre* → **Tengo** hambre: these feelings take [*tener*](#a1-grammar-verbs-tener-edad-y-estados).
+- *\*Tengo mucho hambre* → Tengo **mucha** hambre: *hambre* takes *mucha*.
 :::
 
 ## Related articles

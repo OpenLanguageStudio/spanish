@@ -8,7 +8,7 @@ html_theme.sidebar_secondary.remove:
 (a1-how-to-index)=
 # How to
 
-Each page covers one everyday task in beginner Spanish, such as greetings in Spanish, ordering food or asking directions. The tasks are grouped by what they help with, and any page can be read first.
+Each page covers one everyday task in beginner Spanish, such as greetings in Spanish, ordering food or asking directions. The tasks are grouped by what they help with and any page can be read first.
 
 ```{toctree}
 :maxdepth: 1

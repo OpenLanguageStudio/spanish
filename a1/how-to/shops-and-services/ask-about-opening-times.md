@@ -17,11 +17,11 @@ myst:
 
 To ask about opening times in Spanish, two questions cover most cases: *¿A qué hora abre?* ("What time does it open?") and *¿A qué hora cierra?* ("What time does it close?").
 
-Many small shops in Spain close at midday and open again in the late afternoon, and many close on Sunday. Big shops and shopping centres often stay open, so the question is worth asking.
+Many small shops in Spain close at midday and open again in the late afternoon and many close on Sunday. Big shops and shopping centres often stay open, so the question is worth asking.
 
 ## Asking
 
-The question *¿A qué hora …?* is answered with *a las …*: *Abre a las nueve*. [Tell the time](#a1-how-to-tell-the-time) has the clock. Two more questions ask about the day. One is about today, and the other is about a day of the week. The days are in [Say the date](#a1-how-to-say-the-date). A shop with a break at midday opens in two parts, in the morning and in the afternoon.
+The question *¿A qué hora …?* is answered with *a las …*: *Abre a las nueve*. [Tell the time](#a1-how-to-tell-the-time) has the clock. Two more questions ask about the day. One is about today and the other is about a day of the week. The days are in [Say the date](#a1-how-to-say-the-date). A shop with a break at midday opens in two parts, in the morning and in the afternoon.
 
 | Phrase | Notes |
 |---|---|
@@ -91,7 +91,7 @@ Muchas gracias. Hasta mañana.
 
 ## Reading opening hours
 
-An opening timetable says *el horario*. A time span is *de … a …*: *de nueve a dos* means from nine to two. The days are *de lunes a viernes* or *los fines de semana*. A sign says *abierto* or *cerrado*, and *cerrado por vacaciones* means the shop is on holiday. Signs often show the 24-hour clock: *de 10:00 a 14:00* is read *de diez a catorce horas*. [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements) covers the other words on a sign. A recorded phone message gives the same hours, and [Make a phone call](#a1-how-to-make-a-phone-call) has the phrases for the call.
+An opening timetable says *el horario*. A time span is *de … a …*: *de nueve a dos* means from nine to two. The days are *de lunes a viernes* or *los fines de semana*. A sign says *abierto* or *cerrado* and *cerrado por vacaciones* means the shop is on holiday. Signs often show the 24-hour clock: *de 10:00 a 14:00* is read *de diez a catorce horas*. [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements) covers the other words on a sign. A recorded phone message gives the same hours and [Make a phone call](#a1-how-to-make-a-phone-call) has the phrases for the call.
 
 | Phrase | Notes |
 |---|---|
@@ -184,7 +184,7 @@ Cerrado los domingos.
 :::{admonition} Common mistakes
 :class: caution
 
-- Answering with a bare number: a time takes *a las*, so it is *Abre **a las** nueve*, not *a nueve*. The hour always has its article (learn more in [Tell the time](#a1-how-to-tell-the-time)).
+- *\*Abre a nueve.* → Abre **a las** nueve: a time takes *a las*, as [Tell the time](#a1-how-to-tell-the-time) explains.
 :::
 
 ## Related articles

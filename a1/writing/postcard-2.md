@@ -81,8 +81,8 @@ Patricia
 :::{admonition} Common mistakes
 :class: caution
 
-- A missing opening exclamation mark: every exclamation opens with [*¡*](#a1-grammar-sentences-preguntas-signos). *Feliz cumpleaños!* becomes *¡Feliz cumpleaños!*
-- A capital letter on the month: months are written in [small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas). *12 de Marzo* becomes *12 de marzo*.
+- *\*Feliz cumpleaños!* → **¡**Feliz cumpleaños!: every exclamation opens with [*¡*](#a1-grammar-sentences-preguntas-signos).
+- *\*12 de Marzo* → 12 de **marzo**: months are written in [small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas).
 :::
 
 ## Related articles

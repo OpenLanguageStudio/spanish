@@ -39,7 +39,7 @@ myst:
 
 ¹ A small, simple hotel.
 
-² A village, and also the village a family comes from: *el pueblo de mis abuelos*.
+² A village and also the village a family comes from: *el pueblo de mis abuelos*.
 
 ### Verbs
 

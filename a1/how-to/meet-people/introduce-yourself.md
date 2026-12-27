@@ -21,7 +21,7 @@ Two sentences start almost every introduction: *Me llamo …* or *Soy …* for t
 
 ## Name, origin and home
 
-*Me llamo …* comes from [*llamarse*](#a1-grammar-verbs-verbos-reflexivos-llamarse). *Soy de …* uses [*ser*](#a1-grammar-verbs-ser-y-estar-ser), and so does *Soy* + nationality. The Spanish nationalities are listed in [Countries and nationalities](#a1-topics-countries-and-nationalities-1).
+*Me llamo …* comes from [*llamarse*](#a1-grammar-verbs-verbos-reflexivos-llamarse). *Soy de …* uses [*ser*](#a1-grammar-verbs-ser-y-estar-ser) and so does *Soy* + nationality. The Spanish nationalities are listed in [Countries and nationalities](#a1-topics-countries-and-nationalities-1).
 
 | Phrase | Notes |
 |---|---|
@@ -233,9 +233,9 @@ Mucho gusto.
 :::{admonition} Common mistakes
 :class: caution
 
-- Writing a nationality with a capital letter, as English does: Spanish writes nationalities with [small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas), so it is **Soy inglés**.
-- Saying *Encantado* as a woman: the ending agrees with the speaker, so a woman says **Encantada**.
-- Starting every sentence with *yo*: the verb already shows the speaker, so it is **Me llamo Ana. Vivo en Madrid.**
+- *\*Soy Inglés.* → Soy **inglés**: Spanish writes nationalities with [small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas).
+- *\*Encantado.* (said by a woman) → **Encantada**: the ending agrees with the speaker.
+- *\*Yo me llamo Ana. Yo vivo en Madrid.* → Me llamo Ana. **Vivo** en Madrid: the verb already shows the speaker.
 :::
 
 ## Related articles

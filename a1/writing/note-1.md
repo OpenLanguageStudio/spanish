@@ -14,9 +14,9 @@ myst:
 (a1-writing-note-1)=
 # Leaving a note
 
-Leaving a note at home in Spanish answers two questions: where is the writer, and when is the writer back? One small job or one fact can follow.
+Leaving a note at home in Spanish answers two questions: where is the writer and when is the writer back? One small job or one fact can follow.
 
-A *nota* ("note") on the fridge or the kitchen table is for people who live together. It starts with the reader's name and a colon, and it ends with the writer's name or initial. *Estoy en …* ("I'm at …") says where the writer is, and *vuelvo a las …* ("I'm back at …") says when. *Hay* says what there is, as in *hay arepas en la nevera* ([*hay*](#a1-grammar-sentences-hay)). Clock times are exact, because the reader plans the day with them.
+A *nota* ("note") on the fridge or the kitchen table is for people who live together. It starts with the reader's name and a colon and it ends with the writer's name or initial. *Estoy en …* ("I'm at …") says where the writer is and *vuelvo a las …* ("I'm back at …") says when. *Hay* says what there is, as in *hay arepas en la nevera* ([*hay*](#a1-grammar-sentences-hay)). Clock times are exact, because the reader plans the day with them.
 
 ## Building blocks
 
@@ -89,8 +89,8 @@ Valeria
 :::{admonition} Common mistakes
 :class: caution
 
-- Wrong word before the hour: [a clock time](#a1-how-to-tell-the-time) takes *a las*. *Vuelvo en las ocho* should be *vuelvo a las ocho*.
-- *Ser* for a place: where someone is takes [*estar*](#a1-grammar-verbs-ser-y-estar). *Soy en el taller* should be *estoy en el taller*.
+- *\*Vuelvo en las ocho* → Vuelvo **a** las ocho: [a clock time](#a1-how-to-tell-the-time) takes *a las*.
+- *\*Soy en el taller* → **Estoy** en el taller: where someone is takes [*estar*](#a1-grammar-verbs-ser-y-estar).
 :::
 
 ## Related articles

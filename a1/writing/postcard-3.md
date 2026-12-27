@@ -16,7 +16,7 @@ myst:
 
 A Christmas card in Spanish wishes a happy Christmas and a happy New Year together. It is short and often goes to two people at once.
 
-The card follows the [birthday card](#a1-writing-postcard-2), with the wish first. The usual wishes are *¡Feliz Navidad y feliz año nuevo!* and *Felices fiestas*, and the spoken wishes are in [Give good wishes](#a1-how-to-give-good-wishes). To two friends, Spain uses *vosotros*: *¿Cómo estáis?* and *vuestra casa*. *Queridos* covers a man and a woman together. The forms are in [Personal pronouns](#a1-grammar-small-words-pronombres-personales).
+The card follows the [birthday card](#a1-writing-postcard-2), with the wish first. The usual wishes are *¡Feliz Navidad y feliz año nuevo!* and *Felices fiestas* and the spoken wishes are in [Give good wishes](#a1-how-to-give-good-wishes). To two friends, Spain uses *vosotros*: *¿Cómo estáis?* and *vuestra casa*. *Queridos* covers a man and a woman together. The forms are in [Personal pronouns](#a1-grammar-small-words-pronombres-personales).
 
 ## Building blocks
 
@@ -81,8 +81,8 @@ Sarah y Sam
 :::{admonition} Common mistakes
 :class: caution
 
-- *Tú* forms to two people: two friends take the *vosotros* form of the [personal pronouns](#a1-grammar-small-words-pronombres-personales). *¿Cómo estás, Carolina y Miguel?* becomes *¿Cómo estáis?*
-- A dropped accent: *estais* becomes *estáis*, because the [written accent](#a1-grammar-sounds-and-spelling-acento-y-tilde) shows where the voice goes up.
+- *\*¿Cómo estás, Carolina y Miguel?* → ¿Cómo **estáis**?: two friends take the *vosotros* form of the [personal pronouns](#a1-grammar-small-words-pronombres-personales).
+- *\*estais* → **estáis**: the [written accent](#a1-grammar-sounds-and-spelling-acento-y-tilde) shows where the voice goes up.
 :::
 
 ## Related articles

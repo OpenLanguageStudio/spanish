@@ -130,7 +130,7 @@ Hoy cocino yo.
 
 ## Accepting and refusing
 
-*Sí, gracias* and *Sí, por favor* accept. *No, gracias* refuses. At someone's home, *No, gracias* alone can sound curt, so *No, muchas gracias* is warmer. A short reason also helps, as in *No, gracias, estoy bien*. *Muy amable* thanks the host for the offer, and *Es usted muy amable* is the polite form.
+*Sí, gracias* and *Sí, por favor* accept. *No, gracias* refuses. At someone's home, *No, gracias* alone can sound curt, so *No, muchas gracias* is warmer. A short reason also helps, as in *No, gracias, estoy bien*. *Muy amable* thanks the host for the offer and *Es usted muy amable* is the polite form.
 
 :::{culture-note}
 At a Spanish table, the host often offers again after a *no*. A second *No, gracias* is polite, and *Sí, un poco* is also common. Customs differ between families and regions.

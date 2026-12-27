@@ -14,7 +14,7 @@ myst:
 (a1-writing-sms-informal-3)=
 # Asking a favour
 
-Asking a favour by message in Spanish means one clear question, one short reason and a thank you. The person who answers says yes or no in a few words.
+Asking a favour by message in Spanish has a clear question, a short reason and a thank you. The person who answers says yes or no in a few words.
 
 A favour by message starts with *¿puedes …?* ("can you …?") and a verb. The reason follows in one short line, often with *porque* ("because"). Spanish speakers often add a small word, as in *¿me puedes …?*. At A1 the whole request is enough: *¿puedes venir al instituto?* The answer is *sí, claro* or *lo siento, no puedo*. *¡Gracias!* closes the exchange. More requests are in [Make and answer requests](#a1-how-to-make-and-answer-requests).
 
@@ -86,8 +86,8 @@ valeria:
 :::{admonition} Common mistakes
 :class: caution
 
-- *Poder* without the stem change: the *o* of [*poder*](#a1-grammar-verbs-verbos-irregulares) becomes *ue* in *puedo* and *puedes*. *Sí, podo* should be *sí, puedo*.
-- Missing opening mark: every question opens with [*¿*](#a1-grammar-sentences-preguntas-signos). *Puedes venir?* should be *¿puedes venir?*
+- *\*Sí, podo* → Sí, **puedo**: the *o* of [*poder*](#a1-grammar-verbs-verbos-irregulares) becomes *ue* in *puedo* and *puedes*.
+- *\*Puedes venir?* → **¿**Puedes venir?: every question opens with [*¿*](#a1-grammar-sentences-preguntas-signos).
 :::
 
 ## Related articles

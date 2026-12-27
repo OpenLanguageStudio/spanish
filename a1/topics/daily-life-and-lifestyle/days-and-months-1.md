@@ -70,8 +70,8 @@ myst:
 :title-en: Days and months
 :tags: time and dates
 
-Soy maestra, y mi semana tiene siete días.
-: I am a teacher, and my week has seven days.
+Soy maestra y mi semana tiene siete días.
+: I am a teacher and my week has seven days.
 
 Los lunes empiezo la semana con mis niños de cinco años.
 : On Mondays I start the week with my five-year-olds.
@@ -127,8 +127,8 @@ Los fines de semana mis hijos comen en casa.
 Hoy es sábado, el nueve de julio.
 : Today is Saturday, the ninth of July.
 
-Mañana es domingo, y mis hijos vienen a comer.
-: Tomorrow is Sunday, and my children are coming for lunch.
+Mañana es domingo y mis hijos vienen a comer.
+: Tomorrow is Sunday and my children are coming for lunch.
 
 El año tiene doce meses.
 : The year has twelve months.
@@ -220,8 +220,8 @@ Las tardes de otoño son tranquilas.
 Por la noche leo mi libro del club.
 : At night I read my book for the club.
 
-Las noches de verano son cortas, y hace calor.
-: Summer nights are short, and it is hot.
+Las noches de verano son cortas y hace calor.
+: Summer nights are short and it is hot.
 
 El cumpleaños de Pablo es en enero.
 : Pablo's birthday is in January.

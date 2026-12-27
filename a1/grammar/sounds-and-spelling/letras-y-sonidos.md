@@ -91,7 +91,7 @@ Most consonants are close to English, so the sections below cover only the other
 
 ### *b*, *v* & *h*
 
-*B* and *v* are the same sound. *Vino* and *bien* both begin with a *b* made with the two lips, and the lower lip never touches the teeth. *H* is silent: *hola*, *hotel*, *hay* and *hermano* all begin with a vowel sound.
+*B* and *v* are the same sound. *Vino* and *bien* both begin with a *b* made with the two lips and the lower lip never touches the teeth. *H* is silent: *hola*, *hotel*, *hay* and *hermano* all begin with a vowel sound.
 
 :::{audio-examples}
 :track: a1/grammar/letras-y-sonidos-b-v-h
@@ -153,7 +153,7 @@ Vivo bien en Vallecas.
 
 *J* is a strong sound from the back of the throat, a little like a rough English *h*: *jamón*, *Gijón*. *G* has the same sound before *e* and *i*: *gente*, *girar*. Before *a*, *o* and *u* it is hard, as in *gato*, and *gue* and *gui* keep it hard: *guitarra*.
 
-*C* before *a*, *o* and *u* sounds like *k*, as in *casa*, and *que* and *qui* keep the *k* sound: *queso*, *quiero*. *C* before *e* and *i*, and *z*, sound in Spain like the *th* of English "think": *cena*, *cinco*, *zumo*, *plaza*.
+*C* before *a*, *o* and *u* sounds like *k*, as in *casa* and *que* and *qui* keep the *k* sound: *queso*, *quiero*. *C* before *e* and *i* and *z*, sound in Spain like the *th* of English "think": *cena*, *cinco*, *zumo*, *plaza*.
 
 :::{note}
 In Latin America, in the Canary Islands and in parts of southern Spain, *c* before *e* or *i* and *z* sound like *s*. This is called *seseo*. The spelling stays the same, so the letters still have to be learned.
@@ -385,7 +385,7 @@ Each letter has a name, which is needed to spell a word aloud. The page on how t
 | y | i griega, ye² |
 | z | zeta |
 
-¹ In much of Latin America *v* is *ve* or *ve corta*, and *b* is *be larga*.
+¹ In much of Latin America *v* is *ve* or *ve corta* and *b* is *be larga*.
 
 ² The RAE recommends *ye*; *i griega* is still the name most people use.
 
@@ -453,7 +453,7 @@ El alfabeto español tiene veintisiete letras.
 
 ## Words that run together
 
-In speech a final consonant joins the vowel at the start of the next word, and two vowels next to each other join as well. *Dos amigos* sounds like *do-sa-mi-gos*, and *vivo en Madrid* like *vi-voen-Ma-drid*. A phrase is heard as one chain of {term}`syllables <syllable>`, with no pauses between the words.
+In speech a final consonant joins the vowel at the start of the next word and two vowels next to each other join as well. *Dos amigos* sounds like *do-sa-mi-gos* and *vivo en Madrid* like *vi-voen-Ma-drid*. A phrase is heard as one chain of {term}`syllables <syllable>`, with no pauses between the words.
 
 :::{audio-examples}
 :track: a1/grammar/letras-y-sonidos-linking
@@ -510,8 +510,8 @@ Tengo un amigo en Usera.
 :::{admonition} Key points
 :class: note
 
-- Spanish has five vowels, each always short and clear, with no glide. *H* is always silent, and *b* and *v* sound the same.
-- *J*, and *g* before *e* or *i*, make a strong throat sound. In Spain *c* before *e* or *i*, and *z*, sound like English *th* in "think".
+- Spanish has five vowels, each always short and clear, with no glide. *H* is always silent and *b* and *v* sound the same.
+- *J* and *g* before *e* or *i*, make a strong throat sound. In Spain *c* before *e* or *i* and *z*, sound like English *th* in "think".
 - *Ll* and *y* sound alike, *ñ* is *ny*, and *rr* is a trill where *r* is a tap.
 - Each letter has a name, such as *hache* for *h* and *uve* for *v*.
 - Words run together in speech.
@@ -520,9 +520,9 @@ Tengo un amigo en Usera.
 :::{admonition} Common mistakes
 :class: caution
 
-- Making *v* with the lower lip on the teeth: *v* is a *b* sound. *Vino* begins like *bien*.
-- Saying the *h*: it is silent, so *hola* begins with the *o*.
-- Gliding on the vowels, as English does: each vowel is one short sound, so *e* is not "ay" and *o* is not "oh-oo".
+- *\*Vino* said with the lower lip on the teeth → *Vino* with both lips, like *bien*: *v* is a *b* sound.
+- *\*Hola* said with an *h* sound → **Ola**: *h* is silent, so *hola* begins with the *o*.
+- *\*e* said as "ay" → **e** as one short vowel: each vowel is one short sound with no glide, so *o* is not "oh-oo" either.
 :::
 
 ## Related articles

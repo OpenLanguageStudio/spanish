@@ -18,7 +18,7 @@ myst:
 (a1-topics-breakfast-at-the-bar)=
 # Breakfast at the bar
 
-Karim stops for breakfast at the bar in Malasaña where Rubén works, on his way to his office near Plaza de España. He wants a café con leche and a tostada con tomate, and then he asks for the bill.
+Karim stops for breakfast at the bar in Malasaña where Rubén works, on his way to his office near Plaza de España. He wants a café con leche and a tostada con tomate and then he asks for the bill.
 
 :::{audio-examples}
 :track: a1/topics/breakfast-at-the-bar

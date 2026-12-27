@@ -116,7 +116,7 @@ No les gusta el ruido.
 
 ## Answering with *no, no*
 
-The first *no* answers the question, and the second makes the verb negative. A full answer repeats the verb, as the page on [questions](#a1-grammar-sentences-preguntas) shows. For example,
+The first *no* answers the question and the second makes the verb negative. A full answer repeats the verb, as the page on [questions](#a1-grammar-sentences-preguntas) shows. For example,
 
 :::{ol-examples}
 :presenters: miguel
@@ -205,7 +205,7 @@ No, no pesco en Madrid.
 :::{subtitle} also & neither
 :::
 
-*También* adds something to a positive statement, and *tampoco* adds something to a negative one. Before the verb, *tampoco* takes the place of *no*. For example,
+*También* adds something to a positive statement and *tampoco* adds something to a negative one. Before the verb, *tampoco* takes the place of *no*. For example,
 
 :::{ol-examples}
 :presenters: sarah
@@ -286,7 +286,7 @@ No hay nada en la nevera.
 :::{subtitle} not ... anything
 :::
 
-In this fixed phrase, Spanish keeps both negative words: *no* before the verb and *nada* after it. *No tengo nada* means "I don't have anything", and *No hay nada* means "there is nothing". It is learned as a phrase, not as a rule for other words.
+In this fixed phrase, Spanish keeps both negative words: *no* before the verb and *nada* after it. *No tengo nada* means "I don't have anything" and *No hay nada* means "there is nothing". It is learned as a phrase, not as a rule for other words.
 
 :::{ol-examples}
 :presenters: sarah
@@ -311,9 +311,9 @@ In this fixed phrase, Spanish keeps both negative words: *no* before the verb an
 :::{admonition} Common mistakes
 :class: caution
 
-- *no* after the verb: *\*Soy no de aquí.* → **No soy** de aquí.
-- *no* with *también*: *\*Yo no también.* → Yo **tampoco**.
-- *nada* without *no*: *\*Tengo nada.* → **No** tengo nada.
+- *\*Soy no de aquí.* → **No soy** de aquí: *no* goes before the verb.
+- *\*Yo no también.* → Yo **tampoco**: *también* is for a positive statement and *tampoco* for a negative one.
+- *\*Tengo nada.* → **No** tengo nada: *nada* after the verb needs *no* before it.
 :::
 
 ## Related articles

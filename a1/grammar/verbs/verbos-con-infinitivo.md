@@ -15,9 +15,9 @@ myst:
 (a1-grammar-verbs-verbos-con-infinitivo)=
 # Verbs with an infinitive
 
-Some Spanish verbs are followed by a second verb, and the pair says what someone plans, wants, can or has to do. Six patterns cover most of it at A1: *ir a*, *querer*, *preferir*, *poder*, *tener que* and *hay que*.
+Some Spanish verbs are followed by a second verb and the pair says what someone plans, wants, can or has to do. Six patterns cover most of it at A1: *ir a*, *querer*, *preferir*, *poder*, *tener que* and *hay que*.
 
-In every pattern the first verb takes the ending for the person, and the second verb stays in the {term}`infinitive`. The forms of *querer*, *preferir*, *poder* and *ir* are on the page of [irregular verbs](#a1-grammar-verbs-verbos-irregulares) and are not repeated here. For example,
+In every pattern the first verb takes the ending for the person and the second verb stays in the {term}`infinitive`. The forms of *querer*, *preferir*, *poder* and *ir* are on the page of [irregular verbs](#a1-grammar-verbs-verbos-irregulares) and are not repeated here. For example,
 
 :::{ol-examples}
 :presenters: valeria
@@ -119,7 +119,7 @@ El domingo voy a ir al estadio con Rubén.
 :::{subtitle} want
 :::
 
-*Querer* with an infinitive says what someone wants to do. In English the second verb takes "to", and in Spanish the infinitive follows directly. *Querer* with a noun, as in a café, is the way to [order food and drink](#a1-how-to-order-food-and-drink).
+*Querer* with an infinitive says what someone wants to do. In English the second verb takes "to" and in Spanish the infinitive follows directly. *Querer* with a noun, as in a café, is the way to [order food and drink](#a1-how-to-order-food-and-drink).
 
 :::{ol-examples}
 :presenters: valeria
@@ -211,7 +211,7 @@ Prefiero escuchar música.
 :::{subtitle} can
 :::
 
-*Poder* with an infinitive says what someone is able to do. It also says whether something is possible. *¿Puedes ...?* is the way to [ask someone for something](#a1-how-to-make-and-answer-requests), and *¿Puedo ...?* is the way to [ask for permission](#a1-how-to-ask-for-permission). A learned skill takes *saber* instead, as in *Sé nadar*. The contrast is on the page about [*saber* & *conocer*](#a1-grammar-verbs-saber-y-conocer).
+*Poder* with an infinitive says what someone is able to do. It also says whether something is possible. *¿Puedes ...?* is the way to [ask someone for something](#a1-how-to-make-and-answer-requests) and *¿Puedo ...?* is the way to [ask for permission](#a1-how-to-ask-for-permission). A learned skill takes *saber* instead, as in *Sé nadar*. The contrast is on the page about [*saber* & *conocer*](#a1-grammar-verbs-saber-y-conocer).
 
 :::{ol-examples}
 :presenters: miguel
@@ -290,7 +290,7 @@ No podemos comer aquí.
 :::{subtitle} have to & you have to
 :::
 
-*Tener que* with an infinitive says what a person has to do. *Tener* changes for the person, and its forms are on the page about [*tener*](#a1-grammar-verbs-tener). *Hay que* with an infinitive says what everyone has to do, a general rule. It has one form only, whoever is meant.
+*Tener que* with an infinitive says what a person has to do. *Tener* changes for the person and its forms are on the page about [*tener*](#a1-grammar-verbs-tener). *Hay que* with an infinitive says what everyone has to do, a general rule. It has one form only, whoever is meant.
 
 :::{ol-examples}
 :presenters: carolina
@@ -371,17 +371,17 @@ Hay que dormir ocho horas.
 :::{admonition} Key points
 :class: note
 
-- The first verb takes the ending for the person, and the second verb stays in the {term}`infinitive`.
-- *ir a* gives a plan: *Voy a estudiar*. *querer* and *preferir* give a wish, and *poder* gives what is possible.
-- *tener que* gives what a person has to do, and *hay que* gives what everyone has to do, with one form only.
+- The first verb takes the ending for the person and the second verb stays in the {term}`infinitive`.
+- *ir a* gives a plan: *Voy a estudiar*. *querer* and *preferir* give a wish and *poder* gives what is possible.
+- *tener que* gives what a person has to do and *hay que* gives what everyone has to do, with one form only.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Changing the second verb: it always stays in the infinitive. *\*Quiero voy.* → Quiero **ir**.
-- Leaving out *a* after *ir*: the pattern for a plan is *ir a*. *\*Voy estudiar.* → Voy **a** estudiar.
-- Leaving out *que* after *tener*: the pattern for what has to be done is *tener que*. *\*Tengo trabajar.* → Tengo **que** trabajar.
+- *\*Quiero voy.* → Quiero **ir**: the second verb always stays in the infinitive.
+- *\*Voy estudiar.* → Voy **a** estudiar: the pattern for a plan is *ir a*.
+- *\*Tengo trabajar.* → Tengo **que** trabajar: the pattern for what has to be done is *tener que*.
 :::
 
 ## Related articles

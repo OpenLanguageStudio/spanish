@@ -15,9 +15,9 @@ myst:
 (a1-how-to-say-you-dont-understand)=
 # Say you don't understand
 
-To say you don't understand in Spanish, *No entiendo* is enough. A request to repeat or to slow down follows, and one word checked is often all that is missing.
+To say you don't understand in Spanish, *No entiendo* is enough. A request to repeat or to slow down follows and one word checked is often all that is missing.
 
-Native speakers often talk fast, and asking is normal. Nobody is offended by *¿Puede repetir, por favor?*. A few short phrases slow the other person down and keep the conversation going.
+Native speakers often talk fast and asking is normal. Nobody is offended by *¿Puede repetir, por favor?*. A few short phrases slow the other person down and keep the conversation going.
 
 ## Not understanding
 
@@ -133,7 +133,7 @@ Sí, gracias, ahora entiendo.
 
 ## Checking a word
 
-One unknown word can stop a whole sentence. *¿Qué significa …?* asks for the meaning, and *¿Cómo se dice … en español?* asks for the Spanish word. To check an answer, *¿Quieres decir …?* (to a friend) and *¿Quiere decir …?* (polite) offer a guess: "Do you mean …?". Two possible answers can be checked in one question, such as *¿Lunes o martes?*. *Ah, vale, ya entiendo* ends the check. Spelling a word letter by letter is taught in [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud).
+One unknown word can stop a whole sentence. *¿Qué significa …?* asks for the meaning and *¿Cómo se dice … en español?* asks for the Spanish word. To check an answer, *¿Quieres decir …?* (to a friend) and *¿Quiere decir …?* (polite) offer a guess: "Do you mean …?". Two possible answers can be checked in one question, such as *¿Lunes o martes?*. *Ah, vale, ya entiendo* ends the check. Spelling a word letter by letter is taught in [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud).
 
 | Phrase | Notes |
 |---|---|

@@ -202,7 +202,7 @@ Sí, hay metro.
 (a1-grammar-sentences-hay-hay-o-esta)=
 ## Choosing *hay* or *está*
 
-*Hay* introduces something new: it is followed by *un*, *una*, a number or no article. *Está* and *están* say where something known is: they go with *el*, *la*, a name or a *mi*. The first sentence says that a museum exists in the square, and the second tells where the museum that is already known stands. *Estar* is explained on the [*ser* & *estar*](#a1-grammar-verbs-ser-y-estar-estar) page, and the page on how to [ask for and give directions](#a1-how-to-ask-for-and-give-directions) uses both words.
+*Hay* introduces something new: it is followed by *un*, *una*, a number or no article. *Está* and *están* say where something known is: they go with *el*, *la*, a name or a *mi*. The first sentence says that a museum exists in the square and the second tells where the museum that is already known stands. *Estar* is explained on the [*ser* & *estar*](#a1-grammar-verbs-ser-y-estar-estar) page and the page on how to [ask for and give directions](#a1-how-to-ask-for-and-give-directions) uses both words.
 
 :::{ol-examples}
 :presenters: miguel
@@ -218,17 +218,17 @@ El museo {verb}`está` en la plaza.
 :::{admonition} Key points
 :class: note
 
-- *hay* means "there is" and "there are", and it never changes.
+- *hay* means "there is" and "there are" and it never changes.
 - *hay* is followed by *un*, *una*, a number or a plural with no article: *Hay una farmacia aquí*, *Hay tiendas en mi barrio*. It never takes *el* or *la*.
 - To ask, *¿Hay ...?*. To answer, *Sí, hay.* or *No, no hay.*
-- *hay* says that something exists, and *está* or *están* says where something known is.
+- *hay* says that something exists and *está* or *están* says where something known is.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- A known thing takes *estar*, not *hay*: *\*Hay el museo en la plaza.* → **El museo está** en la plaza.
-- New things take *hay*, with one form: *\*Están dos camas.* → **Hay** dos camas.
+- *\*Hay el museo en la plaza.* → **El museo está** en la plaza: a known thing takes *estar*, not *hay*.
+- *\*Están dos camas.* → **Hay** dos camas: new things take *hay*, with one form.
 :::
 
 ## Related articles

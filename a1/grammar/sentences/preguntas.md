@@ -17,7 +17,7 @@ myst:
 
 Spanish questions keep the word order of a statement. The voice and the question marks, not a helper verb like English "do", turn a statement into a question.
 
-The {term}`intonation` rises at the end of a yes/no question, and the writing adds a mark at each end. Nothing moves in the sentence. For example,
+The {term}`intonation` rises at the end of a yes/no question and the writing adds a mark at each end. Nothing moves in the sentence. For example,
 
 :::{ol-examples}
 :presenters: karim
@@ -33,7 +33,7 @@ Vives en Madrid.
 :::{subtitle} Preguntas de sí o no
 :::
 
-A yes/no question has the order of the statement, and the voice rises on the last word. The answer is *sí* or *no*. For example,
+A yes/no question has the order of the statement and the voice rises on the last word. The answer is *sí* or *no*. For example,
 
 :::{ol-examples}
 :presenters: karim
@@ -44,7 +44,7 @@ A yes/no question has the order of the statement, and the voice rises on the las
 : Do you have brothers and sisters?
 :::
 
-Spanish does not need a helper word, and the {term}`subject` can be left out, because the verb ending shows who is meant.
+Spanish does not need a helper word and the {term}`subject` can be left out, because the verb ending shows who is meant.
 
 To check something that is nearly sure, *¿no?* or *¿verdad?* goes at the end of a statement. The listener answers *sí* or *no*. For example,
 
@@ -121,7 +121,7 @@ Eres de Sevilla, ¿no?
 :::{subtitle} Palabras interrogativas
 :::
 
-A question with a {term}`question word <question word>` starts with that word, and the verb follows. Every question word carries a {term}`written accent`: *dónde*, *qué*, *quién*, *cómo*, *cuándo*, *cuánto*, *cuál* and *por qué*. The accent separates them from the plain words of the same sound, as [accent pairs](#a1-grammar-sounds-and-spelling-acento-y-tilde-pares) shows.
+A question with a {term}`question word <question word>` starts with that word and the verb follows. Every question word carries a {term}`written accent`: *dónde*, *qué*, *quién*, *cómo*, *cuándo*, *cuánto*, *cuál* and *por qué*. The accent separates them from the plain words of the same sound, as [accent pairs](#a1-grammar-sounds-and-spelling-acento-y-tilde-pares) shows.
 
 ### *dónde* & *de dónde*
 
@@ -488,7 +488,7 @@ A question with *es* that asks for one piece of information takes *cuál*. Examp
 (a1-grammar-sentences-preguntas-signos)=
 ## Writing *¿* & *¡*
 
-A Spanish question opens with *¿* and closes with *?*. An exclamation opens with *¡* and closes with *!*. The opening mark stands where the question or exclamation starts, often in the middle of a sentence. The opening mark has its own key on a Spanish keyboard, and a capital letter still takes its accent. For example,
+A Spanish question opens with *¿* and closes with *?*. An exclamation opens with *¡* and closes with *!*. The opening mark stands where the question or exclamation starts, often in the middle of a sentence. The opening mark has its own key on a Spanish keyboard and a capital letter still takes its accent. For example,
 
 :::{ol-examples}
 :presenters: carolina
@@ -507,19 +507,19 @@ Y tú, ¿de dónde eres?
 :::{admonition} Key points
 :class: note
 
-- A question keeps the word order of a statement. The voice rises, and *¿no?* or *¿verdad?* checks a statement.
+- A question keeps the word order of a statement. The voice rises and *¿no?* or *¿verdad?* checks a statement.
 - The question words are *dónde*, *de dónde*, *qué*, *quién*, *cómo*, *cuándo*, *cuánto* and *por qué*. Each carries a written accent.
 - *cuánto* agrees with the noun: *cuánta leche*, *cuántos años*, *cuántas personas*.
 - *por qué* asks, *porque* answers.
 - *cuál es* asks for one piece of information, *qué es* asks what a thing is.
-- A question or an exclamation opens with *¿* or *¡* where it starts, and closes with *?* or *!*.
+- A question or an exclamation opens with *¿* or *¡* where it starts and closes with *?* or *!*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- No opening mark: *\*Dónde vives?* → **¿**Dónde vives?
-- No accent on the question word: *\*¿Que haces?* → ¿**Qué** haces?
+- *\*Dónde vives?* → **¿**Dónde vives?: a question opens with *¿*.
+- *\*¿Que haces?* → ¿**Qué** haces?: a question word carries a written accent.
 :::
 
 ## Related articles

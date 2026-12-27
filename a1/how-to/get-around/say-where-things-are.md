@@ -17,11 +17,11 @@ myst:
 
 To say where things are in Spanish, *¿Dónde está …?* ("Where is …?") asks for a thing the speaker knows exists. *Está* plus a place word answers it.
 
-With more than one thing, the question and the answer both turn plural: *¿Dónde están las llaves? Están en la mesa.* Whether a thing exists at all takes *hay* instead, and [hay or está](#a1-grammar-sentences-hay-hay-o-esta) explains the difference. Streets and the way to a place are on [Ask for and give directions](#a1-how-to-ask-for-and-give-directions).
+With more than one thing, the question and the answer both turn plural: *¿Dónde están las llaves? Están en la mesa.* Whether a thing exists at all takes *hay* instead and [hay or está](#a1-grammar-sentences-hay-hay-o-esta) explains the difference. Streets and the way to a place are on [Ask for and give directions](#a1-how-to-ask-for-and-give-directions).
 
 ## Asking where
 
-*¿Sabes dónde está …?* is a softer way to ask, and *¿Sabe dónde está …?* is the same question to a person addressed as *usted*. After *aquí*, *ahí* or *allí*, the speaker usually adds the exact place.
+*¿Sabes dónde está …?* is a softer way to ask and *¿Sabe dónde está …?* is the same question to a person addressed as *usted*. After *aquí*, *ahí* or *allí*, the speaker usually adds the exact place.
 
 | Phrase | Notes |
 |---|---|
@@ -105,7 +105,7 @@ Están allí, en el sofá.
 
 ## Saying where
 
-*En* is the general word: *en la mesa*, *en el cajón*, *en la cocina*. The more exact words all end in *de*. They are *encima de* ("on top of"), *debajo de* ("under"), *al lado de* ("next to"), *delante de* ("in front of") and *detrás de* ("behind"). The *de* always stays. When *de* meets *el*, the two join into *del*, a {term}`contraction`: *al lado del sofá*. The words are in [Prepositions of place](#a1-vocabulary-prepositions-of-place-1), and the rooms and furniture are in [Home](#a1-topics-home-1).
+*En* is the general word: *en la mesa*, *en el cajón*, *en la cocina*. The more exact words all end in *de*. They are *encima de* ("on top of"), *debajo de* ("under"), *al lado de* ("next to"), *delante de* ("in front of") and *detrás de* ("behind"). The *de* always stays. When *de* meets *el*, the two join into *del*, a {term}`contraction`: *al lado del sofá*. The words are in [Prepositions of place](#a1-vocabulary-prepositions-of-place-1) and the rooms and furniture are in [Home](#a1-topics-home-1).
 
 | Phrase | Notes |
 |---|---|
@@ -188,8 +188,8 @@ El café está al lado del azúcar.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *de* after a place word: it is **encima de** la mesa, not *encima la mesa*.
-- Keeping the verb singular with several things: the verb agrees with the things, so it is **Las llaves están aquí**.
+- *\*encima la mesa* → encima **de** la mesa: a place word like *encima* always keeps *de*.
+- *\*Las llaves está aquí.* → Las llaves **están** aquí: the verb agrees with the things.
 :::
 
 ## Related articles

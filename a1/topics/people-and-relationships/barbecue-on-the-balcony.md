@@ -18,7 +18,7 @@ myst:
 (a1-topics-barbecue-on-the-balcony)=
 # Barbecue on the balcony
 
-Sam is at Nicolás's balcony barbecue in Malasaña, and Nicolás wants to introduce someone: his colleague Lucía. They ask each other where they are from and what they do, and find out they both know Pablo.
+Sam is at Nicolás's balcony barbecue in Malasaña and Nicolás wants to introduce someone: his colleague Lucía. They ask each other where they are from and what they do and find out they both know Pablo.
 
 :::{audio-examples}
 :track: a1/topics/barbecue-on-the-balcony
