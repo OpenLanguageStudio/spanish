@@ -9,7 +9,7 @@ html_theme.sidebar_secondary.remove:
 (a1-grammar-small-words-index)=
 # Small words
 
-Small words are short, and almost every sentence uses them. Pronouns point to people and things, possessives say whose something is, and prepositions and conjunctions join words or sentences together.
+Small words are short and almost every sentence uses them. Pronouns point to people and things, possessives say whose something is and prepositions and conjunctions join words or sentences together.
 
 ```{toctree}
 :maxdepth: 1

@@ -15,9 +15,9 @@ myst:
 (a1-writing-email-formal-1)=
 # Emailing your landlord
 
-A formal email in Spanish, a *correo formal*, to a landlord, the *propietario*, reports a problem in the flat or asks for permission. It follows a fixed frame, and the same frame works for every formal email.
+A formal email in Spanish, a *correo formal*, to a landlord, the *propietario*, reports a problem in the flat or asks for permission. It follows a fixed frame and the same frame works for every formal email.
 
-A landlord often owns several flats, so the address and the floor come first. Then come the problem or the question, and the times when the writer is at home. A first email to an office, a landlord, a clinic or a school uses *usted*, the formal "you". The page on [*tú* or *usted*](#a1-how-to-choose-between-tu-and-usted) explains the choice. The formal frame has five parts. *Asunto* says what the email is about. Then come a greeting with a colon, the text, a close and a full name.
+A landlord often owns several flats, so the address and the floor come first. Then come the problem or the question and the times when the writer is at home. A first email to an office, a landlord, a clinic or a school uses *usted*, the formal "you". The page on [*tú* or *usted*](#a1-how-to-choose-between-tu-and-usted) explains the choice. The formal frame has five parts. *Asunto* says what the email is about. Then come a greeting with a colon, the text, a close and a full name.
 
 ## Building blocks
 
@@ -33,7 +33,7 @@ A landlord often owns several flats, so the address and the floor come first. Th
 ## Example: The heating doesn't work
 
 :::{scene}
-Sarah and Sam rent a flat in Arganzuela. The heating stops on Monday, and Sarah writes to the landlord, señor Ruiz.
+Sarah and Sam rent a flat in Arganzuela. The heating stops on Monday and Sarah writes to the landlord, señor Ruiz.
 :::
 
 The *Asunto* names the problem before the landlord opens the email. One clear request, *¿Puede enviar a un técnico?*, asks for one action. The hours when Sarah is at home save a second email. The verb *puede* comes from [*poder*](#a1-grammar-verbs-verbos-irregulares) and agrees with *usted*.
@@ -79,7 +79,7 @@ Sarah Neumann
 Nicolás lives in a small flat in Malasaña and likes to grill. Before he buys a barbecue, he writes to the landlady, señora Ortega.
 :::
 
-The facts come first: where he lives and what he wants to make. They answer the landlady's worry about smoke before the question arrives. Then *¿Puedo hacer …?* asks for permission, and the close is *Atentamente*.
+The facts come first: where he lives and what he wants to make. They answer the landlady's worry about smoke before the question arrives. Then *¿Puedo hacer …?* asks for permission and the close is *Atentamente*.
 
 :::{audio-examples}
 :track: a1/writing/email-formal-1-balcony
@@ -94,7 +94,7 @@ Asunto: Una pregunta sobre el balcón
 
 Estimada señora Ortega:
 
-Vivo en la calle de la Palma, número diez, segundo A. Soy argentino, y en Argentina muchas personas hacen un asado los domingos. Un asado es una barbacoa con carne. Me gusta mucho.
+Vivo en la calle de la Palma, número diez, segundo A. Soy argentino y en Argentina muchas personas hacen un asado los domingos. Un asado es una barbacoa con carne. Me gusta mucho.
 
 ¿Puedo hacer una barbacoa pequeña en el balcón? Es eléctrica y no hace humo.
 
@@ -106,7 +106,7 @@ Nicolás Romano
 
 : Dear Mrs Ortega:
 
-: I live at Calle de la Palma, number ten, second floor, A. I am Argentinian, and in Argentina many people have an asado on Sundays. An asado is a barbecue with meat. I like it a lot.
+: I live at Calle de la Palma, number ten, second floor, A. I am Argentinian and in Argentina many people have an asado on Sundays. An asado is a barbecue with meat. I like it a lot.
 
 : May I have a small barbecue on the balcony? It is electric and does not make smoke.
 
@@ -122,16 +122,16 @@ Nicolás Romano
 :class: note
 
 - Address and floor first, then the problem or the question, then when you are at home.
-- *no funciona desde …* reports a problem, and *¿Puedo …?* asks for permission.
-- The greeting ends in a colon, and the next line starts with a capital letter.
-- *Usted* from the greeting to the close: *su* for "your", and the verb in the third person.
+- *no funciona desde …* reports a problem and *¿Puedo …?* asks for permission.
+- The greeting ends in a colon and the next line starts with a capital letter.
+- *Usted* from the greeting to the close: *su* for "your" and the verb in the third person.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- A comma after the greeting: English uses one, but Spanish uses a colon. *Estimada señora Ortega,* → *Estimada señora Ortega:*
-- Mixing [*tú* and *usted*](#a1-how-to-choose-between-tu-and-usted): one email keeps one register. *Muchas gracias por tu respuesta.* → *Muchas gracias por su respuesta.*
+- *\*Estimada señora Ortega,* → Estimada señora Ortega**:** English uses a comma after the greeting, but Spanish uses a colon.
+- *\*Muchas gracias por tu respuesta.* → Muchas gracias por **su** respuesta: one email keeps one register, as in [*tú* and *usted*](#a1-how-to-choose-between-tu-and-usted).
 :::
 
 ## Related articles

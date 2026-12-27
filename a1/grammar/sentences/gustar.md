@@ -15,7 +15,7 @@ myst:
 (a1-grammar-sentences-gustar)=
 # *gustar*
 
-*Gustar* is how Spanish says "like", and *me gusta* is the phrase that learners meet first. The sentence is built the other way round from English, so the verb and the little word before it need a page of their own.
+*Gustar* is how Spanish says "like" and *me gusta* is the phrase that learners meet first. The sentence is built the other way round from English, so the verb and the little word before it need a page of their own.
 
 The thing that is liked is the {term}`subject` of the sentence. A short word before the verb says who likes it. For example,
 
@@ -111,7 +111,7 @@ Me gusta escuchar música.
 :::{subtitle} Los pronombres *me*, *te*, *le*, *nos*, *os* & *les*
 :::
 
-The short word before *gusta* is an {term}`indirect object pronoun`. It says who likes the thing, and it changes with the person. It always stands straight before the verb, and *no* goes before it in a negative sentence, as [negation](#a1-grammar-sentences-negacion) explains.
+The short word before *gusta* is an {term}`indirect object pronoun`. It says who likes the thing and it changes with the person. It always stands straight before the verb and *no* goes before it in a negative sentence, as [negation](#a1-grammar-sentences-negacion) explains.
 
 | | pronoun |
 |---|---|
@@ -320,8 +320,8 @@ No, no me gusta el café.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *gustar* like "like": *\*Yo gusto el café.* → **Me gusta** el café. (the person is not the subject)
-- A singular verb with a plural thing: *\*Me gusta los libros.* → Me **gustan** los libros. (the verb agrees with the thing liked)
+- *\*Yo gusto el café.* → **Me gusta** el café: the person is not the subject.
+- *\*Me gusta los libros.* → Me **gustan** los libros: the verb agrees with the thing liked.
 :::
 
 ## Related articles

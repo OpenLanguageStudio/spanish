@@ -14,7 +14,7 @@ myst:
 (a1-writing-sms-informal-1)=
 # Cancelling plans
 
-Cancelling plans by message in Spanish takes three short moves: say sorry, give one reason and suggest a new day.
+Cancelling plans by message in Spanish says sorry, gives one reason and suggests a new day.
 
 A *mensaje* ("message") between friends has no greeting line and no sign-off. The friend's name or *hola* starts the first line. The sentences are still full sentences, with ¿ and ¡ and every accent. *Lo siento, no puedo …* says sorry and no in one go. *Tengo que* ("I have to") gives the reason, as in *tengo que trabajar* ([Verbs with an infinitive](#a1-grammar-verbs-verbos-con-infinitivo-tener-que)). A longer text, as in [Email to family](#a1-writing-email-informal-1), keeps the greeting and the sign-off that a message leaves out.
 
@@ -83,8 +83,8 @@ Gracias. Nos vemos el domingo que viene.
 :::{admonition} Common mistakes
 :class: caution
 
-- Missing opening mark: every exclamation opens with [*¡*](#a1-grammar-sentences-preguntas-signos). *Qué pena!* should be *¡Qué pena!*
-- *Tener* without *que*: [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que) always keeps *que*. *Tengo ayudar en la tienda* should be *tengo que ayudar en la tienda*.
+- *\*Qué pena!* → **¡**Qué pena!: every exclamation opens with [*¡*](#a1-grammar-sentences-preguntas-signos).
+- *\*Tengo ayudar en la tienda* → Tengo **que** ayudar en la tienda: [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que) always keeps *que*.
 :::
 
 ## Related articles

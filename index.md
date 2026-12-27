@@ -15,13 +15,13 @@ Open Language - Spanish is a free, open coursebook for adults learning Spanish, 
 
 A child learns its first language by listening, long before it reads a word. Later, language learning moved onto the page, as rules to read and learn, and more recently onto the screen, where it is typed and tapped. To make a language second nature, so you stop translating in your head, you have to hear it, often and for a long time.
 
-This course goes back to the ear, and aims it. Every page teaches one point, and its tracks play that point in about twenty real sentences in a row. After a few, you hear the pattern coming. It settles in through hearing it again and again, not through memorising a rule.
+This course goes back to the ear and aims it. Every page teaches one point and its tracks play that point in about twenty real sentences in a row. After a few, you hear the pattern coming. It settles in through hearing it again and again, not through memorising a rule.
 
-So every page has two parts. The explanation is short, and you read it once or twice. The tracks do the real work, and they are made to be heard many times: on the way to work, at the gym or over the washing-up. A track lasts about a minute, and drifting off for one sentence costs nothing, because the next sentence carries the same pattern.
+So every page has two parts. The explanation is short and you read it once or twice. The tracks do the real work and they are made to be heard many times: on the way to work, at the gym or over the washing-up. A track lasts about a minute and drifting off for one sentence costs nothing, because the next sentence carries the same pattern.
 
 ## Start anywhere
 
-The pages are not a sequence. Each one stands on its own, so you can open the topic you came for, skip what you already know and come back to what has not stuck. The levels say where a topic sits, and they lock nothing. When a page builds on another, its Prerequisites box names it.
+The pages are not a sequence. Each one stands on its own, so you can open the topic you came for, skip what you already know and come back to what has not stuck. The levels say where a topic sits and they lock nothing. When a page builds on another, its Prerequisites box names it.
 
 ## How a page is laid out
 
@@ -33,7 +33,7 @@ A section can end with a track: about twenty sentences that use what the section
 
 ## Learning with the app
 
-Anyone can read every page, with no account. In the Open Language app, a free account adds a way to keep what you learn. Choose *Start learning* on a page, and its tracks go into the playlists made for you each day and each week. When a page is learned, its tracks come back when they are due for another listen, so what you learned last month stays fresh. Examples play a little slower at A1 and reach natural pace at B2, and the speed can be changed in your preferences.
+Anyone can read every page, with no account. In the Open Language app, a free account adds a way to keep what you learn. Choose *Start learning* on a page and its tracks go into the playlists made for you each day and each week. When a page is learned, its tracks come back when they are due for another listen, so what you learned last month stays fresh. Examples play a little slower at A1 and reach natural pace at B2 and the speed can be changed in your preferences.
 
 There are no points, no streaks and no locked levels. Nothing counts your days.
 

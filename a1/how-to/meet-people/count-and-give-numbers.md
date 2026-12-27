@@ -23,7 +23,7 @@ Spanish numbers run in one word up to *veintinueve*, then in tens joined with *y
 
 The numbers from *cero* to *quince* have no pattern, so they are learned one by one. After that the pattern is regular. From *dieciséis* to *veintinueve* every number is a single word. From *treinta y uno* upwards the number is three words.
 
-Spanish numbers go with the noun they count, and *uno* changes shape there. The question *¿Cuántos …?* or *¿Cuántas …?* asks "how many" and agrees with the noun. [Questions](#a1-grammar-sentences-preguntas) covers the question words.
+Spanish numbers go with the noun they count and *uno* changes shape there. The question *¿Cuántos …?* or *¿Cuántas …?* asks "how many" and agrees with the noun. [Questions](#a1-grammar-sentences-preguntas) covers the question words.
 
 | Phrase | Notes |
 |---|---|
@@ -196,7 +196,7 @@ Vivo en el tercero.
 (a1-how-to-count-and-give-numbers-phone-numbers)=
 ## Phone numbers
 
-A Spanish phone number has nine digits. People read it in pairs or in small groups, and a pair such as 05 is *cero cinco*. Mobile numbers usually start with 6 or 7, and Madrid landlines with 91. Speakers read numbers in different ways, so listeners often repeat the number back.
+A Spanish phone number has nine digits. People read it in pairs or in small groups and a pair such as 05 is *cero cinco*. Mobile numbers usually start with 6 or 7 and Madrid landlines with 91. Speakers read numbers in different ways, so listeners often repeat the number back.
 
 | Phrase | Notes |
 |---|---|
@@ -269,16 +269,16 @@ Un número de teléfono tiene nueve cifras.
 - From 31 the tens join with *y*: *treinta y uno*, *cuarenta y cinco*.
 - *Uno* becomes *un* or *una* before a noun: *veintiún años*, *veintiuna personas*.
 - Say *cien* alone and *ciento* before more numbers. Hundreds agree: *doscientas personas*.
-- Say a phone number in pairs or in small groups, and repeat it back to check.
+- Say a phone number in pairs or in small groups and repeat it back to check.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Writing 21 as three words: from 16 to 29 a number is one word, so it is **veintiuno**, not *veinte y uno*.
-- Keeping *uno* before a noun: it becomes *un* or *una*, so it is **un año** and **veintiuna personas**.
-- Swapping *cien* and *ciento*: *cien* is exactly 100 and *ciento* comes before more numbers, so it is **cien euros** and **ciento diez euros**.
-- Leaving a hundred unchanged before a {term}`feminine` noun: *-cientos* agrees with the noun, so it is **doscientas personas**.
+- *\*veinte y uno* → **veintiuno**: from 16 to 29 a number is one word.
+- *\*uno año* → **un** año: *uno* becomes *un* or *una* before a noun, as in *veintiuna personas*.
+- *\*ciento euros* → **cien** euros: *cien* is exactly 100 and *ciento* comes before more numbers, as in *ciento diez euros*.
+- *\*doscientos personas* → dos**cientas** personas: *-cientos* agrees with a {term}`feminine` noun.
 :::
 
 ## Related articles

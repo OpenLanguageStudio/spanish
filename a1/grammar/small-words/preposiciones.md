@@ -17,7 +17,7 @@ myst:
 
 Spanish prepositions are small words such as *a*, *en* and *de* that give place, direction and company. Each Spanish word covers several English ones.
 
-A {term}`preposition` stands before a noun and shows where, to where or with whom. A1 needs only a handful, and each has a few fixed uses instead of one English match. For example,
+A {term}`preposition` stands before a noun and shows where, to where or with whom. A1 needs only a handful and each has a few fixed uses instead of one English match. For example,
 
 :::{ol-examples}
 :presenters: pablo
@@ -412,7 +412,7 @@ Trabajo mucho para viajar.
 
 - *a* shows direction: *Voy a Madrid*, *Voy al cine*.
 - *en* gives place and transport: *en casa*, *en metro*. On foot is *a pie*.
-- *de* gives origin and kind, and *de* ... *a* ... goes from one place to another.
+- *de* gives origin and kind and *de* ... *a* ... goes from one place to another.
 - *con* is "with", *sin* is "without".
 - *para* + {term}`infinitive` gives a purpose: *Estudio para trabajar*.
 :::
@@ -420,8 +420,8 @@ Trabajo mucho para viajar.
 :::{admonition} Common mistakes
 :class: caution
 
-- Movement to a place takes *a*: *\*Voy en Madrid.* → Voy **a** Madrid.
-- Being in a place takes *en*: *\*Estoy a casa.* → Estoy **en** casa.
+- *\*Voy en Madrid.* → Voy **a** Madrid: movement to a place takes *a*.
+- *\*Estoy a casa.* → Estoy **en** casa: being in a place takes *en*.
 :::
 
 ## Related articles

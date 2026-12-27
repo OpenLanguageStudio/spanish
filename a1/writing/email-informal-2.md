@@ -16,7 +16,7 @@ myst:
 
 An invitation email in Spanish says what is happening, when and where, and then asks the friend to come. The reply says yes or no at once.
 
-An invitation email to a friend uses *tú* and the [informal frame](#a1-writing-email-informal-1). The three facts come first: what, when and where. Then comes the question *¿Quieres venir?* ("Do you want to come?"). Plans use *ir a* and the infinitive, as in [Verbs with *ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a). The reply starts with the answer, and a guest often offers to bring something. In Spain a guest usually brings dessert, wine or drinks. Plans by text message are in [Making plans](#a1-writing-sms-informal-2), and spoken invitations are in [Inviting someone and replying](#a1-how-to-invite-someone-and-reply).
+An invitation email to a friend uses *tú* and the [informal frame](#a1-writing-email-informal-1). The three facts come first: what, when and where. Then comes the question *¿Quieres venir?* ("Do you want to come?"). Plans use *ir a* and the infinitive, as in [Verbs with *ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a). The reply starts with the answer and a guest often offers to bring something. In Spain a guest usually brings dessert, wine or drinks. Plans by text message are in [Making plans](#a1-writing-sms-informal-2) and spoken invitations are in [Inviting someone and replying](#a1-how-to-invite-someone-and-reply).
 
 ## Building blocks
 
@@ -31,7 +31,7 @@ An invitation email to a friend uses *tú* and the [informal frame](#a1-writing-
 ## Example: A barbecue on Saturday
 
 :::{scene}
-Sam and his wife Sarah are going to have a barbecue at their flat. Sam invites his friend Nicolás by email, and Nicolás answers.
+Sam and his wife Sarah are going to have a barbecue at their flat. Sam invites his friend Nicolás by email and Nicolás answers.
 :::
 
 Sam's email gives what, when and where before it asks. Nicolás says yes in the first line and then makes an offer. Each email has its own greeting and close, so the two read as an exchange.
@@ -96,8 +96,8 @@ Nicolás
 :::{admonition} Common mistakes
 :class: caution
 
-- *Ir a* without *a*: a plan with [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a) needs the small word *a* before the infinitive. *Vamos hacer una barbacoa* becomes *Vamos a hacer una barbacoa*.
-- A missing opening exclamation mark: every exclamation opens with [*¡*](#a1-grammar-sentences-preguntas-signos). *Qué bien!* becomes *¡Qué bien!*
+- *\*Vamos hacer una barbacoa* → Vamos **a** hacer una barbacoa: a plan with [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a) needs the small word *a* before the infinitive.
+- *\*Qué bien!* → **¡**Qué bien!: every exclamation opens with [*¡*](#a1-grammar-sentences-preguntas-signos).
 :::
 
 ## Related articles

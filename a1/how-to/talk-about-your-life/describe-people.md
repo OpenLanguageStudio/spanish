@@ -17,7 +17,7 @@ myst:
 
 To describe people in Spanish, *¿Cómo es …?* asks what someone is like, and the answer starts with *es*. Looks and character both use the same verb.
 
-What someone looks like and what someone is like both use [*ser*](#a1-grammar-verbs-ser-y-estar-ser). The {term}`adjective` agrees with the person: *alto* for a man, *alta* for a woman, *altos* for several people. Hair and eyes use *tener*. The words for people are in [People](#a1-topics-people-1), and the colours are in [Colours](#a1-vocabulary-adjectives-colours-1).
+What someone looks like and what someone is like both use [*ser*](#a1-grammar-verbs-ser-y-estar-ser). The {term}`adjective` agrees with the person: *alto* for a man, *alta* for a woman, *altos* for several people. Hair and eyes use *tener*. The words for people are in [People](#a1-topics-people-1) and the colours are in [Colours](#a1-vocabulary-adjectives-colours-1).
 
 ## Looks
 
@@ -102,7 +102,7 @@ Mi primera profesora, Patricia, tiene el pelo gris.
 
 ## Character
 
-Character words use *es* and agree like the looks words: *simpático* and *simpática*, *tímido* and *tímida*, *divertido* and *divertida*, *serio* and *seria*. *Amable* has one form for both. *Muy* ("very") goes before an adjective and never changes: *Es muy simpático*. *Mucho* is for verbs and nouns, never for an adjective, as [*muy* or *mucho*](#a1-grammar-nouns-and-articles-adjetivos-muy-o-mucho) shows. Feelings such as tired or happy are states, and [Say how you feel](#a1-how-to-say-how-you-feel) has them.
+Character words use *es* and agree like the looks words: *simpático* and *simpática*, *tímido* and *tímida*, *divertido* and *divertida*, *serio* and *seria*. *Amable* has one form for both. *Muy* ("very") goes before an adjective and never changes: *Es muy simpático*. *Mucho* is for verbs and nouns, never for an adjective, as [*muy* or *mucho*](#a1-grammar-nouns-and-articles-adjetivos-muy-o-mucho) shows. Feelings such as tired or happy are states and [Say how you feel](#a1-how-to-say-how-you-feel) has them.
 
 | Phrase | Notes |
 |---|---|
@@ -193,8 +193,8 @@ Carolina es amable con todos.
 :::{admonition} Common mistakes
 :class: caution
 
-- Not agreeing the adjective: it follows the person described. It is **Mi madre es alta**, not *Mi madre es alto*.
-- Using *mucho* before an adjective: [*muy* or *mucho*](#a1-grammar-nouns-and-articles-adjetivos-muy-o-mucho) shows that only *muy* fits. It is **Es muy simpático**, not *Es mucho simpático*.
+- *\*Mi madre es alto* → Mi madre es **alta**: the adjective agrees with the person described.
+- *\*Es mucho simpático* → Es **muy** simpático: only *muy* goes before an adjective ([*muy* or *mucho*](#a1-grammar-nouns-and-articles-adjetivos-muy-o-mucho)).
 :::
 
 ## Related articles

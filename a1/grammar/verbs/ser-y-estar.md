@@ -15,9 +15,9 @@ myst:
 (a1-grammar-verbs-ser-y-estar)=
 # *ser* & *estar*
 
-English has one verb for "be", and Spanish has two. *Ser* and *estar* are among the most common Spanish verbs, and learners ask early when to use *ser o estar*.
+English has one verb for "be" and Spanish has two. *Ser* and *estar* are among the most common Spanish verbs and learners ask early when to use *ser o estar*.
 
-*Ser* says what someone or something is. *Estar* says where someone or something is, and how someone is right now. Both are {term}`irregular verbs <irregular verb>`, so their forms are learned one by one. For example,
+*Ser* says what someone or something is. *Estar* says where someone or something is and how someone is right now. Both are {term}`irregular verbs <irregular verb>`, so their forms are learned one by one. For example,
 
 :::{ol-examples}
 :presenters: lucia
@@ -52,7 +52,7 @@ Neither verb follows the regular endings. The forms of *estar* that are stressed
 :::{subtitle} be
 :::
 
-*Ser* gives a name, a nationality, an origin with *de*, a job, or a description. It is the verb to [introduce yourself](#a1-how-to-introduce-yourself), and it describes people and things. For example,
+*Ser* gives a name, a nationality, an origin with *de*, a job, or a description. It is the verb to [introduce yourself](#a1-how-to-introduce-yourself) and it describes people and things. For example,
 
 :::{ol-examples}
 :presenters: lucia
@@ -262,15 +262,15 @@ To say that something exists in a place, Spanish uses *hay* and not *estar*, a c
 
 - *ser*: *soy*, *eres*, *es*, *somos*, *sois*, *son*. *estar*: *estoy*, *estás*, *está*, *estamos*, *estáis*, *están*.
 - *ser* gives a name, a nationality, an origin with *de*, a job, a description, the day and the time.
-- *estar* gives where someone or something is, and how someone is now.
+- *estar* gives where someone or something is and how someone is now.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- A place takes *estar*: *\*Soy en Madrid.* → **Estoy** en Madrid.
-- A job takes *ser*: *\*Estoy enfermera.* → **Soy** enfermera.
-- A state takes *estar*: *\*Soy cansado.* → **Estoy** cansado.
+- *\*Soy en Madrid.* → **Estoy** en Madrid: a place takes *estar*.
+- *\*Estoy enfermera.* → **Soy** enfermera: a job takes *ser*.
+- *\*Soy cansado.* → **Estoy** cansado: a state takes *estar*.
 :::
 
 ## Related articles

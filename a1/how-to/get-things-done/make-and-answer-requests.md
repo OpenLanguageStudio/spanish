@@ -17,11 +17,11 @@ myst:
 
 A request in Spanish is a question with *puede* or *puedes* and an infinitive, such as *¿Puede abrir la ventana, por favor?*. The answer is usually a short yes or no.
 
-*Puede* and *puedes* come from [*poder*](#a1-grammar-verbs-verbos-con-infinitivo-poder), and the second verb stays in the infinitive. The polite form *¿Puede …?* comes first with strangers, with older people and at work. Friends and family hear *¿Puedes …?*. Asking whether *I* may do something, with *¿Puedo …?*, is a different question: [Ask for permission](#a1-how-to-ask-for-permission) covers it.
+*Puede* and *puedes* come from [*poder*](#a1-grammar-verbs-verbos-con-infinitivo-poder) and the second verb stays in the infinitive. The polite form *¿Puede …?* comes first with strangers, with older people and at work. Friends and family hear *¿Puedes …?*. Asking whether *I* may do something, with *¿Puedo …?*, is a different question: [Ask for permission](#a1-how-to-ask-for-permission) covers it.
 
 ## Asking someone to do something
 
-To ask for help in Spanish, a short question is enough: *¿Me puede ayudar?*. *Por favor* goes at the end, or the question stands alone with a friendly tone. In *¿Me puede ayudar?* and *¿Me ayudas?*, the word *me* stands before the verb. Both are fixed phrases here. *¿Podría …?* is a more polite version of *¿Puede …?*. It is a fixed phrase too, heard from staff and in offices.
+To ask for help in Spanish, a short question is enough: *¿Me puede ayudar?*. *Por favor* goes at the end or the question stands alone with a friendly tone. In *¿Me puede ayudar?* and *¿Me ayudas?*, the word *me* stands before the verb. Both are fixed phrases here. *¿Podría …?* is a more polite version of *¿Puede …?*. It is a fixed phrase too, heard from staff and in offices.
 
 | Phrase | Notes |
 |---|---|
@@ -261,7 +261,7 @@ Hoy no puedo, lo siento.
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting *me* between the two verbs: in these fixed phrases the {term}`pronoun` stands first. It is **¿Me puedes ayudar?**, not *¿Puedes me ayudar?*.
+- *\*¿Puedes me ayudar?* → **¿Me** puedes ayudar?: in these fixed phrases the {term}`pronoun` stands first.
 :::
 
 ## Related articles

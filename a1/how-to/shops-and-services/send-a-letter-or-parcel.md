@@ -19,7 +19,7 @@ At the Spanish post office, *Correos*, a short exchange covers what is sent, whe
 
 ## At the counter
 
-*Quería enviar …* ("I'd like to send …") is the polite way to start. *Quería* is softer than *quiero*, and here it is a fixed phrase, learned whole. *Quiero enviar …* is also fine. Paying is covered in [Shop and pay](#a1-how-to-shop-and-pay).
+*Quería enviar …* ("I'd like to send …") is the polite way to start. *Quería* is softer than *quiero* and here it is a fixed phrase, learned whole. *Quiero enviar …* is also fine. Paying is covered in [Shop and pay](#a1-how-to-shop-and-pay).
 
 :::{note}
 Staff at the counter are addressed with *usted*, so this page has no informal forms.
@@ -37,7 +37,7 @@ Staff at the counter are addressed with *usted*, so this page has no informal fo
 | {stack}`el sello / el sobre \| the stamp / the envelope` | both masculine |
 
 :::{culture-note}
-*Correos* is the Spanish postal service, and its signs are usually yellow. Stamps are also sold in *estancos*, the tobacconists' shops, so a letter does not always need a trip to the post office.
+*Correos* is the Spanish postal service and its signs are usually yellow. Stamps are also sold in *estancos*, the tobacconists' shops, so a letter does not always need a trip to the post office.
 :::
 
 :::{audio-examples}
@@ -191,13 +191,13 @@ Muchas gracias. Hasta luego.
 - Start politely with *Quería enviar …* and name the country with *a*.
 - A stamp is *un sello para …* and a registered letter is *una carta certificada*.
 - Ask the price with *¿Cuánto cuesta …?* and the delivery time with *¿Cuándo llega?*.
-- Staff say *usted*, and the clerk's *Tiene que rellenar este papel* means a form is to be filled in.
+- Staff say *usted* and the clerk's *Tiene que rellenar este papel* means a form is to be filled in.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *por* for the destination of a stamp: the goal takes *para*, so it is **Un sello para Australia**.
+- *\*Un sello por Australia* → Un sello **para** Australia: the goal takes *para*.
 :::
 
 ## Related articles

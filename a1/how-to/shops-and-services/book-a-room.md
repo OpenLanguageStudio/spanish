@@ -193,7 +193,7 @@ Muchas gracias. Buenas noches.
 :::{admonition} Key points
 :class: note
 
-- *Quería una habitación doble* or *individual* starts a booking, and *¿Tienen habitaciones libres?* asks if there is room.
+- *Quería una habitación doble* or *individual* starts a booking and *¿Tienen habitaciones libres?* asks if there is room.
 - The nights come with *para*: *para dos noches*. The price is *por noche*.
 - *Con baño* and *con desayuno* say what the room includes. *¿El desayuno está incluido?* checks it.
 - At the desk, say *Tengo una reserva a nombre de …*. Expect to hand over a DNI or a passport.

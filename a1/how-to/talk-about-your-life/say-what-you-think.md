@@ -15,7 +15,7 @@ myst:
 (a1-how-to-say-what-you-think)=
 # Say what you think
 
-Opinions in Spanish start with *Creo que …* ("I think that …"). *Yo también* and *Yo tampoco* agree, and *No estoy de acuerdo* does not.
+Opinions in Spanish start with *Creo que …* ("I think that …"). *Yo también* and *Yo tampoco* agree and *No estoy de acuerdo* does not.
 
 Two small words are part of most opinions at A1. *Muy* ("very") goes before the judgement (*muy bueno*, *muy caro*), and *porque* ("because") adds one reason. Agreeing with a statement uses *yo también* and *yo tampoco*, as in [*también* and *tampoco*](#a1-grammar-sentences-negacion-tambien-y-tampoco). Agreeing with a like uses *A mí también*, which is on [Talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes).
 
@@ -208,8 +208,8 @@ Yo tampoco.
 :::{admonition} Common mistakes
 :class: caution
 
-- Answering a negative with *Yo también*: after *no* the agreeing answer is **Yo tampoco** ([*también* and *tampoco*](#a1-grammar-sentences-negacion-tambien-y-tampoco)).
-- Leaving out *que* after *creo*: the opinion is a second sentence joined to *creo*, so it is *Creo **que** es bueno*.
+- *\*Yo también* → **Yo tampoco**: after *no* the agreeing answer is *tampoco* ([*también* and *tampoco*](#a1-grammar-sentences-negacion-tambien-y-tampoco)).
+- *\*Creo es bueno* → Creo **que** es bueno: the opinion is a second sentence joined to *creo*.
 :::
 
 ## Related articles

@@ -90,8 +90,8 @@ Mi madre llama todos los domingos por la mañana.
 Hoy hay muchas llamadas en mi móvil.
 : Today there are a lot of calls on my mobile.
 
-Siempre llego tarde a comer, y mi madre llama.
-: I always arrive late for lunch, and my mother calls.
+Siempre llego tarde a comer y mi madre llama.
+: I always arrive late for lunch and my mother calls.
 
 Contesto la llamada: «Hola, mamá, ya voy».
 : I answer the call: "Hello, Mum, I'm coming."
@@ -216,8 +216,8 @@ Mi madre busca las aplicaciones en mi móvil.
 Mi hermana busca un teléfono nuevo.
 : My sister is looking for a new phone.
 
-Mi madre llama, y yo contesto.
-: My mother calls, and I answer.
+Mi madre llama y yo contesto.
+: My mother calls and I answer.
 :::
 
 ## Related articles

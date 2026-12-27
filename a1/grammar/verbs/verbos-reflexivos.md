@@ -33,7 +33,7 @@ Before reading this article, make sure you are comfortable with:
 
 ## How to conjugate
 
-The reflexive pronouns are the only new part, and they change with the person. They are in bold in the table. *Acostarse* also changes *o* to *ue* in the {term}`verb stem`.
+The reflexive pronouns are the only new part and they change with the person. They are in bold in the table. *Acostarse* also changes *o* to *ue* in the {term}`verb stem`.
 
 | | *llamarse* | *levantarse* | *ducharse* | *acostarse* |
 |---|---|---|---|---|
@@ -50,7 +50,7 @@ The reflexive pronouns are the only new part, and they change with the person. T
 :::{subtitle} be called
 :::
 
-*Llamarse* is the verb for names. *Me llamo* is the usual way to give a name, and the page on how to [introduce yourself](#a1-how-to-introduce-yourself) has the phrases for meeting someone. For another person the verb takes *se*,
+*Llamarse* is the verb for names. *Me llamo* is the usual way to give a name and the page on how to [introduce yourself](#a1-how-to-introduce-yourself) has the phrases for meeting someone. For another person the verb takes *se*,
 
 :::{ol-examples}
 :presenters: ruben
@@ -226,13 +226,13 @@ Nos levantamos a las ocho los domingos.
 - A reflexive verb is listed with *-se*: *llamarse*, *levantarse*, *ducharse*, *acostarse*.
 - The reflexive pronoun goes before the verb: *me*, *te*, *se*, *nos*, *os*, *se*.
 - The rest of the verb follows the {term}`present tense`. *Acostarse* changes *o* to *ue*: *me acuesto*.
-- *Me llamo* gives a name, and *¿Cómo te llamas?* asks for one.
+- *Me llamo* gives a name and *¿Cómo te llamas?* asks for one.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out the reflexive pronoun: without it, *llamar* means "call someone". *\*Llamo Ana.* → **Me** llamo Ana.
+- *\*Llamo Ana.* → **Me** llamo Ana: without the reflexive pronoun, *llamar* means "call someone".
 :::
 
 ## Related articles

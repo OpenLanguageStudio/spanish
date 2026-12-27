@@ -68,6 +68,6 @@ miguel: En Callao.
 
 - *¿Qué línea va a Callao?* asks which line goes to a place.
 - *La 3, dirección Moncloa* is how lines are signed: by number and by the last stop.
-- *¿Hay que cambiar?* asks if the passengers must change lines, and *No, es directo* says no.
+- *¿Hay que cambiar?* asks if the passengers must change lines and *No, es directo* says no.
 - *¿En qué parada nos bajamos?* asks where to get off.
 

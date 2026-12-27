@@ -15,7 +15,7 @@ myst:
 (a1-how-to-spell-names-and-words-aloud)=
 # Spell names and words aloud
 
-To spell a name in Spanish aloud, a speaker uses the Spanish letter names, which differ from the English ones. A few letters cause most of the trouble, and email addresses add a handful of extra words.
+To spell a name in Spanish aloud, a speaker uses the Spanish letter names, which differ from the English ones. A few letters cause most of the trouble and email addresses add a handful of extra words.
 
 Spanish words are mostly written as they sound, so the words people spell aloud are usually names from other languages, surnames and email addresses. The Spanish alphabet has its own letter names, listed with their sounds on [Letters and sounds](#a1-grammar-sounds-and-spelling-letras-y-sonidos-nombres-de-las-letras). This page uses them on the phone and at a desk.
 
@@ -69,7 +69,7 @@ Be de Barcelona, uve de Valencia.
 Ge de Granada, jota de Jaén.
 : G for Granada, J for Jaén.
 
-I de Irene, e de Enrique.
+I de Irene. E de Enrique.
 : I for Irene, E for Enrique.
 
 Zeta de Zaragoza.
@@ -105,7 +105,7 @@ Lucía lleva tilde en la i.
 
 ## Spelling a name or an email
 
-*¿Cómo se escribe?* asks for the spelling, and *deletrear* means "to spell aloud". Both questions in the table are fixed phrases, so they are learned as wholes. The answer names the letters, or only the tricky one: *Se escribe con hache*. A {term}`written accent` is a *tilde* (or *acento*): *Martín, con tilde en la i*. A capital letter is a *mayúscula* and a small letter a *minúscula*.
+*¿Cómo se escribe?* asks for the spelling and *deletrear* means "to spell aloud". Both questions in the table are fixed phrases, so they are learned as wholes. The answer names the letters or only the tricky one: *Se escribe con hache*. A {term}`written accent` is a *tilde* (or *acento*): *Martín, con tilde en la i*. A capital letter is a *mayúscula* and a small letter a *minúscula*.
 
 | Phrase | Notes |
 |---|---|
@@ -197,15 +197,15 @@ Hay un guion entre las dos palabras.
 
 - Spelling aloud uses the Spanish letter names: *be*, *uve*, *jota*, *hache*, *i griega*, *uve doble*, *eñe*.
 - Add a city to separate *be* and *uve*: *be de Barcelona*, *uve de Valencia*.
-- Ask with *¿Cómo se escribe?* or *¿Me lo puedes deletrear?*, and say an accent as *con tilde*.
+- Ask with *¿Cómo se escribe?* or *¿Me lo puedes deletrear?* and say an accent as *con tilde*.
 - In an email address, say *arroba* for @, *punto* for the dot and *guion bajo* for the _ sign.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Swapping the letters *i* and *e*: *i* sounds like English "ee", so *Lavapiés* has **i**, then **e** con tilde.
-- Leaving out the *h* because it is silent: the letter is still written, so *Hola* is *hache, o, ele, a*.
+- *\*Lavapiés: e, i con tilde* → Lavapiés: **i**, **e** con tilde: *i* sounds like English "ee" while *e* carries the accent.
+- *\*Hola: o, ele, a* → Hola: **hache**, o, ele, a: the silent letter is still written.
 :::
 
 ## Related articles

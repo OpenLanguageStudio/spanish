@@ -239,8 +239,8 @@ Tutéame, Marta.
 :::{admonition} Common mistakes
 :class: caution
 
-- Mixing the two in one sentence: *usted* takes the *él* / *ella* verb form of the [present tense](#a1-grammar-verbs-presente), so it is **¿Usted tiene …?**, not *¿Usted tienes …?*.
-- Calling a group of friends *ustedes* in Spain: *vosotros* is the plural of *tú*, so it is **¿Vosotros sois …?**.
+- *\*¿Usted tienes …?* → ¿Usted **tiene** …?: *usted* takes the *él* / *ella* verb form of the [present tense](#a1-grammar-verbs-presente).
+- *\*¿Ustedes sois …?* → ¿**Vosotros** sois …?: *vosotros* is the plural of *tú* in Spain.
 :::
 
 ## Related articles

@@ -17,7 +17,7 @@ myst:
 
 Asking for information about a course in Spanish, *pedir información sobre un curso*, starts with what the writer wants to know and one reason. Short questions then ask for the details: when, how much and how to sign up.
 
-Madrid's district cultural centres, the *centros culturales*, run cheap courses in photography, dance and many other topics. The email uses the [formal email frame](#a1-writing-email-formal-1). An office has no name to greet, so the greeting is *Estimados señores:* or the friendlier *Buenos días:*. One sentence gives the reason, and each question has its own *¿ … ?*. The writer asks the whole office, so the verb takes *ustedes*: *¿Tienen …?*
+Madrid's district cultural centres, the *centros culturales*, run cheap courses in photography, dance and many other topics. The email uses the [formal email frame](#a1-writing-email-formal-1). An office has no name to greet, so the greeting is *Estimados señores:* or the friendlier *Buenos días:*. One sentence gives the reason and each question has its own *¿ … ?*. The writer asks the whole office, so the verb takes *ustedes*: *¿Tienen …?*
 
 ## Building blocks
 
@@ -35,7 +35,7 @@ Madrid's district cultural centres, the *centros culturales*, run cheap courses 
 Ming lives in Usera and takes photos of the mountains. He writes to the cultural centre in his district about a photography course.
 :::
 
-The reason, work until seven, comes before the questions, so the office understands why the questions matter. Each question is short and has one idea. The [question words](#a1-grammar-sentences-preguntas) *cuándo* and *cuánto* carry the written accent.
+The reason, work until seven, comes before the questions, so the office understands why each question is asked. Each question is short and has one idea. The [question words](#a1-grammar-sentences-preguntas) *cuándo* and *cuánto* carry the written accent.
 
 :::{audio-examples}
 :track: a1/writing/email-formal-3
@@ -78,7 +78,7 @@ Ming Chen
 Carolina lives in Legazpi and loves to dance. She writes to the cultural centre in Arganzuela about a salsa class on weekday evenings.
 :::
 
-*Buenos días:* is friendlier than *Estimados señores:*, and it is still formal. Carolina names her problem, Saturdays, before she asks about the days. That helps the office to answer with the right classes only.
+*Buenos días:* is friendlier than *Estimados señores:* and it is still formal. Carolina names her problem, Saturdays, before she asks about the days. That helps the office to answer with the right classes only.
 
 :::{audio-examples}
 :track: a1/writing/email-formal-3-dance
@@ -129,8 +129,8 @@ Carolina Mendoza
 :::{admonition} Common mistakes
 :class: caution
 
-- A question with no opening mark: every Spanish question opens with [*¿*](#a1-grammar-sentences-preguntas-signos). *Cuánto cuesta el curso?* → *¿Cuánto cuesta el curso?*
-- No written accent on the question word: [question words](#a1-grammar-sentences-preguntas) carry an accent. *¿Cuando es?* → *¿Cuándo es?*
+- *\*Cuánto cuesta el curso?* → **¿**Cuánto cuesta el curso?: every Spanish question opens with [*¿*](#a1-grammar-sentences-preguntas-signos).
+- *\*¿Cuando es?* → ¿**Cuándo** es?: [question words](#a1-grammar-sentences-preguntas) carry a written accent.
 :::
 
 ## Related articles

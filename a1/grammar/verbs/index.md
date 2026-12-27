@@ -22,11 +22,11 @@ Ana habla inglés.
 
 ## The six persons
 
-A verb has six forms in the present tense: *yo*, *tú*, *él, ella, usted*, *nosotros, nosotras*, *vosotros, vosotras* and *ellos, ellas, ustedes*. *usted* and *ustedes* are polite forms of "you", and they use the third-person forms, the same as *él* and *ellos*.
+A verb has six forms in the present tense: *yo*, *tú*, *él, ella, usted*, *nosotros, nosotras*, *vosotros, vosotras* and *ellos, ellas, ustedes*. *usted* and *ustedes* are polite forms of "you" and they use the third-person forms, the same as *él* and *ellos*.
 
 ## The three verb groups
 
-Every verb has an {term}`infinitive` that ends in *-ar*, *-er* or *-ir*, and the ending decides which set of endings the verb takes. The [present tense](#a1-grammar-verbs-presente) page shows the three sets. The most common verbs are {term}`irregular <irregular verb>`, and the [irregular verbs](#a1-grammar-verbs-verbos-irregulares) page covers their patterns.
+Every verb has an {term}`infinitive` that ends in *-ar*, *-er* or *-ir* and the ending decides which set of endings the verb takes. The [present tense](#a1-grammar-verbs-presente) page shows the three sets. The most common verbs are {term}`irregular <irregular verb>` and the [irregular verbs](#a1-grammar-verbs-verbos-irregulares) page covers their patterns.
 
 ## Which page holds what
 

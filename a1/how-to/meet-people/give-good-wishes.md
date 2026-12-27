@@ -179,8 +179,8 @@ Un abrazo fuerte.
 :class: note
 
 - Good wishes are short set phrases: *¡Felicidades!*, *¡Feliz cumpleaños!*, *¡Enhorabuena!*, *¡Salud!*.
-- Celebrations usually take *feliz*, and what is coming usually takes *buen*: *¡Buen viaje!*, *¡Buen fin de semana!*.
-- Say *¡Buen provecho!* to someone eating, and answer a wish with *Gracias, igualmente*.
+- Celebrations usually take *feliz* and what is coming usually takes *buen*: *¡Buen viaje!*, *¡Buen fin de semana!*.
+- Say *¡Buen provecho!* to someone eating and answer a wish with *Gracias, igualmente*.
 - For bad news, *Lo siento mucho* is enough.
 :::
 

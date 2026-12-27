@@ -18,7 +18,7 @@ myst:
 (a1-topics-morning-coffee-in-malasana)=
 # Morning coffee in Malasaña
 
-Nicolás has his morning coffee at Rubén's bar every day, and every day he says the Spanish breakfast is small. This morning Rubén does not agree, and Nicolás has to say what he really thinks.
+Nicolás has his morning coffee at Rubén's bar every day and every day he says the Spanish breakfast is small. This morning Rubén does not agree and Nicolás has to say what he really thinks.
 
 :::{audio-examples}
 :track: a1/topics/morning-coffee-in-malasana
@@ -58,7 +58,7 @@ ruben: Muy bien.
 
 - *¿Lo de siempre?* is what a barista says to a regular.
 - *Creo que el desayuno español es muy pequeño* gives an opinion with *creo que*.
-- *No estoy de acuerdo* disagrees politely, and *¿Tú qué crees?* asks the other person.
+- *No estoy de acuerdo* disagrees politely and *¿Tú qué crees?* asks the other person.
 - *Tienes razón* ends the argument: Nicolás admits Rubén is right.
 
 ## Related articles

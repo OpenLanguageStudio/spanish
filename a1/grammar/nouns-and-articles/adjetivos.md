@@ -15,7 +15,7 @@ myst:
 (a1-grammar-nouns-and-articles-adjetivos)=
 # Adjectives
 
-Spanish adjectives say what a person or a thing is like. An adjective usually comes after the noun, and it takes the gender and number of that noun.
+Spanish adjectives say what a person or a thing is like. An adjective usually comes after the noun and it takes the gender and number of that noun.
 
 An {term}`adjective` such as *pequeño* "small" or *simpático* "nice" has up to four forms, one for each {term}`gender` and number of the noun. For example,
 
@@ -377,18 +377,19 @@ Miguel come mucho.
 :::{admonition} Key points
 :class: note
 
-- The usual place of an adjective is after the noun, and it agrees with the noun in gender and number.
+- The usual place of an adjective is after the noun and it agrees with the noun in gender and number.
 - Adjectives in *-o* have four forms: *alto*, *alta*, *altos*, *altas*.
 - Adjectives in *-e* or a consonant have one form for both genders: *grande*, *fácil*, *azul*.
 - A nationality that ends in a consonant adds *-a* in the feminine: *español*, *española*.
-- *Muy* goes before an adjective. *Mucho* goes after a verb, or before a noun and agrees with it.
+- *Muy* goes before an adjective. *Mucho* goes after a verb or before a noun and agrees with it.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *mucho* before an adjective: *muy* is the word there. *Es mucho bonito* is wrong: Es **muy** bonito.
-- Leaving the adjective unchanged for a feminine or plural noun: it agrees with its noun. *La casa blanco* is wrong: la casa blanc**a**. *Los pisos pequeño* is wrong: los pisos pequeñ**os**.
+- *\*Es mucho bonito.* → Es **muy** bonito: *muy* is the word before an adjective.
+- *\*La casa blanco.* → La casa blanc**a**: the adjective agrees with its noun.
+- *\*Los pisos pequeño.* → Los pisos pequeñ**os**: the adjective agrees with its noun in number.
 :::
 
 ## Related articles

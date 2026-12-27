@@ -191,7 +191,7 @@ Hasta mañana.
 
 - The waiter does not bring the bill by himself. Ask: *La cuenta, por favor* or *¿Me cobras?*.
 - *¿Nos trae la cuenta?* is for a table, with *usted*. *¿Nos traes la cuenta?* is for a young waiter.
-- *Juntos* or *por separado*: the waiter often asks, and the answer is one word.
+- *Juntos* or *por separado*: the waiter often asks and the answer is one word.
 - *Pago yo* says that one person pays for all.
 - *Quédese con el cambio* and *Está bien así* leave the change as a small tip.
 :::

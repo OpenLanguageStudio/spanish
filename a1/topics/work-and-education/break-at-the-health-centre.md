@@ -17,7 +17,7 @@ myst:
 (a1-topics-break-at-the-health-centre)=
 # Break at the health centre
 
-Sarah and Carolina have a coffee break between patients at the health centre. Sarah gives Carolina and Miguel a dinner invitation for Friday, and they settle the time and what to bring.
+Sarah and Carolina have a coffee break between patients at the health centre. Sarah gives Carolina and Miguel a dinner invitation for Friday and they settle the time and what to bring.
 
 :::{audio-examples}
 :track: a1/topics/break-at-the-health-centre

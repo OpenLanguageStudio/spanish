@@ -18,7 +18,7 @@ myst:
 (a1-topics-sixteenth-birthday)=
 # Sixteenth birthday
 
-It is Valeria's birthday, and she is sixteen. At home in Legazpi, Carolina and Miguel give her their birthday wishes, count the candles on the cake and drink a toast to her.
+It is Valeria's birthday and she is sixteen. At home in Legazpi, Carolina and Miguel give her their birthday wishes, count the candles on the cake and drink a toast to her.
 
 :::{audio-examples}
 :track: a1/topics/sixteenth-birthday
@@ -70,7 +70,7 @@ valeria: ¡Qué bien!
 ## What to listen for
 
 - *¡Feliz cumpleaños!* and *¡Felicidades!* are the two usual birthday wishes.
-- *Tengo dieciséis años* gives an age with *tener*, and the number comes before *años*.
+- *Tengo dieciséis años* gives an age with *tener* and the number comes before *años*.
 - *El nueve de julio* says a date with *el* and a plain number.
 - *Papá, ¿hay más tarta?* is the only time Valeria says *papá*: she wants something.
 

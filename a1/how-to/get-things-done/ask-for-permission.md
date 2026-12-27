@@ -17,7 +17,7 @@ myst:
 
 To ask permission in Spanish, *¿Puedo …?* asks for oneself and *¿Se puede …?* asks whether something is allowed. The answer is a short yes or no.
 
-*¿Puedo …?* is [*poder*](#a1-grammar-verbs-verbos-con-infinitivo-poder) with an infinitive: *¿Puedo abrir la ventana?*. *¿Se puede …?* has no person in it. It asks about a rule or a custom, and a sign or a host answers it. Asking someone else to do something is a different question: [Make and answer requests](#a1-how-to-make-and-answer-requests) covers it.
+*¿Puedo …?* is [*poder*](#a1-grammar-verbs-verbos-con-infinitivo-poder) with an infinitive: *¿Puedo abrir la ventana?*. *¿Se puede …?* has no person in it. It asks about a rule or a custom and a sign or a host answers it. Asking someone else to do something is a different question: [Make and answer requests](#a1-how-to-make-and-answer-requests) covers it.
 
 ## Asking
 

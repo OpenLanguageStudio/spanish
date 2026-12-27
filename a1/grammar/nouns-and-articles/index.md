@@ -9,7 +9,7 @@ html_theme.sidebar_secondary.remove:
 (a1-grammar-nouns-and-articles-index)=
 # Nouns & articles
 
-Every Spanish noun is {term}`masculine` or {term}`feminine`, and it is singular or plural. The article in front of the noun and the adjective after it take the same gender and number, so one noun sets the form of three words. For example,
+Every Spanish noun is {term}`masculine` or {term}`feminine` and it is singular or plural. The article in front of the noun and the adjective after it take the same gender and number, so one noun sets the form of three words. For example,
 
 :::{ol-examples}
 :presenters: lucia

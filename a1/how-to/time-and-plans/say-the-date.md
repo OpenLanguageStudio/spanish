@@ -17,7 +17,7 @@ myst:
 
 To say the date in Spanish takes a few small words. *El* is for one day, *los* for every week, and *de* sits between the day and the month. *¿Qué día es hoy?* asks the day.
 
-Dates use ordinary numbers and *de*: *el nueve de julio*. Days and months are written in small letters. The day and month words are in [Days and months](#a1-topics-days-and-months-1), and the numbers in [Count and give numbers](#a1-how-to-count-and-give-numbers).
+Dates use ordinary numbers and *de*: *el nueve de julio*. Days and months are written in small letters. The day and month words are in [Days and months](#a1-topics-days-and-months-1) and the numbers in [Count and give numbers](#a1-how-to-count-and-give-numbers).
 
 ## Days
 
@@ -204,9 +204,9 @@ No, es el uno de diciembre.
 :::{admonition} Common mistakes
 :class: caution
 
-- Dropping *de* in a date: the month is joined to the day by *de*, so it is **el nueve de julio**.
-- Putting a preposition before a day: *el* alone means "on", so it is **el lunes**, not *en lunes*.
-- Writing a day or month with a capital letter, as English does: Spanish uses small letters, so it is **el lunes** and **en julio**.
+- *\*el nueve julio* → el nueve **de** julio: *de* joins the month to the day.
+- *\*en lunes* → **el** lunes: *el* alone means "on".
+- *\*el Lunes* → el **lunes**: Spanish uses small letters for days and months.
 :::
 
 ## Related articles

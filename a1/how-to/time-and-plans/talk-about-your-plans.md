@@ -15,9 +15,9 @@ myst:
 (a1-how-to-talk-about-your-plans)=
 # Talk about your plans
 
-To talk about plans in Spanish, use *voy a* + an infinitive: *Voy a estudiar*. The present with a time word works too, and *quiero* + infinitive says what a speaker wants to do.
+To talk about plans in Spanish, use *voy a* + an infinitive: *Voy a estudiar*. The present with a time word works too and *quiero* + infinitive says what a speaker wants to do.
 
-A plan uses [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a) ("to be going to"), or simply the present with a time word: *El sábado voy al cine*. The forms of *voy*, *vas*, *va*, *vamos*, *vais* and *van* are in [*ir*](#a1-grammar-verbs-verbos-irregulares-ir). Whoever asks about plans uses the same verb: *¿Qué vas a hacer?*. Invitations are in [Invite someone and reply](#a1-how-to-invite-someone-and-reply), and suggestions in [Suggest something to do](#a1-how-to-suggest-something-to-do).
+A plan uses [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a) ("to be going to") or simply the present with a time word: *El sábado voy al cine*. The forms of *voy*, *vas*, *va*, *vamos*, *vais* and *van* are in [*ir*](#a1-grammar-verbs-verbos-irregulares-ir). Whoever asks about plans uses the same verb: *¿Qué vas a hacer?*. Invitations are in [Invite someone and reply](#a1-how-to-invite-someone-and-reply) and suggestions in [Suggest something to do](#a1-how-to-suggest-something-to-do).
 
 ## Plans
 
@@ -199,7 +199,7 @@ Ahora quiero un café.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *a* after *voy*: the plan needs [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a) before the infinitive, so it is **Voy a aprender**, not *Voy aprender*.
+- *\*Voy aprender* → Voy **a** aprender: the plan takes [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a) before the infinitive.
 :::
 
 ## Related articles

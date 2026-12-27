@@ -107,7 +107,7 @@ Gracias. Hasta luego.
 
 ## Times and platforms
 
-After the ticket, three questions matter: when the train leaves, when it arrives and from where. *¿A qué hora …?* asks for the time. The answers are times, and they are in [Tell the time](#a1-how-to-tell-the-time). The board in the station gives the same facts in single words.
+After the ticket, ask three things: when the train leaves, when it arrives and from where. *¿A qué hora …?* asks for the time. The answers are times and they are in [Tell the time](#a1-how-to-tell-the-time). The board in the station gives the same facts in single words.
 
 | Phrase | Notes |
 |---|---|

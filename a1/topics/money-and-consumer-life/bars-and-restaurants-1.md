@@ -57,8 +57,8 @@ myst:
 :title-en: Bars and restaurants
 :tags: bars, food and drink
 
-Trabajo en un bar de Malasaña, y el bar abre a las siete.
-: I work in a bar in Malasaña, and the bar opens at seven.
+Trabajo en un bar de Malasaña y el bar abre a las siete.
+: I work in a bar in Malasaña and the bar opens at seven.
 
 Por la mañana la gente pide café.
 : In the morning people ask for coffee.
@@ -84,8 +84,8 @@ Los cortados de la mañana son para los vecinos del barrio.
 Las tostadas de la carta llevan tomate o jamón.
 : The toasts on the menu come with tomato or ham.
 
-Una tostada con aceite cuesta poco, y el café también.
-: A toast with oil costs little, and so does the coffee.
+Una tostada con aceite cuesta poco y el café también.
+: A toast with oil costs little and so does the coffee.
 
 Nuestro bar tiene una carta pequeña.
 : Our bar has a small menu.
@@ -144,8 +144,8 @@ Una ración de croquetas es para compartir.
 Pablo y yo pedimos dos raciones de patatas bravas.
 : Pablo and I order two portions of patatas bravas.
 
-Las raciones son grandes, y siempre compartimos.
-: The portions are big, and we always share.
+Las raciones son grandes y siempre compartimos.
+: The portions are big and we always share.
 
 Yo comparto la ración con mi amigo.
 : I share the portion with my friend.

@@ -15,7 +15,7 @@ myst:
 (a1-how-to-talk-about-the-weather)=
 # Talk about the weather
 
-The weather in Spanish comes in short fixed phrases, and the question *¿Qué tiempo hace?* ("What's the weather like?") starts most small talk about it. Each phrase is learned whole, like a greeting.
+The weather in Spanish comes in short fixed phrases and the question *¿Qué tiempo hace?* ("What's the weather like?") starts most small talk about it. Each phrase is learned whole, like a greeting.
 
 Spanish says the weather with *hace* ("it makes") plus a word: *Hace calor* means "it's hot". A few weather words are verbs of their own: *Llueve* ("it's raining"), *Nieva* ("it's snowing"). Here all of them are fixed phrases, so this page teaches no forms of *hacer*.
 
@@ -123,7 +123,7 @@ The seasons in Spanish follow *en* without an article: *en verano*, *en invierno
 | {stack}`¿Qué tiempo hace en …? \| What's the weather like in …?` | asks about another place: *¿Qué tiempo hace en Berlín?* |
 
 :::{culture-note}
-Summers in Madrid are hot and dry, with temperatures often over thirty-five degrees in July. Winters are cold but usually sunny, and snow in the city is rare. The mountains of the Sierra de Guadarrama, about an hour away, often have snow in winter.
+Summers in Madrid are hot and dry, with temperatures often over thirty-five degrees in July. Winters are cold but usually sunny and snow in the city is rare. The mountains of the Sierra de Guadarrama, about an hour away, often have snow in winter.
 :::
 
 :::{audio-examples}
@@ -191,8 +191,8 @@ En primavera hace buen tiempo.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *ser* for hot and cold weather: Spanish takes *hacer* for these, so it is **Hace frío**, not *Es frío*.
-- Mixing the weather and a feeling: **Hace calor** describes the day. A person who feels hot [says how they feel](#a1-how-to-say-how-you-feel) with **Tengo calor**.
+- *\*Es frío* → **Hace** frío: Spanish takes *hacer* for hot and cold weather.
+- *\*Hace calor* for a person → **Tengo** calor: a person who feels hot [says how they feel](#a1-how-to-say-how-you-feel) with *tener*, while *hace calor* describes the day.
 :::
 
 ## Related articles

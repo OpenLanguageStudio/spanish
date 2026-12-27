@@ -111,8 +111,8 @@ En España comen patatas, pero en América Latina comen papas.
 Me gustan las papas fritas con carne.
 : I like chips with meat.
 
-En España dicen «la patata», y en muchos países dicen «la papa».
-: In Spain they say "la patata", and in many countries they say "la papa".
+En España dicen «la patata» y en muchos países dicen «la papa».
+: In Spain they say "la patata" and in many countries they say "la papa".
 
 En el desayuno bebo café, pero mi madre bebe jugo.
 : At breakfast I drink coffee, but my mother drinks juice.
@@ -153,8 +153,8 @@ Vivo en un piso pequeño en Malasaña.
 Mi madre vive en un departamento en Buenos Aires.
 : My mother lives in a flat in Buenos Aires.
 
-En España dicen «el piso», y en México y en Argentina dicen «el departamento».
-: In Spain they say "el piso", and in Mexico and in Argentina they say "el departamento".
+En España dicen «el piso» y en México y en Argentina dicen «el departamento».
+: In Spain they say "el piso" and in Mexico and in Argentina they say "el departamento".
 
 En mi piso la nevera es muy pequeña.
 : In my flat the fridge is very small.
@@ -201,14 +201,14 @@ En México dicen «la chamarra».
 En Argentina decimos «la campera».
 : In Argentina we say "la campera".
 
-En Buenos Aires uso una campera en invierno, y en Madrid uso una chaqueta.
-: In Buenos Aires I wear a campera in winter, and in Madrid I wear a chaqueta.
+En Buenos Aires uso una campera en invierno y en Madrid uso una chaqueta.
+: In Buenos Aires I wear a campera in winter and in Madrid I wear a chaqueta.
 
 En España dicen «coger el autobús» o «tomar el autobús».
 : In Spain they say "coger el autobús" or "tomar el autobús".
 
-En muchos países de América Latina «coger» es una palabra vulgar, y por eso dicen «tomar».
-: In many countries in Latin America "coger" is a vulgar word, and so they say "tomar".
+En muchos países de América Latina «coger» es una palabra vulgar y por eso dicen «tomar».
+: In many countries in Latin America "coger" is a vulgar word and so they say "tomar".
 
 «Tomar el autobús» funciona en todas partes.
 : "Tomar el autobús" works everywhere.
@@ -225,8 +225,8 @@ En Argentina también decimos «vos», pero aquí uso «tú».
 Mis amigos de Madrid dicen «vosotros» y mi familia dice «ustedes».
 : My friends in Madrid say "vosotros" and my family says "ustedes".
 
-En España pregunto «¿Tomáis café?», y en Argentina pregunto «¿Toman café?»
-: In Spain I ask "¿Tomáis café?", and in Argentina I ask "¿Toman café?"
+En España pregunto «¿Tomáis café?» y en Argentina pregunto «¿Toman café?»
+: In Spain I ask "¿Tomáis café?" and in Argentina I ask "¿Toman café?"
 :::
 
 ## Related articles

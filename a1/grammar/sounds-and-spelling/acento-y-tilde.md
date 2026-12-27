@@ -15,9 +15,9 @@ myst:
 (a1-grammar-sounds-and-spelling-acento-y-tilde)=
 # Stress & written accents
 
-Every Spanish word has one stressed syllable, and a mark called the *tilde* shows a stress that breaks the rules. Two simple rules say where the stress falls.
+Every Spanish word has one stressed syllable and a mark called the *tilde* shows a stress that breaks the rules. Two simple rules say where the stress falls.
 
-A word of two or more {term}`syllables <syllable>` has one syllable that is said louder and longer. That is its {term}`word stress`. The rules cover almost every word, and a {term}`written accent` marks each word that breaks them. The stress of any written word can therefore be read from the page. For example,
+A word of two or more {term}`syllables <syllable>` has one syllable that is said louder and longer. That is its {term}`word stress`. The rules cover almost every word and a {term}`written accent` marks each word that breaks them. The stress of any written word can therefore be read from the page. For example,
 
 :::{ol-examples}
 :presenters: miguel
@@ -186,7 +186,7 @@ Mis vecinos son {adj}`jóvenes`.
 (a1-grammar-sounds-and-spelling-acento-y-tilde-pares)=
 ## Words told apart by the accent
 
-A few short words are spelled the same and are told apart by the accent alone. The accented word is the stressed one, and the other is the small word that is hardly stressed at all.
+A few short words are spelled the same and are told apart by the accent alone. The accented word is the stressed one and the other is the small word that is hardly stressed at all.
 
 | With accent | Without accent |
 |---|---|
@@ -230,8 +230,8 @@ Sí, es mi libro.
 El piso es de él.
 : The flat is his.
 
-Tú eres de Madrid, y tu familia también.
-: You're from Madrid, and your family too.
+Tú eres de Madrid y tu familia también.
+: You're from Madrid and your family too.
 
 Tomo un té con leche.
 : I have a tea with milk.
@@ -272,9 +272,9 @@ Tu casa es muy bonita.
 :::{admonition} Common mistakes
 :class: caution
 
-- Dropping the accent on a question word: it always carries it. *¿Que quieres?* is wrong: ¿**Qué** quieres?
-- Dropping the accent on a capital letter: capitals keep it. *Alvaro* is wrong: **Á**lvaro.
-- Using the wrong mark: Spanish has only the acute accent. *Café* is right and *cafè* is wrong.
+- *\*¿Que quieres?* → ¿**Qué** quieres?: a question word always carries the accent.
+- *\*Alvaro* → **Á**lvaro: capital letters keep the accent.
+- *\*cafè* → caf**é**: Spanish has only the acute accent.
 :::
 
 ## Related articles

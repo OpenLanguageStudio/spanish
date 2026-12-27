@@ -15,9 +15,9 @@ myst:
 (a1-grammar-nouns-and-articles-sustantivos-genero-y-numero)=
 # Nouns: gender & plural
 
-Every Spanish noun is masculine or feminine, and it is singular or plural. The ending helps to tell the noun gender, and a few spelling rules form the plural.
+Every Spanish noun is masculine or feminine and it is singular or plural. The ending helps to tell the noun gender and a few spelling rules form the plural.
 
-A noun is {term}`masculine` or {term}`feminine`, and this is its {term}`gender`. Nothing about a table or a book is male or female, so the gender often cannot be guessed from the meaning. The ending is a good guide, and the article is the sure sign. Whether a noun takes *el* or *la* is learned together with the noun. For example,
+A noun is {term}`masculine` or {term}`feminine` and this is its {term}`gender`. Nothing about a table or a book is male or female, so the gender often cannot be guessed from the meaning. The ending is a good guide and the article is the sure sign. Whether a noun takes *el* or *la* is learned together with the noun. For example,
 
 :::{ol-examples}
 :presenters: patricia
@@ -30,7 +30,7 @@ A noun is {term}`masculine` or {term}`feminine`, and this is its {term}`gender`.
 
 ## Learning the gender
 
-Most nouns in *-o* are masculine, and most nouns in *-a* are feminine: *el libro*, *el piso*, *el vaso*, *la casa*, *la mesa*, *la cocina*. Nouns in *-e* and nouns that end in a {term}`consonant` do not show the gender. *El coche*, *la noche*, *el hotel* and *el árbol* are learned one by one. One pattern helps: nouns in *-ción* and in *-dad* are feminine, as in *la estación* and *la ciudad*.
+Most nouns in *-o* are masculine and most nouns in *-a* are feminine: *el libro*, *el piso*, *el vaso*, *la casa*, *la mesa*, *la cocina*. Nouns in *-e* and nouns that end in a {term}`consonant` do not show the gender. *El coche*, *la noche*, *el hotel* and *el árbol* are learned one by one. One pattern helps: nouns in *-ción* and in *-dad* are feminine, as in *la estación* and *la ciudad*.
 
 Three feminine words in *-o* are shortened forms that every learner meets: *la foto*, *la moto* and *la radio*. And *el día* is masculine although it ends in *-a*, as in *buenos días*.
 
@@ -134,11 +134,11 @@ Carolina es enfermera.
 Miguel es ingeniero.
 : Miguel is an engineer.
 
-Patricia es profesora, y Miguel es ingeniero.
-: Patricia is a teacher, and Miguel is an engineer.
+Patricia es profesora y Miguel es ingeniero.
+: Patricia is a teacher and Miguel is an engineer.
 
-Amal es profesora, y yo soy traductor.
-: Amal is a teacher, and I'm a translator.
+Amal es profesora y yo soy traductor.
+: Amal is a teacher and I'm a translator.
 
 Valeria es hija de Carolina.
 : Valeria is Carolina's daughter.
@@ -241,7 +241,7 @@ En agosto voy a Lima.
 :::{admonition} Key points
 :class: note
 
-- Every noun is masculine or feminine. *-o* is usually masculine and *-a* usually feminine, and the article is the sure sign.
+- Every noun is masculine or feminine. *-o* is usually masculine and *-a* usually feminine and the article is the sure sign.
 - Nouns in *-e* or a consonant have to be learned with their article. Nouns in *-ción* and *-dad* are feminine.
 - People often have two forms: *amigo*, *amiga*; *profesor*, *profesora*; *padre*, *madre*.
 - The plural adds *-s* after a vowel and *-es* after a consonant.
@@ -251,9 +251,9 @@ En agosto voy a Lima.
 :::{admonition} Common mistakes
 :class: caution
 
-- Guessing the gender of a noun in *-e* or a consonant instead of learning it with its article. *La coche* is wrong, because *coche* is masculine: **el** coche.
-- Treating *día* as feminine because of its ending. *La día* is wrong: **el** día.
-- Using English capitals. *Lunes* and *Español* in the middle of a sentence are wrong: *lunes*, *español*.
+- *\*La coche.* → **El** coche: *coche* is masculine, so the gender is learned with the article.
+- *\*La día.* → **El** día: *día* is masculine despite its ending.
+- *\*Lunes y Español.* → **lunes** y **español**: Spanish writes days and languages in lower case.
 :::
 
 ## Related articles

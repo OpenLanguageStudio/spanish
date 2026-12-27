@@ -90,7 +90,7 @@ Quería una chaqueta azul, por favor.
 
 ## Trying on and deciding
 
-The fitting room is *el probador*, and a shop has several: *los probadores*. *Me queda grande* ("it's too big on me") is about the fit. *Es grande* ("it's big") only describes the garment.
+The fitting room is *el probador* and a shop has several: *los probadores*. *Me queda grande* ("it's too big on me") is about the fit. *Es grande* ("it's big") only describes the garment.
 
 Paying for clothes works as in [Shop and pay](#a1-how-to-shop-and-pay).
 
@@ -180,7 +180,7 @@ Vale, gracias.
 :::{admonition} Key points
 :class: note
 
-- *Busco …* names the garment, and the colour after it agrees: *una camiseta negra*, *unos pantalones negros*.
+- *Busco …* names the garment and the colour after it agrees: *una camiseta negra*, *unos pantalones negros*.
 - A size is *la 38* or *la M*. A shoe size is *el número*.
 - *Me queda grande* and *Me queda pequeño* say that a garment does not fit.
 - *Me lo llevo* buys it. *Lo voy a pensar* is a polite "not now".
@@ -189,7 +189,7 @@ Vale, gracias.
 :::{admonition} Common mistakes
 :class: caution
 
-- A colour that does not agree: *camiseta* takes *una*, so it is *una camiseta **negra***, not *una camiseta negro* (learn more in [Adjectives](#a1-grammar-nouns-and-articles-adjetivos)).
+- *\*una camiseta negro* → una camiseta **negra**: the colour agrees with *camiseta* (learn more in [Adjectives](#a1-grammar-nouns-and-articles-adjetivos)).
 :::
 
 ## Related articles

@@ -14,9 +14,9 @@ myst:
 (a1-writing-email-informal-1)=
 # Email to family
 
-An informal email to family or friends has a warm greeting, the news of the week and a hug or a kiss at the end. It needs only a few fixed phrases and the present tense.
+An informal email to family or friends has a warm greeting, the news of the week and a hug or a kiss at the end. It uses a few fixed phrases and the present tense.
 
-The email uses *tú* from the first line to the last, unlike the [formal email](#a1-writing-email-formal-1) to an office or a landlord. The greeting is *Querido* or *Querida* ("dear") plus the name, or a simple *¡Hola!*. The news is in the [present tense](#a1-grammar-verbs-presente): what the writer does each week. A close such as *Un abrazo* ("a hug") or *Un beso* ("a kiss") ends the email. Words for the family are in [Family](#a1-topics-family-1). This page explains the frame, and the other informal pages use it too.
+The email uses *tú* from the first line to the last, unlike the [formal email](#a1-writing-email-formal-1) to an office or a landlord. The greeting is *Querido* or *Querida* ("dear") plus the name or a simple *¡Hola!*. The news is in the [present tense](#a1-grammar-verbs-presente): what the writer does each week. A close such as *Un abrazo* ("a hug") or *Un beso* ("a kiss") ends the email. Words for the family are in [Family](#a1-topics-family-1). This page explains the frame and the other informal pages use it too.
 
 ## Building blocks
 
@@ -31,10 +31,10 @@ The email uses *tú* from the first line to the last, unlike the [formal email](
 ## Example: A week in Lavapiés
 
 :::{scene}
-Karim lives in Lavapiés in Madrid, and his daughter Nadia lives in Barcelona. He writes to her about his week.
+Karim lives in Lavapiés in Madrid and his daughter Nadia lives in Barcelona. He writes to her about his week.
 :::
 
-Each line holds one day or one habit, so the news is easy to follow. The verbs are all in the present. The question at the end asks for an answer, and the warm close fits a father writing to his daughter.
+Each line holds one day or one habit, so the news is easy to follow. The verbs are all in the present. The question at the end asks for an answer and the warm close fits a father writing to his daughter.
 
 :::{audio-examples}
 :track: a1/writing/email-informal-1
@@ -53,7 +53,7 @@ Querida Nadia:
 
 Esta semana trabajo mucho. El lunes y el martes estoy en un colegio de Vallecas. El jueves voy a un centro de salud. Por las tardes juego al ajedrez en un café de Lavapiés.
 
-El domingo voy a la sierra con Ming, y Ming siempre llega primero. Tu madre está bien. Saludos de mamá.
+El domingo voy a la sierra con Ming y Ming siempre llega primero. Tu madre está bien. Saludos de mamá.
 
 ¿Cuándo vienes a Madrid?
 
@@ -67,7 +67,7 @@ Papá
 
 : This week I work a lot. On Monday and Tuesday I am at a school in Vallecas. On Thursday I go to a health centre. In the afternoons I play chess in a café in Lavapiés.
 
-: On Sunday I go to the mountains with Ming, and Ming always arrives first. Your mother is fine. Greetings from Mum.
+: On Sunday I go to the mountains with Ming and Ming always arrives first. Your mother is fine. Greetings from Mum.
 
 : When are you coming to Madrid?
 
@@ -80,7 +80,7 @@ Papá
 :::{admonition} Key points
 :class: note
 
-- Open with *Querido* or *Querida* and a colon, or with *¡Hola, …!*, then *¿Qué tal?*
+- Open with *Querido* or *Querida* and a colon or with *¡Hola, …!*, then *¿Qué tal?*
 - Put the news in the present, one habit or one day per sentence.
 - Close with *Un abrazo*, *Un beso* or *Besos* on its own line, then your first name.
 - End with a question when you want an answer.
@@ -89,8 +89,8 @@ Papá
 :::{admonition} Common mistakes
 :class: caution
 
-- A missing comma before the name in a greeting: the name is spoken to, so it needs a comma. *Hola Nadia* becomes *Hola, Nadia*.
-- A {term}`personal pronoun` before every verb: Spanish [drops the pronoun](#a1-grammar-small-words-pronombres-personales-sin-pronombre), as the email does with *trabajo mucho*. *Yo trabajo … Yo juego …* sounds heavy.
+- *\*Hola Nadia* → Hola**,** Nadia: the name is spoken to, so it needs a comma.
+- *\*Yo trabajo … Yo juego …* → **Trabajo** … **Juego** …: a {term}`personal pronoun` before every verb sounds heavy, so Spanish [drops it](#a1-grammar-small-words-pronombres-personales-sin-pronombre).
 :::
 
 ## Related articles

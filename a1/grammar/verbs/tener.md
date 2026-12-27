@@ -15,7 +15,7 @@ myst:
 (a1-grammar-verbs-tener)=
 # *tener*
 
-Spanish uses *tener* for "to have", and it is one of the most common verbs in the language. It also appears where English says "be", in the phrases for age and for states such as hunger and thirst.
+Spanish uses *tener* for "to have" and it is one of the most common verbs in the language. It also appears where English says "be", in the phrases for age and for states such as hunger and thirst.
 
 *Tener* is an {term}`irregular verb <irregular verb>`, so its forms are learned together. It says what someone has: a family, a thing, an appointment. For example,
 
@@ -27,7 +27,7 @@ Spanish uses *tener* for "to have", and it is one of the most common verbs in th
 
 ## How to conjugate
 
-*Tener* has *-go* in the *yo* form, and the {term}`verb stem` changes from *e* to *ie* in three forms: *tienes*, *tiene* and *tienen*. *Tenemos* and *tenéis* keep the plain stem. [Irregular verbs](#a1-grammar-verbs-verbos-irregulares) shows the same patterns in other verbs.
+*Tener* has *-go* in the *yo* form and the {term}`verb stem` changes from *e* to *ie* in three forms: *tienes*, *tiene* and *tienen*. *Tenemos* and *tenéis* keep the plain stem. [Irregular verbs](#a1-grammar-verbs-verbos-irregulares) shows the same patterns in other verbs.
 
 | | *tener* |
 |---|---|
@@ -154,7 +154,7 @@ Hoy tengo prisa.
 : I'm in a hurry today.
 
 Tengo hambre, ¿y tú?
-: I'm hungry, and you?
+: I'm hungry and you?
 
 Tengo sed. ¿Tomamos un café?
 : I'm thirsty. Shall we have a coffee?
