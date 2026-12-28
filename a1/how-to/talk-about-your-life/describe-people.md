@@ -5,7 +5,7 @@ tags: ["describing people", "people"]
 myst:
   html_meta:
     description: "How to describe people in Spanish: ¿Cómo es?, Es alto, Es rubia, Tiene el pelo largo, Lleva gafas and Es muy simpático, with agreeing endings."
-    keywords: "describe people in spanish, cómo es, es alto, es rubia, tiene el pelo largo, lleva gafas, es muy simpático"
+    keywords: "what someone is like, cómo es, es alto, es rubia, tiene el pelo largo, lleva gafas, es muy simpático"
     "property=og:title": "Describe people"
     "property=og:description": "How to describe people in Spanish: ¿Cómo es?, Es alto, Es rubia, Tiene el pelo largo, Lleva gafas and Es muy simpático, with agreeing endings."
     "property=og:type": "article"
@@ -15,9 +15,9 @@ myst:
 (a1-how-to-describe-people)=
 # Describe people
 
-To describe people in Spanish, *¿Cómo es …?* asks what someone is like, and the answer starts with *es*. Looks and character both use the same verb.
+You ask what someone is like with *¿Cómo es …?* and the answer starts with *es*. Looks and character both use the same verb.
 
-What someone looks like and what someone is like both use [*ser*](#a1-grammar-verbs-ser-y-estar-ser). The {term}`adjective` agrees with the person: *alto* for a man, *alta* for a woman, *altos* for several people. Hair and eyes use *tener*. The words for people are in [People](#a1-topics-people-1) and the colours are in [Colours](#a1-vocabulary-adjectives-colours-1).
+What someone looks like and what they are like both use [*ser*](#a1-grammar-verbs-ser-y-estar-ser). The {term}`adjective` agrees with the person: *alto* for a man, *alta* for a woman, *altos* for several people. Hair and eyes use *tener*. The words for people are in [People](#a1-topics-people-1) and the colours are in [Colours](#a1-vocabulary-adjectives-colours-1).
 
 ## Looks
 
@@ -25,14 +25,14 @@ What someone looks like and what someone is like both use [*ser*](#a1-grammar-ve
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Cómo es tu madre? \| What is your mother like?` | the question for looks and for character; *¿Cómo es su madre?* for *usted* |
-| {stack}`Es alto. / Es alta. \| He's tall. / She's tall.` | *bajo* and *baja* for short; the ending follows the person |
-| {stack}`Es delgado. / Es delgada. \| He's slim. / She's slim.` | *delgado* and *delgada* |
-| {stack}`Es rubio. / Es rubia. \| He has blond hair. / She has blond hair.` | *moreno* and *morena* for dark hair |
-| {stack}`Tiene el pelo largo. \| He has long hair. / She has long hair.` | fixed phrase; *corto* for short; *tiene*, not *es* |
-| {stack}`Tiene los ojos azules. \| He has blue eyes. / She has blue eyes.` | fixed phrase; *marrones* for brown, *verdes* for green |
-| {stack}`Lleva gafas. \| He wears glasses. / She wears glasses.` | *llevar* with something worn |
-| {stack}`Tiene barba. \| He has a beard.` | *tener* with no article |
+| {stack}`¿Cómo es tu madre? \| What is your mother like?` | Ask it about looks or character; say *¿Cómo es su madre?* with *usted*. |
+| {stack}`Es alto. / Es alta. \| He's tall. / She's tall.` | Change the ending to fit the person; use *bajo* and *baja* for short. |
+| {stack}`Es delgado. / Es delgada. \| He's slim. / She's slim.` | Use *delgado* for a man and *delgada* for a woman. |
+| {stack}`Es rubio. / Es rubia. \| He has blond hair. / She has blond hair.` | Say *moreno* or *morena* for dark hair. |
+| {stack}`Tiene el pelo largo. \| He has long hair. / She has long hair.` | Use *tiene*, not *es*, and say *corto* for short hair. |
+| {stack}`Tiene los ojos azules. \| He has blue eyes. / She has blue eyes.` | Use it as it is; say *marrones* for brown and *verdes* for green. |
+| {stack}`Lleva gafas. \| He wears glasses. / She wears glasses.` | Use *llevar* for something a person wears. |
+| {stack}`Tiene barba. \| He has a beard.` | Use *tener* with no article. |
 
 :::{ol-examples}
 :presenters: valeria
@@ -106,12 +106,12 @@ Character words use *es* and agree like the looks words: *simpático* and *simp�
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Es simpático. / Es simpática. \| He's nice. / She's nice.` | friendly and pleasant |
-| {stack}`Es muy amable. \| He's very kind. / She's very kind.` | *amable* is the same for a man and a woman |
-| {stack}`Es tímido. / Es tímida. \| He's shy. / She's shy.` | the ending follows the person |
-| {stack}`Es divertido. / Es divertida. \| He's funny. / She's funny.` | someone who makes people laugh |
-| {stack}`Es serio. / Es seria. \| He's serious. / She's serious.` | not a criticism; calm and formal |
-| {stack}`Es muy simpático. \| He's very nice.` | *muy*, never *mucho*, before an adjective |
+| {stack}`Es simpático. / Es simpática. \| He's nice. / She's nice.` | Say it about someone friendly and pleasant. |
+| {stack}`Es muy amable. \| He's very kind. / She's very kind.` | Use *amable* for a man or a woman. |
+| {stack}`Es tímido. / Es tímida. \| He's shy. / She's shy.` | Change the ending to fit the person. |
+| {stack}`Es divertido. / Es divertida. \| He's funny. / She's funny.` | Say it about someone who makes you laugh. |
+| {stack}`Es serio. / Es seria. \| He's serious. / She's serious.` | It is not a criticism; it means calm and formal. |
+| {stack}`Es muy simpático. \| He's very nice.` | Put *muy*, never *mucho*, before an adjective. |
 
 :::{ol-examples}
 :presenters: sarah

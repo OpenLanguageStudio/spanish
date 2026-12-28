@@ -15,7 +15,7 @@ myst:
 (a1-how-to-order-food-and-drink)=
 # Order food and drink
 
-To order food in Spanish, in a bar or a restaurant, a few short phrases are enough. *¿Me pone un café?* ("Can I have a coffee?") is what people really say and *por favor* makes any order polite.
+When you order food in Spanish, in a bar or a restaurant, a few short phrases are enough. *¿Me pone un café?* ("Can I have a coffee?") is what people really say and *por favor* makes any order polite.
 
 The order is short and direct in a Spanish bar. *¿Me pone …?* means literally "Will you put me …?". The staff ask most of the other questions, so ordering is mostly answering them. Bar staff use *usted* with strangers and *tú* with young people and regulars.
 
@@ -27,18 +27,18 @@ Asking for the bill at the end is taught in [Pay the bill](#a1-how-to-pay-the-bi
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Me pone …? \| Can I have …?` | to the person serving, a stranger or an older person; fixed phrase |
-| {stack}`¿Me pones …? \| Can I have …?` | the same to a young waiter or a regular; fixed phrase |
-| {stack}`Quería … \| I'd like …` | softer than *quiero*; fixed phrase |
-| {stack}`Para mí … \| … for me` | ordering at a table of several: *Para mí, una caña* |
-| {stack}`Un café, por favor. \| A coffee, please.` | the shortest order: the thing, then *por favor* |
-| {stack}`Una caña, por favor. \| A small beer, please.` | *caña* is a small draught beer; feminine |
-| {stack}`Quiero … \| I want …` | direct, and normal in Spain with *por favor* |
-| {stack}`el menú del día \| the set lunch menu` | a fixed-price lunch with several courses; usually on weekdays, but check |
-| {stack}`De primero, … \| For the first course, …` | *de segundo* is the second course, *de postre* the dessert |
-| {stack}`café solo / con leche / cortado \| black coffee / coffee with milk / coffee with a little milk` | the three coffees every bar has |
-| {stack}`vino tinto / blanco \| red wine / white wine` | *tinto* is only for wine; the usual word for "red" is *rojo* |
-| {stack}`agua con gas / sin gas \| sparkling water / still water` | *sin gas* is "without gas" |
+| {stack}`¿Me pone …? \| Can I have …?` | A fixed phrase. Say it to the person serving, a stranger or an older person. |
+| {stack}`¿Me pones …? \| Can I have …?` | A fixed phrase. Say it to a young waiter or a regular. |
+| {stack}`Quería … \| I'd like …` | A fixed phrase. It is softer than *quiero*. |
+| {stack}`Para mí … \| … for me` | Use it when you order at a table of several: *Para mí, una caña*. |
+| {stack}`Un café, por favor. \| A coffee, please.` | Say the thing, then *por favor*. It is the shortest order. |
+| {stack}`Una caña, por favor. \| A small beer, please.` | *Caña* is a small draught beer. It is feminine. |
+| {stack}`Quiero … \| I want …` | It is direct and normal in Spain with *por favor*. |
+| {stack}`el menú del día \| the set lunch menu` | It is a fixed-price lunch with several courses. It is usually on weekdays, but check. |
+| {stack}`De primero, … \| For the first course, …` | *De segundo* is the second course and *de postre* is the dessert. |
+| {stack}`café solo / con leche / cortado \| black coffee / coffee with milk / coffee with a little milk` | These are the three coffees every bar has. |
+| {stack}`vino tinto / blanco \| red wine / white wine` | *Tinto* is only for wine. The usual word for "red" is *rojo*. |
+| {stack}`agua con gas / sin gas \| sparkling water / still water` | *Sin gas* means "without gas". |
 
 :::{note}
 *Quiero …* is not rude in Spain. It is the direct way to order and *por favor* softens it. *¿Me pone …?* and *Quería …* are the more polite choices.
@@ -131,17 +131,17 @@ Un agua con gas, por favor.
 
 ## Asking about the food
 
-One short question about a dish is often enough before ordering. *¿Qué lleva …?* asks what is in it. An allergy is best said before ordering, so that the kitchen can check the dish.
+One short question about a dish is often enough before ordering. *¿Qué lleva …?* asks what is in it. Tell the staff about an allergy before you order, so that the kitchen can check the dish.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Qué lleva …? \| What's in …?` | *llevar* here means "to contain": *¿Qué lleva la tortilla?* |
-| {stack}`¿Qué me recomienda? \| What do you recommend?` | polite, lets the staff choose; fixed phrase |
-| {stack}`Soy alérgico / alérgica a … \| I'm allergic to …` | *alérgico* for a man, *alérgica* for a woman: *Soy alérgica a los frutos secos* |
-| {stack}`¿Lleva gluten? \| Does it contain gluten?` | works for any ingredient: *¿Lleva huevo?* |
-| {stack}`sin gluten \| gluten-free` | *sin* is "without": *una ensalada sin queso* |
-| {stack}`Soy vegetariano / vegetariana. \| I'm vegetarian.` | said before ordering |
-| {stack}`¿Tiene algo sin carne? \| Do you have anything without meat?` | for a vegetarian |
+| {stack}`¿Qué lleva …? \| What's in …?` | *Llevar* here means "to contain": *¿Qué lleva la tortilla?* |
+| {stack}`¿Qué me recomienda? \| What do you recommend?` | A fixed phrase. It is polite and lets the staff choose. |
+| {stack}`Soy alérgico / alérgica a … \| I'm allergic to …` | Say *alérgico* if you are a man and *alérgica* if you are a woman: *Soy alérgica a los frutos secos*. |
+| {stack}`¿Lleva gluten? \| Does it contain gluten?` | It works for any ingredient: *¿Lleva huevo?* |
+| {stack}`sin gluten \| gluten-free` | *Sin* means "without": *una ensalada sin queso*. |
+| {stack}`Soy vegetariano / vegetariana. \| I'm vegetarian.` | Say it before you order. |
+| {stack}`¿Tiene algo sin carne? \| Do you have anything without meat?` | Ask it if you are vegetarian. |
 
 :::{audio-examples}
 :track: a1/how-to/order-food-and-drink-asking
@@ -200,10 +200,10 @@ Each staff question has an *usted* form and a *tú* form. Only the verb ending c
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Qué le pongo? / ¿Qué te pongo? \| What can I get you?` | the first question at the bar |
-| {stack}`¿Qué va a tomar? / ¿Qué vas a tomar? \| What will you have?` | at a table |
-| {stack}`¿Para beber? \| Anything to drink?` | the same for both registers |
-| {stack}`¿Para tomar aquí o para llevar? \| To have here or to take away?` | in cafés and bakeries |
+| {stack}`¿Qué le pongo? / ¿Qué te pongo? \| What can I get you?` | It is the first question at the bar. |
+| {stack}`¿Qué va a tomar? / ¿Qué vas a tomar? \| What will you have?` | You hear it at a table. |
+| {stack}`¿Para beber? \| Anything to drink?` | It is the same for both registers. |
+| {stack}`¿Para tomar aquí o para llevar? \| To have here or to take away?` | You hear it in cafés and bakeries. |
 
 :::::{tab-set}
 

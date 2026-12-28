@@ -5,7 +5,7 @@ tags: [transport, travel]
 myst:
   html_meta:
     description: "How to buy a ticket in Spanish: Un billete para …, por favor, de ida y vuelta, ¿A qué hora sale el próximo tren? and ¿De qué andén sale?"
-    keywords: "buy a ticket in spanish, un billete para, de ida y vuelta, billete sencillo, tarjeta de transporte, ¿a qué hora sale el próximo tren?, ¿de qué andén sale?"
+    keywords: "buy a ticket, un billete para, de ida y vuelta, billete sencillo, tarjeta de transporte, ¿a qué hora sale el próximo tren?, ¿de qué andén sale?"
     "property=og:title": "Buy a ticket"
     "property=og:description": "How to buy a ticket in Spanish: Un billete para …, por favor, de ida y vuelta, ¿A qué hora sale el próximo tren? and ¿De qué andén sale?"
     "property=og:type": "article"
@@ -15,26 +15,26 @@ myst:
 (a1-how-to-buy-a-ticket)=
 # Buy a ticket
 
-To buy a ticket in Spanish, the traveller names the place and the kind: *Un billete para Córdoba, de ida y vuelta, por favor*. A machine or a desk asks the same things.
+When you buy a ticket, you name the place and the kind: *Un billete para Córdoba, de ida y vuelta, por favor*. A machine or a desk asks the same things.
 
-A ticket is a destination and a kind: one way or return, a single trip or ten. After that come the time and the platform.
+A ticket is a destination and a kind: one way or return, a single trip or ten. After that you ask about the time and the platform.
 
 ## At the ticket office
 
-*Un billete* is a ticket. *Para* names where the ticket goes: *un billete para Córdoba*. In the metro, the tickets and the card have their own names. Names and prices change, so the machine or the desk has the current ones. Saying and understanding a price is taught with [prices](#a1-how-to-shop-and-pay-prices).
+*Un billete* is a ticket. *Para* names where the ticket goes: *un billete para Córdoba*. In the metro, the tickets and the card have their own names. Names and prices change, so check the machine or ask at the desk. Saying and understanding a price is taught with [prices](#a1-how-to-shop-and-pay-prices).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Un billete para …, por favor. \| A ticket to …, please.` | the basic request; *para* before the place |
-| {stack}`De ida, por favor. \| One way, please.` | *ida* is the going |
-| {stack}`De ida y vuelta, por favor. \| Return, please.` | *vuelta* is the coming back |
-| {stack}`Un billete sencillo. \| A single ticket.` | for one metro trip |
-| {stack}`Un billete de diez viajes. \| A ten-trip ticket.` | for the metro |
-| {stack}`La tarjeta de transporte. \| The transport card.` | a card for the metro and buses |
-| {stack}`Un abono, por favor. \| A pass, please.` | for a month; ask what is on offer |
-| {stack}`¿Ventanilla o pasillo? \| Window or aisle?` | the question for a seat on a train |
-| {stack}`la taquilla \| the ticket office` | where staff sell tickets |
-| {stack}`la máquina \| the machine` | where a person buys alone |
+| {stack}`Un billete para …, por favor. \| A ticket to …, please.` | Use it as your basic request, with *para* before the place. |
+| {stack}`De ida, por favor. \| One way, please.` | Say it when you only travel there. *Ida* is the going. |
+| {stack}`De ida y vuelta, por favor. \| Return, please.` | Say it when you also come back. *Vuelta* is the coming back. |
+| {stack}`Un billete sencillo. \| A single ticket.` | Ask for it when you need one metro trip. |
+| {stack}`Un billete de diez viajes. \| A ten-trip ticket.` | Ask for it when you plan several metro trips. |
+| {stack}`La tarjeta de transporte. \| The transport card.` | Ask for it when you want a card for the metro and buses. |
+| {stack}`Un abono, por favor. \| A pass, please.` | Ask for it when you need a month of travel, and ask what is on offer. |
+| {stack}`¿Ventanilla o pasillo? \| Window or aisle?` | You hear it when you choose a seat on a train. |
+| {stack}`la taquilla \| the ticket office` | Look for it when you want to buy from staff. |
+| {stack}`la máquina \| the machine` | Look for it when you want to buy alone. |
 
 :::{ol-examples}
 :presenters: karim
@@ -107,19 +107,19 @@ Gracias. Hasta luego.
 
 ## Times and platforms
 
-After the ticket, ask three things: when the train leaves, when it arrives and from where. *¿A qué hora …?* asks for the time. The answers are times and they are in [Tell the time](#a1-how-to-tell-the-time). The board in the station gives the same facts in single words.
+After the ticket, you ask three things: when the train leaves, when it arrives and from where. *¿A qué hora …?* asks for the time. The answers are times and they are in [Tell the time](#a1-how-to-tell-the-time). The board in the station gives the same facts in single words.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿A qué hora sale el próximo tren? \| What time does the next train leave?` | *sale* from *salir*; *próximo* is "next" |
-| {stack}`¿A qué hora llega? \| What time does it arrive?` | *llegar*, "to arrive" |
-| {stack}`¿De qué andén sale? \| Which platform does it leave from?` | *andén* is the platform |
-| {stack}`¿De qué vía sale? \| Which track does it leave from?` | *vía* is the track; boards in train stations show the *vía* number |
-| {stack}`¿Es directo? \| Is it direct?` | a train with no change |
-| {stack}`salidas \| departures` | on the board; understand only |
-| {stack}`llegadas \| arrivals` | on the board; understand only |
-| {stack}`destino \| destination` | on the board; understand only |
-| {stack}`retraso \| delay` | on the board; understand only |
+| {stack}`¿A qué hora sale el próximo tren? \| What time does the next train leave?` | Use it to ask the departure time. *Sale* comes from *salir* and *próximo* is "next". |
+| {stack}`¿A qué hora llega? \| What time does it arrive?` | Use it to ask the arrival time. *Llegar* means "to arrive". |
+| {stack}`¿De qué andén sale? \| Which platform does it leave from?` | Ask it when you need your platform. *Andén* is the platform. |
+| {stack}`¿De qué vía sale? \| Which track does it leave from?` | Ask it when you need the track. Boards in train stations show the *vía* number. |
+| {stack}`¿Es directo? \| Is it direct?` | Ask it when you want a train with no change. |
+| {stack}`salidas \| departures` | You read it on the board. You only need to understand it. |
+| {stack}`llegadas \| arrivals` | You read it on the board. You only need to understand it. |
+| {stack}`destino \| destination` | You read it on the board. You only need to understand it. |
+| {stack}`retraso \| delay` | You read it on the board. You only need to understand it. |
 
 The signs and announcements of a station are in [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements).
 

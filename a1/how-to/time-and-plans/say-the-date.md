@@ -5,7 +5,7 @@ tags: [time and dates, numbers]
 myst:
   html_meta:
     description: "How to say the date in Spanish: ¿Qué día es hoy?, el lunes, los lunes, el nueve de julio and ¿Cuándo es tu cumpleaños?, as Madrid says it."
-    keywords: "say the date in spanish, ¿qué día es hoy?, el nueve de julio, ¿cuándo es tu cumpleaños?, el lunes, los lunes, en julio, ¿a cuántos estamos?"
+    keywords: "say the date, ¿qué día es hoy?, el nueve de julio, ¿cuándo es tu cumpleaños?, el lunes, los lunes, en julio, ¿a cuántos estamos?"
     "property=og:title": "Say the date"
     "property=og:description": "How to say the date in Spanish: ¿Qué día es hoy?, el lunes, los lunes, el nueve de julio and ¿Cuándo es tu cumpleaños?, as Madrid says it."
     "property=og:type": "article"
@@ -15,7 +15,7 @@ myst:
 (a1-how-to-say-the-date)=
 # Say the date
 
-To say the date in Spanish takes a few small words. *El* is for one day, *los* for every week, and *de* sits between the day and the month. *¿Qué día es hoy?* asks the day.
+You say the date with *el*, *los* and *de*. *El* is for one day, *los* for every week and *de* sits between the day and the month.
 
 Dates use ordinary numbers and *de*: *el nueve de julio*. Days and months are written in small letters. The day and month words are in [Days and months](#a1-topics-days-and-months-1) and the numbers in [Count and give numbers](#a1-how-to-count-and-give-numbers).
 
@@ -25,13 +25,13 @@ Dates use ordinary numbers and *de*: *el nueve de julio*. Days and months are wr
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Qué día es hoy? \| What day is it today?` | the basic question |
-| {stack}`Hoy es lunes. \| Today is Monday.` | no article after *es* |
-| {stack}`el lunes \| on Monday` | one day: *el*, no preposition |
-| {stack}`los lunes \| on Mondays` | every week; *los* with the day, a chunk |
-| {stack}`hoy / mañana / pasado mañana \| today / tomorrow / the day after tomorrow` | *mañana* also means "morning", but the sentence shows which |
-| {stack}`esta semana \| this week` | *esta* with *semana* |
-| {stack}`el fin de semana \| the weekend` | masculine, so *el* |
+| {stack}`¿Qué día es hoy? \| What day is it today?` | Ask it to find out the day. |
+| {stack}`Hoy es lunes. \| Today is Monday.` | Leave out the article after *es*. |
+| {stack}`el lunes \| on Monday` | Use *el* for one day, with no preposition. |
+| {stack}`los lunes \| on Mondays` | Use *los* with the day for every week; learn it as a chunk. |
+| {stack}`hoy / mañana / pasado mañana \| today / tomorrow / the day after tomorrow` | Note that *mañana* also means "morning"; the sentence shows which. |
+| {stack}`esta semana \| this week` | Use *esta* with *semana*. |
+| {stack}`el fin de semana \| the weekend` | Use *el*, because *fin* is masculine. |
 
 :::{ol-examples}
 :presenters: valeria
@@ -108,13 +108,13 @@ A date is *el* + number + *de* + month: *el nueve de julio*. A year is read as o
 
 | Phrase | Notes |
 |---|---|
-| {stack}`el nueve de julio \| the ninth of July` | the number is a plain number, and *de* is always needed |
-| {stack}`el uno de mayo \| the first of May` | the first is a plain number too: *uno* |
-| {stack}`el nueve de julio de dos mil veintiséis \| the ninth of July 2026` | the year is one number after a second *de* |
-| {stack}`¿A cuántos estamos? \| What's the date?` | fixed phrase, Spain; the answer is *Estamos a nueve de julio* |
-| {stack}`¿Cuándo es tu cumpleaños? \| When is your birthday?` | to a friend; the answer is *Es el …* |
-| {stack}`Mi cumpleaños es el doce de marzo. \| My birthday is on the twelfth of March.` | *es el* and the date |
-| {stack}`en julio / en verano \| in July / in summer` | months and seasons with *en* |
+| {stack}`el nueve de julio \| the ninth of July` | Use a plain number and always add *de*. |
+| {stack}`el uno de mayo \| the first of May` | Use a plain number for the first too: *uno*. |
+| {stack}`el nueve de julio de dos mil veintiséis \| the ninth of July 2026` | Say the year as one number after a second *de*. |
+| {stack}`¿A cuántos estamos? \| What's the date?` | Ask it in Spain; answer *Estamos a nueve de julio*. |
+| {stack}`¿Cuándo es tu cumpleaños? \| When is your birthday?` | Ask a friend this; the answer is *Es el …* |
+| {stack}`Mi cumpleaños es el doce de marzo. \| My birthday is on the twelfth of March.` | Say *es el* and the date. |
+| {stack}`en julio / en verano \| in July / in summer` | Use *en* with months and seasons. |
 
 :::{note}
 Latin America says *el primero de mayo* for the first of the month. Both forms are understood everywhere.

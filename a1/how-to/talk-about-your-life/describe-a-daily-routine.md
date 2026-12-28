@@ -5,7 +5,7 @@ tags: ["daily routine", "time and dates"]
 myst:
   html_meta:
     description: "How to describe a daily routine in Spanish: Me levanto a las siete, Desayuno, Voy al trabajo en bici, siempre, a veces and ¿A qué hora te levantas?"
-    keywords: "daily routine in spanish, me levanto a las, a qué hora te levantas, desayuno a las, voy al trabajo en bici, los fines de semana, normalmente"
+    keywords: "tell your daily routine, me levanto a las, a qué hora te levantas, desayuno a las, voy al trabajo en bici, los fines de semana, normalmente"
     "property=og:title": "Describe a daily routine"
     "property=og:description": "How to describe a daily routine in Spanish: Me levanto a las siete, Desayuno, Voy al trabajo en bici, siempre, a veces and ¿A qué hora te levantas?"
     "property=og:type": "article"
@@ -15,9 +15,9 @@ myst:
 (a1-how-to-describe-a-daily-routine)=
 # Describe a daily routine
 
-A daily routine in Spanish is told in order, with times and a few words for how often. Many of its verbs, such as *me levanto* ("I get up"), are reflexive.
+You tell your daily routine in order, with times and a few words for how often. Many of the verbs, such as *me levanto* ("I get up"), are reflexive.
 
-A routine uses [reflexive verbs](#a1-grammar-verbs-verbos-reflexivos) such as *me levanto*, *me ducho* and *me acuesto*. The *me* is part of the verb and stays before it. Times use *a las …* and the words for how often go before the verb.
+Your routine uses [reflexive verbs](#a1-grammar-verbs-verbos-reflexivos) such as *me levanto*, *me ducho* and *me acuesto*. The *me* is part of the verb and stays before it. Times use *a las …* and the words for how often go before the verb.
 
 ## The day
 
@@ -25,14 +25,14 @@ A routine uses [reflexive verbs](#a1-grammar-verbs-verbos-reflexivos) such as *m
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Me levanto a las siete. \| I get up at seven.` | reflexive; *me* before the verb; *a las* with the hour |
-| {stack}`Me ducho. \| I have a shower.` | reflexive; *ducharse* |
-| {stack}`Desayuno / Como / Ceno a las … \| I have breakfast / lunch / dinner at …` | meals as verbs; *comer* is also "to eat" |
-| {stack}`Voy al trabajo en bici. \| I go to work by bike.` | *en metro*, *en autobús* the same; *a pie* for "on foot" |
-| {stack}`Me acuesto a las doce. \| I go to bed at twelve.` | reflexive; the day's last step |
-| {stack}`Primero …, luego …, después … \| First …, then …, after that …` | puts the steps in order |
-| {stack}`Siempre / Normalmente / A veces / Nunca … \| Always / Usually / Sometimes / Never …` | before the verb: *Nunca ceno antes de las nueve* |
-| {stack}`Los fines de semana … \| At weekends …` | fixed phrase; *los sábados* for every Saturday |
+| {stack}`Me levanto a las siete. \| I get up at seven.` | Put *me* before the verb and *a las* before the hour. |
+| {stack}`Me ducho. \| I have a shower.` | Use it for a shower; the infinitive is *ducharse*. |
+| {stack}`Desayuno / Como / Ceno a las … \| I have breakfast / lunch / dinner at …` | Use the meal as a verb; *comer* also means "to eat". |
+| {stack}`Voy al trabajo en bici. \| I go to work by bike.` | Say *en metro* or *en autobús* the same way, and *a pie* for "on foot". |
+| {stack}`Me acuesto a las doce. \| I go to bed at twelve.` | Use it for the last step of your day. |
+| {stack}`Primero …, luego …, después … \| First …, then …, after that …` | Use these words to put your steps in order. |
+| {stack}`Siempre / Normalmente / A veces / Nunca … \| Always / Usually / Sometimes / Never …` | Put the word before the verb: *Nunca ceno antes de las nueve*. |
+| {stack}`Los fines de semana … \| At weekends …` | Use it as it is; say *los sábados* for every Saturday. |
 
 :::{culture-note}
 Spain's day runs later than in many countries. Lunch is often around two in the afternoon and dinner at nine or ten at night. Shops and offices may close for a break, but this differs from place to place.
@@ -112,7 +112,7 @@ Mi día es muy tranquilo.
 
 ## Asking about the day
 
-The questions use the same verbs. A question with *a qué hora* asks for a time. The answer starts with *a las*. *¿Cómo vas al trabajo?* asks how the person gets there. With *usted* the question is *¿A qué hora se levanta?* and *se* replaces *te*. [Talk about work and study](#a1-how-to-talk-about-work-and-study) covers the job itself.
+The questions use the same verbs. A question with *a qué hora* asks for a time. The answer starts with *a las*. *¿Cómo vas al trabajo?* asks how they get there. With *usted* the question is *¿A qué hora se levanta?* and *se* replaces *te*. [Talk about work and study](#a1-how-to-talk-about-work-and-study) covers the job itself.
 
 :::::{tab-set}
 ::::{tab-item} Formal (usted)

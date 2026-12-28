@@ -15,27 +15,27 @@ myst:
 (a1-how-to-make-a-phone-call)=
 # Make a phone call
 
-To make a phone call in Spanish, the person who answers says *¿Sí?* or *¿Dígame?*, and the caller says who is calling with *Soy …*.
+When you make a phone call in Spanish, the other person answers with *¿Sí?* or *¿Dígame?*. You say who is calling with *Soy …*.
 
-An office call is polite and follows a pattern: a greeting, a name, the reason and the person wanted. A call to a friend is short and warm. In both, a phone number is said in small groups of digits: [Count and give numbers](#a1-how-to-count-and-give-numbers-phone-numbers) shows how.
+An office call is polite and follows a pattern: a greeting, a name, the reason and the person wanted. A call to a friend is short and warm. In both, you say a phone number in small groups of digits: [Count and give numbers](#a1-how-to-count-and-give-numbers-phone-numbers) shows how.
 
 ## Calling an office
 
-An office or a clinic answers with *¿Dígame?* or *¿Diga?*. *¿Dígame?* means "tell me" and *¿Diga?* means "say". Both are fixed forms, heard from staff and older people. The caller gives a name with *Buenos días, soy …* and the reason with *Llamo por …*. *Llamo por una cita* means "I'm calling about an appointment". It is a fixed phrase here. To ask for a person, *¿Está …, por favor?* is enough.
+An office or a clinic answers with *¿Dígame?* or *¿Diga?*. *¿Dígame?* means "tell me" and *¿Diga?* means "say". Both are fixed forms, heard from staff and older people. You give your name with *Buenos días, soy …* and the reason with *Llamo por …*. *Llamo por una cita* means "I'm calling about an appointment". It is a fixed phrase here. To ask for a person, say *¿Está …, por favor?*.
 
 The other side asks short questions. *¿De parte de quién?* asks who is calling and the answer is *Soy …*. *Un momento* and *Ahora se pone* mean that the person comes to the phone. *No está. ¿Quiere dejar un mensaje?* offers to take a message. *Se ha equivocado* means "wrong number". These four phrases are for understanding only. If a word is lost, [Say you don't understand](#a1-how-to-say-you-dont-understand) has the phrases to ask again.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Dígame? / ¿Diga? \| Hello?` | fixed forms; how an office or an older person answers |
-| {stack}`Buenos días, soy … \| Good morning, this is …` | the caller says who is calling |
-| {stack}`Llamo por … \| I'm calling about …` | fixed phrase; the reason: *Llamo por una cita* |
-| {stack}`¿Está …, por favor? \| Is … in, please?` | asks for a person |
-| {stack}`¿De parte de quién? \| Who's calling?` | understand; the answer is *Soy …* |
-| {stack}`Un momento. / Ahora se pone. \| One moment. / He's coming to the phone now.` | understand |
-| {stack}`No está. ¿Quiere dejar un mensaje? \| He isn't in. Would you like to leave a message?` | understand |
-| {stack}`Se ha equivocado. \| You've got the wrong number.` | understand only |
-| {stack}`Gracias, adiós. \| Thank you, goodbye.` | ends the call; polite |
+| {stack}`¿Dígame? / ¿Diga? \| Hello?` | Fixed forms. An office or an older person answers this way. |
+| {stack}`Buenos días, soy … \| Good morning, this is …` | Say it to tell the other person who is calling. |
+| {stack}`Llamo por … \| I'm calling about …` | A fixed phrase. Add the reason: *Llamo por una cita*. |
+| {stack}`¿Está …, por favor? \| Is … in, please?` | Say it to ask for a person. |
+| {stack}`¿De parte de quién? \| Who's calling?` | You only need to understand it. Answer with *Soy …*. |
+| {stack}`Un momento. / Ahora se pone. \| One moment. / He's coming to the phone now.` | You only need to understand it. |
+| {stack}`No está. ¿Quiere dejar un mensaje? \| He isn't in. Would you like to leave a message?` | You only need to understand it. |
+| {stack}`Se ha equivocado. \| You've got the wrong number.` | You only need to understand it. |
+| {stack}`Gracias, adiós. \| Thank you, goodbye.` | Say it to end a call politely. |
 
 :::{audio-examples}
 :track: a1/how-to/make-a-phone-call
@@ -96,16 +96,16 @@ Muchas gracias, adiós.
 
 ## Calling a friend
 
-A friend or a family member answers with a plain *¿Sí?* or by name and the caller says *Hola, soy …*. A short *¿Qué tal?* follows and *¿Tienes un momento?* checks that it is a good time. The end of the call is warm: *Te llamo luego* ("I'll call you later") and *Un beso, adiós* ("a kiss, bye"). Both are fixed phrases here and *un beso* is for family and close friends.
+A friend or a family member answers with a plain *¿Sí?* or by name. You say *Hola, soy …*. A short *¿Qué tal?* follows. *¿Tienes un momento?* checks that it is a good time. End the call warmly with *Te llamo luego* ("I'll call you later") or *Un beso, adiós* ("a kiss, bye"). Both are fixed phrases here and *un beso* is for family and close friends.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Sí? \| Hello?` | how a friend answers |
-| {stack}`Hola, soy … \| Hi, it's …` | the caller says who is calling |
-| {stack}`¿Qué tal? \| How are you?` | the usual greeting among friends |
-| {stack}`¿Tienes un momento? \| Do you have a moment?` | asks if it is a good time |
-| {stack}`Te llamo luego. \| I'll call you later.` | fixed phrase; when there is no time to talk now |
-| {stack}`Un beso, adiós. \| A kiss, bye.` | fixed phrase; among family and friends |
+| {stack}`¿Sí? \| Hello?` | A friend answers the phone this way. |
+| {stack}`Hola, soy … \| Hi, it's …` | Say it to tell your friend who is calling. |
+| {stack}`¿Qué tal? \| How are you?` | Use it as the usual greeting among friends. |
+| {stack}`¿Tienes un momento? \| Do you have a moment?` | Ask it to check that it is a good time. |
+| {stack}`Te llamo luego. \| I'll call you later.` | A fixed phrase. Say it when there is no time to talk now. |
+| {stack}`Un beso, adiós. \| A kiss, bye.` | A fixed phrase. Use it with family and friends. |
 
 :::{ol-examples}
 :presenters: lucia

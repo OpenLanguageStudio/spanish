@@ -15,9 +15,9 @@ myst:
 (a1-how-to-shop-and-pay)=
 # Shop and pay
 
-Shopping in Spanish is a short exchange at a market stall or a small shop: what, how much, the price, how to pay. *¿Tiene tomates?* ("Do you have tomatoes?") starts most of it.
+When you go shopping in Spanish, you have a short exchange: what you want, how much, the price and how to pay. *¿Tiene tomates?* ("Do you have tomatoes?") starts most of it.
 
-The staff ask the questions in a fixed order too. *¿Qué desea?* comes first and *¿Algo más?* follows each item. Shopkeepers say *usted* to strangers and *tú* to regulars, so the page has two forms for each question.
+The staff ask the questions in a fixed order too. *¿Qué desea?* comes first and *¿Algo más?* follows each item. Shopkeepers say *usted* to strangers and *tú* to regulars, so most questions have two forms.
 
 ## Asking for things
 
@@ -25,14 +25,14 @@ To point at something, *este* and *ese* ("this" and "that") say which one, and [
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Tiene …? \| Do you have …?` | to a shopkeeper you don't know (*usted*): *¿Tiene tomates?* |
-| {stack}`¿Tienes …? \| Do you have …?` | to a shopkeeper you know (*tú*) |
-| {stack}`¿Tienen …? \| Do you have …?` | when asking the shop, not one person: *¿Tienen fresas?* |
-| {stack}`Este, por favor. / Ese, por favor. \| This one, please. / That one, please.` | pointing; *este* is the near one, *ese* the one farther away |
-| {stack}`Nada más, gracias. \| Nothing else, thanks.` | when the shopping is done |
-| {stack}`Eso es todo, gracias. \| That's all, thanks.` | the same, a little more formal |
-| {stack}`¿Qué desea? \| What would you like?` | the staff's first question |
-| {stack}`¿Algo más? \| Anything else?` | the staff's question after each item |
+| {stack}`¿Tiene …? \| Do you have …?` | Say it to a shopkeeper you don't know (*usted*): *¿Tiene tomates?* |
+| {stack}`¿Tienes …? \| Do you have …?` | Say it to a shopkeeper you know (*tú*). |
+| {stack}`¿Tienen …? \| Do you have …?` | Say it when you ask the shop, not one person: *¿Tienen fresas?* |
+| {stack}`Este, por favor. / Ese, por favor. \| This one, please. / That one, please.` | Use it to point. *Este* is the near one and *ese* is the one farther away. |
+| {stack}`Nada más, gracias. \| Nothing else, thanks.` | Say it when you have all you need. |
+| {stack}`Eso es todo, gracias. \| That's all, thanks.` | It means the same and is a little more formal. |
+| {stack}`¿Qué desea? \| What would you like?` | The staff ask it first. |
+| {stack}`¿Algo más? \| Anything else?` | The staff ask it after each item. |
 
 :::::{tab-set}
 
@@ -132,16 +132,16 @@ A price in euros is said with *con* for the cents: *dos euros con cincuenta*. Pe
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Cuánto cuesta …? \| How much is …?` | one thing: *¿Cuánto cuesta el kilo de naranjas?* |
-| {stack}`¿Cuánto cuestan …? \| How much are …?` | several things: *cuestan*, not *cuesta* |
-| {stack}`¿Cuánto es (todo)? \| How much is it (all together)?` | asks for the total |
-| {stack}`dos euros con cincuenta \| two euros fifty` | 2,50 €; also *dos cincuenta* |
-| {stack}`cuarenta céntimos \| forty cents` | *céntimos* are the hundredths of a euro |
-| {stack}`un kilo de … \| a kilo of …` | *un kilo de tomates*; *de*, then the thing |
-| {stack}`medio kilo de … \| half a kilo of …` | 500 g |
-| {stack}`cien gramos de … \| a hundred grams of …` | for ham or cheese |
-| {stack}`una docena de … \| a dozen …` | *una docena de huevos* |
-| {stack}`una botella de … \| a bottle of …` | *una botella de aceite* |
+| {stack}`¿Cuánto cuesta …? \| How much is …?` | Use it for one thing: *¿Cuánto cuesta el kilo de naranjas?* |
+| {stack}`¿Cuánto cuestan …? \| How much are …?` | Use it for several things: *cuestan*, not *cuesta*. |
+| {stack}`¿Cuánto es (todo)? \| How much is it (all together)?` | Ask it to get the total. |
+| {stack}`dos euros con cincuenta \| two euros fifty` | It means 2,50 €. You can also say *dos cincuenta*. |
+| {stack}`cuarenta céntimos \| forty cents` | *Céntimos* are the hundredths of a euro. |
+| {stack}`un kilo de … \| a kilo of …` | Say *de*, then the thing: *un kilo de tomates*. |
+| {stack}`medio kilo de … \| half a kilo of …` | It means 500 g. |
+| {stack}`cien gramos de … \| a hundred grams of …` | Use it for ham or cheese. |
+| {stack}`una docena de … \| a dozen …` | For example, *una docena de huevos*. |
+| {stack}`una botella de … \| a bottle of …` | For example, *una botella de aceite*. |
 
 :::{audio-examples}
 :track: a1/how-to/shop-and-pay-prices
@@ -208,15 +208,15 @@ Esta botella cuesta tres euros con cuarenta.
 
 ## Paying
 
-At the till, the staff ask how the customer pays, or the customer asks first. A bag costs a little in many shops. Clothes shops follow the same steps, with more questions about size: [Shop for clothes](#a1-how-to-shop-for-clothes). In a bar, [Pay the bill](#a1-how-to-pay-the-bill) has the phrases.
+At the till, the staff ask how you pay, or you ask first. A bag costs a little in many shops. Clothes shops follow the same steps, with more questions about size: [Shop for clothes](#a1-how-to-shop-for-clothes). In a bar, [Pay the bill](#a1-how-to-pay-the-bill) has the phrases.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Puedo pagar con tarjeta? \| Can I pay by card?` | polite; *poder* with an infinitive |
-| {stack}`¿Puedo pagar en efectivo? \| Can I pay in cash?` | *en efectivo* is "in cash" |
-| {stack}`¿Con tarjeta o en efectivo? \| By card or in cash?` | the staff's question |
-| {stack}`¿Me da una bolsa? \| Can I have a bag?` | fixed phrase |
-| {stack}`¿Me da el tique? \| Can I have the receipt?` | *el tique* is "the receipt"; fixed phrase |
+| {stack}`¿Puedo pagar con tarjeta? \| Can I pay by card?` | It is polite. It uses *poder* with an infinitive. |
+| {stack}`¿Puedo pagar en efectivo? \| Can I pay in cash?` | *En efectivo* means "in cash". |
+| {stack}`¿Con tarjeta o en efectivo? \| By card or in cash?` | The staff ask it at the till. |
+| {stack}`¿Me da una bolsa? \| Can I have a bag?` | A fixed phrase for asking for a bag. |
+| {stack}`¿Me da el tique? \| Can I have the receipt?` | *El tique* means "the receipt". It is a fixed phrase. |
 
 :::{audio-examples}
 :track: a1/how-to/shop-and-pay-paying

@@ -5,7 +5,7 @@ tags: ["personal details"]
 myst:
   html_meta:
     description: "How to spell names and words aloud in Spanish: ¿Cómo se escribe?, ¿Me lo puedes deletrear?, con hache, con tilde, and arroba and punto in an email."
-    keywords: "spell a name in spanish, spanish alphabet, deletrear, cómo se escribe, arroba, con tilde, uve doble"
+    keywords: "spell a name, spanish alphabet, deletrear, cómo se escribe, arroba, con tilde, uve doble"
     "property=og:title": "Spell names and words aloud"
     "property=og:description": "How to spell names and words aloud in Spanish: ¿Cómo se escribe?, ¿Me lo puedes deletrear?, con hache, con tilde, and arroba and punto in an email."
     "property=og:type": "article"
@@ -15,9 +15,9 @@ myst:
 (a1-how-to-spell-names-and-words-aloud)=
 # Spell names and words aloud
 
-To spell a name in Spanish aloud, a speaker uses the Spanish letter names, which differ from the English ones. A few letters cause most of the trouble and email addresses add a handful of extra words.
+To spell a name aloud, you use the Spanish letter names, which differ from the English ones. A few letters cause most of the trouble and email addresses add a handful of extra words.
 
-Spanish words are mostly written as they sound, so the words people spell aloud are usually names from other languages, surnames and email addresses. The Spanish alphabet has its own letter names, listed with their sounds on [Letters and sounds](#a1-grammar-sounds-and-spelling-letras-y-sonidos-nombres-de-las-letras). This page uses them on the phone and at a desk.
+Spanish words are mostly written as they sound, so the words you spell aloud are usually names from other languages, surnames and email addresses. The Spanish alphabet has its own letter names, listed with their sounds on [Letters and sounds](#a1-grammar-sounds-and-spelling-letras-y-sonidos-nombres-de-las-letras). You use them on the phone and at a desk.
 
 ## Letter names
 
@@ -25,18 +25,18 @@ Only the letters that cause trouble are listed here. *Ele*, *eme*, *ene* and *es
 
 | Phrase | Notes |
 |---|---|
-| {stack}`be \| b` | the letters *b* and *v* sound the same in a word, so the names matter; on the phone people add a city: *be de Barcelona* |
-| {stack}`uve \| v` | *uve de Valencia* |
-| {stack}`ce, ge \| c, g` | *ge* is a different letter from *jota*, but before *e* and *i* they sound the same (*gente*, *jefe*): *ge de Granada* |
-| {stack}`jota \| j` | *jota de Jaén*; the same sound as *ge* before *e* and *i* |
-| {stack}`hache \| h` | silent in speech, but always written: *Hola* is *hache, o, ele, a* |
-| {stack}`i, e \| i, e` | English speakers swap them: *i* sounds like English "ee", *e* like "eh" |
-| {stack}`i griega \| y` | the name has two words: *i griega* |
-| {stack}`uve doble \| w` | two words: *uve doble*; rare, in names and words from other languages |
-| {stack}`eñe \| ñ` | its own letter: *España* is *e, ese, pe, a, eñe, a* |
-| {stack}`erre \| r` | the name is *erre*, with the same trilled sound as in *Rojas* |
-| {stack}`zeta \| z` | the last letter: *zeta de Zaragoza* |
-| {stack}`equis \| x` | the name is *equis*, not *ex* |
+| {stack}`be \| b` | Learn the name, because *b* and *v* sound the same in a word. On the phone add a city: *be de Barcelona*. |
+| {stack}`uve \| v` | Add a city on the phone: *uve de Valencia*. |
+| {stack}`ce, ge \| c, g` | Remember that *ge* is a different letter from *jota*, but before *e* and *i* they sound the same (*gente*, *jefe*): *ge de Granada*. |
+| {stack}`jota \| j` | Add a city: *jota de Jaén*. It has the same sound as *ge* before *e* and *i*. |
+| {stack}`hache \| h` | Say it even though it is silent in speech, because it is always written: *Hola* is *hache, o, ele, a*. |
+| {stack}`i, e \| i, e` | Watch out, because English speakers swap them: *i* sounds like English "ee" and *e* like "eh". |
+| {stack}`i griega \| y` | Say both words of the name: *i griega*. |
+| {stack}`uve doble \| w` | Say two words: *uve doble*. You need it rarely, in names and words from other languages. |
+| {stack}`eñe \| ñ` | Treat it as its own letter: *España* is *e, ese, pe, a, eñe, a*. |
+| {stack}`erre \| r` | Say *erre*, with the same trilled sound as in *Rojas*. |
+| {stack}`zeta \| z` | Use it for the last letter: *zeta de Zaragoza*. |
+| {stack}`equis \| x` | Say *equis*, not *ex*. |
 
 The track runs through the alphabet in groups, then spells three names from Madrid.
 
@@ -105,19 +105,19 @@ Lucía lleva tilde en la i.
 
 ## Spelling a name or an email
 
-*¿Cómo se escribe?* asks for the spelling and *deletrear* means "to spell aloud". Both questions in the table are fixed phrases, so they are learned as wholes. The answer names the letters or only the tricky one: *Se escribe con hache*. A {term}`written accent` is a *tilde* (or *acento*): *Martín, con tilde en la i*. A capital letter is a *mayúscula* and a small letter a *minúscula*.
+*¿Cómo se escribe?* asks for the spelling and *deletrear* means "to spell aloud". Both questions in the table are fixed phrases, so learn them as wholes. Your answer names the letters or only the tricky one: *Se escribe con hache*. A {term}`written accent` is a *tilde* (or *acento*): *Martín, con tilde en la i*. A capital letter is a *mayúscula* and a small letter a *minúscula*.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Cómo se escribe? \| How is it written?` | the usual question; add the word: *¿Cómo se escribe Neumann?* |
-| {stack}`¿Me lo puede deletrear? \| Can you spell it for me?` | formal; fixed phrase |
-| {stack}`¿Me lo puedes deletrear? \| Can you spell it for me?` | informal; fixed phrase |
-| {stack}`Se escribe con … \| It's written with …` | names one letter: *con hache*, *con be*, *con uve* |
-| {stack}`Martín, con tilde en la i. \| Martín, with an accent on the i.` | *con tilde* or *con acento*: the accent is said after the letter |
-| {stack}`Hall, con hache mayúscula. \| Hall, with a capital h.` | *mayúscula* is a capital letter, *minúscula* a small one |
-| {stack}`arroba \| @` | the sign in an email address: *sam arroba ejemplo punto es* |
-| {stack}`punto, guion, guion bajo \| dot, hyphen, underscore` | the signs of an address: *punto* is ".", *guion* is "-" and *guion bajo* is "_" |
-| {stack}`todo junto \| all one word` | no spaces; often followed by *en minúsculas* ("in small letters") |
+| {stack}`¿Cómo se escribe? \| How is it written?` | Ask it as the usual question, and add the word: *¿Cómo se escribe Neumann?* |
+| {stack}`¿Me lo puede deletrear? \| Can you spell it for me?` | Ask it with *usted*. Learn it as a fixed phrase. |
+| {stack}`¿Me lo puedes deletrear? \| Can you spell it for me?` | Ask it with *tú*. Learn it as a fixed phrase. |
+| {stack}`Se escribe con … \| It's written with …` | Name one letter: *con hache*, *con be*, *con uve*. |
+| {stack}`Martín, con tilde en la i. \| Martín, with an accent on the i.` | Say *con tilde* or *con acento* after the letter. |
+| {stack}`Hall, con hache mayúscula. \| Hall, with a capital h.` | Say *mayúscula* for a capital letter and *minúscula* for a small one. |
+| {stack}`arroba \| @` | Say it for the sign in an email address: *sam arroba ejemplo punto es*. |
+| {stack}`punto, guion, guion bajo \| dot, hyphen, underscore` | Say these for the signs of an address: *punto* is ".", *guion* is "-" and *guion bajo* is "_". |
+| {stack}`todo junto \| all one word` | Say it for no spaces, often followed by *en minúsculas* ("in small letters"). |
 
 :::{ol-examples}
 :presenters: sam

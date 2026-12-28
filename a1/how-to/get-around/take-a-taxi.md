@@ -5,7 +5,7 @@ tags: [transport, travel]
 myst:
   html_meta:
     description: "How to take a taxi in Spanish: ¿Está libre?, A la calle …, número …, por favor, ¿Cuánto cuesta ir a …?, ¿Cuánto tarda? and Aquí está bien."
-    keywords: "take a taxi in spanish, ¿está libre?, al aeropuerto, ¿cuánto cuesta ir a?, ¿cuánto tarda?, aquí está bien, pare aquí"
+    keywords: "take a taxi, ¿está libre?, al aeropuerto, ¿cuánto cuesta ir a?, ¿cuánto tarda?, aquí está bien, pare aquí"
     "property=og:title": "Take a taxi"
     "property=og:description": "How to take a taxi in Spanish: ¿Está libre?, A la calle …, número …, por favor, ¿Cuánto cuesta ir a …?, ¿Cuánto tarda? and Aquí está bien."
     "property=og:type": "article"
@@ -15,9 +15,9 @@ myst:
 (a1-how-to-take-a-taxi)=
 # Take a taxi
 
-To take a taxi in Spanish, the passenger gives an address and asks about the price or the time. One short phrase stops the taxi at the right place.
+When you take a taxi, you give an address and ask about the price or the time. One short phrase stops the taxi at the right place.
 
-Taxis in Madrid are white with a red stripe and a green light on the roof usually means the taxi is free. The trip is an address, a question about price or time, and the stop.
+Taxis in Madrid are white with a red stripe and a green light on the roof usually means the taxi is free. Your trip is an address, a question about price or time, and the stop.
 
 ## Getting a taxi
 
@@ -27,12 +27,12 @@ At a taxi rank or on the street, *¿Está libre?* asks whether the taxi is free.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¡Taxi! \| Taxi!` | to call one on the street |
-| {stack}`¿Está libre? \| Is it free?` | asked at the window |
-| {stack}`A la calle …, número …, por favor. \| To … Street, number …, please.` | the street first, then the number |
-| {stack}`Al aeropuerto, por favor. \| To the airport, please.` | *a* and *el* join into *al* |
-| {stack}`A la estación de Atocha. \| To Atocha station.` | the name of the place is enough |
-| {stack}`¿Cuánto cuesta ir a …? \| How much does it cost to go to …?` | asked before or at the start of the ride |
+| {stack}`¡Taxi! \| Taxi!` | Call it out to stop a taxi on the street. |
+| {stack}`¿Está libre? \| Is it free?` | Ask it at the window before you get in. |
+| {stack}`A la calle …, número …, por favor. \| To … Street, number …, please.` | Say the street first and then the number. |
+| {stack}`Al aeropuerto, por favor. \| To the airport, please.` | Say *al* here, because *a* and *el* join. |
+| {stack}`A la estación de Atocha. \| To Atocha station.` | Say only the name when the place is well known. |
+| {stack}`¿Cuánto cuesta ir a …? \| How much does it cost to go to …?` | Ask it before the ride or at the start. |
 
 :::{culture-note}
 Between the airport and the city centre, Madrid taxis usually charge a fixed price. The price changes over time, so it is best to check the current one before the trip.
@@ -106,16 +106,16 @@ Buenas noches.
 
 ## During the ride
 
-*¿Cuánto tarda?* asks how long the trip takes and *¿Tardamos mucho?* asks whether it will be long. To stop, *Aquí está bien* is polite and easy. *Pare aquí, por favor* is a fixed phrase: it is learned as one piece and not explained here. Paying is in [Pay the bill](#a1-how-to-pay-the-bill) and the numbers in [Count and give numbers](#a1-how-to-count-and-give-numbers).
+*¿Cuánto tarda?* asks how long the trip takes and *¿Tardamos mucho?* asks whether it will be long. To stop, *Aquí está bien* is polite and easy. *Pare aquí, por favor* is a fixed phrase: learn it as one piece. Paying is in [Pay the bill](#a1-how-to-pay-the-bill) and the numbers in [Count and give numbers](#a1-how-to-count-and-give-numbers).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Cuánto tarda? \| How long does it take?` | the answer is a number of minutes |
-| {stack}`¿Tardamos mucho? \| Will we be long?` | *tardamos* is "we take (time)" |
-| {stack}`Aquí está bien. \| Here is fine.` | to stop at the right place |
-| {stack}`Pare aquí, por favor. \| Stop here, please.` | fixed phrase; polite, to the driver |
-| {stack}`¿Puedo pagar con tarjeta? \| Can I pay by card?` | asked before the ride ends |
-| {stack}`Gracias, adiós. \| Thank you, goodbye.` | on leaving the taxi |
+| {stack}`¿Cuánto tarda? \| How long does it take?` | Expect a number of minutes as the answer. |
+| {stack}`¿Tardamos mucho? \| Will we be long?` | Use it to ask if the ride will be long. *Tardamos* is "we take (time)". |
+| {stack}`Aquí está bien. \| Here is fine.` | Say it when you want to stop at the right place. |
+| {stack}`Pare aquí, por favor. \| Stop here, please.` | Say it politely to the driver. Learn it as a fixed phrase. |
+| {stack}`¿Puedo pagar con tarjeta? \| Can I pay by card?` | Ask it before the ride ends. |
+| {stack}`Gracias, adiós. \| Thank you, goodbye.` | Say it when you leave the taxi. |
 
 :::{ol-examples}
 :presenters: ruben

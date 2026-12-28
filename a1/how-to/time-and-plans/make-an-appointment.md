@@ -5,7 +5,7 @@ tags: [appointments, health]
 myst:
   html_meta:
     description: "How to make an appointment in Spanish: Quería pedir cita, ¿Tiene algo para el jueves?, Me va bien and ¿A nombre de quién?, by phone or at the desk."
-    keywords: "make an appointment in spanish, pedir cita, quería pedir cita, ¿tiene algo para el jueves?, me va bien, anular la cita, cambiar la cita, ¿a nombre de quién?"
+    keywords: "make an appointment, pedir cita, quería pedir cita, ¿tiene algo para el jueves?, me va bien, anular la cita, cambiar la cita, ¿a nombre de quién?"
     "property=og:title": "Make an appointment"
     "property=og:description": "How to make an appointment in Spanish: Quería pedir cita, ¿Tiene algo para el jueves?, Me va bien and ¿A nombre de quién?, by phone or at the desk."
     "property=og:type": "article"
@@ -15,9 +15,9 @@ myst:
 (a1-how-to-make-an-appointment)=
 # Make an appointment
 
-To make an appointment in Spanish, ask for *cita* and offer a day. The same few phrases work at a doctor, a physio, a hairdresser or an office, by phone or at the desk.
+You make an appointment by asking for *cita* and offering a day. The same few phrases work at a doctor, a physio, a hairdresser or an office, by phone or at the desk.
 
-*Pedir cita* ("to ask for an appointment") is the phrase for all of them. The conversation is a day, a time and a name. The receptionist says *usted* and so does the caller. A friend who comes to a clinic is treated with *tú*. The numbers and times are in [Tell the time](#a1-how-to-tell-the-time) and a call opens as in [Make a phone call](#a1-how-to-make-a-phone-call).
+*Pedir cita* ("to ask for an appointment") is the phrase for all of them. The conversation is a day, a time and a name. You and the receptionist both say *usted*. A friend who comes to a clinic is treated with *tú*. The numbers and times are in [Tell the time](#a1-how-to-tell-the-time) and a call opens as in [Make a phone call](#a1-how-to-make-a-phone-call).
 
 ## Asking for an appointment
 
@@ -25,15 +25,15 @@ To make an appointment in Spanish, ask for *cita* and offer a day. The same few 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Quería pedir cita (para …). \| I'd like to make an appointment (for …).` | fixed phrase; polite start on the phone or at the desk |
-| {stack}`¿Tiene algo para el jueves? \| Do you have anything on Thursday?` | *para* and the day with *el* |
-| {stack}`¿Tiene hora el lunes? \| Do you have a slot on Monday?` | *hora* here means a free time in the diary |
-| {stack}`¿Puede ser por la tarde? \| Could it be in the afternoon?` | asks for another part of the day |
-| {stack}`¿Puede ser más tarde? \| Could it be later?` | fixed phrase; asks for a later time |
-| {stack}`Sí, me va bien. \| Yes, that suits me.` | fixed phrase; accepts the slot offered |
-| {stack}`Tengo cita a las diez. \| I have an appointment at ten.` | said on arriving; *a las* and the time |
-| {stack}`Quería cambiar la cita. \| I'd like to change the appointment.` | fixed phrase |
-| {stack}`Quería anular la cita. \| I'd like to cancel the appointment.` | fixed phrase; *anular* is the usual verb |
+| {stack}`Quería pedir cita (para …). \| I'd like to make an appointment (for …).` | Use it as a polite start on the phone or at the desk. |
+| {stack}`¿Tiene algo para el jueves? \| Do you have anything on Thursday?` | Say *para* and the day with *el*. |
+| {stack}`¿Tiene hora el lunes? \| Do you have a slot on Monday?` | Use *hora* here for a free time in the diary. |
+| {stack}`¿Puede ser por la tarde? \| Could it be in the afternoon?` | Ask it when you need another part of the day. |
+| {stack}`¿Puede ser más tarde? \| Could it be later?` | Ask it when you need a later time. |
+| {stack}`Sí, me va bien. \| Yes, that suits me.` | Say it to accept the slot you are offered. |
+| {stack}`Tengo cita a las diez. \| I have an appointment at ten.` | Say it when you arrive; add *a las* and the time. |
+| {stack}`Quería cambiar la cita. \| I'd like to change the appointment.` | Say it when you need a different time. |
+| {stack}`Quería anular la cita. \| I'd like to cancel the appointment.` | Say it to cancel; *anular* is the usual verb. |
 
 A written request is in [Emailing a clinic](#a1-writing-email-formal-2).
 

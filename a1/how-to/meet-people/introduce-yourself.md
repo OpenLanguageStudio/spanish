@@ -5,7 +5,7 @@ tags: ["introductions", "personal details"]
 myst:
   html_meta:
     description: "How to introduce yourself in Spanish: Me llamo …, Soy de …, Soy australiano / australiana, Vivo en … and Encantado / Encantada, then ¿Y tú? to ask back."
-    keywords: "introduce yourself in spanish, me llamo, soy de, vivo en, encantado encantada, spanish nationalities, cómo te llamas"
+    keywords: "introduce yourself, me llamo, soy de, vivo en, encantado encantada, spanish nationalities, cómo te llamas"
     "property=og:title": "Introduce yourself"
     "property=og:description": "How to introduce yourself in Spanish: Me llamo …, Soy de …, Soy australiano / australiana, Vivo en … and Encantado / Encantada, then ¿Y tú? to ask back."
     "property=og:type": "article"
@@ -15,9 +15,9 @@ myst:
 (a1-how-to-introduce-yourself)=
 # Introduce yourself
 
-To introduce yourself in Spanish, a speaker gives a name, a place of origin and a home, then asks the same things back.
+When you introduce yourself, you give a name, a place of origin and a home. Then you ask the same things back.
 
-Two sentences start almost every introduction: *Me llamo …* or *Soy …* for the name, then *Soy de …* for the origin. The word for "I", *yo*, is usually left out, because the verb ending already shows the speaker. *Yo* stays only for [emphasis or contrast](#a1-grammar-small-words-pronombres-personales-sin-pronombre). *Soy Sam* is therefore a complete sentence.
+Two sentences start almost every introduction: *Me llamo …* or *Soy …* for the name, then *Soy de …* for the origin. The word for "I", *yo*, is usually left out, because the verb ending already shows who speaks. *Yo* stays only for [emphasis or contrast](#a1-grammar-small-words-pronombres-personales-sin-pronombre). *Soy Sam* is therefore a complete sentence.
 
 ## Name, origin and home
 
@@ -25,14 +25,14 @@ Two sentences start almost every introduction: *Me llamo …* or *Soy …* for t
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Me llamo … \| My name is …` | the usual way to give a name |
-| {stack}`Soy … \| I'm …` | just as common: *Soy Sam* |
-| {stack}`Soy de … \| I'm from …` | a city or a country: *Soy de Sídney*, *Soy de Australia* |
-| {stack}`Soy australiano. / Soy australiana. \| I'm Australian.` | the nationality agrees with the speaker, a man or a woman ([adjectives](#a1-grammar-nouns-and-articles-adjetivos)); small letters |
-| {stack}`Soy español. / Soy española. \| I'm Spanish.` | same pattern; *inglés* becomes *inglesa* for a woman |
-| {stack}`Vivo en … \| I live in …` | a city or a district: *Vivo en Madrid*, *Vivo en Arganzuela* |
-| {stack}`Encantado. / Encantada. \| Pleased to meet you.` | *Encantado* from a man, *Encantada* from a woman |
-| {stack}`Mucho gusto. \| Pleased to meet you.` | the same for everyone |
+| {stack}`Me llamo … \| My name is …` | Say it as the usual way to give your name. |
+| {stack}`Soy … \| I'm …` | Use it just as often: *Soy Sam*. |
+| {stack}`Soy de … \| I'm from …` | Add a city or a country: *Soy de Sídney*, *Soy de Australia*. |
+| {stack}`Soy australiano. / Soy australiana. \| I'm Australian.` | Make the nationality agree with you, a man or a woman ([adjectives](#a1-grammar-nouns-and-articles-adjetivos)). Write it with small letters. |
+| {stack}`Soy español. / Soy española. \| I'm Spanish.` | Use the same pattern. *Inglés* becomes *inglesa* for a woman. |
+| {stack}`Vivo en … \| I live in …` | Add a city or a district: *Vivo en Madrid*, *Vivo en Arganzuela*. |
+| {stack}`Encantado. / Encantada. \| Pleased to meet you.` | Say *Encantado* if you are a man and *Encantada* if you are a woman. |
+| {stack}`Mucho gusto. \| Pleased to meet you.` | Say it whoever you are. |
 
 :::{ol-examples}
 :presenters: sam
@@ -107,14 +107,14 @@ Soy Sam, soy de Australia.
 
 ## Asking back
 
-The questions come in a formal and an informal form. The short questions *¿Y tú?* and *¿Y usted?* send the question back. After *Me llamo Karim*, *¿Y usted?* asks the other person's name. [Choose between tú and usted](#a1-how-to-choose-between-tu-and-usted) explains which form fits.
+The questions come in a formal and an informal form. The short questions *¿Y tú?* and *¿Y usted?* send the question back to the other person. After *Me llamo Karim*, *¿Y usted?* asks the other person's name. [Choose between tú and usted](#a1-how-to-choose-between-tu-and-usted) explains which form fits.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Cómo te llamas? / ¿Cómo se llama? \| What's your name?` | informal / formal |
-| {stack}`¿De dónde eres? / ¿De dónde es? \| Where are you from?` | informal / formal; the answer begins *Soy de …* |
-| {stack}`¿Dónde vives? / ¿Dónde vive? \| Where do you live?` | informal / formal; the answer begins *Vivo en …* |
-| {stack}`¿Y tú? / ¿Y usted? \| And you?` | sends any question back |
+| {stack}`¿Cómo te llamas? / ¿Cómo se llama? \| What's your name?` | Ask the first with *tú* and the second with *usted*. |
+| {stack}`¿De dónde eres? / ¿De dónde es? \| Where are you from?` | Ask the first with *tú* and the second with *usted*. Expect the answer *Soy de …*. |
+| {stack}`¿Dónde vives? / ¿Dónde vive? \| Where do you live?` | Ask the first with *tú* and the second with *usted*. Expect the answer *Vivo en …*. |
+| {stack}`¿Y tú? / ¿Y usted? \| And you?` | Say it to send any question back. |
 
 :::::{tab-set}
 

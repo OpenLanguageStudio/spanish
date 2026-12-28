@@ -5,7 +5,7 @@ tags: ["personal details", "numbers"]
 myst:
   html_meta:
     description: "How to give your personal details in Spanish: Tengo … años, Mi dirección es …, Mi número de teléfono es …, Nací en … and the words on a form."
-    keywords: "personal details in spanish, tengo años, mi dirección es, número de teléfono, nací en, apellidos, fecha de nacimiento"
+    keywords: "personal details, tengo años, mi dirección es, número de teléfono, nací en, apellidos, fecha de nacimiento"
     "property=og:title": "Give your personal details"
     "property=og:description": "How to give your personal details in Spanish: Tengo … años, Mi dirección es …, Mi número de teléfono es …, Nací en … and the words on a form."
     "property=og:type": "article"
@@ -15,7 +15,7 @@ myst:
 (a1-how-to-give-your-personal-details)=
 # Give your personal details
 
-Offices, clinics and hotels in Spain ask for the same personal details in Spanish: name, age, address, phone, email and place of birth. A form asks for the same things in writing.
+Offices, clinics and hotels in Spain ask you for the same personal details: name, age, address, phone, email and place of birth. A form asks for the same things in writing.
 
 Most people in Spain have two surnames, traditionally the father's first and the mother's second. A form therefore asks for *apellidos*, in the plural.
 
@@ -25,14 +25,14 @@ Age uses [*tener*](#a1-grammar-verbs-tener-edad-y-estados), not *ser*. Phone num
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Tengo … años. \| I'm … years old.` | age with *tener*: *Tengo treinta y tres años* |
-| {stack}`Mi dirección es … \| My address is …` | street, number and city: *calle de …, número doce* |
-| {stack}`Vivo en la calle …, número … \| I live in … Street, number …` | the street without the word "address" |
-| {stack}`Mi número de teléfono es … \| My phone number is …` | digits in short groups |
-| {stack}`Mi móvil es … \| My mobile is …` | *móvil* in Spain; Latin America says *celular* |
-| {stack}`Mi correo electrónico es … \| My email address is …` | *arroba* for "@", *punto* for "." |
-| {stack}`Mi primer apellido es … \| My first surname is …` | the father's surname, traditionally |
-| {stack}`Nací en … / Nací el … \| I was born in … / on …` | fixed phrase; a place, then a date ([Say the date](#a1-how-to-say-the-date)) |
+| {stack}`Tengo … años. \| I'm … years old.` | Use *tener* for your age: *Tengo treinta y tres años*. |
+| {stack}`Mi dirección es … \| My address is …` | Give the street, the number and the city: *calle de …, número doce*. |
+| {stack}`Vivo en la calle …, número … \| I live in … Street, number …` | Use it to give your street without the word "address". |
+| {stack}`Mi número de teléfono es … \| My phone number is …` | Say the digits in short groups. |
+| {stack}`Mi móvil es … \| My mobile is …` | Say *móvil* in Spain. Latin America says *celular*. |
+| {stack}`Mi correo electrónico es … \| My email address is …` | Say *arroba* for "@" and *punto* for ".". |
+| {stack}`Mi primer apellido es … \| My first surname is …` | Give the father's surname, as is traditional. |
+| {stack}`Nací en … / Nací el … \| I was born in … / on …` | Learn it as a fixed phrase. Give a place, then a date ([Say the date](#a1-how-to-say-the-date)). |
 
 :::{ol-examples}
 :presenters: ming
@@ -97,12 +97,12 @@ At a desk the questions come in a formal and an informal form. Only *su* or *tu*
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Cuántos años tiene? / ¿Cuántos años tienes? \| How old are you?` | formal / informal |
-| {stack}`¿Cuál es su número de teléfono? / ¿Cuál es tu número de teléfono? \| What is your phone number?` | formal / informal |
-| {stack}`¿Cuál es su dirección? / ¿Cuál es tu dirección? \| What is your address?` | formal / informal |
-| {stack}`¿Cuál es su correo? / ¿Cuál es tu correo? \| What is your email address?` | formal / informal; *correo* for *correo electrónico* |
-| {stack}`¿Dónde nació? \| Where were you born?` | formal question to understand; the answer begins *Nací en …* |
-| {stack}`¿Me dice su nombre completo? \| Can you tell me your full name?` | fixed phrase; formal, at a desk |
+| {stack}`¿Cuántos años tiene? / ¿Cuántos años tienes? \| How old are you?` | Use the first with *usted* and the second with *tú*. |
+| {stack}`¿Cuál es su número de teléfono? / ¿Cuál es tu número de teléfono? \| What is your phone number?` | Use the first with *usted* and the second with *tú*. |
+| {stack}`¿Cuál es su dirección? / ¿Cuál es tu dirección? \| What is your address?` | Use the first with *usted* and the second with *tú*. |
+| {stack}`¿Cuál es su correo? / ¿Cuál es tu correo? \| What is your email address?` | Use the first with *usted* and the second with *tú*. *Correo* is short for *correo electrónico*. |
+| {stack}`¿Dónde nació? \| Where were you born?` | You hear it in formal speech. Answer with *Nací en …*. |
+| {stack}`¿Me dice su nombre completo? \| Can you tell me your full name?` | You hear it at a desk. Learn it as a fixed phrase. |
 
 :::::{tab-set}
 
@@ -202,21 +202,21 @@ Vivo en Arganzuela.
 (a1-how-to-give-your-personal-details-forms)=
 ## Filling in a form
 
-A form names each detail with one or two words. Reading them is the first task, because the form decides what goes where. A person from abroad writes the one surname under *primer apellido* and leaves the second blank.
+A form names each detail with one or two words. Read them first, because the form decides what goes where. If you come from abroad and have one surname, write it under *primer apellido* and leave the second blank.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`el nombre \| first name` | the given name |
-| {stack}`los apellidos \| surnames` | plural: two surnames, *primer apellido* and *segundo apellido* |
-| {stack}`la fecha de nacimiento \| date of birth` | day, month, year |
-| {stack}`el lugar de nacimiento \| place of birth` | the city and the country |
-| {stack}`la nacionalidad \| nationality` | small letters: *marroquí*, *española* |
-| {stack}`el domicilio \| home address` | the official word for where a person lives |
-| {stack}`el código postal \| postcode` | five digits in Spain |
-| {stack}`el teléfono \| phone number` | the number, often with *móvil* |
-| {stack}`el correo electrónico \| email address` | written *correo electrónico* on a form |
-| {stack}`el estado civil \| marital status` | usually *soltero* (single) or *casado* (married) |
-| {stack}`el DNI / el NIE / el pasaporte \| ID card / foreigner's number / passport` | DNI is the Spanish identity card, NIE a number for foreigners; offices usually ask for one of the three |
+| {stack}`el nombre \| first name` | Write your given name. |
+| {stack}`los apellidos \| surnames` | Write two surnames, *primer apellido* and *segundo apellido*. |
+| {stack}`la fecha de nacimiento \| date of birth` | Write the day, the month and the year. |
+| {stack}`el lugar de nacimiento \| place of birth` | Write the city and the country. |
+| {stack}`la nacionalidad \| nationality` | Write it with small letters: *marroquí*, *española*. |
+| {stack}`el domicilio \| home address` | It is the official word for where you live. |
+| {stack}`el código postal \| postcode` | Write five digits in Spain. |
+| {stack}`el teléfono \| phone number` | Write the number, often with *móvil*. |
+| {stack}`el correo electrónico \| email address` | Forms write it in full as *correo electrónico*. |
+| {stack}`el estado civil \| marital status` | Answer with *soltero* (single) or *casado* (married). |
+| {stack}`el DNI / el NIE / el pasaporte \| ID card / foreigner's number / passport` | DNI is the Spanish identity card and NIE a number for foreigners. Offices usually ask for one of the three. |
 
 :::{audio-examples}
 :track: a1/how-to/give-your-personal-details-forms

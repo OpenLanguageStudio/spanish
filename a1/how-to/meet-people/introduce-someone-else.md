@@ -5,7 +5,7 @@ tags: ["introductions", "people"]
 myst:
   html_meta:
     description: "How to introduce someone else in Spanish: Este es …, Esta es …, Te presento a …, Le presento a …, then one fact about the person and the reply Hola, ¿qué tal?"
-    keywords: "introduce someone in spanish, este es, esta es, te presento a, le presento a, estos son, ya nos conocemos"
+    keywords: "introduce someone, este es, esta es, te presento a, le presento a, estos son, ya nos conocemos"
     "property=og:title": "Introduce someone else"
     "property=og:description": "How to introduce someone else in Spanish: Este es …, Esta es …, Te presento a …, Le presento a …, then one fact about the person and the reply Hola, ¿qué tal?"
     "property=og:type": "article"
@@ -15,9 +15,9 @@ myst:
 (a1-how-to-introduce-someone-else)=
 # Introduce someone else
 
-To introduce someone in Spanish, the speaker points at the person with *este es …* or *esta es …* and adds one fact. The person who is introduced answers with a short greeting.
+When you introduce someone, you point at the person with *este es …* or *esta es …* and add one fact. The person you introduce answers with a short greeting.
 
-*Este es …* and *esta es …* work as English "This is …" does. The word is one of the [demonstratives](#a1-grammar-small-words-demostrativos) and agrees with the person: *este* for a man, *esta* for a woman, *estos* for several people. One short fact follows, usually who the person is to the speaker.
+*Este es …* and *esta es …* work as English "This is …" does. The word is one of the [demonstratives](#a1-grammar-small-words-demostrativos) and agrees with the person: *este* for a man, *esta* for a woman, *estos* for several people. One short fact follows, usually who the person is to you.
 
 ## Introducing someone
 
@@ -25,13 +25,13 @@ To introduce someone in Spanish, the speaker points at the person with *este es 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Este es … / Esta es … \| This is …` | *este* for a man, *esta* for a woman |
-| {stack}`Estos son … \| These are …` | several people |
-| {stack}`Te presento a … \| Let me introduce … (to you)` | fixed phrase; informal; the *a* stays before the name |
-| {stack}`Le presento a … \| Let me introduce … (to you)` | fixed phrase; formal |
-| {stack}`Es mi amigo. / Es mi amiga. \| He's my friend. / She's my friend.` | one fact about the person |
-| {stack}`Es mi compañero. / Es mi compañera. \| He's my colleague. / She's my colleague.` | a work or school colleague |
-| {stack}`Es mi hijo. / Es mi hija. \| He's my son. / She's my daughter.` | family; [Talk about family](#a1-how-to-talk-about-family) has more |
+| {stack}`Este es … / Esta es … \| This is …` | Say *este* for a man and *esta* for a woman. |
+| {stack}`Estos son … \| These are …` | Use it for several people. |
+| {stack}`Te presento a … \| Let me introduce … (to you)` | Say it to someone you call *tú*. Learn it as a fixed phrase and keep the *a* before the name. |
+| {stack}`Le presento a … \| Let me introduce … (to you)` | Say it to someone you call *usted*. Learn it as a fixed phrase. |
+| {stack}`Es mi amigo. / Es mi amiga. \| He's my friend. / She's my friend.` | Add it as one fact about the person. |
+| {stack}`Es mi compañero. / Es mi compañera. \| He's my colleague. / She's my colleague.` | Use it for a work or school colleague. |
+| {stack}`Es mi hijo. / Es mi hija. \| He's my son. / She's my daughter.` | Use it for family. [Talk about family](#a1-how-to-talk-about-family) has more. |
 
 :::::{tab-set}
 
@@ -130,14 +130,14 @@ Esta es Lucía. Es periodista.
 
 ## Replying to an introduction
 
-Among friends the reply is short: *Hola, ¿qué tal?* [Introduce yourself](#a1-how-to-introduce-yourself) covers *encantado*, *encantada* and *mucho gusto*, which fit here too. *¿Conoces a …?* is a question to understand. It asks whether two people already know each other and the *a* is the personal *a* again.
+Among friends your reply is short: *Hola, ¿qué tal?* [Introduce yourself](#a1-how-to-introduce-yourself) covers *encantado*, *encantada* and *mucho gusto*, which fit here too. *¿Conoces a …?* is a question to understand. It asks whether two people already know each other and the *a* is the personal *a* again.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Hola, ¿qué tal? \| Hello, how are you?` | the usual reply among friends |
-| {stack}`¿Conoces a …? \| Do you know …?` | informal question to understand, from [*conocer*](#a1-grammar-verbs-saber-y-conocer-a-personal) |
-| {stack}`Sí, ya nos conocemos. \| Yes, we already know each other.` | fixed phrase; the answer when the two have met |
-| {stack}`No, todavía no. \| No, not yet.` | the answer when they have not met |
+| {stack}`Hola, ¿qué tal? \| Hello, how are you?` | Say it as the usual reply among friends. |
+| {stack}`¿Conoces a …? \| Do you know …?` | You hear it from a friend. It comes from [*conocer*](#a1-grammar-verbs-saber-y-conocer-a-personal). |
+| {stack}`Sí, ya nos conocemos. \| Yes, we already know each other.` | Say it when you and the other person have met. Learn it as a fixed phrase. |
+| {stack}`No, todavía no. \| No, not yet.` | Say it when you have not met yet. |
 
 :::{ol-examples}
 :presenters: lucia

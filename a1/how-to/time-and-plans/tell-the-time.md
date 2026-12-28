@@ -5,7 +5,7 @@ tags: [time and dates, numbers]
 myst:
   html_meta:
     description: "How to tell the time in Spanish: ¿Qué hora es?, Son las dos y media and ¿A qué hora …? with a las, de la tarde and por la mañana, as Madrid says it."
-    keywords: "tell the time in spanish, ¿qué hora es?, son las dos y media, ¿a qué hora?, menos cuarto, de la tarde, por la mañana, en punto"
+    keywords: "tell the time, ¿qué hora es?, son las dos y media, ¿a qué hora?, menos cuarto, de la tarde, por la mañana, en punto"
     "property=og:title": "Tell the time"
     "property=og:description": "How to tell the time in Spanish: ¿Qué hora es?, Son las dos y media and ¿A qué hora …? with a las, de la tarde and por la mañana, as Madrid says it."
     "property=og:type": "article"
@@ -15,30 +15,30 @@ myst:
 (a1-how-to-tell-the-time)=
 # Tell the time
 
-To tell the time in Spanish, ask *¿Qué hora es?* and answer with *ser*. The time is a short sentence: *Son las dos y media*. For a meeting or a train, *¿A qué hora …?* asks and *a las …* answers.
+You ask the time with *¿Qué hora es?* and answer with *ser*, as in *Son las dos y media*. For a meeting or a train, *¿A qué hora …?* asks and *a las …* answers.
 
 The hour decides the verb: *Es la una* for one o'clock and *Son las …* for every other hour, because *las horas* ("the hours") is plural. The numbers are in [Count and give numbers](#a1-how-to-count-and-give-numbers).
 
 ## The time now
 
-Up to the half hour, Spain adds minutes with *y*: *las tres y diez*. After the half hour it counts down to the next hour with *menos*: *las diez menos veinte* for 9:40. People usually say a quarter or a half hour, not exact minutes. A stranger is asked *¿Tiene hora?* ("Do you have the time?") and a friend *¿Tienes hora?*.
+Up to the half hour, Spain adds minutes with *y*: *las tres y diez*. After the half hour it counts down to the next hour with *menos*: *las diez menos veinte* for 9:40. People usually say a quarter or a half hour, not exact minutes. You ask a stranger *¿Tiene hora?* ("Do you have the time?") and a friend *¿Tienes hora?*.
 
 *Es la una y cinco* and *Es la una menos cuarto* stay singular too, because the hour is one. From two on, the sentence is plural: *Son las dos y media*.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Qué hora es? \| What time is it?` | the basic question; the answer starts with *es* or *son* |
-| {stack}`Perdone, ¿tiene hora? \| Excuse me, do you have the time?` | polite, to a stranger (*usted*) |
-| {stack}`¿Tienes hora? \| Do you have the time?` | to a friend or someone young (*tú*) |
-| {stack}`Es la una. \| It's one o'clock.` | *es* and *la*, only for one o'clock |
-| {stack}`Son las dos. \| It's two o'clock.` | *son las* for two to twelve |
-| {stack}`Son las tres y cuarto. \| It's a quarter past three.` | *y cuarto*: 3:15 |
-| {stack}`Son las cuatro y media. \| It's half past four.` | *y media*: 4:30 |
-| {stack}`Son las cinco menos cuarto. \| It's a quarter to five.` | *menos cuarto*: 4:45 |
-| {stack}`Son las seis y diez. \| It's ten past six.` | minutes up to the half hour with *y* |
-| {stack}`Son las diez menos veinte. \| It's twenty to ten.` | after the half hour Spain counts down with *menos*: 9:40 |
-| {stack}`Son las siete en punto. \| It's seven o'clock sharp.` | *en punto*: exactly |
-| {stack}`Es mediodía. / Es medianoche. \| It's noon. / It's midnight.` | no *la* and no *las* |
+| {stack}`¿Qué hora es? \| What time is it?` | Ask it anywhere; the answer starts with *es* or *son*. |
+| {stack}`Perdone, ¿tiene hora? \| Excuse me, do you have the time?` | Ask a stranger this politely with *usted*. |
+| {stack}`¿Tienes hora? \| Do you have the time?` | Ask a friend or someone young this with *tú*. |
+| {stack}`Es la una. \| It's one o'clock.` | Use *es* and *la* only for one o'clock. |
+| {stack}`Son las dos. \| It's two o'clock.` | Use *son las* for two to twelve. |
+| {stack}`Son las tres y cuarto. \| It's a quarter past three.` | Say *y cuarto* for 3:15. |
+| {stack}`Son las cuatro y media. \| It's half past four.` | Say *y media* for 4:30. |
+| {stack}`Son las cinco menos cuarto. \| It's a quarter to five.` | Say *menos cuarto* for 4:45. |
+| {stack}`Son las seis y diez. \| It's ten past six.` | Add minutes up to the half hour with *y*. |
+| {stack}`Son las diez menos veinte. \| It's twenty to ten.` | After the half hour, count down with *menos*: 9:40. |
+| {stack}`Son las siete en punto. \| It's seven o'clock sharp.` | Add *en punto* for "exactly". |
+| {stack}`Es mediodía. / Es medianoche. \| It's noon. / It's midnight.` | Use no *la* and no *las* with these. |
 
 :::{note}
 Much of Latin America also says *Son veinte para las diez* for 9:40. In Spain, *Son las diez menos veinte* is the form to learn.
@@ -125,14 +125,14 @@ Perdone, ¿qué hora es?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿A qué hora …? \| At what time …?` | for an event: *¿A qué hora sale el tren?* |
-| {stack}`A las ocho. / A la una. \| At eight. / At one.` | *a las* for two to twelve, *a la* for one |
-| {stack}`a las ocho de la mañana \| at eight in the morning` | *de la mañana* goes with a clock time |
-| {stack}`a las ocho de la tarde \| at eight in the evening` | *de la tarde*: from noon until about nine; later, *de la noche* |
-| {stack}`a las once de la noche \| at eleven at night` | *de la noche* with a clock time |
-| {stack}`por la mañana / por la tarde / por la noche \| in the morning / in the afternoon / at night` | a part of the day, no clock time |
-| {stack}`al mediodía / a medianoche \| at noon / at midnight` | fixed phrases with *a* |
-| {stack}`las 18:30 (las dieciocho treinta) \| 18:30` | the 24-hour clock in timetables and shop hours |
+| {stack}`¿A qué hora …? \| At what time …?` | Ask it about an event: *¿A qué hora sale el tren?* |
+| {stack}`A las ocho. / A la una. \| At eight. / At one.` | Use *a las* for two to twelve and *a la* for one. |
+| {stack}`a las ocho de la mañana \| at eight in the morning` | Add *de la mañana* to a clock time. |
+| {stack}`a las ocho de la tarde \| at eight in the evening` | Add *de la tarde* from noon until about nine; later, use *de la noche*. |
+| {stack}`a las once de la noche \| at eleven at night` | Add *de la noche* to a clock time at night. |
+| {stack}`por la mañana / por la tarde / por la noche \| in the morning / in the afternoon / at night` | Use these for a part of the day, with no clock time. |
+| {stack}`al mediodía / a medianoche \| at noon / at midnight` | Use these as fixed phrases with *a*. |
+| {stack}`las 18:30 (las dieciocho treinta) \| 18:30` | Read the 24-hour clock in timetables and shop hours. |
 
 :::{note}
 Latin America says *en la mañana*, *en la tarde* and *en la noche*. In Spain, *por la mañana* is the usual form.

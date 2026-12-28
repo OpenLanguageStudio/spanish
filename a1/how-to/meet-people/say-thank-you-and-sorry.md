@@ -5,7 +5,7 @@ tags: ["politeness"]
 myst:
   html_meta:
     description: "How to say thank you and sorry in Spanish: Gracias, De nada, Perdón, Lo siento and Perdone, Disculpe, Oiga to get past or get someone's attention."
-    keywords: "say thank you in spanish, say sorry in spanish, gracias, de nada, perdón, lo siento, perdone, disculpe, con permiso"
+    keywords: "say thank you, say sorry, gracias, de nada, perdón, lo siento, perdone, disculpe, con permiso"
     "property=og:title": "Say thank you and sorry"
     "property=og:description": "How to say thank you and sorry in Spanish: Gracias, De nada, Perdón, Lo siento and Perdone, Disculpe, Oiga to get past or get someone's attention."
     "property=og:type": "article"
@@ -15,22 +15,22 @@ myst:
 (a1-how-to-say-thank-you-and-sorry)=
 # Say thank you and sorry
 
-To say thank you in Spanish, *gracias* is enough, and *de nada* answers it. To say sorry in Spanish, two words share the work: *perdón* for a small thing and *lo siento* for real regret.
+To say thank you, *gracias* is enough, and *de nada* answers it. To say sorry, two words share the work: *perdón* for a small thing and *lo siento* for real regret.
 
 A few short words do most of the work in everyday politeness. The same words also get attention or clear a way through a crowd.
 
 ## Thanking
 
-*Gracias* works everywhere. *Muchas gracias* and *mil gracias* ("a thousand thanks") are warmer. The usual answer is *De nada* and *No hay de qué* is a little more formal. *Por* names what the thanks is for: *gracias por venir*.
+*Gracias* works everywhere. *Muchas gracias* and *mil gracias* ("a thousand thanks") are warmer. The usual answer is *De nada*. *No hay de qué* is a little more formal. *Por* names what the thanks is for: *gracias por venir*.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Gracias. \| Thank you.` | the basic form, for everyone |
-| {stack}`Muchas gracias. \| Thank you very much.` | warmer; the most common longer form |
-| {stack}`Mil gracias. \| Thanks a lot.` | very warm; literally "a thousand thanks" |
-| {stack}`Gracias por … \| Thanks for …` | *Gracias por venir*, *Gracias por la ayuda* |
-| {stack}`De nada. \| You're welcome.` | the usual reply; literally "it's nothing" |
-| {stack}`No hay de qué. \| Don't mention it.` | a little more formal; fixed phrase |
+| {stack}`Gracias. \| Thank you.` | Say it to everyone. It is the basic form. |
+| {stack}`Muchas gracias. \| Thank you very much.` | Say it for a warmer thanks. It is the most common longer form. |
+| {stack}`Mil gracias. \| Thanks a lot.` | Say it for a very warm thanks. It means literally "a thousand thanks". |
+| {stack}`Gracias por … \| Thanks for …` | Add what you thank for: *Gracias por venir*, *Gracias por la ayuda*. |
+| {stack}`De nada. \| You're welcome.` | Say it as the usual reply. It means literally "it's nothing". |
+| {stack}`No hay de qué. \| Don't mention it.` | Say it for a little more formality. Learn it as a fixed phrase. |
 
 :::{ol-examples}
 :presenters: patricia
@@ -97,18 +97,18 @@ No hay de qué, de verdad.
 
 ## Saying sorry
 
-*Perdón* is for a small thing, such as bumping into someone or arriving a minute late. *Lo siento* is for real regret. *Lo siento mucho* is stronger. English "sorry" covers both, so *lo siento* said for every small bump sounds heavy.
+*Perdón* is for a small thing, such as bumping into someone or arriving a minute late. *Lo siento* is for real regret. *Lo siento mucho* is stronger. English "sorry" covers both, so *lo siento* for every small bump sounds heavy.
 
-The answer to an apology is *No pasa nada* ("it's nothing"). *Tranquilo* or *tranquila* means "don't worry". It agrees with the person spoken to: *tranquilo* to a man, *tranquila* to a woman.
+The answer to an apology is *No pasa nada* ("it's nothing"). *Tranquilo* or *tranquila* means "don't worry". It agrees with the person you talk to: *tranquilo* to a man, *tranquila* to a woman.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Perdón. \| Sorry.` | a small thing: a bump, a late arrival, a mistake |
-| {stack}`Lo siento. \| I'm sorry.` | real regret; fixed phrase |
-| {stack}`Lo siento mucho. \| I'm very sorry.` | stronger; also for bad news |
-| {stack}`Perdón por … \| Sorry for …` | *Perdón por el ruido*, *Perdón por llegar tarde* |
-| {stack}`No pasa nada. \| It's nothing.` | the usual answer to an apology |
-| {stack}`Tranquilo. / Tranquila. \| Don't worry.` | to a man / to a woman |
+| {stack}`Perdón. \| Sorry.` | Say it for a small thing: a bump, a late arrival, a mistake. |
+| {stack}`Lo siento. \| I'm sorry.` | Say it for real regret. Learn it as a fixed phrase. |
+| {stack}`Lo siento mucho. \| I'm very sorry.` | Say it for stronger regret, or for bad news. |
+| {stack}`Perdón por … \| Sorry for …` | Add the reason: *Perdón por el ruido*, *Perdón por llegar tarde*. |
+| {stack}`No pasa nada. \| It's nothing.` | Say it as the usual answer to an apology. |
+| {stack}`Tranquilo. / Tranquila. \| Don't worry.` | Say *tranquilo* to a man and *tranquila* to a woman. |
 
 :::{ol-examples}
 :presenters: pablo
@@ -181,16 +181,16 @@ Tranquila, mamá. No pasa nada.
 
 ## Excuse me
 
-Four short words attract attention or clear a way. *Perdone* and *perdona* come from the verb *perdonar*. *Disculpe* and *disculpa* are a little more formal. *Oiga* and *oye* call someone. All of these are fixed forms here, used as whole words. *Perdone*, *disculpe* and *oiga* go with *usted*. *Perdona*, *disculpa* and *oye* go with *tú*. [Choose between tú and usted](#a1-how-to-choose-between-tu-and-usted) covers the choice.
+Four short words attract attention or clear a way. *Perdone* and *perdona* come from the verb *perdonar*. *Disculpe* and *disculpa* are a little more formal. *Oiga* and *oye* call someone. All of these are fixed forms: learn them as whole words. *Perdone*, *disculpe* and *oiga* go with *usted*. *Perdona*, *disculpa* and *oye* go with *tú*. [Choose between tú and usted](#a1-how-to-choose-between-tu-and-usted) covers the choice.
 
 *Oiga* can sound abrupt alone, so it is softer after *perdone*. *Con permiso* asks to get past someone and it works for everyone.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Perdone. / Perdona. \| Excuse me.` | to get attention or to say sorry; formal / informal; fixed forms |
-| {stack}`Disculpe. / Disculpa. \| Excuse me.` | a little more formal; fixed forms |
-| {stack}`Oiga. / Oye. \| Excuse me. / Hey.` | to call someone; *oiga* can sound abrupt, so add *perdone*; fixed forms |
-| {stack}`Con permiso. \| Excuse me.` | to get past someone; understood everywhere, though in Spain *perdón* is just as common |
+| {stack}`Perdone. / Perdona. \| Excuse me.` | Use it to get attention or to say sorry. Say *perdone* with *usted* and *perdona* with *tú*. |
+| {stack}`Disculpe. / Disculpa. \| Excuse me.` | Use it when you want to sound a little more formal. |
+| {stack}`Oiga. / Oye. \| Excuse me. / Hey.` | Use it to call someone. *Oiga* can sound abrupt, so add *perdone*. |
+| {stack}`Con permiso. \| Excuse me.` | Say it to get past someone. Everyone understands it, though in Spain *perdón* is just as common. |
 
 :::::{tab-set}
 

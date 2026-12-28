@@ -15,7 +15,7 @@ myst:
 (a1-how-to-shop-for-clothes)=
 # Shop for clothes
 
-To shop for clothes in Spanish, three things are needed: what is wanted, the size and the colour. *Busco una camiseta negra* ("I'm looking for a black T-shirt") says the first and the third in one sentence.
+When you shop for clothes in Spanish, you need three things: what you want, the size and the colour. *Busco una camiseta negra* ("I'm looking for a black T-shirt") says the first and the third in one sentence.
 
 The colour agrees with the garment. It is *una camiseta negra* but *unos pantalones negros*. The words are in [Clothes](#a1-topics-clothes-1) and [Colours](#a1-vocabulary-adjectives-colours-1).
 
@@ -25,11 +25,11 @@ The colour agrees with the garment. It is *una camiseta negra* but *unos pantalo
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Busco … \| I'm looking for …` | *Busco una chaqueta negra*, *Busco unos pantalones negros* |
-| {stack}`¿Lo tiene en negro? / ¿Lo tiene en azul? \| Do you have it in black? / in blue?` | fixed phrase; *lo* stands for the garment |
-| {stack}`¿Qué talla usa? / ¿Qué talla usas? \| What size do you take?` | the staff ask; *usted* and *tú* |
-| {stack}`La 38. / La M. \| The 38. / The M.` | the answer; *la* goes with *talla* |
-| {stack}`¿Qué número? \| What size?` | for shoes: *el treinta y ocho* is a size 38 |
+| {stack}`Busco … \| I'm looking for …` | Add the garment and the colour: *Busco una chaqueta negra*, *Busco unos pantalones negros*. |
+| {stack}`¿Lo tiene en negro? / ¿Lo tiene en azul? \| Do you have it in black? / in blue?` | A fixed phrase. *Lo* stands for the garment. |
+| {stack}`¿Qué talla usa? / ¿Qué talla usas? \| What size do you take?` | The staff ask it, in the *usted* or the *tú* form. |
+| {stack}`La 38. / La M. \| The 38. / The M.` | Use it to answer. *La* goes with *talla*. |
+| {stack}`¿Qué número? \| What size?` | Ask it for shoes. *El treinta y ocho* is a size 38. |
 
 :::{audio-examples}
 :track: a1/how-to/shop-for-clothes
@@ -96,12 +96,12 @@ Paying for clothes works as in [Shop and pay](#a1-how-to-shop-and-pay).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Dónde están los probadores? \| Where are the fitting rooms?` | *están* because it asks where something is |
-| {stack}`¿Puedo probármelo? \| Can I try it on?` | fixed phrase |
-| {stack}`Me queda grande. / Me queda pequeño. \| It's too big on me. / It's too small on me.` | fixed phrase; the garment is the subject |
-| {stack}`Es grande. / Es pequeña. \| It's big. / It's small.` | the adjective agrees: *una camiseta pequeña* |
-| {stack}`Me lo llevo. \| I'll take it.` | fixed phrase; the decision to buy |
-| {stack}`Lo voy a pensar. \| I'll think about it.` | fixed phrase; polite way to say no for now |
+| {stack}`¿Dónde están los probadores? \| Where are the fitting rooms?` | Use *están* because it asks where something is. |
+| {stack}`¿Puedo probármelo? \| Can I try it on?` | A fixed phrase for asking to try something on. |
+| {stack}`Me queda grande. / Me queda pequeño. \| It's too big on me. / It's too small on me.` | A fixed phrase. The garment is the subject. |
+| {stack}`Es grande. / Es pequeña. \| It's big. / It's small.` | The adjective agrees: *una camiseta pequeña*. |
+| {stack}`Me lo llevo. \| I'll take it.` | A fixed phrase. Say it when you decide to buy. |
+| {stack}`Lo voy a pensar. \| I'll think about it.` | A fixed phrase. It is a polite way to say no for now. |
 
 :::{ol-examples}
 :presenters: valeria

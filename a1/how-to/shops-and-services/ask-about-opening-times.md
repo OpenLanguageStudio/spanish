@@ -15,7 +15,7 @@ myst:
 (a1-how-to-ask-about-opening-times)=
 # Ask about opening times
 
-To ask about opening times in Spanish, two questions cover most cases: *¿A qué hora abre?* ("What time does it open?") and *¿A qué hora cierra?* ("What time does it close?").
+Two questions cover most cases when you ask about opening times in Spanish: *¿A qué hora abre?* ("What time does it open?") and *¿A qué hora cierra?* ("What time does it close?").
 
 Many small shops in Spain close at midday and open again in the late afternoon and many close on Sunday. Big shops and shopping centres often stay open, so the question is worth asking.
 
@@ -25,12 +25,12 @@ The question *¿A qué hora …?* is answered with *a las …*: *Abre a las nuev
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿A qué hora abre? \| What time does it open?` | about one place; with several, *¿A qué hora abren?* |
-| {stack}`¿A qué hora cierra? \| What time does it close?` | the same question for closing |
-| {stack}`¿Está abierto hoy? \| Is it open today?` | agrees with the place: *el museo*, *abierto*; *la farmacia*, *abierta* |
-| {stack}`¿Abren los domingos? \| Are you open on Sundays?` | *los domingos* means every Sunday |
-| {stack}`¿Cuál es el horario? \| What are the opening hours?` | *el horario* is the timetable |
-| {stack}`Abre por la mañana y por la tarde. \| It opens in the morning and in the afternoon.` | split hours, with a break at midday |
+| {stack}`¿A qué hora abre? \| What time does it open?` | Ask it about one place. For several places, say *¿A qué hora abren?* |
+| {stack}`¿A qué hora cierra? \| What time does it close?` | Use the same question for closing time. |
+| {stack}`¿Está abierto hoy? \| Is it open today?` | *Abierto* agrees with the place: *el museo*, *abierto*; *la farmacia*, *abierta*. |
+| {stack}`¿Abren los domingos? \| Are you open on Sundays?` | *Los domingos* means every Sunday. |
+| {stack}`¿Cuál es el horario? \| What are the opening hours?` | *El horario* is the timetable. |
+| {stack}`Abre por la mañana y por la tarde. \| It opens in the morning and in the afternoon.` | Say it for split hours with a break at midday. |
 
 :::{audio-examples}
 :track: a1/how-to/ask-about-opening-times
@@ -95,12 +95,12 @@ An opening timetable says *el horario*. A time span is *de … a …*: *de nueve
 
 | Phrase | Notes |
 |---|---|
-| {stack}`el horario \| the opening hours` | on the door or on a website |
-| {stack}`de nueve a dos \| from nine to two` | *de … a …* for a time span; *de 9 a 14* on a sign |
-| {stack}`de lunes a viernes \| from Monday to Friday` | days in small letters |
-| {stack}`los fines de semana \| at weekends` | Saturday and Sunday |
-| {stack}`abierto / cerrado \| open / closed` | the ending agrees: *abierta*, *cerrada* with a feminine word |
-| {stack}`cerrado por vacaciones \| closed for holidays` | a sign on the door |
+| {stack}`el horario \| the opening hours` | You see it on the door or on a website. |
+| {stack}`de nueve a dos \| from nine to two` | Use *de … a …* for a time span. A sign writes *de 9 a 14*. |
+| {stack}`de lunes a viernes \| from Monday to Friday` | Write the days in small letters. |
+| {stack}`los fines de semana \| at weekends` | It means Saturday and Sunday. |
+| {stack}`abierto / cerrado \| open / closed` | The ending agrees: *abierta*, *cerrada* with a feminine word. |
+| {stack}`cerrado por vacaciones \| closed for holidays` | You see it on a sign on the door. |
 
 :::{culture-note}
 In August many small shops close for the holidays, with a sign saying *cerrado por vacaciones*. This changes from town to town, so a sign or a call is the safe check.

@@ -5,7 +5,7 @@ tags: ["home", "directions"]
 myst:
   html_meta:
     description: "How to describe where you live in Spanish: Vivo en un piso, Tiene tres habitaciones, Hay un salón, Está cerca del metro and En mi barrio hay …"
-    keywords: "describe where you live in spanish, vivo en un piso, tiene tres habitaciones, hay un salón, en mi barrio hay, está cerca de, vivo solo"
+    keywords: "name the kind of home, vivo en un piso, tiene tres habitaciones, hay un salón, en mi barrio hay, está cerca de, vivo solo"
     "property=og:title": "Describe where you live"
     "property=og:description": "How to describe where you live in Spanish: Vivo en un piso, Tiene tres habitaciones, Hay un salón, Está cerca del metro and En mi barrio hay …"
     "property=og:type": "article"
@@ -15,7 +15,7 @@ myst:
 (a1-how-to-describe-where-you-live)=
 # Describe where you live
 
-To describe where you live in Spanish, the speaker names the kind of home, lists the rooms and then says where it is. Most people in Madrid live in a *piso*, a flat in a building.
+You name the kind of home, list the rooms and then say where it is. Most people in Madrid live in a *piso*, a flat in a building.
 
 Rooms are listed with *hay* or *tiene* and the place is given with *estar*. [*Hay* or *está*](#a1-grammar-sentences-hay-hay-o-esta) explains the difference and [*estar*](#a1-grammar-verbs-ser-y-estar-estar) covers the place. The words for rooms and furniture are in [Home](#a1-topics-home-1).
 
@@ -25,15 +25,15 @@ Rooms are listed with *hay* or *tiene* and the place is given with *estar*. [*Ha
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Vivo en un piso. \| I live in a flat.` | *una casa* for a house; *un piso compartido* for a shared flat |
-| {stack}`Vivo con mi familia. \| I live with my family.` | *con* and the people |
-| {stack}`Vivo solo. / Vivo sola. \| I live alone.` | the ending shows whether the speaker is a man or a woman |
-| {stack}`El piso tiene tres habitaciones. \| The flat has three bedrooms.` | *habitación* is a bedroom; *tiene* with the number |
-| {stack}`Tiene terraza. \| It has a terrace.` | no article after *tiene* here, as in *Tiene balcón* |
-| {stack}`Hay un salón, una cocina y un baño. \| There is a living room, a kitchen and a bathroom.` | *hay* with *un* or *una*; never with *el* |
-| {stack}`Es grande. / Es pequeño. \| It's big. / It's small.` | *piso* is masculine, so the ending is *-o* |
-| {stack}`Es bonito y luminoso. \| It's nice and bright.` | *luminoso* means with a lot of light |
-| {stack}`Vivo en el tercero. \| I live on the third floor.` | *el primero*, *el segundo*, *el tercero*; Spain counts the ground floor as the *bajo* |
+| {stack}`Vivo en un piso. \| I live in a flat.` | Say *una casa* for a house and *un piso compartido* for a shared flat. |
+| {stack}`Vivo con mi familia. \| I live with my family.` | Add *con* and the people you live with. |
+| {stack}`Vivo solo. / Vivo sola. \| I live alone.` | Say *solo* if you are a man and *sola* if you are a woman. |
+| {stack}`El piso tiene tres habitaciones. \| The flat has three bedrooms.` | Use *tiene* with the number; *habitación* means a bedroom. |
+| {stack}`Tiene terraza. \| It has a terrace.` | Leave out the article after *tiene*, as in *Tiene balcón*. |
+| {stack}`Hay un salón, una cocina y un baño. \| There is a living room, a kitchen and a bathroom.` | Use *hay* with *un* or *una*, never with *el*. |
+| {stack}`Es grande. / Es pequeño. \| It's big. / It's small.` | Use the ending *-o*, because *piso* is masculine. |
+| {stack}`Es bonito y luminoso. \| It's nice and bright.` | Say *luminoso* for a home with a lot of light. |
+| {stack}`Vivo en el tercero. \| I live on the third floor.` | Say *el primero*, *el segundo* or *el tercero*; Spain calls the ground floor the *bajo*. |
 
 :::{ol-examples}
 :presenters: miguel
@@ -113,12 +113,12 @@ A *barrio* is a neighbourhood. *Está en …* gives its place in the city (*Est�
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Está en el centro. \| It's in the centre.` | *estar* for a place; *en Vallecas*, *en Malasaña* |
-| {stack}`En mi barrio hay un parque. \| There is a park in my neighbourhood.` | *hay* with *un* or *una* or a plural without an article: *hay bares* |
-| {stack}`Está cerca del metro. \| It's near the metro.` | *cerca de* and *el* make *cerca del* |
-| {stack}`Está lejos del centro. \| It's far from the centre.` | the opposite of *cerca* |
-| {stack}`Está al lado de la plaza. \| It's next to the square.` | fixed phrase |
-| {stack}`Mi barrio es tranquilo. \| My neighbourhood is quiet.` | *ser* with an adjective, as for the flat |
+| {stack}`Está en el centro. \| It's in the centre.` | Use *estar* for a place, as in *en Vallecas* or *en Malasaña*. |
+| {stack}`En mi barrio hay un parque. \| There is a park in my neighbourhood.` | Use *hay* with *un* or *una*, or with a plural and no article: *hay bares*. |
+| {stack}`Está cerca del metro. \| It's near the metro.` | Join *cerca de* and *el* into *cerca del*. |
+| {stack}`Está lejos del centro. \| It's far from the centre.` | Say it when the place is the opposite of *cerca*. |
+| {stack}`Está al lado de la plaza. \| It's next to the square.` | Use it as it is. |
+| {stack}`Mi barrio es tranquilo. \| My neighbourhood is quiet.` | Use *ser* with an adjective, as for the flat. |
 
 :::{ol-examples}
 :presenters: ruben

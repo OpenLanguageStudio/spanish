@@ -5,7 +5,7 @@ tags: [politeness, asking for help]
 myst:
   html_meta:
     description: "How to ask for permission in Spanish: ¿Puedo pasar?, ¿Puedo sentarme aquí?, ¿Se puede …? and the answers Sí, claro, No, mejor no and Aquí no."
-    keywords: "ask permission in spanish, puedo pasar, puedo sentarme aquí, se puede, no se puede fumar, mejor no"
+    keywords: "ask for permission in spanish, puedo pasar, puedo sentarme aquí, se puede, no se puede fumar, mejor no"
     "property=og:title": "Ask for permission"
     "property=og:description": "How to ask for permission in Spanish: ¿Puedo pasar?, ¿Puedo sentarme aquí?, ¿Se puede …? and the answers Sí, claro, No, mejor no and Aquí no."
     "property=og:type": "article"
@@ -15,23 +15,23 @@ myst:
 (a1-how-to-ask-for-permission)=
 # Ask for permission
 
-To ask permission in Spanish, *¿Puedo …?* asks for oneself and *¿Se puede …?* asks whether something is allowed. The answer is a short yes or no.
+When you ask for permission in Spanish, you say *¿Puedo …?* for yourself and *¿Se puede …?* to ask whether something is allowed. The answer is a short yes or no.
 
 *¿Puedo …?* is [*poder*](#a1-grammar-verbs-verbos-con-infinitivo-poder) with an infinitive: *¿Puedo abrir la ventana?*. *¿Se puede …?* has no person in it. It asks about a rule or a custom and a sign or a host answers it. Asking someone else to do something is a different question: [Make and answer requests](#a1-how-to-make-and-answer-requests) covers it.
 
 ## Asking
 
-At a door or in a classroom, people say *¿Puedo pasar?*. To take a seat, they say *¿Puedo sentarme aquí?*. The question *¿Está libre esta silla?* asks the same thing without *poder*. In *sentarme*, the {term}`reflexive verb` *sentarse* ends in *-me*. It is a fixed phrase here. *No se puede …* states a rule. On a sign the rule often reads *Prohibido …*. [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements) explains it.
+At a door or in a classroom, you say *¿Puedo pasar?*. To take a seat, you say *¿Puedo sentarme aquí?*. The question *¿Está libre esta silla?* asks the same thing without *poder*. In *sentarme*, the {term}`reflexive verb` *sentarse* ends in *-me*. It is a fixed phrase here. *No se puede …* states a rule. On a sign the rule often reads *Prohibido …*. [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements) explains it.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Puedo pasar? \| Can I come in?` | at a door; polite and short |
-| {stack}`¿Puedo abrir la ventana? \| Can I open the window?` | *¿Puedo …?* + infinitive; works with any action |
-| {stack}`¿Puedo sentarme aquí? \| Can I sit here?` | fixed phrase; at a table, a bench or a seat |
-| {stack}`¿Está libre esta silla? \| Is this chair free?` | also asks to sit; *libre* means "free, not taken" |
-| {stack}`¿Se puede entrar? \| Is it OK to go in?` | fixed phrase; asks about a rule |
-| {stack}`No se puede fumar aquí. \| You can't smoke here.` | fixed phrase; states a rule |
-| {stack}`¿Te importa si me siento aquí? \| Do you mind if I sit here?` | understand only; the answer *No* means "go ahead" |
+| {stack}`¿Puedo pasar? \| Can I come in?` | Say it at a door. It is polite and short. |
+| {stack}`¿Puedo abrir la ventana? \| Can I open the window?` | Add an infinitive after *¿Puedo …?* for any action. |
+| {stack}`¿Puedo sentarme aquí? \| Can I sit here?` | A fixed phrase. Say it at a table, a bench or a seat. |
+| {stack}`¿Está libre esta silla? \| Is this chair free?` | It also asks to sit. *Libre* means "free, not taken". |
+| {stack}`¿Se puede entrar? \| Is it OK to go in?` | A fixed phrase. Use it to ask about a rule. |
+| {stack}`No se puede fumar aquí. \| You can't smoke here.` | A fixed phrase. Use it to state a rule. |
+| {stack}`¿Te importa si me siento aquí? \| Do you mind if I sit here?` | You only need to understand it. Answer *No* to say "go ahead". |
 
 :::{audio-examples}
 :track: a1/how-to/ask-for-permission
@@ -188,7 +188,7 @@ Sí, claro, ¡adelante!
 :::{admonition} Key points
 :class: note
 
-- *¿Puedo + infinitive …?* asks for permission for oneself. *¿Se puede …?* asks whether something is allowed.
+- *¿Puedo + infinitive …?* asks for permission for yourself. *¿Se puede …?* asks whether something is allowed.
 - *¿Puedo pasar?* and *¿Puedo sentarme aquí?* are the everyday questions at a door and at a seat.
 - Say yes with *Sí, claro* and, for a person at a door, *pase* (polite) or *pasa* (friend).
 - Say no softly with *No, mejor no* or *Aquí no, lo siento*, and give a reason if one helps.

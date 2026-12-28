@@ -14,7 +14,7 @@ myst:
 (a1-writing-email-informal-3)=
 # Emailing a language partner
 
-A first email to a language partner says who the writer is, why the writer is writing and when to meet. This page shows how to introduce oneself in writing, with *Me llamo* and *Me gusta*.
+A first email to a language partner says who the writer is, why the writer is writing and when to meet. You introduce yourself in writing with *Me llamo* and *Me gusta*.
 
 An *intercambio* ("language exchange") pairs two people who teach each other their languages. In Madrid, people find partners through adverts at universities and online. Young people use *tú* from the first email and the email uses the [informal frame](#a1-writing-email-informal-1). The first email gives the reason for writing, then three or four facts about the writer, then a plan to meet. The facts are the ones from [introducing yourself](#a1-how-to-introduce-yourself) and the likes are the ones from [likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes).
 

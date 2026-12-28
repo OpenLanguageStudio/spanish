@@ -5,7 +5,7 @@ tags: [opinions]
 myst:
   html_meta:
     description: "How to say what you think in Spanish: Creo que …, Es muy interesante, ¿Tú qué crees?, Tienes razón, Yo también and No estoy de acuerdo."
-    keywords: "opinions in spanish, creo que, ¿tú qué crees?, ¿qué piensas?, tienes razón, no estoy de acuerdo, yo también, yo tampoco"
+    keywords: "give an opinion, creo que, ¿tú qué crees?, ¿qué piensas?, tienes razón, no estoy de acuerdo, yo también, yo tampoco"
     "property=og:title": "Say what you think"
     "property=og:description": "How to say what you think in Spanish: Creo que …, Es muy interesante, ¿Tú qué crees?, Tienes razón, Yo también and No estoy de acuerdo."
     "property=og:type": "article"
@@ -15,7 +15,7 @@ myst:
 (a1-how-to-say-what-you-think)=
 # Say what you think
 
-Opinions in Spanish start with *Creo que …* ("I think that …"). *Yo también* and *Yo tampoco* agree and *No estoy de acuerdo* does not.
+You give an opinion with *Creo que …* ("I think that …"). Say *Yo también* or *Yo tampoco* to agree and *No estoy de acuerdo* to disagree.
 
 Two small words are part of most opinions at A1. *Muy* ("very") goes before the judgement (*muy bueno*, *muy caro*), and *porque* ("because") adds one reason. Agreeing with a statement uses *yo también* and *yo tampoco*, as in [*también* and *tampoco*](#a1-grammar-sentences-negacion-tambien-y-tampoco). Agreeing with a like uses *A mí también*, which is on [Talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes).
 
@@ -25,13 +25,13 @@ Two small words are part of most opinions at A1. *Muy* ("very") goes before the 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Creo que … \| I think that …` | before a sentence, always with *que*: *Creo que es caro* |
-| {stack}`Pienso que … \| I think that …` | the same meaning; *creo que* is more common |
-| {stack}`Creo que sí. / Creo que no. \| I think so. / I don't think so.` | short answers to a yes-or-no question |
-| {stack}`No creo. \| I don't think so.` | fixed phrase; never *No creo que* + a sentence at A1 |
-| {stack}`Es muy bueno. \| It's very good.` | also *interesante*, *caro*; *bueno* ends in *-a* for a feminine noun: *muy buena* |
-| {stack}`… porque … \| … because …` | one reason: *Es caro porque está en el centro* |
-| {stack}`…, ¿no? \| …, isn't it?` | fixed phrase; asks for agreement: *Es muy bonito, ¿no?* |
+| {stack}`Creo que … \| I think that …` | Follow it with *que* and a sentence: *Creo que es caro*. |
+| {stack}`Pienso que … \| I think that …` | Use it like *creo que*, which is more common. |
+| {stack}`Creo que sí. / Creo que no. \| I think so. / I don't think so.` | Use them as short answers to a yes-or-no question. |
+| {stack}`No creo. \| I don't think so.` | Use it on its own; do not add *que* and a sentence at A1. |
+| {stack}`Es muy bueno. \| It's very good.` | Swap in *interesante* or *caro*; make *bueno* end in *-a* for a feminine noun: *muy buena*. |
+| {stack}`… porque … \| … because …` | Use it to give one reason: *Es caro porque está en el centro*. |
+| {stack}`…, ¿no? \| …, isn't it?` | Add it at the end to ask for agreement: *Es muy bonito, ¿no?* |
 
 :::{audio-examples}
 :track: a1/how-to/say-what-you-think
@@ -92,18 +92,18 @@ Sí, creo que es muy buena.
 
 ## Agreeing and disagreeing
 
-A friend is asked *¿Tú qué crees?* or *¿Qué piensas?*. A customer, a client or an older person is asked *¿Usted qué cree?* or *¿Qué piensa?*. The words that follow are the same in both registers, except *Tienes razón* and *Tiene razón*. *Estoy de acuerdo* ("I agree") is one chunk. Questions in general are on [Questions](#a1-grammar-sentences-preguntas).
+You ask a friend *¿Tú qué crees?* or *¿Qué piensas?*. You ask a customer, a client or an older person *¿Usted qué cree?* or *¿Qué piensa?*. The words that follow are the same in both registers, except *Tienes razón* and *Tiene razón*. *Estoy de acuerdo* ("I agree") is one chunk. Questions in general are on [Questions](#a1-grammar-sentences-preguntas).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Tú qué crees? \| What do you think?` | to a friend; polite: *¿Usted qué cree?* |
-| {stack}`¿Qué piensas? \| What do you think?` | to a friend; polite: *¿Qué piensa?* |
-| {stack}`Sí, es verdad. \| Yes, that's true.` | agrees with a fact |
-| {stack}`Tienes razón. \| You're right.` | to a friend; polite: *Tiene razón* |
-| {stack}`Yo también. \| Me too.` | agrees with a statement: *Creo que es caro.* *Yo también.* |
-| {stack}`Yo tampoco. \| Me neither.` | agrees with a negative: *No creo.* *Yo tampoco.* |
-| {stack}`No, no estoy de acuerdo. \| No, I don't agree.` | fixed phrase; polite and clear |
-| {stack}`Sí, pero … \| Yes, but …` | agrees first, then adds another view |
+| {stack}`¿Tú qué crees? \| What do you think?` | Ask a friend this; say *¿Usted qué cree?* with *usted*. |
+| {stack}`¿Qué piensas? \| What do you think?` | Ask a friend this; say *¿Qué piensa?* with *usted*. |
+| {stack}`Sí, es verdad. \| Yes, that's true.` | Say it to agree with a fact. |
+| {stack}`Tienes razón. \| You're right.` | Say it to a friend; say *Tiene razón* with *usted*. |
+| {stack}`Yo también. \| Me too.` | Say it to agree with a statement: *Creo que es caro.* *Yo también.* |
+| {stack}`Yo tampoco. \| Me neither.` | Say it to agree with a negative: *No creo.* *Yo tampoco.* |
+| {stack}`No, no estoy de acuerdo. \| No, I don't agree.` | Use it as it is; it is polite and clear. |
+| {stack}`Sí, pero … \| Yes, but …` | Agree first and then add your own view. |
 
 :::::{tab-set}
 

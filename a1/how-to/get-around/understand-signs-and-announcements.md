@@ -5,7 +5,7 @@ tags: [signs and announcements, transport]
 myst:
   html_meta:
     description: "How to understand signs and announcements in Spanish: Entrada, Salida, Empujar, Tirar, Aseos, Prohibido fumar, Próxima estación and Atención, por favor."
-    keywords: "understand signs in spanish, entrada y salida, empujar o tirar, aseos, prohibido fumar, próxima estación, atención por favor"
+    keywords: "understand signs, entrada y salida, empujar o tirar, aseos, prohibido fumar, próxima estación, atención por favor"
     "property=og:title": "Understand signs and announcements"
     "property=og:description": "How to understand signs and announcements in Spanish: Entrada, Salida, Empujar, Tirar, Aseos, Prohibido fumar, Próxima estación and Atención, por favor."
     "property=og:type": "article"
@@ -15,30 +15,30 @@ myst:
 (a1-how-to-understand-signs-and-announcements)=
 # Understand signs and announcements
 
-To understand signs in Spanish, a short list of fixed words is enough. Loudspeaker announcements use the same kind of words and they repeat the key facts: where, when and which platform.
+A short list of fixed words is enough to understand signs. Loudspeaker announcements use the same kind of words and repeat the key facts: where, when and which platform.
 
-A sign is one or two words and the same ones appear on doors, in stations and in shops. An announcement is read slowly and in a fixed order. The listener needs only the place, the time and the number.
+A sign is one or two words and the same ones appear on doors, in stations and in shops. An announcement is read slowly and in a fixed order. You need only the place, the time and the number.
 
 ## Signs
 
 Most signs name a place, such as *entrada y salida* at a door, or give an order, such as *empujar o tirar* on a handle. An order on a sign is an {term}`infinitive`, so it speaks to nobody in particular. Opening times are in [Ask about opening times](#a1-how-to-ask-about-opening-times).
 
-To read a sign aloud, people say *Aquí pone …*. *Pone* is "it says" here, a fixed phrase.
+To read a sign aloud, you say *Aquí pone …*. *Pone* is "it says" here, a fixed phrase.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Entrada \| Entrance` | on a door; the opposite of *Salida* |
-| {stack}`Salida \| Exit` | on a door or a corridor |
-| {stack}`Salida de emergencia \| Emergency exit` | green sign; keep it free |
-| {stack}`Empujar \| Push` | on a door handle; an infinitive, not a command to a person |
-| {stack}`Tirar \| Pull` | here *tirar* means "pull", not "throw" |
-| {stack}`Aseos / Servicios \| Toilets` | both words are common |
-| {stack}`Caballeros / Señoras \| Gentlemen / Ladies` | the doors of the toilets |
-| {stack}`Prohibido fumar \| No smoking` | *prohibido* means "not allowed" |
-| {stack}`Prohibido el paso \| No entry` | literally "the way is forbidden" |
-| {stack}`No tocar \| Do not touch` | in shops, museums and stations |
-| {stack}`Libre / Ocupado \| Free / Occupied` | on a toilet door |
-| {stack}`Abierto / Cerrado \| Open / Closed` | on a shop door |
+| {stack}`Entrada \| Entrance` | You see it on a door. It is the opposite of *Salida*. |
+| {stack}`Salida \| Exit` | You see it on a door or a corridor. |
+| {stack}`Salida de emergencia \| Emergency exit` | Look for the green sign, and keep the way free. |
+| {stack}`Empujar \| Push` | You see it on a door handle. It is an infinitive, not a command to you. |
+| {stack}`Tirar \| Pull` | Read *tirar* as "pull" here, not "throw". |
+| {stack}`Aseos / Servicios \| Toilets` | Both words are common, so learn both. |
+| {stack}`Caballeros / Señoras \| Gentlemen / Ladies` | Check these words on the toilet doors. |
+| {stack}`Prohibido fumar \| No smoking` | Read *prohibido* as "not allowed". |
+| {stack}`Prohibido el paso \| No entry` | It means literally "the way is forbidden". |
+| {stack}`No tocar \| Do not touch` | You see it in shops, museums and stations. |
+| {stack}`Libre / Ocupado \| Free / Occupied` | Check it on a toilet door before you knock. |
+| {stack}`Abierto / Cerrado \| Open / Closed` | Check it on a shop door. |
 
 :::{ol-examples}
 :presenters: valeria
@@ -117,13 +117,13 @@ In a shop, *Atención, por favor* and *Señores clientes* start an announcement.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Próxima estación: … \| Next station: …` | the metro, before every stop |
-| {stack}`Correspondencia con línea … \| Change here for line …` | the metro, at a station with a change |
-| {stack}`El tren con destino … sale de la vía … \| The train to … leaves from track …` | a station; *destino* is "destination" |
-| {stack}`con un retraso de diez minutos \| ten minutes late` | *retraso* is "delay" |
-| {stack}`Atención, por favor. \| Attention, please.` | the start of a shop announcement |
-| {stack}`Señores clientes, … \| Dear customers, …` | shops; fixed phrase, for understanding only |
-| {stack}`Les informamos que … \| We inform you that …` | fixed phrase, for understanding only |
+| {stack}`Próxima estación: … \| Next station: …` | You hear it in the metro before every stop. |
+| {stack}`Correspondencia con línea … \| Change here for line …` | You hear it in the metro at a station with a change. |
+| {stack}`El tren con destino … sale de la vía … \| The train to … leaves from track …` | You hear it in a station. *Destino* is "destination". |
+| {stack}`con un retraso de diez minutos \| ten minutes late` | You hear it when a train is late. *Retraso* is "delay". |
+| {stack}`Atención, por favor. \| Attention, please.` | You hear it at the start of a shop announcement. |
+| {stack}`Señores clientes, … \| Dear customers, …` | You hear it in shops. Learn it as a fixed phrase, only to understand it. |
+| {stack}`Les informamos que … \| We inform you that …` | Learn it as a fixed phrase, only to understand it. |
 
 :::{ol-examples}
 :presenters: miguel

@@ -5,7 +5,7 @@ tags: [plans and invitations, leisure]
 myst:
   html_meta:
     description: "How to suggest something to do in Spanish: ¿Vamos al cine?, ¿Te apetece …?, ¿Por qué no …? and ¿Quedamos?, with vale and de acuerdo to say yes."
-    keywords: "suggest something to do in spanish, ¿vamos al cine?, ¿te apetece?, ¿por qué no vamos a?, ¿quedamos?, ¿dónde quedamos?, de acuerdo, vale"
+    keywords: "suggest something to do, ¿vamos al cine?, ¿te apetece?, ¿por qué no vamos a?, ¿quedamos?, ¿dónde quedamos?, de acuerdo, vale"
     "property=og:title": "Suggest something to do"
     "property=og:description": "How to suggest something to do in Spanish: ¿Vamos al cine?, ¿Te apetece …?, ¿Por qué no …? and ¿Quedamos?, with vale and de acuerdo to say yes."
     "property=og:type": "article"
@@ -15,9 +15,9 @@ myst:
 (a1-how-to-suggest-something-to-do)=
 # Suggest something to do
 
-To suggest something to do in Spanish, ask a short question: *¿Vamos al cine?* or *¿Te apetece un café?*. A friend answers *Vale* and *¿Quedamos?* fixes the meeting.
+You suggest something to do with a short question such as *¿Vamos al cine?* or *¿Te apetece un café?* A friend answers *Vale* and *¿Quedamos?* fixes the meeting.
 
-A suggestion in Spanish is a question and a meeting is fixed with *quedar* ("to meet, to arrange to meet"). The verb *ir* in *¿Vamos …?* is in [*ir*](#a1-grammar-verbs-verbos-irregulares-ir). The plan itself is in [Talk about your plans](#a1-how-to-talk-about-your-plans) and the clock times are in [Tell the time](#a1-how-to-tell-the-time).
+A suggestion is a question and a meeting is fixed with *quedar* ("to meet, to arrange to meet"). The verb *ir* in *¿Vamos …?* is in [*ir*](#a1-grammar-verbs-verbos-irregulares-ir). The plan itself is in [Talk about your plans](#a1-how-to-talk-about-your-plans) and the clock times are in [Tell the time](#a1-how-to-tell-the-time).
 
 ## Suggesting
 
@@ -29,15 +29,15 @@ Latin America often says *¿Tienes ganas de …?* for *¿Te apetece …?*.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Vamos al cine? \| Shall we go to the cinema?` | *vamos a* + place or [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a) + infinitive |
-| {stack}`¿Por qué no vamos a …? \| Why don't we go to …?` | softer, with a reason to think about |
-| {stack}`¿Te apetece un café? \| Do you feel like a coffee?` | to a friend (*tú*); Spain |
-| {stack}`¿Le apetece un café? \| Would you like a coffee?` | to a customer or a stranger (*usted*) |
-| {stack}`¿Os apetece ir al partido? \| Do you feel like going to the match?` | to friends (*vosotros*); Spain |
-| {stack}`Vale. \| OK.` | Spain, very common in speech |
-| {stack}`De acuerdo. \| Agreed.` | works everywhere, a little more formal |
-| {stack}`¡Genial! \| Great!` | enthusiastic yes |
-| {stack}`Mejor el sábado. \| Better on Saturday.` | chunk: offers another day |
+| {stack}`¿Vamos al cine? \| Shall we go to the cinema?` | Use *vamos a* and a place, or [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a) and an infinitive. |
+| {stack}`¿Por qué no vamos a …? \| Why don't we go to …?` | Use it for a softer suggestion that gives your friend something to think about. |
+| {stack}`¿Te apetece un café? \| Do you feel like a coffee?` | Ask a friend this with *tú*; it is the Spain form. |
+| {stack}`¿Le apetece un café? \| Would you like a coffee?` | Ask a customer or a stranger this with *usted*. |
+| {stack}`¿Os apetece ir al partido? \| Do you feel like going to the match?` | Ask friends this with *vosotros*; it is the Spain form. |
+| {stack}`Vale. \| OK.` | Say it to accept; it is very common in speech in Spain. |
+| {stack}`De acuerdo. \| Agreed.` | Say it to accept anywhere; it is a little more formal. |
+| {stack}`¡Genial! \| Great!` | Say it for an enthusiastic yes. |
+| {stack}`Mejor el sábado. \| Better on Saturday.` | Say it to offer another day. |
 
 :::::{tab-set}
 
@@ -136,15 +136,15 @@ Vale, mejor el sábado.
 
 ## Meeting up
 
-*Quedar* fixes where and when people meet. Friends end with *Vale, hasta luego*, as in [Say hello and goodbye](#a1-how-to-say-hello-and-goodbye).
+*Quedar* fixes where and when you meet. Friends end with *Vale, hasta luego*, as in [Say hello and goodbye](#a1-how-to-say-hello-and-goodbye).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Quedamos? \| Shall we meet?` | the shortest way to propose a meeting |
-| {stack}`¿A qué hora quedamos? \| What time shall we meet?` | the answer is a time with *a las* |
-| {stack}`¿Dónde quedamos? \| Where shall we meet?` | the answer is a place with *en* |
-| {stack}`Quedamos a las diez en … \| We'll meet at ten at …` | time first, then place |
-| {stack}`Vale, hasta luego. \| OK, see you later.` | closes the arrangement |
+| {stack}`¿Quedamos? \| Shall we meet?` | Use it as the shortest way to propose a meeting. |
+| {stack}`¿A qué hora quedamos? \| What time shall we meet?` | Answer with a time and *a las*. |
+| {stack}`¿Dónde quedamos? \| Where shall we meet?` | Answer with a place and *en*. |
+| {stack}`Quedamos a las diez en … \| We'll meet at ten at …` | Give the time first and then the place. |
+| {stack}`Vale, hasta luego. \| OK, see you later.` | Say it to close the arrangement. |
 
 :::{note}
 *Vale* is Spain. *De acuerdo* works everywhere.

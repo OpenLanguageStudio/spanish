@@ -5,7 +5,7 @@ tags: ["family", "people"]
 myst:
   html_meta:
     description: "How to talk about family in Spanish: Tengo dos hijos, No tengo hermanos, Estoy casada and the questions ¿Tienes hermanos? and ¿Tiene hijos?"
-    keywords: "talk about family in spanish, tengo dos hijos, no tengo hermanos, estoy casado, soy soltero, tienes hermanos, somos cinco en casa"
+    keywords: "who is in your family, tengo dos hijos, no tengo hermanos, estoy casado, soy soltero, tienes hermanos, somos cinco en casa"
     "property=og:title": "Talk about family"
     "property=og:description": "How to talk about family in Spanish: Tengo dos hijos, No tengo hermanos, Estoy casada and the questions ¿Tienes hermanos? and ¿Tiene hijos?"
     "property=og:type": "article"
@@ -15,27 +15,27 @@ myst:
 (a1-how-to-talk-about-family)=
 # Talk about family
 
-To talk about family in Spanish, the speaker says who is in it with *tener* and gives names and ages. Questions about family are short and use the same verb.
+You say who is in your family with *tener* and give names and ages. Questions about family are short and use the same verb.
 
 A family is described with [*tener*](#a1-grammar-verbs-tener) (*Tengo dos hijos*) and the [possessives](#a1-grammar-small-words-posesivos) *mi*, *tu*, *su*. After *no tengo* the noun takes no article: *No tengo hermanos*, not *No tengo un hermano*. The family words themselves are in [Family](#a1-topics-family-1).
 
 ## Family members
 
-*Mi* and *tu* are the same for a man and a woman (*mi padre*, *mi madre*) and add *s* for several people (*mis padres*). *Nuestro* and *nuestra* ("our") change like most describing words: *nuestra familia*. *Hermano* means "brother" and *hermanos* can also mean "brothers and sisters". *Hijos* works the same way: "children" as well as "sons". What someone looks like is in [Describe people](#a1-how-to-describe-people).
+*Mi* and *tu* are the same for a man and a woman (*mi padre*, *mi madre*) and add *s* for several people (*mis padres*). *Nuestro* and *nuestra* ("our") change like most describing words: *nuestra familia*. *Hermano* means "brother" and *hermanos* can also mean "brothers and sisters". *Hijos* works the same way: "children" as well as "sons". What a person looks like is in [Describe people](#a1-how-to-describe-people).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Tengo un hermano. / Tengo una hermana. \| I have a brother. / I have a sister.` | *un* for a man, *una* for a woman |
-| {stack}`Tengo dos hijos. \| I have two children.` | *hijos* covers sons and daughters together |
-| {stack}`No tengo hermanos. \| I don't have any brothers or sisters.` | no article after *no tengo*; the same for *No tengo hijos* |
-| {stack}`Se llama … y tiene … años. \| Her name is … and she is … years old.` | the same for a man; *tiene* with the age, as with *tengo* |
-| {stack}`Mi madre. / Mis padres. \| My mother. / My parents.` | *mis* for several people; *padres* means "parents" |
-| {stack}`Nuestra familia es pequeña. \| Our family is small.` | *nuestro* for a masculine noun, *nuestra* for a feminine one |
-| {stack}`Somos … en casa. \| There are … of us at home.` | *somos* and a number: *Somos cinco en casa* |
-| {stack}`Estoy casada. / Estoy casado. \| I'm married.` | *estar* in Spain; *Soy casado* is also heard, above all in Latin America |
-| {stack}`Soy soltera. / Soy soltero. \| I'm single.` | *ser* with *soltero*; the ending shows the speaker |
-| {stack}`Tengo pareja. \| I have a partner.` | no article; *pareja* is for any partner, married or not |
-| {stack}`Soy viuda. / Soy viudo. \| I'm a widow. / I'm a widower.` | *viuda* for a woman, *viudo* for a man |
+| {stack}`Tengo un hermano. / Tengo una hermana. \| I have a brother. / I have a sister.` | Say *un hermano* for a brother and *una hermana* for a sister. |
+| {stack}`Tengo dos hijos. \| I have two children.` | Use *hijos* for sons and daughters together. |
+| {stack}`No tengo hermanos. \| I don't have any brothers or sisters.` | Leave out the article after *no tengo*, as in *No tengo hijos*. |
+| {stack}`Se llama … y tiene … años. \| Her name is … and she is … years old.` | Use it for a man too; say *tiene* with the age. |
+| {stack}`Mi madre. / Mis padres. \| My mother. / My parents.` | Use *mis* for several people; *padres* means "parents". |
+| {stack}`Nuestra familia es pequeña. \| Our family is small.` | Use *nuestro* for a masculine noun and *nuestra* for a feminine one. |
+| {stack}`Somos … en casa. \| There are … of us at home.` | Say *somos* and a number: *Somos cinco en casa*. |
+| {stack}`Estoy casada. / Estoy casado. \| I'm married.` | Use *estar* in Spain; you also hear *Soy casado*, above all in Latin America. |
+| {stack}`Soy soltera. / Soy soltero. \| I'm single.` | Use *ser* with *soltero* and end it in *-o* or *-a* to match you. |
+| {stack}`Tengo pareja. \| I have a partner.` | Leave out the article; *pareja* fits any partner, married or not. |
+| {stack}`Soy viuda. / Soy viudo. \| I'm a widow. / I'm a widower.` | Say *viuda* if you are a woman and *viudo* if you are a man. |
 
 :::{ol-examples}
 :presenters: patricia
@@ -111,7 +111,7 @@ Mi vecina tiene pareja.
 
 ## Asking about family
 
-The questions use the same words in two forms. *Usted* is for a person who is not a friend and *tú* is for a friend. Family members also come up in writing to a school, as in [Emails about school](#a1-writing-email-formal-5). The answer to *¿Cuántos años tiene?* is *Tiene … años*.
+The questions use the same words in two forms. Use *usted* with a person who is not a friend and *tú* with a friend. Family members also come up in writing to a school, as in [Emails about school](#a1-writing-email-formal-5). The answer to *¿Cuántos años tiene?* is *Tiene … años*.
 
 :::::{tab-set}
 ::::{tab-item} Formal (usted)
@@ -143,7 +143,7 @@ The questions use the same words in two forms. *Usted* is for a person who is no
 ::::
 :::::
 
-The ending of *casada* or *casado* fits the person asked. It is *¿Está casada?* for a woman and *¿Estás casado?* for a man. *¿Tienes pareja?* works for either and does not assume a marriage. The answers are on the track too, as Carolina gives them about her own family.
+The ending of *casada* or *casado* fits the person you ask. It is *¿Está casada?* for a woman and *¿Estás casado?* for a man. *¿Tienes pareja?* works for either and does not assume a marriage. The answers are on the track too, as Carolina gives them about her own family.
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-family-asking

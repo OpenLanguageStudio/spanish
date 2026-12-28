@@ -15,9 +15,9 @@ myst:
 (a1-how-to-talk-about-the-weather)=
 # Talk about the weather
 
-The weather in Spanish comes in short fixed phrases and the question *¿Qué tiempo hace?* ("What's the weather like?") starts most small talk about it. Each phrase is learned whole, like a greeting.
+You talk about the weather in Spanish with short fixed phrases and *¿Qué tiempo hace?* ("What's the weather like?") starts most small talk about it. Use each phrase whole, like a greeting.
 
-Spanish says the weather with *hace* ("it makes") plus a word: *Hace calor* means "it's hot". A few weather words are verbs of their own: *Llueve* ("it's raining"), *Nieva* ("it's snowing"). Here all of them are fixed phrases, so this page teaches no forms of *hacer*.
+Spanish says the weather with *hace* ("it makes") plus a word: *Hace calor* means "it's hot". A few weather words are verbs of their own: *Llueve* ("it's raining"), *Nieva* ("it's snowing"). Here all of them are fixed phrases, so you don't need any forms of *hacer*.
 
 ## What the weather is like
 
@@ -25,17 +25,17 @@ These weather phrases answer *¿Qué tiempo hace?*. After *hace*, the word *calo
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Qué tiempo hace? \| What's the weather like?` | the usual question; add a place: *¿Qué tiempo hace en Madrid?* |
-| {stack}`Hace calor. \| It's hot.` | fixed phrase |
-| {stack}`Hace frío. \| It's cold.` | fixed phrase |
-| {stack}`Hace sol. \| It's sunny.` | fixed phrase |
-| {stack}`Hace viento. \| It's windy.` | fixed phrase |
-| {stack}`Hace buen tiempo. \| The weather is nice.` | the opposite is *Hace mal tiempo* |
-| {stack}`Hace mucho calor. \| It's very hot.` | *mucho* because *calor* is a noun; the same with *mucho frío*, *mucho sol*, *mucho viento* |
-| {stack}`Llueve. \| It's raining.` | one word: *Llueve mucho* is "It rains a lot" |
-| {stack}`Nieva. \| It's snowing.` | one word, like *Llueve* |
-| {stack}`Está nublado. \| It's cloudy.` | uses *estar*, not *hacer* |
-| {stack}`¡Qué calor! \| It's so hot!` | fixed phrase for small talk; also *¡Qué frío!* |
+| {stack}`¿Qué tiempo hace? \| What's the weather like?` | Ask it in small talk; add a place: *¿Qué tiempo hace en Madrid?* |
+| {stack}`Hace calor. \| It's hot.` | Say it when the day is warm. |
+| {stack}`Hace frío. \| It's cold.` | Say it when the day is cold. |
+| {stack}`Hace sol. \| It's sunny.` | Say it when the sun is out. |
+| {stack}`Hace viento. \| It's windy.` | Say it when the wind blows. |
+| {stack}`Hace buen tiempo. \| The weather is nice.` | Say it for a nice day; say *Hace mal tiempo* for the opposite. |
+| {stack}`Hace mucho calor. \| It's very hot.` | Use *mucho* because *calor* is a noun; do the same with *mucho frío*, *mucho sol* and *mucho viento*. |
+| {stack}`Llueve. \| It's raining.` | Use the one word on its own; *Llueve mucho* means "It rains a lot". |
+| {stack}`Nieva. \| It's snowing.` | Use the one word on its own, like *Llueve*. |
+| {stack}`Está nublado. \| It's cloudy.` | Use *estar* here, not *hacer*. |
+| {stack}`¡Qué calor! \| It's so hot!` | Say it in small talk; say *¡Qué frío!* when it is cold. |
 
 :::{ol-examples}
 :presenters: ming
@@ -49,7 +49,7 @@ En la sierra hace mucho frío.
 : It's very cold in the mountains.
 :::
 
-A person who feels hot says *Tengo calor*. That is a feeling, not the weather, and [Say how you feel](#a1-how-to-say-how-you-feel) covers it.
+If you feel hot, you say *Tengo calor*. That is a feeling, not the weather, and [Say how you feel](#a1-how-to-say-how-you-feel) covers it.
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-the-weather
@@ -114,13 +114,13 @@ The seasons in Spanish follow *en* without an article: *en verano*, *en invierno
 
 | Phrase | Notes |
 |---|---|
-| {stack}`En verano hace mucho calor. \| In summer it's very hot.` | *en* + season, no article |
-| {stack}`En invierno hace frío. \| In winter it's cold.` | same pattern |
-| {stack}`En primavera llueve un poco. \| In spring it rains a little.` | *un poco* means "a little" |
-| {stack}`En otoño hace buen tiempo. \| In autumn the weather is nice.` | fixed phrase *hace buen tiempo* |
-| {stack}`En la sierra nieva en invierno. \| In the mountains it snows in winter.` | *la sierra* is the mountains north of Madrid |
-| {stack}`Hoy hace un día muy bonito. \| It's a very nice day today.` | fixed phrase for small talk |
-| {stack}`¿Qué tiempo hace en …? \| What's the weather like in …?` | asks about another place: *¿Qué tiempo hace en Berlín?* |
+| {stack}`En verano hace mucho calor. \| In summer it's very hot.` | Use *en* and the season, with no article. |
+| {stack}`En invierno hace frío. \| In winter it's cold.` | Use the same pattern. |
+| {stack}`En primavera llueve un poco. \| In spring it rains a little.` | Add *un poco* for "a little". |
+| {stack}`En otoño hace buen tiempo. \| In autumn the weather is nice.` | Use the fixed phrase *hace buen tiempo*. |
+| {stack}`En la sierra nieva en invierno. \| In the mountains it snows in winter.` | Say *la sierra* for the mountains north of Madrid. |
+| {stack}`Hoy hace un día muy bonito. \| It's a very nice day today.` | Say it in small talk about the day. |
+| {stack}`¿Qué tiempo hace en …? \| What's the weather like in …?` | Ask it about another place: *¿Qué tiempo hace en Berlín?* |
 
 :::{culture-note}
 Summers in Madrid are hot and dry, with temperatures often over thirty-five degrees in July. Winters are cold but usually sunny and snow in the city is rare. The mountains of the Sierra de Guadarrama, about an hour away, often have snow in winter.

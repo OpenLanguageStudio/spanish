@@ -15,26 +15,26 @@ myst:
 (a1-how-to-send-a-letter-or-parcel)=
 # Send a letter or parcel
 
-At the Spanish post office, *Correos*, a short exchange covers what is sent, where it goes, what it costs and when it arrives. To send a parcel in Spanish, a few phrases are enough.
+At the Spanish post office, *Correos*, you send a parcel in Spanish with a short exchange: what, where to, the price and when it arrives.
 
 ## At the counter
 
 *Quería enviar …* ("I'd like to send …") is the polite way to start. *Quería* is softer than *quiero* and here it is a fixed phrase, learned whole. *Quiero enviar …* is also fine. Paying is covered in [Shop and pay](#a1-how-to-shop-and-pay).
 
 :::{note}
-Staff at the counter are addressed with *usted*, so this page has no informal forms.
+You address staff at the counter with *usted*, so there are no informal forms here.
 :::
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Quería enviar este paquete a … \| I'd like to send this parcel to …` | fixed phrase; polite; *a Australia*, *a Sídney* |
-| {stack}`Quiero enviar esta carta a … \| I want to send this letter to …` | direct but fine; *Quiero mandar …* is the same, common in speech |
-| {stack}`Un sello para …, por favor. \| A stamp for …, please.` | *para* + the country: *para Australia*; never *por* |
-| {stack}`¿Cuánto cuesta enviar este paquete a …? \| How much does it cost to send this parcel to …?` | the price question |
-| {stack}`¿Cuándo llega? \| When does it arrive?` | asks about the delivery time |
-| {stack}`certificado \| registered` | agrees with the noun: *una carta certificada*, *un paquete certificado* |
-| {stack}`la carta / el paquete \| the letter / the parcel` | *carta* is feminine, *paquete* is masculine |
-| {stack}`el sello / el sobre \| the stamp / the envelope` | both masculine |
+| {stack}`Quería enviar este paquete a … \| I'd like to send this parcel to …` | A fixed phrase. It is polite. Add the place: *a Australia*, *a Sídney*. |
+| {stack}`Quiero enviar esta carta a … \| I want to send this letter to …` | It is direct but fine. *Quiero mandar …* means the same and is common in speech. |
+| {stack}`Un sello para …, por favor. \| A stamp for …, please.` | Use *para* + the country: *para Australia*. Never use *por*. |
+| {stack}`¿Cuánto cuesta enviar este paquete a …? \| How much does it cost to send this parcel to …?` | Ask it to get the price. |
+| {stack}`¿Cuándo llega? \| When does it arrive?` | Ask it to find out the delivery time. |
+| {stack}`certificado \| registered` | It agrees with the noun: *una carta certificada*, *un paquete certificado*. |
+| {stack}`la carta / el paquete \| the letter / the parcel` | *Carta* is feminine and *paquete* is masculine. |
+| {stack}`el sello / el sobre \| the stamp / the envelope` | Both words are masculine. |
 
 :::{culture-note}
 *Correos* is the Spanish postal service and its signs are usually yellow. Stamps are also sold in *estancos*, the tobacconists' shops, so a letter does not always need a trip to the post office.
@@ -109,13 +109,13 @@ The clerk's questions need to be understood, not said. The clerk uses *tener que
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Qué lleva? \| What's in it?` | clerk; understand only |
-| {stack}`¿Es nacional o internacional? \| Is it national or international?` | clerk; the answer is *Es nacional* or *Es internacional* |
-| {stack}`Tiene que rellenar este papel. \| You have to fill in this form.` | clerk; *tener que* + infinitive |
-| {stack}`Son … euros. \| That's … euros.` | clerk; the price |
-| {stack}`Llega en una semana. \| It arrives in a week.` | clerk; the answer to *¿Cuándo llega?* |
-| {stack}`el destinatario / el remitente \| the addressee / the sender` | on the envelope |
-| {stack}`la dirección / el código postal \| the address / the postcode` | on the envelope |
+| {stack}`¿Qué lleva? \| What's in it?` | The clerk asks it. You only need to understand it. |
+| {stack}`¿Es nacional o internacional? \| Is it national or international?` | The clerk asks it. Answer *Es nacional* or *Es internacional*. |
+| {stack}`Tiene que rellenar este papel. \| You have to fill in this form.` | The clerk says it. It uses *tener que* + infinitive. |
+| {stack}`Son … euros. \| That's … euros.` | The clerk says it to give the price. |
+| {stack}`Llega en una semana. \| It arrives in a week.` | The clerk says it in answer to *¿Cuándo llega?* |
+| {stack}`el destinatario / el remitente \| the addressee / the sender` | You write it on the envelope. |
+| {stack}`la dirección / el código postal \| the address / the postcode` | You write it on the envelope. |
 
 :::{ol-examples}
 :presenters: carolina
