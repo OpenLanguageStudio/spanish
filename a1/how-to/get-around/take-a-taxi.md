@@ -34,10 +34,6 @@ At a taxi rank or on the street, *¿Está libre?* asks whether the taxi is free.
 | {stack}`A la estación de Atocha. \| To Atocha station.` | Say only the name when the place is well known. |
 | {stack}`¿Cuánto cuesta ir a …? \| How much does it cost to go to …?` | Ask it before the ride or at the start. |
 
-:::{culture-note}
-Taxis in Spain run on a meter. Extra charges often apply at night, on holidays and from airports or stations. Prices change over time, so for a long trip it is best to ask the price before you set off.
-:::
-
 :::{ol-examples}
 :presenters: sarah
 Buenas noches. ¿Está libre?

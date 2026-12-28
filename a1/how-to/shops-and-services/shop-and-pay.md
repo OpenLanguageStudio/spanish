@@ -218,10 +218,6 @@ At the till, the staff ask how you pay, or you ask first. A bag costs a little i
 | {stack}`¿Me da una bolsa? \| Can I have a bag?` | A fixed phrase for asking for a bag. |
 | {stack}`¿Me da el tique? \| Can I have the receipt?` | *El tique* means "the receipt". It is a fixed phrase. |
 
-:::{culture-note}
-Supermarkets in Spain charge a few cents for a carrier bag, so many people bring their own.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/shop-and-pay-paying
 :mode: examples

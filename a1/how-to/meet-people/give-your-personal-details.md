@@ -44,7 +44,7 @@ Nací en Qingtian, en China.
 :::
 
 :::{culture-note}
-People in Spain have two surnames, usually the father's first and the mother's second. Forms ask for both: *primer apellido* and *segundo apellido*.
+People in Spain have two surnames. Forms ask for both: *primer apellido* and *segundo apellido*.
 :::
 
 :::{audio-examples}

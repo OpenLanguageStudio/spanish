@@ -122,10 +122,6 @@ The seasons in Spanish follow *en* without an article: *en verano*, *en invierno
 | {stack}`Hoy hace un día muy bonito. \| It's a very nice day today.` | Say it in small talk about the day. |
 | {stack}`¿Qué tiempo hace en …? \| What's the weather like in …?` | Ask it about another place: *¿Qué tiempo hace en Berlín?* |
 
-:::{culture-note}
-Summers in much of Spain are hot and dry, with temperatures often over thirty-five degrees in July inland and in the south. Winters are mild on the coasts and colder inland. The mountains often have snow.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/talk-about-the-weather-seasons
 :mode: examples

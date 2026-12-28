@@ -52,10 +52,6 @@ Tienes que coger la línea tres, dirección Moncloa.
 : You have to take line three, towards Moncloa.
 :::
 
-:::{culture-note}
-Many Spanish cities sell a rechargeable card that works on the metro and the buses. You buy it and top it up at the machines in the stations. Names and prices differ from city to city.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/use-the-metro-and-buses
 :mode: examples

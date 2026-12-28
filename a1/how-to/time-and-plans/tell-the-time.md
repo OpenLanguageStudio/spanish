@@ -152,10 +152,6 @@ Por la noche escucho podcasts.
 : At night I listen to podcasts.
 :::
 
-:::{culture-note}
-Meals are later in Spain than in many countries. Lunch is usually between 2 and 4 in the afternoon. Dinner starts around 9 or later.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/tell-the-time-at-what-time
 :mode: examples

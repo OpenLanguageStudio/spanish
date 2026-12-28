@@ -105,10 +105,6 @@ Gracias.
 
 The operator asks two things: *¿Qué ha pasado?* ("What has happened?") and *¿Dónde está?* ("Where are you?"). Both are for understanding only. The answers are short. *Estoy en …* gives a street or a place. *Está en el suelo* is a fixed phrase for a person who has fallen. If you feel ill, say *Estoy enfermo* or *Estoy enferma*. Other symptoms are in [Say how you feel](#a1-how-to-say-how-you-feel). *¿Dónde está …?* asks the way to a hospital, a police station or a pharmacy. [Ask for and give directions](#a1-how-to-ask-for-and-give-directions) covers the answers. You can ask a person nearby for more help: [Make and answer requests](#a1-how-to-make-and-answer-requests).
 
-:::{culture-note}
-A *farmacia de guardia* stays open at night and on holidays. A list of the pharmacies on duty usually hangs on the door of every pharmacy. The list changes from day to day and from town to town.
-:::
-
 | Phrase | Notes |
 |---|---|
 | {stack}`¿Qué ha pasado? \| What has happened?` | You only need to understand it. It is the operator's first question. |

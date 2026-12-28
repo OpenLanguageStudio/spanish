@@ -129,10 +129,6 @@ At a table, the waiter often asks *¿Juntos o por separado?* ("Together or separ
 | {stack}`Está bien así. \| That's fine as it is.` | It means the same: no change needed. |
 | {stack}`la propina \| the tip` | It is a small extra amount for the waiter. |
 
-:::{culture-note}
-Tips are small in Spain. People often round up or leave a few coins. Staff do not expect a fixed percentage, but habits can change from place to place.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/pay-the-bill-together
 :mode: examples
