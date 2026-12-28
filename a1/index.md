@@ -113,4 +113,3 @@ External resources that complement this level.
 - [Instituto Cervantes: Plan curricular, specific notions A1-A2 (ES)](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/09_nociones_especificas_inventario_a1-a2.htm), the word fields of A1 and A2 by theme
 - [Instituto Cervantes: DELE exams (ES)](https://cervantes.org/es/examenes/dele), the official Spanish exams, A1 included
 - [Council of Europe: CEFR level descriptions](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions), what A1 means in the European framework
-- [Council of Europe: CEFR self-assessment grid](https://www.coe.int/en/web/common-european-framework-reference-languages/table-2-cefr-3.3-common-reference-levels-self-assessment-grid), a grid for judging a level skill by skill

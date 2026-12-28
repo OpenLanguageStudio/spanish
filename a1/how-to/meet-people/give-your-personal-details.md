@@ -43,6 +43,10 @@ Nací en Qingtian, en China.
 : I was born in Qingtian, in China.
 :::
 
+:::{culture-note}
+People in Spain have two surnames, the first from the father and the second from the mother. Forms ask for both: *primer apellido* and *segundo apellido*.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/give-your-personal-details
 :mode: examples

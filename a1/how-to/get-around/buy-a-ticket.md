@@ -48,6 +48,10 @@ De ida y vuelta, por favor.
 : Where is the machine?
 :::
 
+:::{culture-note}
+On long-distance trains such as the AVE, your ticket gives a fixed coach and seat. There is also a security check with a bag scanner before you reach the platform.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/buy-a-ticket
 :mode: examples

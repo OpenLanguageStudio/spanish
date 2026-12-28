@@ -128,6 +128,10 @@ A nombre de Karim Benali.
 : What time do I have to leave the room?
 :::
 
+:::{culture-note}
+Hotels in Spain ask every guest for an ID card or passport at check-in and record the details, so keep it to hand.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/book-a-room-checking-in
 :mode: examples

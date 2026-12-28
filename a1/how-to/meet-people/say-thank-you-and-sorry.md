@@ -224,6 +224,10 @@ Oye, Álvaro, ¿tienes un momento?
 
 :::::
 
+:::{culture-note}
+On a crowded metro or in a busy bar, people say *perdón* or *con permiso* to get past. It is normal and expected.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/say-thank-you-and-sorry-excuse-me
 :mode: examples

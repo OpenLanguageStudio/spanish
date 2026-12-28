@@ -52,6 +52,10 @@ Tienes que coger la línea tres, dirección Moncloa.
 : You have to take line three, towards Moncloa.
 :::
 
+:::{culture-note}
+In Madrid the metro and the buses share one rechargeable card, the *tarjeta Multi*. You buy it and top it up at the machines in the stations.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/use-the-metro-and-buses
 :mode: examples
