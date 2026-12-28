@@ -1,0 +1,1828 @@
+# A1 words. Open Language lexicon (Wiktionary via kaikki.org, CC BY-SA 4.0; frequencies from wordfreq), frequency band, not a CEFR list.
+# Built by `lexctl wordlist build`; one lemma with its forms per line.
+de, des
+la, el, las, los
+que
+lo
+en
+y
+a
+no, noes, nos
+un, una, unas, unos
+se
+por
+del
+con
+uno
+para, paras
+ser, era, erais, eran, eras, eres, eri, eris, erí, erís, es, fue, fuera, fuerais, fueran, fueras, fuere, fuereis, fueren, fueres, fueron, fuese, fueseis, fuesen, fueses, fui, fuimos, fuiste, fuisteis, fuéramos, fuéremos, fuésemos, sea, seamos, sean, seas, sed, seigo, sela, selas, sele, seles, selo, selos, seme, senos, seremos, seres, será, serán, serás, seré, seréis, sería, seríais, seríamos, serían, serías, sete, seáis, seás, sida, sidas, sido, sidos, siendo, soi, sois, somos, son, sos, soy, sé, éramos
+estar, estaba, estabais, estaban, estabas, estad, estada, estadas, estado, estados, estala, estalas, estale, estales, estalo, estalos, estame, estamos, estando, estanos, estaremos, estará, estarán, estarás, estaré, estaréis, estaría, estaríais, estaríamos, estarían, estarías, estate, estemos, estoy, estuve, estuviera, estuvierais, estuvieran, estuvieras, estuviere, estuviereis, estuvieren, estuvieres, estuvieron, estuviese, estuvieseis, estuviesen, estuvieses, estuvimos, estuviste, estuvisteis, estuviéramos, estuviéremos, estuviésemos, estuvo, está, estábamos, estái, estáis, están, estás, esté, estéis, estén, estés
+su, sus
+tener, ten, tendremos, tendrá, tendrán, tendrás, tendré, tendréis, tendría, tendríais, tendríamos, tendrían, tendrías, tened, tenemos, tenga, tengamos, tengan, tengas, tengo, tengáis, tengás, tenida, tenidas, tenido, tenidos, teniendo, tené, tenéis, tenés, tenía, teníais, teníamos, tenían, tenías, tiene, tienen, tienes, tuve, tuviera, tuvierais, tuvieran, tuvieras, tuviere, tuviereis, tuvieren, tuvieres, tuvieron, tuviese, tuvieseis, tuviesen, tuvieses, tuvimos, tuviste, tuvisteis, tuviéramos, tuviéremos, tuviésemos, tuvo
+este, esta, estas, estos
+al
+como
+me
+todo, toda, todas, todes, todito, todos
+haber, ha, habe, habed, haberes, habida, habidas, habido, habidos, habiendo, habremos, habrá, habrán, habrás, habré, habréis, habría, habríais, habríamos, habrían, habrías, habéis, había, habíais, habíamos, habían, habías, han, has, hay, haya, hayamos, hayan, hayas, hayáis, hayás, he, hela, helas, hele, heles, helo, helos, heme, hemos, henos, hete, hube, hubiera, hubierais, hubieran, hubieras, hubiere, hubiereis, hubieren, hubieres, hubieron, hubiese, hubieseis, hubiesen, hubieses, hubimos, hubiste, hubisteis, hubiéramos, hubiéremos, hubiésemos, hubo, hábela, hábelas, hábele, hábeles, hábelo, hábelos, hábeme, hábenos, hábete
+más
+hacer, hace, haced, hacemos, hacen, haceres, haces, haciendo, hacé, hacéis, hacés, hacía, hacíais, hacíamos, hacían, hacías, haga, hagamos, hagan, hagas, hago, hagáis, hagás, haremos, hará, harán, harás, haré, haréis, haría, haríais, haríamos, harían, harías, haz, hecha, hechas, hecho, hechos, hice, hiciera, hicierais, hicieran, hicieras, hiciere, hiciereis, hicieren, hicieres, hicieron, hiciese, hicieseis, hiciesen, hicieses, hicimos, hiciste, hicisteis, hiciéramos, hiciéremos, hiciésemos, hizo
+si
+pero, peros
+ir, andá, iba, ibais, iban, ibas, id, ida, idas, ido, iremos, irá, irán, irás, iré, iréis, iría, iríais, iríamos, irían, irías, ite, va, vais, vamos, van, vas, vaya, vayamos, vayan, vayas, vayáis, vayás, ve, voy, yendo, íbamos
+poder, podamos, poded, podemos, poderes, podida, podidas, podido, podidos, podremos, podrá, podrán, podrás, podré, podréis, podría, podríais, podríamos, podrían, podrías, podáis, podás, podé, podéis, podés, podía, podíais, podíamos, podían, podías, pude, pudiendo, pudiera, pudierais, pudieran, pudieras, pudiere, pudiereis, pudieren, pudieres, pudieron, pudiese, pudieseis, pudiesen, pudieses, pudimos, pudiste, pudisteis, pudiéramos, pudiéremos, pudiésemos, pudo, pueda, puedan, puedas, puede, pueden, puedes, puedo
+te, tes
+o
+mi, mis, míes
+decir, decid, decimos, decires, decí, decía, decíais, decíamos, decían, decías, decís, di, dice, dicen, dices, dicha, dichas, dicho, dichos, diciendo, diga, digamos, digan, digas, digo, digáis, digás, dije, dijera, dijerais, dijeran, dijeras, dijere, dijereis, dijeren, dijeres, dijeron, dijese, dijeseis, dijesen, dijeses, dijimos, dijiste, dijisteis, dijo, dijéramos, dijéremos, dijésemos, diremos, dirá, dirán, dirás, diré, diréis, diría, diríais, diríamos, dirían, dirías
+otro, otra, otras, otros
+esto, aquello, aquél, aquélla, aquéllas, aquéllos, eso, ésa, ésas, ése, ésos, ésta, éstas, éste, éstos
+le
+ver, vea, veamos, vean, veas, ved, veis, vela, velas, vele, veles, velo, velos, veme, vemos, ven, venos, veo, veremos, verá, verán, verás, veré, veréis, vería, veríais, veríamos, verían, verías, ves, vete, veáis, veás, veía, veíais, veíamos, veían, veías, vi, viendo, viera, vierais, vieran, vieras, viere, viereis, vieren, vieres, vieron, viese, vieseis, viesen, vieses, vimos, vio, vista, vistas, viste, visteis, visto, vistos, viéramos, viéremos, viésemos, vétela, vételas, vétele, vételes, vételo, vételos
+ese, esa, esas, eses, esos
+ya
+año, añico, añito, años
+querer, queramos, quered, queremos, quereres, querida, queridas, querido, queridos, queriendo, querremos, querrá, querrán, querrás, querré, querréis, querría, querríais, querríamos, querrían, querrías, queráis, querás, queré, queréis, querés, quería, queríais, queríamos, querían, querías, quiera, quieran, quieras, quiere, quieren, quieres, quiero, quise, quisiera, quisierais, quisieran, quisieras, quisiere, quisiereis, quisieren, quisieres, quisieron, quisiese, quisieseis, quisiesen, quisieses, quisimos, quisiste, quisisteis, quisiéramos, quisiéremos, quisiésemos, quiso
+mucho, mucha, muchas, muchos, muchísimo
+yo, yoes, yos
+cuando
+sin
+sobre, sobrecito, sobres
+también
+dar, da, daba, dabais, daban, dabas, dad, dada, dadas, dado, dados, dais, dala, dalas, dale, dales, dalo, dalos, dame, damos, dan, dando, danos, daremos, dará, darán, darás, daré, daréis, daría, daríais, daríamos, darían, darías, das, date, deis, demos, den, diera, dierais, dieran, dieras, diere, diereis, dieren, dieres, dieron, diese, dieseis, diesen, dieses, dimos, dio, diste, disteis, diéramos, diéremos, diésemos, doy, dábamos, dámela, dámelas, dámelo, dámelos, dánosle, dánoslo, dásela, dáselo, dé
+día, diíta, días
+nuestro, nuestra, nuestras, nuestros
+deber, deba, debamos, deban, debas, debe, debed, debemos, deben, deberemos, deberes, deberá, deberán, deberás, deberé, deberéis, debería, deberíais, deberíamos, deberían, deberías, debes, debida, debidas, debido, debidos, debiendo, debiera, debierais, debieran, debieras, debiere, debiereis, debieren, debieres, debieron, debiese, debieseis, debiesen, debieses, debimos, debiste, debisteis, debiéramos, debiéremos, debiésemos, debió, debo, debáis, debás, debé, debéis, debés, debí, debía, debíais, debíamos, debían, debías
+porque
+mismo, misma, mismas, mismitico, mismito, mismos, mismísima, mismísimas, mismísimo, mismísimos
+qué
+bien, bienes, biensísimo, mejor
+dos, doses
+así
+entre
+pasar, pasa, pasaba, pasabais, pasaban, pasabas, pasad, pasada, pasadas, pasado, pasados, pasamos, pasan, pasando, pasara, pasarais, pasaran, pasaras, pasare, pasareis, pasaremos, pasaren, pasares, pasaron, pasará, pasarán, pasarás, pasaré, pasaréis, pasaría, pasaríais, pasaríamos, pasarían, pasarías, pasas, pasase, pasaseis, pasasen, pasases, pasaste, pasasteis, pase, pasemos, pasen, pases, paso, pasá, pasábamos, pasáis, pasáramos, pasáremos, pasás, pasásemos, pasé, paséis, pasés, pasó
+desde
+hasta
+sonecito, sones
+solo, sola, solas, solito, solos, solísimo
+ahora
+saber, sabe, sabed, sabemos, saben, saberes, sabes, sabida, sabidas, sabido, sabidos, sabiendo, sabremos, sabrá, sabrán, sabrás, sabré, sabréis, sabría, sabríais, sabríamos, sabrían, sabrías, sabé, sabéis, sabés, sabía, sabíais, sabíamos, sabían, sabías, sepa, sepamos, sepan, sepas, sepáis, sepás, supe, supiera, supierais, supieran, supieras, supiere, supiereis, supieren, supieres, supieron, supiese, supieseis, supiesen, supieses, supimos, supiste, supisteis, supiéramos, supiéremos, supiésemos, supo
+vez, veces
+alguno, alguna, algunas, algunos
+parte, partecilla, partecita, partes
+bueno, buena, buenas, buenecito, buenos, buenísima, buenísimas, buenísimo, buenísimos
+nuevo, novísima, novísimas, novísimo, novísimos, nueva, nuevas, nuevecito, nuevingo, nuevito, nuevos, nuevísima, nuevísimas, nuevísimo, nuevísimos
+dejar, deja, dejaba, dejabais, dejaban, dejabas, dejad, dejada, dejadas, dejado, dejados, dejamos, dejan, dejando, dejara, dejarais, dejaran, dejaras, dejare, dejareis, dejaremos, dejaren, dejares, dejaron, dejará, dejarán, dejarás, dejaré, dejaréis, dejaría, dejaríais, dejaríamos, dejarían, dejarías, dejas, dejase, dejaseis, dejasen, dejases, dejaste, dejasteis, deje, dejemos, dejen, dejes, dejo, dejá, dejábamos, dejáis, dejáramos, dejáremos, dejás, dejásemos, dejé, dejéis, dejés, dejó
+mejorcito, mejores
+persona, personas, personilla, personita
+nada
+ni, níes
+cosa, cosas, cosilla
+tiempo, tiempecito, tiempito, tiempos
+donde
+creer, crea, creamos, crean, creas, cree, creed, creemos, creen, creeremos, creerá, creerán, creerás, creeré, creeréis, creería, creeríais, creeríamos, creerían, creerías, crees, creo, creyendo, creyera, creyerais, creyeran, creyeras, creyere, creyereis, creyeren, creyeres, creyeron, creyese, creyeseis, creyesen, creyeses, creyéramos, creyéremos, creyésemos, creyó, creáis, creás, creé, creéis, creés, creí, creía, creíais, creíamos, creían, creías, creída, creídas, creído, creídos, creímos, creíste, creísteis
+algo, alguillo, alguito
+poner, pon, pondremos, pondrá, pondrán, pondrás, pondré, pondréis, pondría, pondríais, pondríamos, pondrían, pondrías, pone, poned, ponemos, ponen, pones, ponga, pongamos, pongan, pongas, pongo, pongáis, pongás, poniendo, poné, ponéis, ponés, ponía, poníais, poníamos, ponían, ponías, puesta, puestas, puesto, puestos, puse, pusiera, pusierais, pusieran, pusieras, pusiere, pusiereis, pusieren, pusieres, pusieron, pusiese, pusieseis, pusiesen, pusieses, pusimos, pusiste, pusisteis, pusiéramos, pusiéremos, pusiésemos, puso
+llegar, llega, llegaba, llegabais, llegaban, llegabas, llegad, llegada, llegadas, llegado, llegados, llegamos, llegan, llegando, llegara, llegarais, llegaran, llegaras, llegare, llegareis, llegaremos, llegaren, llegares, llegaron, llegará, llegarán, llegarás, llegaré, llegaréis, llegaría, llegaríais, llegaríamos, llegarían, llegarías, llegas, llegase, llegaseis, llegasen, llegases, llegaste, llegasteis, llego, llegue, lleguemos, lleguen, llegues, llegué, lleguéis, llegués, llegá, llegábamos, llegáis, llegáramos, llegáremos, llegás, llegásemos, llegó
+vida, vidas, vidilla, vidita
+seguir, seguid, seguida, seguidas, seguido, seguidos, seguimos, seguiremos, seguirá, seguirán, seguirás, seguiré, seguiréis, seguiría, seguiríais, seguiríamos, seguirían, seguirías, seguiste, seguisteis, seguí, seguía, seguíais, seguíamos, seguían, seguías, seguís, siga, sigamos, sigan, sigas, sigo, sigue, siguen, sigues, siguiendo, siguiera, siguierais, siguieran, siguieras, siguiere, siguiereis, siguieren, siguieres, siguieron, siguiese, siguieseis, siguiesen, siguieses, siguiéramos, siguiéremos, siguiésemos, siguió, sigáis, sigás
+poco, poca, pocas, pocos, poquillo, poquito, poquísima, poquísimas, poquísimo, poquísimos
+él, ella, ellas, ello, ellos
+tan
+hablar, habla, hablaba, hablabais, hablaban, hablabas, hablad, hablada, habladas, hablado, hablados, hablamos, hablan, hablando, hablara, hablarais, hablaran, hablaras, hablare, hablareis, hablaremos, hablaren, hablares, hablaron, hablará, hablarán, hablarás, hablaré, hablaréis, hablaría, hablaríais, hablaríamos, hablarían, hablarías, hablas, hablase, hablaseis, hablasen, hablases, hablaste, hablasteis, hable, hablemos, hablen, hables, hablo, hablá, hablábamos, habláis, habláramos, habláremos, hablás, hablásemos, hablé, habléis, hablés, habló
+tanto, tanta, tantas, tantico, tantito, tantos, tantísima, tantísimas, tantísimo, tantísimos
+e
+siempre
+llevar, lleva, llevaba, llevabais, llevaban, llevabas, llevad, llevada, llevadas, llevado, llevados, llevamos, llevan, llevando, llevara, llevarais, llevaran, llevaras, llevare, llevareis, llevaremos, llevaren, llevares, llevaron, llevará, llevarán, llevarás, llevaré, llevaréis, llevaría, llevaríais, llevaríamos, llevarían, llevarías, llevas, llevase, llevaseis, llevasen, llevases, llevaste, llevasteis, lleve, llevemos, lleven, lleves, llevo, llevá, llevábamos, lleváis, lleváramos, lleváremos, llevás, llevásemos, llevé, llevéis, llevés, llevó
+país, paisito, países
+encontrar, encontraba, encontrabais, encontraban, encontrabas, encontrad, encontrada, encontradas, encontrado, encontrados, encontramos, encontrando, encontrara, encontrarais, encontraran, encontraras, encontrare, encontrareis, encontraremos, encontraren, encontrares, encontraron, encontrará, encontrarán, encontrarás, encontraré, encontraréis, encontraría, encontraríais, encontraríamos, encontrarían, encontrarías, encontrase, encontraseis, encontrasen, encontrases, encontraste, encontrasteis, encontremos, encontrá, encontrábamos, encontráis, encontráramos, encontráremos, encontrás, encontrásemos, encontré, encontréis, encontrés, encontró, encuentra, encuentran, encuentras, encuentre, encuentren, encuentres, encuentro
+parecer, parece, pareced, parecemos, parecen, pareceremos, pareceres, parecerá, parecerán, parecerás, pareceré, pareceréis, parecería, pareceríais, pareceríamos, parecerían, parecerías, pareces, parecida, parecidas, parecido, parecidos, pareciendo, pareciera, parecierais, parecieran, parecieras, pareciere, pareciereis, parecieren, parecieres, parecieron, pareciese, parecieseis, pareciesen, parecieses, parecimos, pareciste, parecisteis, pareciéramos, pareciéremos, pareciésemos, pareció, parecé, parecéis, parecés, parecí, parecía, parecíais, parecíamos, parecían, parecías, parezca, parezcamos, parezcan, parezcas, parezco, parezcáis, parezcás
+gente, gentes
+cada
+después
+mundo, mundos
+vvaa
+les
+lugar, lugarcillo, lugarcito, lugares
+mas
+salir, sal, saldremos, saldrá, saldrán, saldrás, saldré, saldréis, saldría, saldríais, saldríamos, saldrían, saldrías, sale, salen, sales, salga, salgamos, salgan, salgas, salgo, salgáis, salgás, salid, salida, salidas, salido, salidos, saliendo, saliera, salierais, salieran, salieras, saliere, saliereis, salieren, salieres, salieron, saliese, salieseis, saliesen, salieses, salimos, saliste, salisteis, saliéramos, saliéremos, saliésemos, salió, salí, salía, salíais, salíamos, salían, salías, salís
+tomar, toma, tomaba, tomabais, tomaban, tomabas, tomad, tomada, tomadas, tomado, tomados, tomamos, toman, tomando, tomara, tomarais, tomaran, tomaras, tomare, tomareis, tomaremos, tomaren, tomares, tomaron, tomará, tomarán, tomarás, tomaré, tomaréis, tomaría, tomaríais, tomaríamos, tomarían, tomarías, tomas, tomase, tomaseis, tomasen, tomases, tomaste, tomasteis, tome, tomemos, tomen, tomes, tomo, tomá, tomábamos, tomáis, tomáramos, tomáremos, tomás, tomásemos, tomé, toméis, tomés, tomó
+pensar, pensaba, pensabais, pensaban, pensabas, pensad, pensada, pensadas, pensado, pensados, pensamos, pensando, pensara, pensarais, pensaran, pensaras, pensare, pensareis, pensaremos, pensaren, pensares, pensaron, pensará, pensarán, pensarás, pensaré, pensaréis, pensaría, pensaríais, pensaríamos, pensarían, pensarías, pensase, pensaseis, pensasen, pensases, pensaste, pensasteis, pensemos, pensá, pensábamos, pensáis, pensáramos, pensáremos, pensás, pensásemos, pensé, penséis, pensés, pensó, piensa, piensan, piensas, piense, piensen, pienses, pienso
+gracias
+quien, quienes
+trabajo, trabajillo, trabajito, trabajos
+menos
+nunca
+caso, casos
+mujer, mujercilla, mujeres, mujerón
+quedar, queda, quedaba, quedabais, quedaban, quedabas, quedad, quedada, quedadas, quedado, quedados, quedamos, quedan, quedando, quedara, quedarais, quedaran, quedaras, quedare, quedareis, quedaremos, quedaren, quedares, quedaron, quedará, quedarán, quedarás, quedaré, quedaréis, quedaría, quedaríais, quedaríamos, quedarían, quedarías, quedas, quedase, quedaseis, quedasen, quedases, quedaste, quedasteis, quede, quedemos, queden, quedes, quedo, quedá, quedábamos, quedáis, quedáramos, quedáremos, quedás, quedásemos, quedé, quedéis, quedés, quedó
+medio, media, medias, medios
+cuenta, cuentas
+volver, volvamos, volved, volvemos, volveremos, volverá, volverán, volverás, volveré, volveréis, volvería, volveríais, volveríamos, volverían, volverías, volviendo, volviera, volvierais, volvieran, volvieras, volviere, volviereis, volvieren, volvieres, volvieron, volviese, volvieseis, volviesen, volvieses, volvimos, volviste, volvisteis, volviéramos, volviéremos, volviésemos, volvió, volváis, volvás, volvé, volvéis, volvés, volví, volvía, volvíais, volvíamos, volvían, volvías, vuelta, vueltas, vuelto, vueltos, vuelva, vuelvan, vuelvas, vuelve, vuelven, vuelves, vuelvo
+forma, formas
+antes
+venir, vendremos, vendrá, vendrán, vendrás, vendré, vendréis, vendría, vendríais, vendríamos, vendrían, vendrías, venga, vengamos, vengan, vengas, vengo, vengáis, vengás, venid, venida, venidas, venido, venidos, venimos, vení, venía, veníais, veníamos, venían, venías, venís, viene, vienen, vienes, vine, viniendo, viniera, vinierais, vinieran, vinieras, viniere, viniereis, vinieren, vinieres, vinieron, viniese, vinieseis, viniesen, vinieses, vinimos, viniste, vinisteis, viniéramos, viniéremos, viniésemos, vino
+casa, casas, caserón, casona, casón
+conocer, conoce, conoced, conocemos, conocen, conoceremos, conocerá, conocerán, conocerás, conoceré, conoceréis, conocería, conoceríais, conoceríamos, conocerían, conocerías, conoces, conocida, conocidas, conocido, conocidos, conociendo, conociera, conocierais, conocieran, conocieras, conociere, conociereis, conocieren, conocieres, conocieron, conociese, conocieseis, conociesen, conocieses, conocimos, conociste, conocisteis, conociéramos, conociéremos, conociésemos, conoció, conocé, conocéis, conocés, conocí, conocía, conocíais, conocíamos, conocían, conocías, conozca, conozcamos, conozcan, conozcas, conozco, conozcáis, conozcás
+hombre, hombrecito, hombres
+gobierno, gobiernito, gobiernos
+esperar, espera, esperaba, esperabais, esperaban, esperabas, esperad, esperada, esperadas, esperado, esperados, esperamos, esperan, esperando, esperara, esperarais, esperaran, esperaras, esperare, esperareis, esperaremos, esperaren, esperares, esperaron, esperará, esperarán, esperarás, esperaré, esperaréis, esperaría, esperaríais, esperaríamos, esperarían, esperarías, esperas, esperase, esperaseis, esperasen, esperases, esperaste, esperasteis, espere, esperemos, esperen, esperes, espero, esperá, esperábamos, esperáis, esperáramos, esperáremos, esperás, esperásemos, esperé, esperéis, esperés, esperó
+vivir, viva, vivamos, vivan, vivas, vive, viven, vives, vivid, vivida, vividas, vivido, vividos, viviendo, viviera, vivierais, vivieran, vivieras, viviere, viviereis, vivieren, vivieres, vivieron, viviese, vivieseis, viviesen, vivieses, vivimos, viviremos, vivires, vivirá, vivirán, vivirás, viviré, viviréis, viviría, viviríais, viviríamos, vivirían, vivirías, viviste, vivisteis, viviéramos, viviéremos, viviésemos, vivió, vivo, viváis, vivás, viví, vivía, vivíais, vivíamos, vivían, vivías, vivís
+durante
+mal, males, malo, peor, peorcito, peores
+cómo, cómos
+contra, contras
+aunque
+gustar, gusta, gustaba, gustabais, gustaban, gustabas, gustad, gustada, gustadas, gustado, gustados, gustamos, gustan, gustando, gustara, gustarais, gustaran, gustaras, gustare, gustareis, gustaremos, gustaren, gustares, gustaron, gustará, gustarán, gustarás, gustaré, gustaréis, gustaría, gustaríais, gustaríamos, gustarían, gustarías, gustas, gustase, gustaseis, gustasen, gustases, gustaste, gustasteis, guste, gustemos, gusten, gustes, gusto, gustá, gustábamos, gustáis, gustáramos, gustáremos, gustás, gustásemos, gusté, gustéis, gustés, gustó
+ciudad, ciudades
+momento, momentazo, momentico, momentito, momentos
+hes
+cual, cuales
+problema, problemas, problemilla, problemita, problemón
+amigo, amiga, amigas, amigos, amiguísimo
+sentir, sentid, sentida, sentidas, sentido, sentidos, sentimos, sentiremos, sentires, sentirá, sentirán, sentirás, sentiré, sentiréis, sentiría, sentiríais, sentiríamos, sentirían, sentirías, sentiste, sentisteis, sentí, sentía, sentíais, sentíamos, sentían, sentías, sentís, sienta, sientan, sientas, siente, sienten, sientes, siento, sintamos, sintiendo, sintiera, sintierais, sintieran, sintieras, sintiere, sintiereis, sintieren, sintieres, sintieron, sintiese, sintieseis, sintiesen, sintieses, sintiéramos, sintiéremos, sintiésemos, sintió, sintáis, sintás
+primero, primera, primeras, primerito, primeros, primerísimo
+nacional, nacionales
+hora, horas, horita
+último, ultimito, ultimísima, ultimísimas, ultimísimo, ultimísimos, última, últimas, últimos
+usar, usa, usaba, usabais, usaban, usabas, usad, usada, usadas, usado, usados, usamos, usan, usando, usara, usarais, usaran, usaras, usare, usareis, usaremos, usaren, usares, usaron, usará, usarán, usarás, usaré, usaréis, usaría, usaríais, usaríamos, usarían, usarías, usas, usase, usaseis, usasen, usases, usaste, usasteis, use, usemos, usen, uses, uso, usá, usábamos, usáis, usáramos, usáremos, usás, usásemos, usé, uséis, usés, usó
+necesitar, necesita, necesitaba, necesitabais, necesitaban, necesitabas, necesitad, necesitada, necesitadas, necesitado, necesitados, necesitamos, necesitan, necesitando, necesitara, necesitarais, necesitaran, necesitaras, necesitare, necesitareis, necesitaremos, necesitaren, necesitares, necesitaron, necesitará, necesitarán, necesitarás, necesitaré, necesitaréis, necesitaría, necesitaríais, necesitaríamos, necesitarían, necesitarías, necesitas, necesitase, necesitaseis, necesitasen, necesitases, necesitaste, necesitasteis, necesite, necesitemos, necesiten, necesites, necesito, necesitá, necesitábamos, necesitáis, necesitáramos, necesitáremos, necesitás, necesitásemos, necesité, necesitéis, necesités, necesitó
+sí, síes, sís
+aquí
+derecho, derecha, derechas, derechito, derechos
+tú, contigo, postposed, pronoun, ti
+hoy
+tipo, tipa, tipas, tipos
+alguien
+grupo, grupazo, grupillo, grupito, grupos
+grande, grandecito, grandes, grandullón, grandísima, grandísimas, grandísimo, grandísimos, mayor
+partido, partida, partidas, partidillo, partidos
+historia, historias
+llamar, llama, llamaba, llamabais, llamaban, llamabas, llamad, llamada, llamadas, llamado, llamados, llamamos, llaman, llamando, llamara, llamarais, llamaran, llamaras, llamare, llamareis, llamaremos, llamaren, llamares, llamaron, llamará, llamarán, llamarás, llamaré, llamaréis, llamaría, llamaríais, llamaríamos, llamarían, llamarías, llamas, llamase, llamaseis, llamasen, llamases, llamaste, llamasteis, llame, llamemos, llamen, llames, llamo, llamá, llamábamos, llamáis, llamáramos, llamáremos, llamás, llamásemos, llamé, llaméis, llamés, llamó
+tres, treses
+bajo, baja, bajas, bajito, bajos, bajísimo
+mayorcito, mayores
+hijo, hija, hijas, hijos
+tal, tales
+público, pública, públicas, públicos
+trabajar, trabaja, trabajaba, trabajabais, trabajaban, trabajabas, trabajad, trabajada, trabajadas, trabajado, trabajados, trabajamos, trabajan, trabajando, trabajara, trabajarais, trabajaran, trabajaras, trabajare, trabajareis, trabajaremos, trabajaren, trabajares, trabajaron, trabajará, trabajarán, trabajarás, trabajaré, trabajaréis, trabajaría, trabajaríais, trabajaríamos, trabajarían, trabajarías, trabajas, trabajase, trabajaseis, trabajasen, trabajases, trabajaste, trabajasteis, trabaje, trabajemos, trabajen, trabajes, trabajá, trabajábamos, trabajáis, trabajáramos, trabajáremos, trabajás, trabajásemos, trabajé, trabajéis, trabajés, trabajó
+ley, leyes
+general, generala, generalas, generales, generalote
+luego, lueguito
+verdad, verdades
+social, sociales
+pues
+nombre, nombrecito, nombres
+perder, perdamos, perded, perdemos, perderemos, perderá, perderán, perderás, perderé, perderéis, perdería, perderíais, perderíamos, perderían, perderías, perdida, perdidas, perdido, perdidos, perdiendo, perdiera, perdierais, perdieran, perdieras, perdiere, perdiereis, perdieren, perdieres, perdieron, perdiese, perdieseis, perdiesen, perdieses, perdimos, perdiste, perdisteis, perdiéramos, perdiéremos, perdiésemos, perdió, perdáis, perdás, perdé, perdéis, perdés, perdí, perdía, perdíais, perdíamos, perdían, perdías, pierda, pierdan, pierdas, pierde, pierden, pierdes, pierdo
+nadie, nadies
+mientras
+punto, puntito, puntos
+mes, meses
+pedir, pedid, pedida, pedidas, pedido, pedidos, pedimos, pediremos, pedirá, pedirán, pedirás, pediré, pediréis, pediría, pediríais, pediríamos, pedirían, pedirías, pediste, pedisteis, pedí, pedía, pedíais, pedíamos, pedían, pedías, pedís, pida, pidamos, pidan, pidas, pide, piden, pides, pidiendo, pidiera, pidierais, pidieran, pidieras, pidiere, pidiereis, pidieren, pidieres, pidieron, pidiese, pidieseis, pidiesen, pidieses, pidiéramos, pidiéremos, pidiésemos, pidió, pido, pidáis, pidás
+ninguno, ninguna, ningunas, ningunos, ningún
+tratar, trata, trataba, tratabais, trataban, tratabas, tratad, tratada, tratadas, tratado, tratados, tratamos, tratan, tratando, tratara, tratarais, trataran, trataras, tratare, tratareis, trataremos, trataren, tratares, trataron, tratará, tratarán, tratarás, trataré, trataréis, trataría, trataríais, trataríamos, tratarían, tratarías, tratas, tratase, trataseis, tratasen, tratases, trataste, tratasteis, trate, tratemos, traten, trates, trato, tratá, tratábamos, tratáis, tratáramos, tratáremos, tratás, tratásemos, traté, tratéis, tratés, trató
+propio, propia, propias, propios
+buscar, busca, buscaba, buscabais, buscaban, buscabas, buscad, buscada, buscadas, buscado, buscados, buscadísimo, buscamos, buscan, buscando, buscara, buscarais, buscaran, buscaras, buscare, buscareis, buscaremos, buscaren, buscares, buscaron, buscará, buscarán, buscarás, buscaré, buscaréis, buscaría, buscaríais, buscaríamos, buscarían, buscarías, buscas, buscase, buscaseis, buscasen, buscases, buscaste, buscasteis, busco, buscá, buscábamos, buscáis, buscáramos, buscáremos, buscás, buscásemos, buscó, busque, busquemos, busquen, busques, busqué, busquéis, busqués
+entonces
+manera, maneras
+sistema, sistemas
+entender, entendamos, entended, entendemos, entenderemos, entenderes, entenderá, entenderán, entenderás, entenderé, entenderéis, entendería, entenderíais, entenderíamos, entenderían, entenderías, entendida, entendidas, entendido, entendidos, entendiendo, entendiera, entendierais, entendieran, entendieras, entendiere, entendiereis, entendieren, entendieres, entendieron, entendiese, entendieseis, entendiesen, entendieses, entendimos, entendiste, entendisteis, entendiéramos, entendiéremos, entendiésemos, entendió, entendáis, entendás, entendé, entendéis, entendés, entendí, entendía, entendíais, entendíamos, entendían, entendías, entienda, entiendan, entiendas, entiende, entienden, entiendes, entiendo
+noche, nochecita, noches
+empezar, empecemos, empecé, empecéis, empecés, empezaba, empezabais, empezaban, empezabas, empezad, empezada, empezadas, empezado, empezados, empezamos, empezando, empezara, empezarais, empezaran, empezaras, empezare, empezareis, empezaremos, empezaren, empezares, empezaron, empezará, empezarán, empezarás, empezaré, empezaréis, empezaría, empezaríais, empezaríamos, empezarían, empezarías, empezase, empezaseis, empezasen, empezases, empezaste, empezasteis, empezá, empezábamos, empezáis, empezáramos, empezáremos, empezás, empezásemos, empezó, empiece, empiecen, empieces, empieza, empiezan, empiezas, empiezo
+dios, diosa, diosas, dioses
+ganar, gana, ganaba, ganabais, ganaban, ganabas, ganad, ganada, ganadas, ganado, ganados, ganamos, ganan, ganando, ganara, ganarais, ganaran, ganaras, ganare, ganareis, ganaremos, ganaren, ganares, ganaron, ganará, ganarán, ganarás, ganaré, ganaréis, ganaría, ganaríais, ganaríamos, ganarían, ganarías, ganas, ganase, ganaseis, ganasen, ganases, ganaste, ganasteis, gane, ganemos, ganen, ganes, gano, ganá, ganábamos, ganáis, ganáramos, ganáremos, ganás, ganásemos, gané, ganéis, ganés, ganó
+varios, varias
+acuerdo, acuerdos
+además
+fin, fines
+importante, importantes, importantísimo
+semana, semanas, semanita
+según
+familia, familias
+crear, creaba, creabais, creaban, creabas, cread, creada, creadas, creado, creados, creando, creara, crearais, crearan, crearas, creare, creareis, crearemos, crearen, creares, crearon, creará, crearán, crearás, crearé, crearéis, crearía, crearíais, crearíamos, crearían, crearías, crease, creaseis, creasen, creases, creaste, creasteis, creá, creábamos, creáramos, creáremos, creásemos, creó
+mano, mana, manas, manaza, manecita, manito, manos
+único, única, únicas, únicos
+pueblo, pueblecillo, pueblecito, pueblito, pueblos
+servicio, servicios
+presidente, presidenta, presidentas, presidentes, presidentito
+leer, lea, leamos, lean, leas, lee, leed, leemos, leen, leeremos, leerá, leerán, leerás, leeré, leeréis, leería, leeríais, leeríamos, leerían, leerías, lees, leo, leyendo, leyera, leyerais, leyeran, leyeras, leyere, leyereis, leyeren, leyeres, leyeron, leyese, leyeseis, leyesen, leyeses, leyéramos, leyéremos, leyésemos, leyó, leáis, leás, leé, leéis, leés, leí, leía, leíais, leíamos, leían, leías, leída, leídas, leído, leídos, leímos, leíste, leísteis
+foto, fotico, fotito, fotos, fotón
+sino, sinos
+hacia
+político, política, políticas, políticos
+equipo, equipito, equipos
+lado, ladito, lados
+recibir, reciba, recibamos, reciban, recibas, recibe, reciben, recibes, recibid, recibida, recibidas, recibido, recibidos, recibiendo, recibiera, recibierais, recibieran, recibieras, recibiere, recibiereis, recibieren, recibieres, recibieron, recibiese, recibieseis, recibiesen, recibieses, recibimos, recibiremos, recibirá, recibirán, recibirás, recibiré, recibiréis, recibiría, recibiríais, recibiríamos, recibirían, recibirías, recibiste, recibisteis, recibiéramos, recibiéremos, recibiésemos, recibió, recibo, recibáis, recibás, recibí, recibía, recibíais, recibíamos, recibían, recibías, recibís
+idea, ideas
+existir, exista, existamos, existan, existas, existe, existen, existes, existid, existida, existidas, existido, existidos, existiendo, existiera, existierais, existieran, existieras, existiere, existiereis, existieren, existieres, existieron, existiese, existieseis, existiesen, existieses, existimos, existiremos, existirá, existirán, existirás, existiré, existiréis, existiría, existiríais, existiríamos, existirían, existirías, exististe, exististeis, existiéramos, existiéremos, existiésemos, existió, existo, existáis, existás, existí, existía, existíais, existíamos, existían, existías, existís
+cambiar, cambia, cambiaba, cambiabais, cambiaban, cambiabas, cambiad, cambiada, cambiadas, cambiado, cambiados, cambiamos, cambian, cambiando, cambiara, cambiarais, cambiaran, cambiaras, cambiare, cambiareis, cambiaremos, cambiaren, cambiares, cambiaron, cambiará, cambiarán, cambiarás, cambiaré, cambiaréis, cambiaría, cambiaríais, cambiaríamos, cambiarían, cambiarías, cambias, cambiase, cambiaseis, cambiasen, cambiases, cambiaste, cambiasteis, cambie, cambiemos, cambien, cambies, cambio, cambiá, cambiábamos, cambiáis, cambiáramos, cambiáremos, cambiás, cambiásemos, cambié, cambiéis, cambiés, cambió
+claro, clara, claras, clarito, claros, clarísima, clarísimas, clarísimo, clarísimos
+entrar, entra, entraba, entrabais, entraban, entrabas, entrad, entrada, entradas, entrado, entrados, entramos, entran, entrando, entrara, entrarais, entraran, entraras, entrare, entrareis, entraremos, entraren, entrares, entraron, entrará, entrarán, entrarás, entraré, entraréis, entraría, entraríais, entraríamos, entrarían, entrarías, entras, entrase, entraseis, entrasen, entrases, entraste, entrasteis, entremos, entren, entres, entro, entrá, entrábamos, entráis, entráramos, entráremos, entrás, entrásemos, entré, entréis, entrés, entró
+terminar, termina, terminaba, terminabais, terminaban, terminabas, terminad, terminada, terminadas, terminado, terminados, terminamos, terminan, terminando, terminara, terminarais, terminaran, terminaras, terminare, terminareis, terminaremos, terminaren, terminares, terminaron, terminará, terminarán, terminarás, terminaré, terminaréis, terminaría, terminaríais, terminaríamos, terminarían, terminarías, terminas, terminase, terminaseis, terminasen, terminases, terminaste, terminasteis, termine, terminemos, terminen, termines, termino, terminá, terminábamos, termináis, termináramos, termináremos, terminás, terminásemos, terminé, terminéis, terminés, terminó
+palabra, palabras, palabrilla, palabrita
+realizar, realice, realicemos, realicen, realices, realicé, realicéis, realicés, realiza, realizaba, realizabais, realizaban, realizabas, realizad, realizada, realizadas, realizado, realizados, realizamos, realizan, realizando, realizara, realizarais, realizaran, realizaras, realizare, realizareis, realizaremos, realizaren, realizares, realizaron, realizará, realizarán, realizarás, realizaré, realizaréis, realizaría, realizaríais, realizaríamos, realizarían, realizarías, realizas, realizase, realizaseis, realizasen, realizases, realizaste, realizasteis, realizo, realizá, realizábamos, realizáis, realizáramos, realizáremos, realizás, realizásemos, realizó
+español, española, españolas, españoles, españolito, españolísimo
+escribir, escriba, escribamos, escriban, escribas, escribe, escriben, escribes, escribid, escribiendo, escribiera, escribierais, escribieran, escribieras, escribiere, escribiereis, escribieren, escribieres, escribieron, escribiese, escribieseis, escribiesen, escribieses, escribimos, escribiremos, escribirá, escribirán, escribirás, escribiré, escribiréis, escribiría, escribiríais, escribiríamos, escribirían, escribirías, escribiste, escribisteis, escribiéramos, escribiéremos, escribiésemos, escribió, escribo, escribáis, escribás, escribí, escribía, escribíais, escribíamos, escribían, escribías, escribís, escripta, escriptas, escripto, escriptos, escrita, escritas, escrito, escritos
+final, finales, finalísima, finalísimas, finalísimo, finalísimos
+cierto, certísimo, cierta, ciertas, ciertos, ciertísimo
+tema, temas, temazo, temita
+junto, junta, juntas, juntillo, juntito, juntos
+alto, alta, altas, alte, altos, altísima, altísimas, altísimo, altísimos
+presentar, presenta, presentaba, presentabais, presentaban, presentabas, presentad, presentada, presentadas, presentado, presentados, presentamos, presentan, presentando, presentara, presentarais, presentaran, presentaras, presentare, presentareis, presentaremos, presentaren, presentares, presentaron, presentará, presentarán, presentarás, presentaré, presentaréis, presentaría, presentaríais, presentaríamos, presentarían, presentarías, presentas, presentase, presentaseis, presentasen, presentases, presentaste, presentasteis, presente, presentemos, presenten, presentes, presento, presentá, presentábamos, presentáis, presentáramos, presentáremos, presentás, presentásemos, presenté, presentéis, presentés, presentó
+señor, señora, señoras, señores
+cambiecito, cambios
+empresa, empresas
+morir, morid, morimos, moriremos, morirá, morirán, morirás, moriré, moriréis, moriría, moriríais, moriríamos, morirían, morirías, moriste, moristeis, morí, moría, moríais, moríamos, morían, morías, morís, muera, mueran, mueras, muere, mueren, mueres, muero, muerta, muertas, muerto, muertos, muramos, muriendo, muriera, murierais, murieran, murieras, muriere, muriereis, murieren, murieres, murieron, muriese, murieseis, muriesen, murieses, muriéramos, muriéremos, muriésemos, murió, muráis, murás
+pequeño, pequeña, pequeñajo, pequeñas, pequeñito, pequeños, pequeñuelo, pequeñín, pequeñísima, pequeñísimas, pequeñísimo, pequeñísimos
+padre, madre, madres, padrecito, padres, padrito, padrote, padrísima, padrísimas, padrísimo, padrísimos
+casi
+nosotros, nosotras
+segundo, segunda, segundas, segundito, segundos, segundín
+juego, juegazo, juegos, jueguecito, jueguillo, jueguito
+número, numerito, numerote, números
+argentino, argentina, argentinas, argentinos
+libro, librito, libros, librote
+ahí
+dentro
+seguro, segura, seguras, seguros, segurísima, segurísimas, segurísimo, segurísimos
+proyecto, proyectos
+madrecita
+guerra, guerras
+centro, centros
+aún
+ejemplo, ejemplos
+permitir, permita, permitamos, permitan, permitas, permite, permiten, permites, permitid, permitida, permitidas, permitido, permitidos, permitiendo, permitiera, permitierais, permitieran, permitieras, permitiere, permitiereis, permitieren, permitieres, permitieron, permitiese, permitieseis, permitiesen, permitieses, permitimos, permitiremos, permitirá, permitirán, permitirás, permitiré, permitiréis, permitiría, permitiríais, permitiríamos, permitirían, permitirías, permitiste, permitisteis, permitiéramos, permitiéremos, permitiésemos, permitió, permito, permitáis, permitás, permití, permitía, permitíais, permitíamos, permitían, permitías, permitís
+ayudar, ayuda, ayudaba, ayudabais, ayudaban, ayudabas, ayudad, ayudada, ayudadas, ayudado, ayudados, ayudamos, ayudan, ayudando, ayudara, ayudarais, ayudaran, ayudaras, ayudare, ayudareis, ayudaremos, ayudaren, ayudares, ayudaron, ayudará, ayudarán, ayudarás, ayudaré, ayudaréis, ayudaría, ayudaríais, ayudaríamos, ayudarían, ayudarías, ayudas, ayudase, ayudaseis, ayudasen, ayudases, ayudaste, ayudasteis, ayude, ayudemos, ayuden, ayudes, ayudo, ayudá, ayudábamos, ayudáis, ayudáramos, ayudáremos, ayudás, ayudásemos, ayudé, ayudéis, ayudés, ayudó
+millón, millones
+comer, coma, comamos, coman, comas, come, comed, comemos, comen, comeremos, comeres, comerá, comerán, comerás, comeré, comeréis, comería, comeríais, comeríamos, comerían, comerías, comes, comida, comidas, comido, comidos, comiendo, comiera, comierais, comieran, comieras, comiere, comiereis, comieren, comieres, comieron, comiese, comieseis, comiesen, comieses, comimos, comiste, comisteis, comiéramos, comiéremos, comiésemos, comió, comáis, comás, comé, coméis, comés, comí, comía, comíais, comíamos, comían, comías
+jugar, juega, juegan, juegas, juegue, jueguen, juegues, jugaba, jugabais, jugaban, jugabas, jugad, jugada, jugadas, jugado, jugados, jugamos, jugando, jugara, jugarais, jugaran, jugaras, jugare, jugareis, jugaremos, jugaren, jugares, jugaron, jugará, jugarán, jugarás, jugaré, jugaréis, jugaría, jugaríais, jugaríamos, jugarían, jugarías, jugase, jugaseis, jugasen, jugases, jugaste, jugasteis, juguemos, jugué, juguéis, jugués, jugá, jugábamos, jugáis, jugáramos, jugáremos, jugás, jugásemos, jugó
+contar, contaba, contabais, contaban, contabas, contad, contada, contadas, contado, contados, contamos, contando, contara, contarais, contaran, contaras, contare, contareis, contaremos, contaren, contares, contaron, contará, contarán, contarás, contaré, contaréis, contaría, contaríais, contaríamos, contarían, contarías, contase, contaseis, contasen, contases, contaste, contasteis, contemos, contá, contábamos, contáis, contáramos, contáremos, contás, contásemos, conté, contéis, contés, contó, cuentan, cuente, cuenten, cuentes, cuento
+igual, iguales, igualitico, igualito
+artículo, articulito, artículos
+mirar, mira, miraba, mirabais, miraban, mirabas, mirad, mirada, miradas, mirado, mirados, miramos, miran, mirando, mirara, mirarais, miraran, miraras, mirare, mirareis, miraremos, miraren, mirares, miraron, mirará, mirarán, mirarás, miraré, miraréis, miraría, miraríais, miraríamos, mirarían, mirarías, miras, mirase, miraseis, mirasen, mirases, miraste, mirasteis, mire, miremos, miren, mires, miro, mirá, mirábamos, mirái, miráis, miráramos, miráremos, mirás, mirásemos, miré, miréis, mirés, miró
+publicar, publica, publicaba, publicabais, publicaban, publicabas, publicad, publicada, publicadas, publicado, publicados, publicamos, publican, publicando, publicara, publicarais, publicaran, publicaras, publicare, publicareis, publicaremos, publicaren, publicares, publicaron, publicará, publicarán, publicarás, publicaré, publicaréis, publicaría, publicaríais, publicaríamos, publicarían, publicarías, publicas, publicase, publicaseis, publicasen, publicases, publicaste, publicasteis, publico, publicá, publicábamos, publicáis, publicáramos, publicáremos, publicás, publicásemos, publicó, publique, publiquemos, publiquen, publiques, publiqué, publiquéis, publiqués
+sacar, saca, sacaba, sacabais, sacaban, sacabas, sacad, sacada, sacadas, sacado, sacados, sacamos, sacan, sacando, sacara, sacarais, sacaran, sacaras, sacare, sacareis, sacaremos, sacaren, sacares, sacaron, sacará, sacarán, sacarás, sacaré, sacaréis, sacaría, sacaríais, sacaríamos, sacarían, sacarías, sacas, sacase, sacaseis, sacasen, sacases, sacaste, sacasteis, saco, sacá, sacábamos, sacáis, sacáramos, sacáremos, sacás, sacásemos, sacó, saque, saquemos, saquen, saques, saqué, saquéis, saqués
+obra, obras, obrilla, obrita
+razón, razones
+largo, larga, largas, largos
+información, informaciones
+preguntar, pregunta, preguntaba, preguntabais, preguntaban, preguntabas, preguntad, preguntada, preguntadas, preguntado, preguntados, preguntamos, preguntan, preguntando, preguntara, preguntarais, preguntaran, preguntaras, preguntare, preguntareis, preguntaremos, preguntaren, preguntares, preguntaron, preguntará, preguntarán, preguntarás, preguntaré, preguntaréis, preguntaría, preguntaríais, preguntaríamos, preguntarían, preguntarías, preguntas, preguntase, preguntaseis, preguntasen, preguntases, preguntaste, preguntasteis, pregunte, preguntemos, pregunten, preguntes, pregunto, preguntá, preguntábamos, preguntáis, preguntáramos, preguntáremos, preguntás, preguntásemos, pregunté, preguntéis, preguntés, preguntó
+mantener, mantendremos, mantendrá, mantendrán, mantendrás, mantendré, mantendréis, mantendría, mantendríais, mantendríamos, mantendrían, mantendrías, mantened, mantenemos, mantenga, mantengamos, mantengan, mantengas, mantengo, mantengáis, mantengás, mantenida, mantenidas, mantenido, mantenidos, manteniendo, mantené, mantenéis, mantenés, mantenía, manteníais, manteníamos, mantenían, mantenías, mantiene, mantienen, mantienes, mantuve, mantuviera, mantuvierais, mantuvieran, mantuvieras, mantuviere, mantuviereis, mantuvieren, mantuvieres, mantuvieron, mantuviese, mantuvieseis, mantuviesen, mantuvieses, mantuvimos, mantuviste, mantuvisteis, mantuviéramos, mantuviéremos, mantuviésemos, mantuvo, mantén
+mañana, mañanas
+siguiente, siguientes
+agua, aguas, agüita
+recordar, recordaba, recordabais, recordaban, recordabas, recordad, recordada, recordadas, recordado, recordados, recordamos, recordando, recordara, recordarais, recordaran, recordaras, recordare, recordareis, recordaremos, recordaren, recordares, recordaron, recordará, recordarán, recordarás, recordaré, recordaréis, recordaría, recordaríais, recordaríamos, recordarían, recordarías, recordase, recordaseis, recordasen, recordases, recordaste, recordasteis, recordemos, recordá, recordábamos, recordáis, recordáramos, recordáremos, recordás, recordásemos, recordé, recordéis, recordés, recordó, recuerda, recuerdan, recuerdas, recuerde, recuerden, recuerdes, recuerdo
+favor, favorcito, favores
+real, reales, realísimo
+programa, programas, programita, programón
+ante, anta, antas
+embargo, embargos
+nivel, nivelazo, niveles
+diferente, diferentes
+comenzar, comencemos, comencé, comencéis, comencés, comenzaba, comenzabais, comenzaban, comenzabas, comenzad, comenzada, comenzadas, comenzado, comenzados, comenzamos, comenzando, comenzara, comenzarais, comenzaran, comenzaras, comenzare, comenzareis, comenzaremos, comenzaren, comenzares, comenzaron, comenzará, comenzarán, comenzarás, comenzaré, comenzaréis, comenzaría, comenzaríais, comenzaríamos, comenzarían, comenzarías, comenzase, comenzaseis, comenzasen, comenzases, comenzaste, comenzasteis, comenzá, comenzábamos, comenzáis, comenzáramos, comenzáremos, comenzás, comenzásemos, comenzó, comience, comiencen, comiences, comienza, comienzan, comienzas, comienzo
+utilizar, utilice, utilicemos, utilicen, utilices, utilicé, utilicéis, utilicés, utiliza, utilizaba, utilizabais, utilizaban, utilizabas, utilizad, utilizada, utilizadas, utilizado, utilizados, utilizamos, utilizan, utilizando, utilizara, utilizarais, utilizaran, utilizaras, utilizare, utilizareis, utilizaremos, utilizaren, utilizares, utilizaron, utilizará, utilizarán, utilizarás, utilizaré, utilizaréis, utilizaría, utilizaríais, utilizaríamos, utilizarían, utilizarías, utilizas, utilizase, utilizaseis, utilizasen, utilizases, utilizaste, utilizasteis, utilizo, utilizá, utilizábamos, utilizáis, utilizáramos, utilizáremos, utilizás, utilizásemos, utilizó
+dinero, dinerillo, dinerito, dineros
+san, sanes
+internacional, internacionales
+cuanto, cuanta, cuantas, cuantito, cuantos, cuantísimo
+relación, relaciones
+pagar, paga, pagaba, pagabais, pagaban, pagabas, pagad, pagada, pagadas, pagado, pagados, pagamos, pagan, pagando, pagara, pagarais, pagaran, pagaras, pagare, pagareis, pagaremos, pagaren, pagares, pagaron, pagará, pagarán, pagarás, pagaré, pagaréis, pagaría, pagaríais, pagaríamos, pagarían, pagarías, pagas, pagase, pagaseis, pagasen, pagases, pagaste, pagasteis, pago, pagos, pague, paguemos, paguen, pagues, pagué, paguéis, pagués, pagá, pagábamos, pagáis, pagáramos, pagáremos, pagás, pagásemos, pagó
+acabar, acaba, acababa, acababais, acababan, acababas, acabad, acabada, acabadas, acabado, acabados, acabamos, acaban, acabando, acabara, acabarais, acabaran, acabaras, acabare, acabareis, acabaremos, acabaren, acabares, acabaron, acabará, acabarán, acabarás, acabaré, acabaréis, acabaría, acabaríais, acabaríamos, acabarían, acabarías, acabas, acabase, acabaseis, acabasen, acabases, acabaste, acabasteis, acabe, acabemos, acaben, acabes, acabo, acabá, acabábamos, acabáis, acabáramos, acabáremos, acabás, acabásemos, acabé, acabéis, acabés, acabó
+tierra, tierras
+unido, unida, unidas, unidos
+muerte, muertes
+tarde, tardecita, tardes, tardísimo
+pasos
+comprar, compra, compraba, comprabais, compraban, comprabas, comprad, comprada, compradas, comprado, comprados, compramos, compran, comprando, comprara, comprarais, compraran, compraras, comprare, comprareis, compraremos, compraren, comprares, compraron, comprará, comprarán, comprarás, compraré, compraréis, compraría, compraríais, compraríamos, comprarían, comprarías, compras, comprase, compraseis, comprasen, comprases, compraste, comprasteis, compre, compremos, compren, compres, compro, comprá, comprábamos, compráis, compráramos, compráremos, comprás, comprásemos, compré, compréis, comprés, compró
+falta, faltas
+posible, posibles
+fuerza, fuerzas
+escuchar, escucha, escuchaba, escuchabais, escuchaban, escuchabas, escuchad, escuchada, escuchadas, escuchado, escuchados, escuchamos, escuchan, escuchando, escuchara, escucharais, escucharan, escucharas, escuchare, escuchareis, escucharemos, escucharen, escuchares, escucharon, escuchará, escucharán, escucharás, escucharé, escucharéis, escucharía, escucharíais, escucharíamos, escucharían, escucharías, escuchas, escuchase, escuchaseis, escuchasen, escuchases, escuchaste, escuchasteis, escuche, escuchemos, escuchen, escuches, escucho, escuchá, escuchábamos, escucháis, escucháramos, escucháremos, escuchás, escuchásemos, escuché, escuchéis, escuchés, escuchó
+pesar, pesa, pesaba, pesabais, pesaban, pesabas, pesad, pesada, pesadas, pesado, pesados, pesamos, pesan, pesando, pesara, pesarais, pesaran, pesaras, pesare, pesareis, pesaremos, pesaren, pesares, pesaron, pesará, pesarán, pesarás, pesaré, pesaréis, pesaría, pesaríais, pesaríamos, pesarían, pesarías, pesas, pesase, pesaseis, pesasen, pesases, pesaste, pesasteis, pese, pesemos, pesen, peses, peso, pesá, pesábamos, pesáis, pesáramos, pesáremos, pesás, pesásemos, pesé, peséis, pesés, pesó
+abrir, abierta, abiertas, abierto, abiertos, abra, abramos, abran, abras, abre, abren, abres, abrid, abriendo, abriera, abrierais, abrieran, abrieras, abriere, abriereis, abrieren, abrieres, abrieron, abriese, abrieseis, abriesen, abrieses, abrimos, abriremos, abrires, abrirá, abrirán, abrirás, abriré, abriréis, abriría, abriríais, abriríamos, abrirían, abrirías, abriste, abristeis, abriéramos, abriéremos, abriésemos, abrió, abro, abráis, abrás, abrí, abría, abríais, abríamos, abrían, abrías, abrís
+aquel, aquella, aquellas, aquellos
+principal, principales, principalísimo
+conseguir, conseguid, conseguida, conseguidas, conseguido, conseguidos, conseguimos, conseguiremos, conseguirá, conseguirán, conseguirás, conseguiré, conseguiréis, conseguiría, conseguiríais, conseguiríamos, conseguirían, conseguirías, conseguiste, conseguisteis, conseguí, conseguía, conseguíais, conseguíamos, conseguían, conseguías, conseguís, consiga, consigamos, consigan, consigas, consigo, consigue, consiguen, consigues, consiguiendo, consiguiera, consiguierais, consiguieran, consiguieras, consiguiere, consiguiereis, consiguieren, consiguieres, consiguieron, consiguiese, consiguieseis, consiguiesen, consiguieses, consiguiéramos, consiguiéremos, consiguiésemos, consiguió, consigáis, consigás
+sociedad, sociedades
+mierda, eme, mierdas, mierdita, mierdota
+partir, parta, partamos, partan, partas, parten, partid, partiendo, partiera, partierais, partieran, partieras, partiere, partiereis, partieren, partieres, partieron, partiese, partieseis, partiesen, partieses, partimos, partiremos, partirá, partirán, partirás, partiré, partiréis, partiría, partiríais, partiríamos, partirían, partirías, partiste, partisteis, partiéramos, partiéremos, partiésemos, partió, parto, partáis, partás, partí, partía, partíais, partíamos, partían, partías, partís
+niña, niñas, niño, niños
+zona, zonas
+humano, humana, humanas, humanos, humanísimo
+caer, cae, caed, caemos, caen, caeremos, caerá, caerán, caerás, caeré, caeréis, caería, caeríais, caeríamos, caerían, caerías, caes, caiga, caigamos, caigan, caigas, caigo, caigáis, caigás, cayendo, cayera, cayerais, cayeran, cayeras, cayere, cayereis, cayeren, cayeres, cayeron, cayese, cayeseis, cayesen, cayeses, cayéramos, cayéremos, cayésemos, cayó, caé, caéis, caés, caí, caía, caíais, caíamos, caían, caías, caída, caídas, caído, caídos, caímos, caíste, caísteis
+realidad, realidades
+tras
+través, traveses
+mil, miles
+considerar, considera, consideraba, considerabais, consideraban, considerabas, considerad, considerada, consideradas, considerado, considerados, consideramos, consideran, considerando, considerara, considerarais, consideraran, consideraras, considerare, considerareis, consideraremos, consideraren, considerares, consideraron, considerará, considerarán, considerarás, consideraré, consideraréis, consideraría, consideraríais, consideraríamos, considerarían, considerarías, consideras, considerase, consideraseis, considerasen, considerases, consideraste, considerasteis, considere, consideremos, consideren, consideres, considero, considerá, considerábamos, consideráis, consideráramos, consideráremos, considerás, considerásemos, consideré, consideréis, considerés, consideró
+clase, clases
+cuerpo, cuerpecillo, cuerpecito, cuerpito, cuerpos
+amor, amorcillo, amorcito, amores
+estudio, estudios
+joven, jovencillo, jovencito, jovencísima, jovencísimas, jovencísimo, jovencísimos, jóvenes, menor
+intentar, intenta, intentaba, intentabais, intentaban, intentabas, intentad, intentada, intentadas, intentado, intentados, intentamos, intentan, intentando, intentara, intentarais, intentaran, intentaras, intentare, intentareis, intentaremos, intentaren, intentares, intentaron, intentará, intentarán, intentarás, intentaré, intentaréis, intentaría, intentaríais, intentaríamos, intentarían, intentarías, intentas, intentase, intentaseis, intentasen, intentases, intentaste, intentasteis, intente, intentemos, intenten, intentes, intento, intentá, intentábamos, intentáis, intentáramos, intentáremos, intentás, intentásemos, intenté, intentéis, intentés, intentó
+universidad, universidades
+incluir, incluid, incluida, incluidas, incluido, incluidos, incluimos, incluiremos, incluirá, incluirán, incluirás, incluiré, incluiréis, incluiría, incluiríais, incluiríamos, incluirían, incluirías, incluiste, incluisteis, incluya, incluyamos, incluyan, incluyas, incluye, incluyen, incluyendo, incluyera, incluyerais, incluyeran, incluyeras, incluyere, incluyereis, incluyeren, incluyeres, incluyeron, incluyes, incluyese, incluyeseis, incluyesen, incluyeses, incluyo, incluyáis, incluyás, incluyéramos, incluyéremos, incluyésemos, incluyó, incluí, incluía, incluíais, incluíamos, incluían, incluías, incluís
+frente, frentes
+situación, situaciones
+incluso, inclusa, inclusas, inclusos
+fecho
+video, videito, videos
+proceso, procesos
+cuatro, cuatros
+resultado, resultada, resultadas, resultados
+calle, callecita, calles
+ojo, ojazo, ojillo, ojito, ojos, ojote
+económico, económica, económicas, económicos
+hermano, hermana, hermanas, hermanillo, hermanito, hermanos
+desarrollo, desarrollos
+personal, personales, personalísimo
+imagen, imágenes
+mí
+matar, mata, mataba, matabais, mataban, matabas, matad, matada, matadas, matado, matados, matamos, matan, matando, matara, matarais, mataran, mataras, matare, matareis, mataremos, mataren, matares, mataron, matará, matarán, matarás, mataré, mataréis, mataría, mataríais, mataríamos, matarían, matarías, matas, matase, mataseis, matasen, matases, mataste, matasteis, mate, matemos, maten, mates, mato, matá, matábamos, matáis, matáramos, matáremos, matás, matásemos, maté, matéis, matés, mató
+importar, importa, importaba, importabais, importaban, importabas, importad, importada, importadas, importado, importados, importamos, importan, importando, importara, importarais, importaran, importaras, importare, importareis, importaremos, importaren, importares, importaron, importará, importarán, importarás, importaré, importaréis, importaría, importaríais, importaríamos, importarían, importarías, importas, importase, importaseis, importasen, importases, importaste, importasteis, importe, importemos, importen, importes, importo, importá, importábamos, importáis, importáramos, importáremos, importás, importásemos, importé, importéis, importés, importó
+acción, acciones
+lograr, logra, lograba, lograbais, lograban, lograbas, lograd, lograda, logradas, logrado, logrados, logramos, logran, logrando, lograra, lograrais, lograran, lograras, lograre, lograreis, lograremos, lograren, lograres, lograron, logrará, lograrán, lograrás, lograré, lograréis, lograría, lograríais, lograríamos, lograrían, lograrías, logras, lograse, lograseis, lograsen, lograses, lograste, lograsteis, logre, logremos, logren, logres, logro, lográ, lográbamos, lográis, lográramos, lográremos, lográs, lográsemos, logré, logréis, logrés, logró
+orden, órdenes
+especial, especiales, especialísimo
+cabeza, cabezas, cabezota
+oficial, oficiales, oficialillo
+precio, precios
+chico, chica, chicas, chicos, chiquitillo, chiquito
+línea, líneas
+convertir, convertid, convertida, convertidas, convertido, convertidos, convertimos, convertiremos, convertirá, convertirán, convertirás, convertiré, convertiréis, convertiría, convertiríais, convertiríamos, convertirían, convertirías, convertiste, convertisteis, convertí, convertía, convertíais, convertíamos, convertían, convertías, convertís, convierta, conviertan, conviertas, convierte, convierten, conviertes, convierto, convirtamos, convirtiendo, convirtiera, convirtierais, convirtieran, convirtieras, convirtiere, convirtiereis, convirtieren, convirtieres, convirtieron, convirtiese, convirtieseis, convirtiesen, convirtieses, convirtiéramos, convirtiéremos, convirtiésemos, convirtió, convirtáis, convirtás
+rey, reina, reinas, reyes
+sitio, sitios
+base, bases
+preguntita
+cerca, cercas, cerquita, cerquitas, cerquísima, cerquísimas
+todavía
+quién, quiénes
+mayoría, mayorías
+aparecer, aparece, apareced, aparecemos, aparecen, apareceremos, aparecerá, aparecerán, aparecerás, apareceré, apareceréis, aparecería, apareceríais, apareceríamos, aparecerían, aparecerías, apareces, aparecida, aparecidas, aparecido, aparecidos, apareciendo, apareciera, aparecierais, aparecieran, aparecieras, apareciere, apareciereis, aparecieren, aparecieres, aparecieron, apareciese, aparecieseis, apareciesen, aparecieses, aparecimos, apareciste, aparecisteis, apareciéramos, apareciéremos, apareciésemos, apareció, aparecé, aparecéis, aparecés, aparecí, aparecía, aparecíais, aparecíamos, aparecían, aparecías, aparezca, aparezcamos, aparezcan, aparezcas, aparezco, aparezcáis, aparezcás
+seguridad, seguridades
+mala, malas, malos, malucho, maluco, malísima, malísimas, malísimo, malísimos
+policía, policías
+actividad, actividades
+fuerte, fortísimo, fuertecito, fuertes, fuertísima, fuertísimas, fuertísimo, fuertísimos
+principio, principios
+elección, elecciones
+escuela, escuelas, escuelita
+noticia, noticias
+ofrecer, ofrece, ofreced, ofrecemos, ofrecen, ofreceremos, ofrecerá, ofrecerán, ofrecerás, ofreceré, ofreceréis, ofrecería, ofreceríais, ofreceríamos, ofrecerían, ofrecerías, ofreces, ofrecida, ofrecidas, ofrecido, ofrecidos, ofreciendo, ofreciera, ofrecierais, ofrecieran, ofrecieras, ofreciere, ofreciereis, ofrecieren, ofrecieres, ofrecieron, ofreciese, ofrecieseis, ofreciesen, ofrecieses, ofrecimos, ofreciste, ofrecisteis, ofreciéramos, ofreciéremos, ofreciésemos, ofreció, ofrecé, ofrecéis, ofrecés, ofrecí, ofrecía, ofrecíais, ofrecíamos, ofrecían, ofrecías, ofrezca, ofrezcamos, ofrezcan, ofrezcas, ofrezco, ofrezcáis, ofrezcás
+ayudadita, ayudaíta, ayudita
+vosotros, os, vosotras
+minuto, minutito, minutos
+ambos, ambas
+servir, servid, servida, servidas, servido, servidos, servimos, serviremos, servirá, servirán, servirás, serviré, serviréis, serviría, serviríais, serviríamos, servirían, servirías, serviste, servisteis, serví, servía, servíais, servíamos, servían, servías, servís, sirva, sirvamos, sirvan, sirvas, sirve, sirven, sirves, sirviendo, sirviera, sirvierais, sirvieran, sirvieras, sirviere, sirviereis, sirvieren, sirvieres, sirvieron, sirviese, sirvieseis, sirviesen, sirvieses, sirviéramos, sirviéremos, sirviésemos, sirvió, sirvo, sirváis, sirvás
+red, redes
+apoyar, apoya, apoyaba, apoyabais, apoyaban, apoyabas, apoyad, apoyada, apoyadas, apoyado, apoyados, apoyamos, apoyan, apoyando, apoyara, apoyarais, apoyaran, apoyaras, apoyare, apoyareis, apoyaremos, apoyaren, apoyares, apoyaron, apoyará, apoyarán, apoyarás, apoyaré, apoyaréis, apoyaría, apoyaríais, apoyaríamos, apoyarían, apoyarías, apoyas, apoyase, apoyaseis, apoyasen, apoyases, apoyaste, apoyasteis, apoye, apoyemos, apoyen, apoyes, apoyo, apoyá, apoyábamos, apoyáis, apoyáramos, apoyáremos, apoyás, apoyásemos, apoyé, apoyéis, apoyés, apoyó
+necesario, necesaria, necesarias, necesarios
+libre, libres, libérrimo
+blanco, blanca, blancas, blancos, blanquito, blanquísimo
+película, películas
+miembro, miembra, miembras, miembros
+explicar, explica, explicaba, explicabais, explicaban, explicabas, explicad, explicada, explicadas, explicado, explicados, explicamos, explican, explicando, explicara, explicarais, explicaran, explicaras, explicare, explicareis, explicaremos, explicaren, explicares, explicaron, explicará, explicarán, explicarás, explicaré, explicaréis, explicaría, explicaríais, explicaríamos, explicarían, explicarías, explicas, explicase, explicaseis, explicasen, explicases, explicaste, explicasteis, explico, explicá, explicábamos, explicáis, explicáramos, explicáremos, explicás, explicásemos, explicó, explique, expliquemos, expliquen, expliques, expliqué, expliquéis, expliqués
+aprender, aprenda, aprendamos, aprendan, aprendas, aprende, aprended, aprendemos, aprenden, aprenderemos, aprenderá, aprenderán, aprenderás, aprenderé, aprenderéis, aprendería, aprenderíais, aprenderíamos, aprenderían, aprenderías, aprendes, aprendida, aprendidas, aprendido, aprendidos, aprendiendo, aprendiera, aprendierais, aprendieran, aprendieras, aprendiere, aprendiereis, aprendieren, aprendieres, aprendieron, aprendiese, aprendieseis, aprendiesen, aprendieses, aprendimos, aprendiste, aprendisteis, aprendiéramos, aprendiéremos, aprendiésemos, aprendió, aprendo, aprendáis, aprendás, aprendé, aprendéis, aprendés, aprendí, aprendía, aprendíais, aprendíamos, aprendían, aprendías
+aire, airecillo, airecito, aires
+plan, planes
+negro, negra, negras, negros, negrísimo, nigérrimo
+formar, formaba, formabais, formaban, formabas, formad, formada, formadas, formado, formados, formadísimo, formamos, forman, formando, formara, formarais, formaran, formaras, formare, formareis, formaremos, formaren, formares, formaron, formará, formarán, formarás, formaré, formaréis, formaría, formaríais, formaríamos, formarían, formarías, formase, formaseis, formasen, formases, formaste, formasteis, forme, formemos, formen, formes, formo, formá, formábamos, formáis, formáramos, formáremos, formás, formásemos, formé, forméis, formés, formó
+usos
+olvidar, olvida, olvidaba, olvidabais, olvidaban, olvidabas, olvidad, olvidada, olvidadas, olvidado, olvidados, olvidamos, olvidan, olvidando, olvidara, olvidarais, olvidaran, olvidaras, olvidare, olvidareis, olvidaremos, olvidaren, olvidares, olvidaron, olvidará, olvidarán, olvidarás, olvidaré, olvidaréis, olvidaría, olvidaríais, olvidaríamos, olvidarían, olvidarías, olvidas, olvidase, olvidaseis, olvidasen, olvidases, olvidaste, olvidasteis, olvide, olvidemos, olviden, olvides, olvido, olvidá, olvidábamos, olvidáis, olvidáramos, olvidáremos, olvidás, olvidásemos, olvidé, olvidéis, olvidés, olvidó
+medida, medidas
+subir, suba, subamos, suban, subas, sube, suben, subes, subid, subida, subidas, subido, subidos, subiendo, subiera, subierais, subieran, subieras, subiere, subiereis, subieren, subieres, subieron, subiese, subieseis, subiesen, subieses, subimos, subiremos, subirá, subirán, subirás, subiré, subiréis, subiría, subiríais, subiríamos, subirían, subirías, subiste, subisteis, subiéramos, subiéremos, subiésemos, subió, subo, subáis, subás, subí, subía, subíais, subíamos, subían, subías, subís
+educación, educaciones
+cara, caras
+niñito
+cargo, carga, cargas, cargos
+luz, lucecilla, lucecita, luces
+datos
+valor, valores
+meter, meta, metamos, metan, metas, mete, meted, metemos, meten, meteremos, meterá, meterán, meterás, meteré, meteréis, metería, meteríais, meteríamos, meterían, meterías, metes, metida, metidas, metido, metidos, metiendo, metiera, metierais, metieran, metieras, metiere, metiereis, metieren, metieres, metieron, metiese, metieseis, metiesen, metieses, metimos, metiste, metisteis, metiéramos, metiéremos, metiésemos, metió, meto, metáis, metás, meté, metéis, metés, metí, metía, metíais, metíamos, metían, metías
+sentidísimo
+cumplir, cumpla, cumplamos, cumplan, cumplas, cumple, cumplen, cumples, cumplid, cumplida, cumplidas, cumplido, cumplidos, cumpliendo, cumpliera, cumplierais, cumplieran, cumplieras, cumpliere, cumpliereis, cumplieren, cumplieres, cumplieron, cumpliese, cumplieseis, cumpliesen, cumplieses, cumplimos, cumpliremos, cumplirá, cumplirán, cumplirás, cumpliré, cumpliréis, cumpliría, cumpliríais, cumpliríamos, cumplirían, cumplirías, cumpliste, cumplisteis, cumpliéramos, cumpliéremos, cumpliésemos, cumplió, cumplo, cumpláis, cumplás, cumplí, cumplía, cumplíais, cumplíamos, cumplían, cumplías, cumplís
+camino, caminito, caminos
+obtener, obtendremos, obtendrá, obtendrán, obtendrás, obtendré, obtendréis, obtendría, obtendríais, obtendríamos, obtendrían, obtendrías, obtened, obtenemos, obtenga, obtengamos, obtengan, obtengas, obtengo, obtengáis, obtengás, obtenida, obtenidas, obtenido, obtenidos, obteniendo, obtené, obtenéis, obtenés, obtenía, obteníais, obteníamos, obtenían, obtenías, obtiene, obtienen, obtienes, obtuve, obtuviera, obtuvierais, obtuvieran, obtuvieras, obtuviere, obtuviereis, obtuvieren, obtuvieres, obtuvieron, obtuviese, obtuvieseis, obtuviesen, obtuvieses, obtuvimos, obtuviste, obtuvisteis, obtuviéramos, obtuviéremos, obtuviésemos, obtuvo, obtén
+local, locales
+decidir, decida, decidamos, decidan, decidas, decide, deciden, decides, decidid, decidida, decididas, decidido, decididos, decidiendo, decidiera, decidierais, decidieran, decidieras, decidiere, decidiereis, decidieren, decidieres, decidieron, decidiese, decidieseis, decidiesen, decidieses, decidimos, decidiremos, decidirá, decidirán, decidirás, decidiré, decidiréis, decidiría, decidiríais, decidiríamos, decidirían, decidirías, decidiste, decidisteis, decidiéramos, decidiéremos, decidiésemos, decidió, decido, decidáis, decidás, decidí, decidía, decidíais, decidíamos, decidían, decidías, decidís
+cinco, cincos
+usted, ustedes
+demasiado, demasiada, demasiadas, demasiados
+mostrar, mostraba, mostrabais, mostraban, mostrabas, mostrad, mostrada, mostradas, mostrado, mostrados, mostramos, mostrando, mostrara, mostrarais, mostraran, mostraras, mostrare, mostrareis, mostraremos, mostraren, mostrares, mostraron, mostrará, mostrarán, mostrarás, mostraré, mostraréis, mostraría, mostraríais, mostraríamos, mostrarían, mostrarías, mostrase, mostraseis, mostrasen, mostrases, mostraste, mostrasteis, mostremos, mostrá, mostrábamos, mostráis, mostráramos, mostráremos, mostrás, mostrásemos, mostré, mostréis, mostrés, mostró, muestra, muestran, muestras, muestre, muestren, muestres, muestro
+total, totales
+mundial, mundiales
+campo, campillo, campito, campos
+inglés, inglesa, inglesas, ingleses, inglesita
+comunidad, comunidades
+web, webs
+realmente
+difícil, dificilísima, dificilísimas, dificilísimo, dificilísimos, difíciles
+cerrar, cerraba, cerrabais, cerraban, cerrabas, cerrad, cerrada, cerradas, cerrado, cerrados, cerramos, cerrando, cerrara, cerrarais, cerraran, cerraras, cerrare, cerrareis, cerraremos, cerraren, cerrares, cerraron, cerrará, cerrarán, cerrarás, cerraré, cerraréis, cerraría, cerraríais, cerraríamos, cerrarían, cerrarías, cerrase, cerraseis, cerrasen, cerrases, cerraste, cerrasteis, cerremos, cerrá, cerrábamos, cerráis, cerráramos, cerráremos, cerrás, cerrásemos, cerré, cerréis, cerrés, cerró, cierra, cierran, cierras, cierre, cierren, cierres, cierro
+futuro, futura, futuras, futuros
+interés, intereses
+traer, crujir, trae, traed, traemos, traen, traeremos, traerá, traerán, traerás, traeré, traeréis, traería, traeríais, traeríamos, traerían, traerías, traes, traiga, traigamos, traigan, traigas, traigo, traigáis, traigás, traje, trajera, trajerais, trajeran, trajeras, trajere, trajereis, trajeren, trajeres, trajeron, trajese, trajeseis, trajesen, trajeses, trajimos, trajiste, trajisteis, trajo, trajéramos, trajéremos, trajésemos, trayendo, traé, traéis, traés, traía, traíais, traíamos, traían, traías, traída, traídas, traído, traídos
+población, poblaciones
+página, páginas
+movimiento, movimientos
+región, regiones
+serie, series
+significar, significa, significaba, significabais, significaban, significabas, significad, significada, significadas, significado, significados, significamos, significan, significando, significara, significarais, significaran, significaras, significare, significareis, significaremos, significaren, significares, significaron, significará, significarán, significarás, significaré, significaréis, significaría, significaríais, significaríamos, significarían, significarías, significas, significase, significaseis, significasen, significases, significaste, significasteis, significo, significá, significábamos, significáis, significáramos, significáremos, significás, significásemos, significó, signifique, signifiquemos, signifiquen, signifiques, signifiqué, signifiquéis, signifiqués
+lista, listas
+demás
+militar, milita, militaba, militabais, militaban, militabas, militad, militada, militadas, militado, militados, militamos, militan, militando, militaos, militara, militarais, militaran, militaras, militare, militareis, militaremos, militaren, militares, militaron, militará, militarán, militarás, militaré, militaréis, militaría, militaríais, militaríamos, militarían, militarías, militas, militase, militaseis, militasen, militases, militaste, militasteis, militate, milite, militemos, militen, milites, milito, militá, militábamos, militáis, militáramos, militáremos, militás, militásemos, milité, militéis, milités, militó
+respuesta, respuestas
+producir, produce, producen, produces, producid, producida, producidas, producido, producidos, produciendo, producimos, produciremos, producirá, producirán, producirás, produciré, produciréis, produciría, produciríais, produciríamos, producirían, producirías, producí, producía, producíais, producíamos, producían, producías, producís, produje, produjera, produjerais, produjeran, produjeras, produjere, produjereis, produjeren, produjeres, produjeron, produjese, produjeseis, produjesen, produjeses, produjimos, produjiste, produjisteis, produjo, produjéramos, produjéremos, produjésemos, produzca, produzcamos, produzcan, produzcas, produzco, produzcáis, produzcás
+cultura, culturas
+organización, organizaciones
+aceptar, acepta, aceptaba, aceptabais, aceptaban, aceptabas, aceptad, aceptada, aceptadas, aceptado, aceptados, aceptamos, aceptan, aceptando, aceptara, aceptarais, aceptaran, aceptaras, aceptare, aceptareis, aceptaremos, aceptaren, aceptares, aceptaron, aceptará, aceptarán, aceptarás, aceptaré, aceptaréis, aceptaría, aceptaríais, aceptaríamos, aceptarían, aceptarías, aceptas, aceptase, aceptaseis, aceptasen, aceptases, aceptaste, aceptasteis, acepte, aceptemos, acepten, aceptes, acepto, aceptá, aceptábamos, aceptáis, aceptáramos, aceptáremos, aceptás, aceptásemos, acepté, aceptéis, aceptés, aceptó
+paz, paces
+voz, vocecilla, vocecita, voces
+ocurrir, ocurra, ocurramos, ocurran, ocurras, ocurre, ocurren, ocurres, ocurrid, ocurrida, ocurridas, ocurrido, ocurridos, ocurriendo, ocurriera, ocurrierais, ocurrieran, ocurrieras, ocurriere, ocurriereis, ocurrieren, ocurrieres, ocurrieron, ocurriese, ocurrieseis, ocurriesen, ocurrieses, ocurrimos, ocurriremos, ocurrirá, ocurrirán, ocurrirás, ocurriré, ocurriréis, ocurriría, ocurriríais, ocurriríamos, ocurrirían, ocurrirías, ocurriste, ocurristeis, ocurriéramos, ocurriéremos, ocurriésemos, ocurrió, ocurro, ocurráis, ocurrás, ocurrí, ocurría, ocurríais, ocurríamos, ocurrían, ocurrías, ocurrís
+salud, saludes
+hola
+capital, capitales, capitalito
+elegir, electa, electas, electo, electos, elegid, elegida, elegidas, elegido, elegidos, elegimos, elegiremos, elegirá, elegirán, elegirás, elegiré, elegiréis, elegiría, elegiríais, elegiríamos, elegirían, elegirías, elegiste, elegisteis, elegí, elegía, elegíais, elegíamos, elegían, elegías, elegís, elige, eligen, eliges, eligiendo, eligiera, eligierais, eligieran, eligieras, eligiere, eligiereis, eligieren, eligieres, eligieron, eligiese, eligieseis, eligiesen, eligieses, eligiéramos, eligiéremos, eligiésemos, eligió, elija, elijamos, elijan, elijas, elijo, elijáis, elijás
+viejo, vieja, viejas, viejecillo, viejecito, viejillo, viejito, viejos, viejísima, viejísimas, viejísimo, viejísimos
+participar, participa, participaba, participabais, participaban, participabas, participad, participada, participadas, participado, participados, participamos, participan, participando, participara, participarais, participaran, participaras, participare, participareis, participaremos, participaren, participares, participaron, participará, participarán, participarás, participaré, participaréis, participaría, participaríais, participaríamos, participarían, participarías, participas, participase, participaseis, participasen, participases, participaste, participasteis, participe, participemos, participen, participes, participo, participá, participábamos, participáis, participáramos, participáremos, participás, participásemos, participé, participéis, participés, participó
+fuente, fuentecilla, fuentes
+producto, productos
+investigación, investigaciones
+fácil, facilito, facilísima, facilísimas, facilísimo, facilísimos, fáciles
+actual, actuales
+serio, seria, serias, serios, serísima, serísimas, serísimo, serísimos
+puestazo, puestecillo, puestito
+modo, modos
+suponer, supondremos, supondrá, supondrán, supondrás, supondré, supondréis, supondría, supondríais, supondríamos, supondrían, supondrías, supone, suponed, suponemos, suponen, supones, suponga, supongamos, supongan, supongas, supongo, supongáis, supongás, suponiendo, suponé, suponéis, suponés, suponía, suponíais, suponíamos, suponían, suponías, supuesta, supuestas, supuesto, supuestos, supuse, supusiera, supusierais, supusieran, supusieras, supusiere, supusiereis, supusieren, supusieres, supusieron, supusiese, supusieseis, supusiesen, supusieses, supusimos, supusiste, supusisteis, supusiéramos, supusiéremos, supusiésemos, supuso, supón
+duda, dudas
+resultar, resulta, resultaba, resultabais, resultaban, resultabas, resultad, resultamos, resultan, resultando, resultara, resultarais, resultaran, resultaras, resultare, resultareis, resultaremos, resultaren, resultares, resultaron, resultará, resultarán, resultarás, resultaré, resultaréis, resultaría, resultaríais, resultaríamos, resultarían, resultarías, resultas, resultase, resultaseis, resultasen, resultases, resultaste, resultasteis, resulte, resultemos, resulten, resultes, resulto, resultá, resultábamos, resultáis, resultáramos, resultáremos, resultás, resultásemos, resulté, resultéis, resultés, resultó
+bastante, bastantes, bastantísimo
+objetivo, objetiva, objetivas, objetivos
+consejo, consejillo, consejito, consejos
+atención, atenciones
+compartir, comparta, compartamos, compartan, compartas, comparte, comparten, compartes, compartid, compartida, compartidas, compartido, compartidos, compartiendo, compartiera, compartierais, compartieran, compartieras, compartiere, compartiereis, compartieren, compartieres, compartieron, compartiese, compartieseis, compartiesen, compartieses, compartimos, compartiremos, compartirá, compartirán, compartirás, compartiré, compartiréis, compartiría, compartiríais, compartiríamos, compartirían, compartirías, compartiste, compartisteis, compartiéramos, compartiéremos, compartiésemos, compartió, comparto, compartáis, compartás, compartí, compartía, compartíais, compartíamos, compartían, compartías, compartís
+oportunidad, oportunidades
+común, comunes, comunísimo
+julio, julios
+mensaje, mensajes
+respecto, respectos
+responder, responda, respondamos, respondan, respondas, responde, responded, respondemos, responden, responderemos, responderá, responderán, responderás, responderé, responderéis, respondería, responderíais, responderíamos, responderían, responderías, respondes, respondida, respondidas, respondido, respondidos, respondiendo, respondiera, respondierais, respondieran, respondieras, respondiere, respondiereis, respondieren, respondieres, respondieron, respondiese, respondieseis, respondiesen, respondieses, respondimos, respondiste, respondisteis, respondiéramos, respondiéremos, respondiésemos, respondió, respondo, respondáis, respondás, respondé, respondéis, respondés, respondí, respondía, respondíais, respondíamos, respondían, respondías, respuso
+allí
+condición, condiciones
+miedo, miedos
+canción, cancioncilla, cancioncita, canciones
+anterior, anteriores
+experiencia, experiencias
+suerte, suertes
+opinión, opiniones
+espacio, espacios
+tocar, toca, tocaba, tocabais, tocaban, tocabas, tocad, tocada, tocadas, tocado, tocados, tocamos, tocan, tocando, tocara, tocarais, tocaran, tocaras, tocare, tocareis, tocaremos, tocaren, tocares, tocaron, tocará, tocarán, tocarás, tocaré, tocaréis, tocaría, tocaríais, tocaríamos, tocarían, tocarías, tocas, tocase, tocaseis, tocasen, tocases, tocaste, tocasteis, toco, tocá, tocábamos, tocáis, tocáramos, tocáremos, tocás, tocásemos, tocó, toque, toquemos, toquen, toques, toqué, toquéis, toqués
+autor, autora, autoras, autores
+distinto, distinta, distintas, distintos
+funcionar, funciona, funcionaba, funcionabais, funcionaban, funcionabas, funcionad, funcionada, funcionadas, funcionado, funcionados, funcionamos, funcionan, funcionando, funcionara, funcionarais, funcionaran, funcionaras, funcionare, funcionareis, funcionaremos, funcionaren, funcionares, funcionaron, funcionará, funcionarán, funcionarás, funcionaré, funcionaréis, funcionaría, funcionaríais, funcionaríamos, funcionarían, funcionarías, funcionas, funcionase, funcionaseis, funcionasen, funcionases, funcionaste, funcionasteis, funcione, funcionemos, funcionen, funciones, funciono, funcioná, funcionábamos, funcionáis, funcionáramos, funcionáremos, funcionás, funcionásemos, funcioné, funcionéis, funcionés, funcionó
+papel, papeles, papelillo, papelina
+control, controles
+siglo, siglos
+ciudadano, ciudadana, ciudadanas, ciudadanos
+enviar, enviaba, enviabais, enviaban, enviabas, enviad, enviada, enviadas, enviado, enviados, enviamos, enviando, enviara, enviarais, enviaran, enviaras, enviare, enviareis, enviaremos, enviaren, enviares, enviaron, enviará, enviarán, enviarás, enviaré, enviaréis, enviaría, enviaríais, enviaríamos, enviarían, enviarías, enviase, enviaseis, enviasen, enviases, enviaste, enviasteis, enviemos, enviá, enviábamos, enviáis, enviáramos, enviáremos, enviás, enviásemos, envié, enviéis, enviés, envió, envía, envían, envías, envíe, envíen, envíes, envío
+desarrollar, desarrolla, desarrollaba, desarrollabais, desarrollaban, desarrollabas, desarrollad, desarrollada, desarrolladas, desarrollado, desarrollados, desarrollamos, desarrollan, desarrollando, desarrollara, desarrollarais, desarrollaran, desarrollaras, desarrollare, desarrollareis, desarrollaremos, desarrollaren, desarrollares, desarrollaron, desarrollará, desarrollarán, desarrollarás, desarrollaré, desarrollaréis, desarrollaría, desarrollaríais, desarrollaríamos, desarrollarían, desarrollarías, desarrollas, desarrollase, desarrollaseis, desarrollasen, desarrollases, desarrollaste, desarrollasteis, desarrolle, desarrollemos, desarrollen, desarrolles, desarrollá, desarrollábamos, desarrolláis, desarrolláramos, desarrolláremos, desarrollás, desarrollásemos, desarrollé, desarrolléis, desarrollés, desarrolló
+mercado, mercada, mercadas, mercadito, mercados
+libertad, libertades
+corazón, corazones
+cuyo, cuya, cuyas, cuyos
+alcanzar, alcance, alcancemos, alcancen, alcances, alcancé, alcancéis, alcancés, alcanza, alcanzaba, alcanzabais, alcanzaban, alcanzabas, alcanzad, alcanzada, alcanzadas, alcanzado, alcanzados, alcanzamos, alcanzan, alcanzando, alcanzara, alcanzarais, alcanzaran, alcanzaras, alcanzare, alcanzareis, alcanzaremos, alcanzaren, alcanzares, alcanzaron, alcanzará, alcanzarán, alcanzarás, alcanzaré, alcanzaréis, alcanzaría, alcanzaríais, alcanzaríamos, alcanzarían, alcanzarías, alcanzas, alcanzase, alcanzaseis, alcanzasen, alcanzases, alcanzaste, alcanzasteis, alcanzo, alcanzá, alcanzábamos, alcanzáis, alcanzáramos, alcanzáremos, alcanzás, alcanzásemos, alcanzó
+vos, vuestro
+música, músicas
+próximo, próxima, próximas, próximos
+arte, artes
+representar, representa, representaba, representabais, representaban, representabas, representad, representada, representadas, representado, representados, representamos, representan, representando, representara, representarais, representaran, representaras, representare, representareis, representaremos, representaren, representares, representaron, representará, representarán, representarás, representaré, representaréis, representaría, representaríais, representaríamos, representarían, representarías, representas, representase, representaseis, representasen, representases, representaste, representasteis, represente, representemos, representen, representes, represento, representá, representábamos, representáis, representáramos, representáremos, representás, representásemos, representé, representéis, representés, representó
+edad, edades
+dadito
+vender, venda, vendamos, vendan, vendas, vende, vended, vendemos, venden, venderemos, venderá, venderán, venderás, venderé, venderéis, vendería, venderíais, venderíamos, venderían, venderías, vendes, vendida, vendidas, vendido, vendidos, vendiendo, vendiera, vendierais, vendieran, vendieras, vendiere, vendiereis, vendieren, vendieres, vendieron, vendiese, vendieseis, vendiesen, vendieses, vendimos, vendiste, vendisteis, vendiéramos, vendiéremos, vendiésemos, vendió, vendo, vendáis, vendás, vendé, vendéis, vendés, vendí, vendía, vendíais, vendíamos, vendían, vendías
+iglesia, iglesias, iglesita
+evitar, evita, evitaba, evitabais, evitaban, evitabas, evitad, evitada, evitadas, evitado, evitados, evitamos, evitan, evitando, evitara, evitarais, evitaran, evitaras, evitare, evitareis, evitaremos, evitaren, evitares, evitaron, evitará, evitarán, evitarás, evitaré, evitaréis, evitaría, evitaríais, evitaríamos, evitarían, evitarías, evitas, evitase, evitaseis, evitasen, evitases, evitaste, evitasteis, evite, evitemos, eviten, evites, evito, evitá, evitábamos, evitáis, evitáramos, evitáremos, evitás, evitásemos, evité, evitéis, evités, evitó
+fondo, fondos
+jefe, jefa, jefas, jefecillo, jefecito, jefes
+mayo, mayos
+unir, unamos, unan, une, unen, unes, unid, uniendo, uniera, unierais, unieran, unieras, uniere, uniereis, unieren, unieres, unieron, uniese, unieseis, uniesen, unieses, unimos, uniremos, unirá, unirán, unirás, uniré, uniréis, uniría, uniríais, uniríamos, unirían, unirías, uniste, unisteis, uniéramos, uniéremos, uniésemos, unió, unáis, unás, uní, unía, uníais, uníamos, unían, unías, unís
+puerta, puertas, puertecilla, puertecita, puertita
+rico, rica, ricas, ricos, riquísimo
+profesor, profesora, profesoras, profesores
+correr, corra, corramos, corran, corras, corre, corred, corremos, corren, correremos, correres, correrá, correrán, correrás, correré, correréis, correría, correríais, correríamos, correrían, correrías, corres, corrida, corridas, corrido, corridos, corriendo, corriera, corrierais, corrieran, corrieras, corriere, corriereis, corrieren, corrieres, corrieron, corriese, corrieseis, corriesen, corrieses, corrimos, corriste, corristeis, corriéramos, corriéremos, corriésemos, corrió, corro, corráis, corrás, corré, corréis, corrés, corrí, corría, corríais, corríamos, corrían, corrías
+estudiar, estudia, estudiaba, estudiabais, estudiaban, estudiabas, estudiad, estudiada, estudiadas, estudiado, estudiados, estudiamos, estudian, estudiando, estudiara, estudiarais, estudiaran, estudiaras, estudiare, estudiareis, estudiaremos, estudiaren, estudiares, estudiaron, estudiará, estudiarán, estudiarás, estudiaré, estudiaréis, estudiaría, estudiaríais, estudiaríamos, estudiarían, estudiarías, estudias, estudiase, estudiaseis, estudiasen, estudiases, estudiaste, estudiasteis, estudie, estudiemos, estudien, estudies, estudiá, estudiábamos, estudiáis, estudiáramos, estudiáremos, estudiás, estudiásemos, estudié, estudiéis, estudiés, estudió
+continuar, continuaba, continuabais, continuaban, continuabas, continuad, continuada, continuadas, continuado, continuados, continuamos, continuando, continuara, continuarais, continuaran, continuaras, continuare, continuareis, continuaremos, continuaren, continuares, continuaron, continuará, continuarán, continuarás, continuaré, continuaréis, continuaría, continuaríais, continuaríamos, continuarían, continuarías, continuase, continuaseis, continuasen, continuases, continuaste, continuasteis, continuemos, continuá, continuábamos, continuáis, continuáramos, continuáremos, continuás, continuásemos, continué, continuéis, continués, continuó, continúa, continúan, continúas, continúe, continúen, continúes, continúo
+armar, arma, armaba, armabais, armaban, armabas, armad, armada, armadas, armado, armados, armamos, arman, armando, armara, armarais, armaran, armaras, armare, armareis, armaremos, armaren, armares, armaron, armará, armarán, armarás, armaré, armaréis, armaría, armaríais, armaríamos, armarían, armarías, armas, armase, armaseis, armasen, armases, armaste, armasteis, arme, armemos, armen, armes, armo, armá, armábamos, armáis, armáramos, armáremos, armás, armásemos, armé, arméis, armés, armó
+chile, chiles
+civil, civiles, civilísima, civilísimas, civilísimo, civilísimos
+dirigir, dirige, dirigen, diriges, dirigid, dirigida, dirigidas, dirigido, dirigidos, dirigiendo, dirigiera, dirigierais, dirigieran, dirigieras, dirigiere, dirigiereis, dirigieren, dirigieres, dirigieron, dirigiese, dirigieseis, dirigiesen, dirigieses, dirigimos, dirigiremos, dirigirá, dirigirán, dirigirás, dirigiré, dirigiréis, dirigiría, dirigiríais, dirigiríamos, dirigirían, dirigirías, dirigiste, dirigisteis, dirigiéramos, dirigiéremos, dirigiésemos, dirigió, dirigí, dirigía, dirigíais, dirigíamos, dirigían, dirigías, dirigís, dirija, dirijamos, dirijan, dirijas, dirijo, dirijáis, dirijás
+menores
+sur, sures
+marzo, marzos
+popular, populares, popularísimo
+director, directora, directoras, directores
+dormir, dormid, dormida, dormidas, dormido, dormidos, dormimos, dormiremos, dormirá, dormirán, dormirás, dormiré, dormiréis, dormiría, dormiríais, dormiríamos, dormirían, dormirías, dormiste, dormisteis, dormí, dormía, dormíais, dormíamos, dormían, dormías, dormís, duerma, duerman, duermas, duerme, duermen, duermes, duermo, durmamos, durmiendo, durmiera, durmierais, durmieran, durmieras, durmiere, durmiereis, durmieren, durmieres, durmieron, durmiese, durmieseis, durmiesen, durmieses, durmiéramos, durmiéremos, durmiésemos, durmió, durmáis, durmás
+color, colores, colorín
+efecto, efectos
+dirección, direcciones
+feliz, felices, felicísimo
+provincia, provincias
+natural, naturales, naturalísimo
+resto, restos
+negocio, negociazo, negocios, negocito
+causa, causas
+justicia, justicias
+echar, echa, echaba, echabais, echaban, echabas, echad, echada, echadas, echado, echados, echamos, echan, echando, echara, echarais, echaran, echaras, echare, echareis, echaremos, echaren, echares, echaron, echará, echarán, echarás, echaré, echaréis, echaría, echaríais, echaríamos, echarían, echarías, echas, echase, echaseis, echasen, echases, echaste, echasteis, eche, echemos, echen, eches, echo, echá, echábamos, echáis, echáramos, echáremos, echás, echásemos, eché, echéis, echés, echó
+tampoco
+área, áreas
+diario, diaria, diarias, diarios
+viaje, viajecillo, viajecito, viajes
+fecha, fechas
+pena, penas
+establecer, establece, estableced, establecemos, establecen, estableceremos, establecerá, establecerán, establecerás, estableceré, estableceréis, establecería, estableceríais, estableceríamos, establecerían, establecerías, estableces, establecida, establecidas, establecido, establecidos, estableciendo, estableciera, establecierais, establecieran, establecieras, estableciere, estableciereis, establecieren, establecieres, establecieron, estableciese, establecieseis, estableciesen, establecieses, establecimos, estableciste, establecisteis, estableciéramos, estableciéremos, estableciésemos, estableció, establecé, establecéis, establecés, establecí, establecía, establecíais, establecíamos, establecían, establecías, establezca, establezcamos, establezcan, establezcas, establezco, establezcáis, establezcás
+necesidad, necesidades
+norte, nortes
+probar, probaba, probabais, probaban, probabas, probad, probada, probadas, probado, probados, probamos, probando, probara, probarais, probaran, probaras, probare, probareis, probaremos, probaren, probares, probaron, probará, probarán, probarás, probaré, probaréis, probaría, probaríais, probaríamos, probarían, probarías, probase, probaseis, probasen, probases, probaste, probasteis, probemos, probá, probábamos, probáis, probáramos, probáremos, probás, probásemos, probé, probéis, probés, probó, prueba, prueban, pruebas, pruebe, prueben, pruebes, pruebo
+diciembre, diciembres
+octubre, octubres
+allá
+cantidad, cantidades
+diferencia, diferencias
+aumentar, aumenta, aumentaba, aumentabais, aumentaban, aumentabas, aumentad, aumentada, aumentadas, aumentado, aumentados, aumentamos, aumentan, aumentando, aumentara, aumentarais, aumentaran, aumentaras, aumentare, aumentareis, aumentaremos, aumentaren, aumentares, aumentaron, aumentará, aumentarán, aumentarás, aumentaré, aumentaréis, aumentaría, aumentaríais, aumentaríamos, aumentarían, aumentarías, aumentas, aumentase, aumentaseis, aumentasen, aumentases, aumentaste, aumentasteis, aumente, aumentemos, aumenten, aumentes, aumento, aumentá, aumentábamos, aumentáis, aumentáramos, aumentáremos, aumentás, aumentásemos, aumenté, aumentéis, aumentés, aumentó
+usuario, usuaria, usuarias, usuarios
+voto, votito, votos
+suceder, suceda, sucedamos, sucedan, sucedas, sucede, suceded, sucedemos, suceden, sucederemos, sucederá, sucederán, sucederás, sucederé, sucederéis, sucedería, sucederíais, sucederíamos, sucederían, sucederías, sucedes, sucedida, sucedidas, sucedido, sucedidos, sucediendo, sucediera, sucedierais, sucedieran, sucedieras, sucediere, sucediereis, sucedieren, sucedieres, sucedieron, sucediese, sucedieseis, sucediesen, sucedieses, sucedimos, sucediste, sucedisteis, sucediéramos, sucediéremos, sucediésemos, sucedió, sucedo, sucedáis, sucedás, sucedé, sucedéis, sucedés, sucedí, sucedía, sucedíais, sucedíamos, sucedían, sucedías
+referir, referid, referida, referidas, referido, referidos, referimos, referiremos, referirá, referirán, referirás, referiré, referiréis, referiría, referiríais, referiríamos, referirían, referirías, referiste, referisteis, referí, refería, referíais, referíamos, referían, referías, referís, refiera, refieran, refieras, refiere, refieren, refieres, refiero, refiramos, refiriendo, refiriera, refirierais, refirieran, refirieras, refiriere, refiriereis, refirieren, refirieres, refirieron, refiriese, refirieseis, refiriesen, refirieses, refiriéramos, refiriéremos, refiriésemos, refirió, refiráis, refirás
+plaza, placeta, placita, plazas, plazuela
+sector, sectores
+médico, mediquillo, médica, médicas, médicos
+decisión, decisiones
+compañía, compañías
+comentario, comentarios
+santo, sanctísimo, santa, santas, santico, santito, santos, santísima, santísimas, santísimo, santísimos
+reconocer, reconoce, reconoced, reconocemos, reconocen, reconoceremos, reconocerá, reconocerán, reconocerás, reconoceré, reconoceréis, reconocería, reconoceríais, reconoceríamos, reconocerían, reconocerías, reconoces, reconocida, reconocidas, reconocido, reconocidos, reconociendo, reconociera, reconocierais, reconocieran, reconocieras, reconociere, reconociereis, reconocieren, reconocieres, reconocieron, reconociese, reconocieseis, reconociesen, reconocieses, reconocimos, reconociste, reconocisteis, reconociéramos, reconociéremos, reconociésemos, reconoció, reconocé, reconocéis, reconocés, reconocí, reconocía, reconocíais, reconocíamos, reconocían, reconocías, reconozca, reconozcamos, reconozcan, reconozcas, reconozco, reconozcáis, reconozcás
+pobre, paupérrima, paupérrimas, paupérrimo, paupérrimos, pobrecillo, pobrecito, pobres, pobrete, pobretón, pobrísima, pobrísimas, pobrísimo, pobrísimos
+verdadero, verdadera, verdaderas, verdaderos
+río, ríos
+carrera, carreras, carrerita, carrerón
+antiguo, antigua, antiguas, antiguos, antiquísima, antiquísimas, antiquísimo, antiquísimos
+votar, vota, votaba, votabais, votaban, votabas, votad, votada, votadas, votado, votados, votamos, votan, votando, votara, votarais, votaran, votaras, votare, votareis, votaremos, votaren, votares, votaron, votará, votarán, votarás, votaré, votaréis, votaría, votaríais, votaríamos, votarían, votarías, votas, votase, votaseis, votasen, votases, votaste, votasteis, vote, votemos, voten, votes, votá, votábamos, votáis, votáramos, votáremos, votás, votásemos, voté, votéis, votés, votó
+campaña, campañas
+probadita, pruebita
+trabajador, trabajadora, trabajadoras, trabajadores
+mejorar, mejora, mejoraba, mejorabais, mejoraban, mejorabas, mejorad, mejorada, mejoradas, mejorado, mejorados, mejoramos, mejoran, mejorando, mejorara, mejorarais, mejoraran, mejoraras, mejorare, mejorareis, mejoraremos, mejoraren, mejorares, mejoraron, mejorará, mejorarán, mejorarás, mejoraré, mejoraréis, mejoraría, mejoraríais, mejoraríamos, mejorarían, mejorarías, mejoras, mejorase, mejoraseis, mejorasen, mejorases, mejoraste, mejorasteis, mejore, mejoremos, mejoren, mejoro, mejorá, mejorábamos, mejoráis, mejoráramos, mejoráremos, mejorás, mejorásemos, mejoré, mejoréis, mejorés, mejoró
+república, repúblicas
+mandar, manda, mandaba, mandabais, mandaban, mandabas, mandad, mandada, mandadas, mandado, mandados, mandamos, mandan, mandando, mandara, mandarais, mandaran, mandaras, mandare, mandareis, mandaremos, mandaren, mandares, mandaron, mandará, mandarán, mandarás, mandaré, mandaréis, mandaría, mandaríais, mandaríamos, mandarían, mandarías, mandas, mandase, mandaseis, mandasen, mandases, mandaste, mandasteis, mande, mandemos, manden, mandes, mando, mandá, mandábamos, mandáis, mandáramos, mandáremos, mandás, mandásemos, mandé, mandéis, mandés, mandó
+internet, internets
+recurso, recursos
+abril, abriles
+nota, notas, notita
+central, centrales
+producción, producciones
+celebrar, celebra, celebraba, celebrabais, celebraban, celebrabas, celebrad, celebrada, celebradas, celebrado, celebrados, celebramos, celebran, celebrando, celebrara, celebrarais, celebraran, celebraras, celebrare, celebrareis, celebraremos, celebraren, celebrares, celebraron, celebrará, celebrarán, celebrarás, celebraré, celebraréis, celebraría, celebraríais, celebraríamos, celebrarían, celebrarías, celebras, celebrase, celebraseis, celebrasen, celebrases, celebraste, celebrasteis, celebre, celebremos, celebren, celebres, celebro, celebrá, celebrábamos, celebráis, celebráramos, celebráremos, celebrás, celebrásemos, celebré, celebréis, celebrés, celebró
+ministro, ministra, ministras, ministrico, ministros
+rápido, rapidito, rapidísima, rapidísimas, rapidísimo, rapidísimos, rápida, rápidas, rápidos
+completo, completa, completas, completico, completos, completísima, completísimas, completísimo, completísimos
+asegurar, asegura, aseguraba, asegurabais, aseguraban, asegurabas, asegurad, asegurada, aseguradas, asegurado, asegurados, aseguramos, aseguran, asegurando, asegurara, asegurarais, aseguraran, aseguraras, asegurare, asegurareis, aseguraremos, aseguraren, asegurares, aseguraron, asegurará, asegurarán, asegurarás, aseguraré, aseguraréis, aseguraría, aseguraríais, aseguraríamos, asegurarían, asegurarías, aseguras, asegurase, aseguraseis, asegurasen, asegurases, aseguraste, asegurasteis, asegure, aseguremos, aseguren, asegures, aseguro, asegurá, asegurábamos, aseguráis, aseguráramos, aseguráremos, asegurás, asegurásemos, aseguré, aseguréis, asegurés, aseguró
+junio, junios
+modelo, modelito, modelos
+loco, loca, locas, locos, loquillo, loquito, loquísima, loquísimas, loquísimo, loquísimos
+asunto, asuntos
+error, errorcito, errores
+banco, bancos
+pie, piececillo, piececito, piecito, pies
+justo, justa, justas, justito, justos, justísima, justísimas, justísimo, justísimos
+bajar, bajaba, bajabais, bajaban, bajabas, bajad, bajada, bajadas, bajado, bajados, bajamos, bajan, bajando, bajara, bajarais, bajaran, bajaras, bajare, bajareis, bajaremos, bajaren, bajares, bajaron, bajará, bajarán, bajarás, bajaré, bajaréis, bajaría, bajaríais, bajaríamos, bajarían, bajarías, bajase, bajaseis, bajasen, bajases, bajaste, bajasteis, baje, bajemos, bajen, bajes, bajá, bajábamos, bajáis, bajáramos, bajáremos, bajás, bajásemos, bajé, bajéis, bajés, bajó
+economía, economías
+seis, seises
+noviembre, noviembres
+dónde, dóndes
+simplemente
+carta, cartas, cartita
+levantar, levanta, levantaba, levantabais, levantaban, levantabas, levantad, levantada, levantadas, levantado, levantados, levantamos, levantan, levantando, levantara, levantarais, levantaran, levantaras, levantare, levantareis, levantaremos, levantaren, levantares, levantaron, levantará, levantarán, levantarás, levantaré, levantaréis, levantaría, levantaríais, levantaríamos, levantarían, levantarías, levantas, levantase, levantaseis, levantasen, levantases, levantaste, levantasteis, levante, levantemos, levanten, levantes, levanto, levantá, levantábamos, levantáis, levantáramos, levantáremos, levantás, levantásemos, levanté, levantéis, levantés, levantó
+nación, naciones
+sufrir, sufra, suframos, sufran, sufras, sufre, sufren, sufres, sufrid, sufrida, sufridas, sufrido, sufridos, sufriendo, sufriera, sufrierais, sufrieran, sufrieras, sufriere, sufriereis, sufrieren, sufrieres, sufrieron, sufriese, sufrieseis, sufriesen, sufrieses, sufrimos, sufriremos, sufrirá, sufrirán, sufrirás, sufriré, sufriréis, sufriría, sufriríais, sufriríamos, sufrirían, sufrirías, sufriste, sufristeis, sufriéramos, sufriéremos, sufriésemos, sufrió, sufro, sufráis, sufrás, sufrí, sufría, sufríais, sufríamos, sufrían, sufrías, sufrís
+comunicación, comunicaciones
+defender, defendamos, defended, defendemos, defenderemos, defenderá, defenderán, defenderás, defenderé, defenderéis, defendería, defenderíais, defenderíamos, defenderían, defenderías, defendida, defendidas, defendido, defendidos, defendiendo, defendiera, defendierais, defendieran, defendieras, defendiere, defendiereis, defendieren, defendieres, defendieron, defendiese, defendieseis, defendiesen, defendieses, defendimos, defendiste, defendisteis, defendiéramos, defendiéremos, defendiésemos, defendió, defendáis, defendás, defendé, defendéis, defendés, defendí, defendía, defendíais, defendíamos, defendían, defendías, defienda, defiendan, defiendas, defiende, defienden, defiendes, defiendo
+romper, rompa, rompamos, rompan, rompas, rompe, romped, rompemos, rompen, romperemos, romperá, romperán, romperás, romperé, romperéis, rompería, romperíais, romperíamos, romperían, romperías, rompes, rompiendo, rompiera, rompierais, rompieran, rompieras, rompiere, rompiereis, rompieren, rompieres, rompieron, rompiese, rompieseis, rompiesen, rompieses, rompimos, rompiste, rompisteis, rompiéramos, rompiéremos, rompiésemos, rompió, rompo, rompáis, rompás, rompé, rompéis, rompés, rompí, rompía, rompíais, rompíamos, rompían, rompías, rota, rotas, roto, rotos
+oficina, oficinas, oficinita
+europeo, europea, europeas, europeos
+descubrir, descubierta, descubiertas, descubierto, descubiertos, descubra, descubramos, descubran, descubras, descubre, descubren, descubres, descubrid, descubriendo, descubriera, descubrierais, descubrieran, descubrieras, descubriere, descubriereis, descubrieren, descubrieres, descubrieron, descubriese, descubrieseis, descubriesen, descubrieses, descubrimos, descubriremos, descubrirá, descubrirán, descubrirás, descubriré, descubriréis, descubriría, descubriríais, descubriríamos, descubrirían, descubrirías, descubriste, descubristeis, descubriéramos, descubriéremos, descubriésemos, descubrió, descubro, descubráis, descubrás, descubrí, descubría, descubríais, descubríamos, descubrían, descubrías, descubrís
+cabo, cabos
+pesito, pesos
+término, términos
+vale, vales
+duro, dura, duras, durillo, durito, duros, durísima, durísimas, durísimo, durísimos
+agosto, agostos
+enero, eneros
+aun
+solar, solaba, solabais, solaban, solabas, solad, solada, soladas, solado, solados, solamos, solando, solara, solarais, solaran, solaras, solare, solareis, solaremos, solaren, solares, solaron, solará, solarán, solarás, solaré, solaréis, solaría, solaríais, solaríamos, solarían, solarías, solase, solaseis, solasen, solases, solaste, solasteis, solemos, solá, solábamos, soláis, soláramos, soláremos, solás, solásemos, solé, soléis, solés, soló, suela, suelan, suelas, suele, suelen, sueles, suelo
+compañero, compañera, compañeras, compañerito, compañeros
+fiesta, fiestas, fiestecita, fiestilla, fiestita, fiestona, fiestón
+ocupar, ocupa, ocupaba, ocupabais, ocupaban, ocupabas, ocupad, ocupada, ocupadas, ocupado, ocupados, ocupamos, ocupan, ocupando, ocupara, ocuparais, ocuparan, ocuparas, ocupare, ocupareis, ocuparemos, ocuparen, ocupares, ocuparon, ocupará, ocuparán, ocuparás, ocuparé, ocuparéis, ocuparía, ocuparíais, ocuparíamos, ocuparían, ocuparías, ocupas, ocupase, ocupaseis, ocupasen, ocupases, ocupaste, ocupasteis, ocupe, ocupemos, ocupen, ocupes, ocupo, ocupá, ocupábamos, ocupáis, ocupáramos, ocupáremos, ocupás, ocupásemos, ocupé, ocupéis, ocupés, ocupó
+mencionar, menciona, mencionaba, mencionabais, mencionaban, mencionabas, mencionad, mencionada, mencionadas, mencionado, mencionados, mencionamos, mencionan, mencionando, mencionara, mencionarais, mencionaran, mencionaras, mencionare, mencionareis, mencionaremos, mencionaren, mencionares, mencionaron, mencionará, mencionarán, mencionarás, mencionaré, mencionaréis, mencionaría, mencionaríais, mencionaríamos, mencionarían, mencionarías, mencionas, mencionase, mencionaseis, mencionasen, mencionases, mencionaste, mencionasteis, mencione, mencionemos, mencionen, menciones, menciono, mencioná, mencionábamos, mencionáis, mencionáramos, mencionáremos, mencionás, mencionásemos, mencioné, mencionéis, mencionés, mencionó
+alrededor, alrededores
+demostrar, demostraba, demostrabais, demostraban, demostrabas, demostrad, demostrada, demostradas, demostrado, demostrados, demostramos, demostrando, demostrara, demostrarais, demostraran, demostraras, demostrare, demostrareis, demostraremos, demostraren, demostrares, demostraron, demostrará, demostrarán, demostrarás, demostraré, demostraréis, demostraría, demostraríais, demostraríamos, demostrarían, demostrarías, demostrase, demostraseis, demostrasen, demostrases, demostraste, demostrasteis, demostremos, demostrá, demostrábamos, demostráis, demostráramos, demostráremos, demostrás, demostrásemos, demostré, demostréis, demostrés, demostró, demuestra, demuestran, demuestras, demuestre, demuestren, demuestres, demuestro
+proponer, propondremos, propondrá, propondrán, propondrás, propondré, propondréis, propondría, propondríais, propondríamos, propondrían, propondrías, propone, proponed, proponemos, proponen, propones, proponga, propongamos, propongan, propongas, propongo, propongáis, propongás, proponiendo, proponé, proponéis, proponés, proponía, proponíais, proponíamos, proponían, proponías, propuesta, propuestas, propuesto, propuestos, propuse, propusiera, propusierais, propusieran, propusieras, propusiere, propusiereis, propusieren, propusieres, propusieron, propusiese, propusieseis, propusiesen, propusieses, propusimos, propusiste, propusisteis, propusiéramos, propusiéremos, propusiésemos, propuso, propón
+título, títulos
+desear, desea, deseaba, deseabais, deseaban, deseabas, desead, deseada, deseadas, deseado, deseados, deseamos, desean, deseando, deseara, desearais, desearan, desearas, deseare, deseareis, desearemos, desearen, deseares, desearon, deseará, desearán, desearás, desearé, desearéis, desearía, desearíais, desearíamos, desearían, desearías, deseas, desease, deseaseis, deseasen, deseases, deseaste, deseasteis, desee, deseemos, deseen, desees, deseo, deseá, deseábamos, deseáis, deseáramos, deseáremos, deseás, deseásemos, deseé, deseéis, deseés, deseó
+acto, actos
+cámara, camarita, cámaras
+febrero, febreros
+profesional, profesionales
+auto, autito, autos
+superior, superiora, superioras, superiores, superiorísimo
+perro, perra, perras, perrazo, perrezno, perrillo, perros, perrote
+pronto, pronta, prontas, prontito, prontos, prontísima, prontísimas, prontísimo, prontísimos
+construir, construid, construida, construidas, construido, construidos, construimos, construiremos, construirá, construirán, construirás, construiré, construiréis, construiría, construiríais, construiríamos, construirían, construirías, construiste, construisteis, construya, construyamos, construyan, construyas, construye, construyen, construyendo, construyera, construyerais, construyeran, construyeras, construyere, construyereis, construyeren, construyeres, construyeron, construyes, construyese, construyeseis, construyesen, construyeses, construyo, construyáis, construyás, construyéramos, construyéremos, construyésemos, construyó, construí, construía, construíais, construíamos, construían, construías, construís
+éxito, éxitos
+muertecillo, muertecito, muertito, muertísimo
+ciencia, ciencias
+mar, mares
+septiembre, septiembres
+u
+ejército, ejércitos
+privado, privada, privadas, privados, privadísima, privadísimas, privadísimo, privadísimos
+unidad, unidades
+dólar, dolarito, dólares
+premio, premios
+calidad, calidades
+generar, genera, generaba, generabais, generaban, generabas, generad, generada, generadas, generado, generados, generamos, generan, generando, generara, generarais, generaran, generaras, generare, generareis, generaremos, generaren, generares, generaron, generará, generarán, generarás, generaré, generaréis, generaría, generaríais, generaríamos, generarían, generarías, generas, generase, generaseis, generasen, generases, generaste, generasteis, genere, generemos, generen, generes, genero, generá, generábamos, generáis, generáramos, generáremos, generás, generásemos, generé, generéis, generés, generó
+cuál, cuáles
+tirar, tira, tiraba, tirabais, tiraban, tirabas, tirad, tirada, tiradas, tirado, tirados, tiramos, tiran, tirando, tirara, tirarais, tiraran, tiraras, tirare, tirareis, tiraremos, tiraren, tirares, tiraron, tirará, tirarán, tirarás, tiraré, tiraréis, tiraría, tiraríais, tiraríamos, tirarían, tirarías, tiras, tirase, tiraseis, tirasen, tirases, tiraste, tirasteis, tire, tiremos, tiren, tires, tiro, tirá, tirábamos, tiráis, tiráramos, tiráremos, tirás, tirásemos, tiré, tiréis, tirés, tiró
+interior, interiores
+parar, paraba, parabais, paraban, parabas, parad, parada, paradas, parado, parados, paramos, paran, parando, parara, pararais, pararan, pararas, parare, parareis, pararemos, pararen, parares, pararon, parará, pararán, pararás, pararé, pararéis, pararía, pararíais, pararíamos, pararían, pararías, parase, paraseis, parasen, parases, paraste, parasteis, pare, paremos, paren, pares, paro, pará, parábamos, paráis, paráramos, paráremos, parás, parásemos, paré, paréis, parés, paró
+francés, francesa, francesas, franceses
+posición, posiciones
+autoridad, autoridades
+suficiente, suficientes
+perfecto, perfecta, perfectas, perfectito, perfectos, perfectísimo
+diverso, diversa, diversas, diversos, diversísimo
+imaginar, imagina, imaginaba, imaginabais, imaginaban, imaginabas, imaginad, imaginada, imaginadas, imaginado, imaginados, imaginamos, imaginan, imaginando, imaginara, imaginarais, imaginaran, imaginaras, imaginare, imaginareis, imaginaremos, imaginaren, imaginares, imaginaron, imaginará, imaginarán, imaginarás, imaginaré, imaginaréis, imaginaría, imaginaríais, imaginaríamos, imaginarían, imaginarías, imaginas, imaginase, imaginaseis, imaginasen, imaginases, imaginaste, imaginasteis, imagine, imaginemos, imaginen, imagines, imagino, imaginá, imaginábamos, imagináis, imagináramos, imagináremos, imaginás, imaginásemos, imaginé, imaginéis, imaginés, imaginó
+capaz, capaces, capacísimo
+apoyos
+isla, islas, islita
+informar, informa, informaba, informabais, informaban, informabas, informad, informada, informadas, informado, informados, informamos, informan, informando, informara, informarais, informaran, informaras, informare, informareis, informaremos, informaren, informares, informaron, informará, informarán, informarás, informaré, informaréis, informaría, informaríais, informaríamos, informarían, informarías, informas, informase, informaseis, informasen, informases, informaste, informasteis, informe, informemos, informen, informes, informo, informá, informábamos, informáis, informáramos, informáremos, informás, informásemos, informé, informéis, informés, informó
+departamento, departamentos
+material, materiales
+vivillo, vivito, vivos, vivísima, vivísimas, vivísimo, vivísimos
+robar, roba, robaba, robabais, robaban, robabas, robad, robada, robadas, robado, robados, robamos, roban, robando, robara, robarais, robaran, robaras, robare, robareis, robaremos, robaren, robares, robaron, robará, robarán, robarás, robaré, robaréis, robaría, robaríais, robaríamos, robarían, robarías, robas, robase, robaseis, robasen, robases, robaste, robasteis, robe, robemos, roben, robes, robo, robá, robábamos, robáis, robáramos, robáremos, robás, robásemos, robé, robéis, robés, robó
+cultural, culturales
+quitar, quita, quitaba, quitabais, quitaban, quitabas, quitad, quitada, quitadas, quitado, quitados, quitamos, quitan, quitando, quitara, quitarais, quitaran, quitaras, quitare, quitareis, quitaremos, quitaren, quitares, quitaron, quitará, quitarán, quitarás, quitaré, quitaréis, quitaría, quitaríais, quitaríamos, quitarían, quitarías, quitas, quitase, quitaseis, quitasen, quitases, quitaste, quitasteis, quite, quitemos, quiten, quites, quito, quitá, quitábamos, quitáis, quitáramos, quitáremos, quitás, quitásemos, quité, quitéis, quités, quitó
+estilo, estilos
+regresar, regresa, regresaba, regresabais, regresaban, regresabas, regresad, regresada, regresadas, regresado, regresados, regresamos, regresan, regresando, regresara, regresarais, regresaran, regresaras, regresare, regresareis, regresaremos, regresaren, regresares, regresaron, regresará, regresarán, regresarás, regresaré, regresaréis, regresaría, regresaríais, regresaríamos, regresarían, regresarías, regresas, regresase, regresaseis, regresasen, regresases, regresaste, regresasteis, regrese, regresemos, regresen, regreses, regreso, regresá, regresábamos, regresáis, regresáramos, regresáremos, regresás, regresásemos, regresé, regreséis, regresés, regresó
+puerto, puertecillo, puertos
+sol, solcito, soles
+texto, textos
+vueltecita, vueltilla, vueltita
+histórico, histórica, históricas, históricos
+cuestión, cuestiones
+lucha, luchas, luchita
+metro, metros
+llenar, llena, llenaba, llenabais, llenaban, llenabas, llenad, llenada, llenadas, llenado, llenados, llenamos, llenan, llenando, llenara, llenarais, llenaran, llenaras, llenare, llenareis, llenaremos, llenaren, llenares, llenaron, llenará, llenarán, llenarás, llenaré, llenaréis, llenaría, llenaríais, llenaríamos, llenarían, llenarías, llenas, llenase, llenaseis, llenasen, llenases, llenaste, llenasteis, llene, llenemos, llenen, llenes, lleno, llená, llenábamos, llenáis, llenáramos, llenáremos, llenás, llenásemos, llené, llenéis, llenés, llenó
+posibilidad, posibilidades
+par
+señalar, señala, señalaba, señalabais, señalaban, señalabas, señalad, señalada, señaladas, señalado, señalados, señalamos, señalan, señalando, señalara, señalarais, señalaran, señalaras, señalare, señalareis, señalaremos, señalaren, señalares, señalaron, señalará, señalarán, señalarás, señalaré, señalaréis, señalaría, señalaríais, señalaríamos, señalarían, señalarías, señalas, señalase, señalaseis, señalasen, señalases, señalaste, señalasteis, señale, señalemos, señalen, señales, señalo, señalá, señalábamos, señaláis, señaláramos, señaláremos, señalás, señalásemos, señalé, señaléis, señalés, señaló
+época, épocas
+acá
+encima
+acerca
+vía, vías
+corte, cortes
+nacer, nace, naced, nacemos, nacen, naceremos, nacerá, nacerán, nacerás, naceré, naceréis, nacería, naceríais, naceríamos, nacerían, nacerías, naces, nacida, nacidas, nacido, nacidos, naciendo, naciera, nacierais, nacieran, nacieras, naciere, naciereis, nacieren, nacieres, nacieron, naciese, nacieseis, naciesen, nacieses, nacimos, naciste, nacisteis, naciéramos, naciéremos, naciésemos, nació, nacé, nacéis, nacés, nací, nacía, nacíais, nacíamos, nacían, nacías, nazca, nazcamos, nazcan, nazcas, nazco, nazcáis, nazcás
+extranjero, extranjera, extranjeras, extranjeros
+contenido, contenida, contenidas, contenidos
+supuestísimo
+motivo, motivos
+canal, canales
+sueño, sueñecito, sueñito, sueños
+jugador, jugadora, jugadoras, jugadores
+estudiante, estudiantes, estudiantillo
+rojo, roja, rojas, rojillo, rojito, rojos
+función
+maestro, maestra, maestras, maestrillo, maestros
+ayer, ayeres
+ah
+edificio, edificios
+mediante
+especialmente
+destacar, destaca, destacaba, destacabais, destacaban, destacabas, destacad, destacada, destacadas, destacado, destacados, destacamos, destacan, destacando, destacara, destacarais, destacaran, destacaras, destacare, destacareis, destacaremos, destacaren, destacares, destacaron, destacará, destacarán, destacarás, destacaré, destacaréis, destacaría, destacaríais, destacaríamos, destacarían, destacarías, destacas, destacase, destacaseis, destacasen, destacases, destacaste, destacasteis, destaco, destacá, destacábamos, destacáis, destacáramos, destacáremos, destacás, destacásemos, destacó, destaque, destaquemos, destaquen, destaques, destaqué, destaquéis, destaqués
+crecer, crece, creced, crecemos, crecen, creceremos, crecerá, crecerán, crecerás, creceré, creceréis, crecería, creceríais, creceríamos, crecerían, crecerías, creces, crecida, crecidas, crecido, crecidos, creciendo, creciera, crecierais, crecieran, crecieras, creciere, creciereis, crecieren, crecieres, crecieron, creciese, crecieseis, creciesen, crecieses, crecimos, creciste, crecisteis, creciéramos, creciéremos, creciésemos, creció, crecé, crecéis, crecés, crecí, crecía, crecíais, crecíamos, crecían, crecías, crezca, crezcamos, crezcan, crezcas, crezco, crezcáis, crezcás
+ministerio, ministerios
+declarar, declara, declaraba, declarabais, declaraban, declarabas, declarad, declarada, declaradas, declarado, declarados, declaramos, declaran, declarando, declarara, declararais, declararan, declararas, declarare, declarareis, declararemos, declararen, declarares, declararon, declarará, declararán, declararás, declararé, declararéis, declararía, declararíais, declararíamos, declararían, declararías, declaras, declarase, declaraseis, declarasen, declarases, declaraste, declarasteis, declare, declaremos, declaren, declares, declaro, declará, declarábamos, declaráis, declaráramos, declaráremos, declarás, declarásemos, declaré, declaréis, declarés, declaró
+disfrutar, disfruta, disfrutaba, disfrutabais, disfrutaban, disfrutabas, disfrutad, disfrutada, disfrutadas, disfrutado, disfrutados, disfrutamos, disfrutan, disfrutando, disfrutara, disfrutarais, disfrutaran, disfrutaras, disfrutare, disfrutareis, disfrutaremos, disfrutaren, disfrutares, disfrutaron, disfrutará, disfrutarán, disfrutarás, disfrutaré, disfrutaréis, disfrutaría, disfrutaríais, disfrutaríamos, disfrutarían, disfrutarías, disfrutas, disfrutase, disfrutaseis, disfrutasen, disfrutases, disfrutaste, disfrutasteis, disfrute, disfrutemos, disfruten, disfrutes, disfruto, disfrutá, disfrutábamos, disfrutáis, disfrutáramos, disfrutáremos, disfrutás, disfrutásemos, disfruté, disfrutéis, disfrutés, disfrutó
+construcción, construcciones
+iniciar, inicia, iniciaba, iniciabais, iniciaban, iniciabas, iniciad, iniciada, iniciadas, iniciado, iniciados, iniciamos, inician, iniciando, iniciara, iniciarais, iniciaran, iniciaras, iniciare, iniciareis, iniciaremos, iniciaren, iniciares, iniciaron, iniciará, iniciarán, iniciarás, iniciaré, iniciaréis, iniciaría, iniciaríais, iniciaríamos, iniciarían, iniciarías, inicias, iniciase, iniciaseis, iniciasen, iniciases, iniciaste, iniciasteis, inicie, iniciemos, inicien, inicies, inicio, iniciá, iniciábamos, iniciáis, iniciáramos, iniciáremos, iniciás, iniciásemos, inicié, iniciéis, iniciés, inició
+actuar, actuaba, actuabais, actuaban, actuabas, actuad, actuada, actuadas, actuado, actuados, actuala, actualas, actuale, actuamos, actuando, actuara, actuarais, actuaran, actuaras, actuare, actuareis, actuaremos, actuaren, actuares, actuaron, actuarse, actuará, actuarán, actuarás, actuaré, actuaréis, actuaría, actuaríais, actuaríamos, actuarían, actuarías, actuase, actuaseis, actuasen, actuases, actuaste, actuasteis, actuate, actuemos, actuá, actuábamos, actuáis, actuáramos, actuáremos, actuás, actuásemos, actué, actuéis, actués, actuó, actúa, actúan, actúas, actúe, actúen, actúes, actúo
+cortar, corta, cortaba, cortabais, cortaban, cortabas, cortad, cortada, cortadas, cortado, cortados, cortamos, cortan, cortando, cortara, cortarais, cortaran, cortaras, cortare, cortareis, cortaremos, cortaren, cortares, cortaron, cortará, cortarán, cortarás, cortaré, cortaréis, cortaría, cortaríais, cortaríamos, cortarían, cortarías, cortas, cortase, cortaseis, cortasen, cortases, cortaste, cortasteis, cortemos, corten, corto, cortá, cortábamos, cortáis, cortáramos, cortáremos, cortás, cortásemos, corté, cortéis, cortés, cortó
+comisión, comisiones
+banda, bandas, bandita
+opción, opciones
+técnico, técnica, técnicas, técnicos
+aplicar, aplica, aplicaba, aplicabais, aplicaban, aplicabas, aplicad, aplicada, aplicadas, aplicado, aplicados, aplicamos, aplican, aplicando, aplicara, aplicarais, aplicaran, aplicaras, aplicare, aplicareis, aplicaremos, aplicaren, aplicares, aplicaron, aplicará, aplicarán, aplicarás, aplicaré, aplicaréis, aplicaría, aplicaríais, aplicaríamos, aplicarían, aplicarías, aplicas, aplicase, aplicaseis, aplicasen, aplicases, aplicaste, aplicasteis, aplico, aplicá, aplicábamos, aplicáis, aplicáramos, aplicáremos, aplicás, aplicásemos, aplicó, aplique, apliquemos, apliquen, apliques, apliqué, apliquéis, apliqués
+capacidad, capacidades
+defensa, defensas
+propiedad, propiedades
+personaje, personajes, personajito
+mover, movamos, moved, movemos, moveremos, moverá, moverán, moverás, moveré, moveréis, movería, moveríais, moveríamos, moverían, moverías, movida, movidas, movido, movidos, moviendo, moviera, movierais, movieran, movieras, moviere, moviereis, movieren, movieres, movieron, moviese, movieseis, moviesen, movieses, movimos, moviste, movisteis, moviéramos, moviéremos, moviésemos, movió, mováis, movás, mové, movéis, movés, moví, movía, movíais, movíamos, movían, movías, mueva, muevan, muevas, mueve, mueven, mueves, muevo
+mexicano, mexicana, mexicanas, mexicanos, mexicanísimo
+encantar, encanta, encantaba, encantabais, encantaban, encantabas, encantad, encantada, encantadas, encantado, encantados, encantamos, encantan, encantando, encantara, encantarais, encantaran, encantaras, encantare, encantareis, encantaremos, encantaren, encantares, encantaron, encantará, encantarán, encantarás, encantaré, encantaréis, encantaría, encantaríais, encantaríamos, encantarían, encantarías, encantas, encantase, encantaseis, encantasen, encantases, encantaste, encantasteis, encante, encantemos, encanten, encantes, encanto, encantá, encantábamos, encantáis, encantáramos, encantáremos, encantás, encantásemos, encanté, encantéis, encantés, encantó
+operación, operaciones
+colegio, colegios
+afectar, afecta, afectaba, afectabais, afectaban, afectabas, afectad, afectada, afectadas, afectado, afectados, afectamos, afectan, afectando, afectara, afectarais, afectaran, afectaras, afectare, afectareis, afectaremos, afectaren, afectares, afectaron, afectará, afectarán, afectarás, afectaré, afectaréis, afectaría, afectaríais, afectaríamos, afectarían, afectarías, afectas, afectase, afectaseis, afectasen, afectases, afectaste, afectasteis, afecte, afectemos, afecten, afectes, afecto, afectá, afectábamos, afectáis, afectáramos, afectáremos, afectás, afectásemos, afecté, afectéis, afectés, afectó
+costa, costas
+conocimiento, conocimientos
+anunciar, anuncia, anunciaba, anunciabais, anunciaban, anunciabas, anunciad, anunciada, anunciadas, anunciado, anunciados, anunciamos, anuncian, anunciando, anunciara, anunciarais, anunciaran, anunciaras, anunciare, anunciareis, anunciaremos, anunciaren, anunciares, anunciaron, anunciará, anunciarán, anunciarás, anunciaré, anunciaréis, anunciaría, anunciaríais, anunciaríamos, anunciarían, anunciarías, anuncias, anunciase, anunciaseis, anunciasen, anunciases, anunciaste, anunciasteis, anuncie, anunciemos, anuncien, anuncies, anuncio, anunciá, anunciábamos, anunciáis, anunciáramos, anunciáremos, anunciás, anunciásemos, anuncié, anunciéis, anunciés, anunció
+maría, marías
+vecino, vecina, vecinas, vecinito, vecinos
+plata, platas, platita
+oro, oros
+congreso, congresillo, congresos
+institución, instituciones
+documento, documentos
+andar, anda, andaba, andabais, andaban, andabas, andad, andada, andadas, andado, andados, andamos, andan, andando, andaremos, andares, andará, andarán, andarás, andaré, andaréis, andaría, andaríais, andaríamos, andarían, andarías, andas, ande, andemos, anden, andes, ando, anduve, anduviera, anduvierais, anduvieran, anduvieras, anduviere, anduviereis, anduvieren, anduvieres, anduvieron, anduviese, anduvieseis, anduviesen, anduvieses, anduvimos, anduviste, anduvisteis, anduviéramos, anduviéremos, anduviésemos, anduvo, andábamos, andáis, andás, andéis, andés
+energía, energías
+ex, exes
+lejos, lejísimos
+luis, luises
+arriba
+adelante
+acceso, accesos
+cuarto, cuarta, cuartas, cuartito, cuartos
+domingo, domingos
+hermoso, hermosa, hermosas, hermosos, hermosísima, hermosísimas, hermosísimo, hermosísimos
+candidato, candidata, candidatas, candidatito, candidatos
+preparar, prepara, preparaba, preparabais, preparaban, preparabas, preparad, preparada, preparadas, preparado, preparados, preparamos, preparan, preparando, preparara, prepararais, prepararan, prepararas, preparare, preparareis, prepararemos, prepararen, preparares, prepararon, preparará, prepararán, prepararás, prepararé, prepararéis, prepararía, prepararíais, prepararíamos, prepararían, prepararías, preparas, preparase, preparaseis, preparasen, preparases, preparaste, preparasteis, prepare, preparemos, preparen, prepares, preparo, prepará, preparábamos, preparáis, preparáramos, preparáremos, preparás, preparásemos, preparé, preparéis, preparés, preparó
+interesante, interesantes, interesantísimo
+indicar, indica, indicaba, indicabais, indicaban, indicabas, indicad, indicada, indicadas, indicado, indicados, indicamos, indican, indicando, indicara, indicarais, indicaran, indicaras, indicare, indicareis, indicaremos, indicaren, indicares, indicaron, indicará, indicarán, indicarás, indicaré, indicaréis, indicaría, indicaríais, indicaríamos, indicarían, indicarías, indicas, indicase, indicaseis, indicasen, indicases, indicaste, indicasteis, indico, indicá, indicábamos, indicáis, indicáramos, indicáremos, indicás, indicásemos, indicó, indique, indiquemos, indiquen, indiques, indiqué, indiquéis, indiqués
+fútbol
+radio, radios
+evento, eventazo, eventos
+versión, versiones
+tecnología, tecnologías
+venta, ventas, ventilla
+curso, cursillo, cursito, cursos
+normal, normales, normalito, normalísimo
+dolor, dolorcillo, dolores
+expresar, expresa, expresaba, expresabais, expresaban, expresabas, expresad, expresada, expresadas, expresado, expresados, expresamos, expresan, expresando, expresara, expresarais, expresaran, expresaras, expresare, expresareis, expresaremos, expresaren, expresares, expresaron, expresará, expresarán, expresarás, expresaré, expresaréis, expresaría, expresaríais, expresaríamos, expresarían, expresarías, expresas, expresase, expresaseis, expresasen, expresases, expresaste, expresasteis, exprese, expresemos, expresen, expreses, expreso, expresá, expresábamos, expresáis, expresáramos, expresáremos, expresás, expresásemos, expresé, expreséis, expresés, expresó
+puta, putas, putilla, putita, putón
+fuego, fuegos
+especie, especies
+legal, legales
+original, originales, originalísimo
+similar, similares
+cualquiera, cualesquiera, cualquieras
+boca, bocas, bocota
+luchar, luchaba, luchabais, luchaban, luchabas, luchad, luchada, luchadas, luchado, luchados, luchamos, luchan, luchando, luchara, lucharais, lucharan, lucharas, luchare, luchareis, lucharemos, lucharen, luchares, lucharon, luchará, lucharán, lucharás, lucharé, lucharéis, lucharía, lucharíais, lucharíamos, lucharían, lucharías, luchase, luchaseis, luchasen, luchases, luchaste, luchasteis, luche, luchemos, luchen, luches, lucho, luchá, luchábamos, lucháis, lucháramos, lucháremos, luchás, luchásemos, luché, luchéis, luchés, luchó
+familiar, familiares
+club, clubes, clubs
+administración, administraciones
+lengua, lenguas
+finalmente
+siquiera
+comercial, comerciales
+simple, simples, simplicísimo, simplísimo
+mitad, mitades
+preocupar, preocupa, preocupaba, preocupabais, preocupaban, preocupabas, preocupad, preocupada, preocupadas, preocupado, preocupados, preocupamos, preocupan, preocupando, preocupara, preocuparais, preocuparan, preocuparas, preocupare, preocupareis, preocuparemos, preocuparen, preocupares, preocuparon, preocupará, preocuparán, preocuparás, preocuparé, preocuparéis, preocuparía, preocuparíais, preocuparíamos, preocuparían, preocuparías, preocupas, preocupase, preocupaseis, preocupasen, preocupases, preocupaste, preocupasteis, preocupe, preocupemos, preocupen, preocupes, preocupo, preocupá, preocupábamos, preocupáis, preocupáramos, preocupáremos, preocupás, preocupásemos, preocupé, preocupéis, preocupés, preocupó
+dedicar, dedica, dedicaba, dedicabais, dedicaban, dedicabas, dedicad, dedicada, dedicadas, dedicado, dedicados, dedicamos, dedican, dedicando, dedicara, dedicarais, dedicaran, dedicaras, dedicare, dedicareis, dedicaremos, dedicaren, dedicares, dedicaron, dedicará, dedicarán, dedicarás, dedicaré, dedicaréis, dedicaría, dedicaríais, dedicaríamos, dedicarían, dedicarías, dedicas, dedicase, dedicaseis, dedicasen, dedicases, dedicaste, dedicasteis, dedico, dedicá, dedicábamos, dedicáis, dedicáramos, dedicáremos, dedicás, dedicásemos, dedicó, dedique, dediquemos, dediquen, dediques, dediqué, dediquéis, dediqués
+diputado, diputada, diputadas, diputadito, diputados
+recuerdito, recuerdos
+esfuerzo, esfuercito, esfuerzos
+directo, directa, directas, directos
+diez, dieces
+reducir, reduce, reducen, reduces, reducid, reducida, reducidas, reducido, reducidos, reduciendo, reducimos, reduciremos, reducirá, reducirán, reducirás, reduciré, reduciréis, reduciría, reduciríais, reduciríamos, reducirían, reducirías, reducí, reducía, reducíais, reducíamos, reducían, reducías, reducís, reduje, redujera, redujerais, redujeran, redujeras, redujere, redujereis, redujeren, redujeres, redujeron, redujese, redujeseis, redujesen, redujeses, redujimos, redujiste, redujisteis, redujo, redujéramos, redujéremos, redujésemos, reduzca, reduzcamos, reduzcan, reduzcas, reduzco, reduzcáis, reduzcás
+visita, visitas
+contrario, contraria, contrarias, contrarios
+ataque, ataques, ataquillo
+particular, particulares, particularísimo
+indio, india, indias, indios
+daño, daños
+viajar, viaja, viajaba, viajabais, viajaban, viajabas, viajad, viajada, viajadas, viajado, viajados, viajamos, viajan, viajando, viajara, viajarais, viajaran, viajaras, viajare, viajareis, viajaremos, viajaren, viajares, viajaron, viajará, viajarán, viajarás, viajaré, viajaréis, viajaría, viajaríais, viajaríamos, viajarían, viajarías, viajas, viajase, viajaseis, viajasen, viajases, viajaste, viajasteis, viajemos, viajen, viajo, viajá, viajábamos, viajáis, viajáramos, viajáremos, viajás, viajásemos, viajé, viajéis, viajés, viajó
+aplicación, aplicaciones
+entregar, entrega, entregaba, entregabais, entregaban, entregabas, entregad, entregada, entregadas, entregado, entregados, entregamos, entregan, entregando, entregara, entregarais, entregaran, entregaras, entregare, entregareis, entregaremos, entregaren, entregares, entregaron, entregará, entregarán, entregarás, entregaré, entregaréis, entregaría, entregaríais, entregaríamos, entregarían, entregarías, entregas, entregase, entregaseis, entregasen, entregases, entregaste, entregasteis, entrego, entregue, entreguemos, entreguen, entregues, entregué, entreguéis, entregués, entregá, entregábamos, entregáis, entregáramos, entregáremos, entregás, entregásemos, entregó
+industria, industrias
+reunir, reunamos, reunid, reunida, reunidas, reunido, reunidos, reuniendo, reuniera, reunierais, reunieran, reunieras, reuniere, reuniereis, reunieren, reunieres, reunieron, reuniese, reunieseis, reuniesen, reunieses, reunimos, reuniremos, reunirá, reunirán, reunirás, reuniré, reuniréis, reuniría, reuniríais, reuniríamos, reunirían, reunirías, reuniste, reunisteis, reuniéramos, reuniéremos, reuniésemos, reunió, reunáis, reunás, reuní, reunía, reuníais, reuníamos, reunían, reunías, reunís, reúna, reúnan, reúnas, reúne, reúnen, reúnes, reúno
+hospital, hospitales
+culpa, culpas
+depender, dependa, dependamos, dependan, dependas, depende, depended, dependemos, dependen, dependeremos, dependerá, dependerán, dependerás, dependeré, dependeréis, dependería, dependeríais, dependeríamos, dependerían, dependerías, dependes, dependida, dependidas, dependido, dependidos, dependiendo, dependiera, dependierais, dependieran, dependieras, dependiere, dependiereis, dependieren, dependieres, dependieron, dependiese, dependieseis, dependiesen, dependieses, dependimos, dependiste, dependisteis, dependiéramos, dependiéremos, dependiésemos, dependió, dependo, dependáis, dependás, dependé, dependéis, dependés, dependí, dependía, dependíais, dependíamos, dependían, dependías
+merecer, merece, mereced, merecemos, merecen, mereceremos, merecerá, merecerán, merecerás, mereceré, mereceréis, merecería, mereceríais, mereceríamos, merecerían, merecerías, mereces, merecida, merecidas, merecido, merecidos, mereciendo, mereciera, merecierais, merecieran, merecieras, mereciere, mereciereis, merecieren, merecieres, merecieron, mereciese, merecieseis, mereciesen, merecieses, merecimos, mereciste, merecisteis, mereciéramos, mereciéremos, mereciésemos, mereció, merecé, merecéis, merecés, merecí, merecía, merecíais, merecíamos, merecían, merecías, merezca, merezcamos, merezcan, merezcas, merezco, merezcáis, merezcás
+líder, lideresa, lideresas, líderes
+participación, participaciones
+listo, listos, listísima, listísimas, listísimo, listísimos
+solución, soluciones
+comidita
+elemento, elementos
+post, posts
+detener, detendremos, detendrá, detendrán, detendrás, detendré, detendréis, detendría, detendríais, detendríamos, detendrían, detendrías, detened, detenemos, detenga, detengamos, detengan, detengas, detengo, detengáis, detengás, detenida, detenidas, detenido, detenidos, deteniendo, detené, detenéis, detenés, detenía, deteníais, deteníamos, detenían, detenías, detiene, detienen, detienes, detuve, detuviera, detuvierais, detuvieran, detuvieras, detuviere, detuviereis, detuvieren, detuvieres, detuvieron, detuviese, detuvieseis, detuviesen, detuvieses, detuvimos, detuviste, detuvisteis, detuviéramos, detuviéremos, detuviésemos, detuvo, detén
+reunión, reuniones
+ciento, cientos
+gustico, gustito, gustos
+extraño, extraña, extrañas, extraños, extrañísima, extrañísimas, extrañísimo, extrañísimos
+sonar, sonaba, sonabais, sonaban, sonabas, sonad, sonada, sonadas, sonado, sonados, sonamos, sonando, sonara, sonarais, sonaran, sonaras, sonare, sonareis, sonaremos, sonaren, sonares, sonaron, sonará, sonarán, sonarás, sonaré, sonaréis, sonaría, sonaríais, sonaríamos, sonarían, sonarías, sonase, sonaseis, sonasen, sonases, sonaste, sonasteis, sonemos, soná, sonábamos, sonáis, sonáramos, sonáremos, sonás, sonásemos, soné, sonéis, sonés, sonó, suena, suenan, suenas, suene, suenen, suenes, sueno, suenos
+pareja, parejas, parejita
+origen, orígenes
+código, códigos
+llamita
+crisis
+conmigo
+artista, artistas
+enfermedad, enfermedades
+negar, negaba, negabais, negaban, negabas, negad, negada, negadas, negado, negados, negamos, negando, negara, negarais, negaran, negaras, negare, negareis, negaremos, negaren, negares, negaron, negará, negarán, negarás, negaré, negaréis, negaría, negaríais, negaríamos, negarían, negarías, negase, negaseis, negasen, negases, negaste, negasteis, neguemos, negué, neguéis, negués, negá, negábamos, negáis, negáramos, negáremos, negás, negásemos, negó, niega, niegan, niegas, niego, niegue, nieguen, niegues
+conjunto, conjunta, conjuntas, conjuntos
+lanzar, lance, lancemos, lancen, lances, lancé, lancéis, lancés, lanza, lanzaba, lanzabais, lanzaban, lanzabas, lanzad, lanzada, lanzadas, lanzado, lanzados, lanzamos, lanzan, lanzando, lanzara, lanzarais, lanzaran, lanzaras, lanzare, lanzareis, lanzaremos, lanzaren, lanzares, lanzaron, lanzará, lanzarán, lanzarás, lanzaré, lanzaréis, lanzaría, lanzaríais, lanzaríamos, lanzarían, lanzarías, lanzas, lanzase, lanzaseis, lanzasen, lanzases, lanzaste, lanzasteis, lanzo, lanzá, lanzábamos, lanzáis, lanzáramos, lanzáremos, lanzás, lanzásemos, lanzó
+atacar, ataca, atacaba, atacabais, atacaban, atacabas, atacad, atacada, atacadas, atacado, atacados, atacamos, atacan, atacando, atacara, atacarais, atacaran, atacaras, atacare, atacareis, atacaremos, atacaren, atacares, atacaron, atacará, atacarán, atacarás, atacaré, atacaréis, atacaría, atacaríais, atacaríamos, atacarían, atacarías, atacas, atacase, atacaseis, atacasen, atacases, atacaste, atacasteis, ataco, atacá, atacábamos, atacáis, atacáramos, atacáremos, atacás, atacásemos, atacó, ataquemos, ataquen, ataqué, ataquéis, ataqués
+mamá, mamita, mamás, papá, papás
+enseñar, enseña, enseñaba, enseñabais, enseñaban, enseñabas, enseñad, enseñada, enseñadas, enseñado, enseñados, enseñamos, enseñan, enseñando, enseñara, enseñarais, enseñaran, enseñaras, enseñare, enseñareis, enseñaremos, enseñaren, enseñares, enseñaron, enseñará, enseñarán, enseñarás, enseñaré, enseñaréis, enseñaría, enseñaríais, enseñaríamos, enseñarían, enseñarías, enseñas, enseñase, enseñaseis, enseñasen, enseñases, enseñaste, enseñasteis, enseñe, enseñemos, enseñen, enseñes, enseño, enseñá, enseñábamos, enseñáis, enseñáramos, enseñáremos, enseñás, enseñásemos, enseñé, enseñéis, enseñés, enseñó
+caminar, camina, caminaba, caminabais, caminaban, caminabas, caminad, caminada, caminadas, caminado, caminados, caminamos, caminan, caminando, caminara, caminarais, caminaran, caminaras, caminare, caminareis, caminaremos, caminaren, caminares, caminaron, caminará, caminarán, caminarás, caminaré, caminaréis, caminaría, caminaríais, caminaríamos, caminarían, caminarías, caminas, caminase, caminaseis, caminasen, caminases, caminaste, caminasteis, camine, caminemos, caminen, camines, caminá, caminábamos, camináis, camináramos, camináremos, caminás, caminásemos, caminé, caminéis, caminés, caminó
+contener, contendremos, contendrá, contendrán, contendrás, contendré, contendréis, contendría, contendríais, contendríamos, contendrían, contendrías, contened, contenemos, contenga, contengamos, contengan, contengas, contengo, contengáis, contengás, conteniendo, contené, contenéis, contenés, contenía, conteníais, conteníamos, contenían, contenías, contiene, contienen, contienes, contuve, contuviera, contuvierais, contuvieran, contuvieras, contuviere, contuviereis, contuvieren, contuvieres, contuvieron, contuviese, contuvieseis, contuviesen, contuvieses, contuvimos, contuviste, contuvisteis, contuviéramos, contuviéremos, contuviésemos, contuvo, contén
+controlar, controla, controlaba, controlabais, controlaban, controlabas, controlad, controlada, controladas, controlado, controlados, controlamos, controlan, controlando, controlara, controlarais, controlaran, controlaras, controlare, controlareis, controlaremos, controlaren, controlares, controlaron, controlará, controlarán, controlarás, controlaré, controlaréis, controlaría, controlaríais, controlaríamos, controlarían, controlarías, controlas, controlase, controlaseis, controlasen, controlases, controlaste, controlasteis, controle, controlemos, controlen, controlo, controlá, controlábamos, controláis, controláramos, controláremos, controlás, controlásemos, controlé, controléis, controlés, controló
+reforma, reformas
+joder, jobar, joda, jodamos, jodan, jodas, jode, joded, jodemos, joden, joderemos, joderá, joderán, joderás, joderé, joderéis, jodería, joderíais, joderíamos, joderían, joderías, jodes, jodida, jodidas, jodido, jodidos, jodiendo, jodiera, jodierais, jodieran, jodieras, jodiere, jodiereis, jodieren, jodieres, jodieron, jodiese, jodieseis, jodiesen, jodieses, jodimos, jodiste, jodisteis, jodiéramos, jodiéremos, jodiésemos, jodió, jodo, jodáis, jodás, jodé, jodéis, jodés, jodí, jodía, jodíais, jodíamos, jodían, jodías
+mente, mentes
+ocasión, ocasiones
+aspecto, aspectos
+animal, animales, animalillo, animalito
+imposible, imposibles
+causar, causaba, causabais, causaban, causabas, causad, causada, causadas, causado, causados, causamos, causan, causando, causara, causarais, causaran, causaras, causare, causareis, causaremos, causaren, causares, causaron, causará, causarán, causarás, causaré, causaréis, causaría, causaríais, causaríamos, causarían, causarías, causase, causaseis, causasen, causases, causaste, causasteis, cause, causemos, causen, causes, causo, causá, causábamos, causáis, causáramos, causáremos, causás, causásemos, causé, causéis, causés, causó
+sala, salas, salita
+violencia, violencias
+planta, plantas, plantita
+alma, almas, almita
+juez, jueces, jueza, juezas
+práctica, prácticas
+juicio, juicios
+titular, titula, titulaba, titulabais, titulaban, titulabas, titulad, titulada, tituladas, titulado, titulados, titulamos, titulan, titulando, titulara, titularais, titularan, titularas, titulare, titulareis, titularemos, titularen, titulares, titularon, titulará, titularán, titularás, titularé, titularéis, titularía, titularíais, titularíamos, titularían, titularías, titulas, titulase, titulaseis, titulasen, titulases, titulaste, titulasteis, titule, titulemos, titulen, titules, titulo, titulá, titulábamos, tituláis, tituláramos, tituláremos, titulás, titulásemos, titulé, tituléis, titulés, tituló
+visitar, visitaba, visitabais, visitaban, visitabas, visitad, visitada, visitadas, visitado, visitados, visitamos, visitan, visitando, visitara, visitarais, visitaran, visitaras, visitare, visitareis, visitaremos, visitaren, visitares, visitaron, visitará, visitarán, visitarás, visitaré, visitaréis, visitaría, visitaríais, visitaríamos, visitarían, visitarías, visitase, visitaseis, visitasen, visitases, visitaste, visitasteis, visite, visitemos, visiten, visites, visito, visitá, visitábamos, visitáis, visitáramos, visitáremos, visitás, visitásemos, visité, visitéis, visités, visitó
+esposa, esposas, esposo, esposos
+actualmente
+proteger, protege, proteged, protegemos, protegen, protegeremos, protegerá, protegerán, protegerás, protegeré, protegeréis, protegería, protegeríais, protegeríamos, protegerían, protegerías, proteges, protegida, protegidas, protegido, protegidos, protegiendo, protegiera, protegierais, protegieran, protegieras, protegiere, protegiereis, protegieren, protegieres, protegieron, protegiese, protegieseis, protegiesen, protegieses, protegimos, protegiste, protegisteis, protegiéramos, protegiéremos, protegiésemos, protegió, protegé, protegéis, protegés, protegí, protegía, protegíais, protegíamos, protegían, protegías, proteja, protejamos, protejan, protejas, protejo, protejáis, protejás
+unión, uniones
+riesgo, riesgos
+doctor, doctora, doctoras, doctorcillo, doctores, doctorsito
+consecuencia, consecuencias
+territorio, territorios
+asociación, asociaciones
+sangre, sangres, sangrita
+preferir, preferid, preferida, preferidas, preferido, preferidos, preferimos, preferiremos, preferirá, preferirán, preferirás, preferiré, preferiréis, preferiría, preferiríais, preferiríamos, preferirían, preferirías, preferiste, preferisteis, preferí, prefería, preferíais, preferíamos, preferían, preferías, preferís, prefiera, prefieran, prefieras, prefiere, prefieren, prefieres, prefiero, prefiramos, prefiriendo, prefiriera, prefirierais, prefirieran, prefirieras, prefiriere, prefiriereis, prefirieren, prefirieres, prefirieron, prefiriese, prefirieseis, prefiriesen, prefirieses, prefiriéramos, prefiriéremos, prefiriésemos, prefirió, prefiráis, prefirás
+teléfono, teléfonos
+exterior, exteriores
+federal, federales
+afirmar, afirma, afirmaba, afirmabais, afirmaban, afirmabas, afirmad, afirmada, afirmadas, afirmado, afirmados, afirmamos, afirman, afirmando, afirmara, afirmarais, afirmaran, afirmaras, afirmare, afirmareis, afirmaremos, afirmaren, afirmares, afirmaron, afirmará, afirmarán, afirmarás, afirmaré, afirmaréis, afirmaría, afirmaríais, afirmaríamos, afirmarían, afirmarías, afirmas, afirmase, afirmaseis, afirmasen, afirmases, afirmaste, afirmasteis, afirme, afirmemos, afirmen, afirmes, afirmo, afirmá, afirmábamos, afirmáis, afirmáramos, afirmáremos, afirmás, afirmásemos, afirmé, afirméis, afirmés, afirmó
+victoria, victorias
+sexo, sexos
+ropa, ropas, ropilla, ropita
+lindo, linda, lindas, lindos, lindísima, lindísimas, lindísimo, lindísimos
+deseos
+brasil, brasiles
+solamente
+probablemente
+resolver, resolvamos, resolved, resolvemos, resolveremos, resolverá, resolverán, resolverás, resolveré, resolveréis, resolvería, resolveríais, resolveríamos, resolverían, resolverías, resolviendo, resolviera, resolvierais, resolvieran, resolvieras, resolviere, resolviereis, resolvieren, resolvieres, resolvieron, resolviese, resolvieseis, resolviesen, resolvieses, resolvimos, resolviste, resolvisteis, resolviéramos, resolviéremos, resolviésemos, resolvió, resolváis, resolvás, resolvé, resolvéis, resolvés, resolví, resolvía, resolvíais, resolvíamos, resolvían, resolvías, resuelta, resueltas, resuelto, resueltos, resuelva, resuelvan, resuelvas, resuelve, resuelven, resuelves, resuelvo
+religioso, religiosa, religiosas, religiosos, religiosísimo
+detalle, detalles, detallito
+observar, observa, observaba, observabais, observaban, observabas, observad, observada, observadas, observado, observados, observamos, observan, observando, observara, observarais, observaran, observaras, observare, observareis, observaremos, observaren, observares, observaron, observará, observarán, observarás, observaré, observaréis, observaría, observaríais, observaríamos, observarían, observarías, observas, observase, observaseis, observasen, observases, observaste, observasteis, observe, observemos, observen, observes, observo, observá, observábamos, observáis, observáramos, observáremos, observás, observásemos, observé, observéis, observés, observó
+televisión, televisiones
+repetir, repetid, repetida, repetidas, repetido, repetidos, repetimos, repetiremos, repetirá, repetirán, repetirás, repetiré, repetiréis, repetiría, repetiríais, repetiríamos, repetirían, repetirías, repetiste, repetisteis, repetí, repetía, repetíais, repetíamos, repetían, repetías, repetís, repita, repitamos, repitan, repitas, repite, repiten, repites, repitiendo, repitiera, repitierais, repitieran, repitieras, repitiere, repitiereis, repitieren, repitieres, repitieron, repitiese, repitieseis, repitiesen, repitieses, repitiéramos, repitiéremos, repitiésemos, repitió, repito, repitáis, repitás
+edición, ediciones
+cine, cines
+marcar, marca, marcaba, marcabais, marcaban, marcabas, marcad, marcada, marcadas, marcado, marcados, marcamos, marcan, marcando, marcara, marcarais, marcaran, marcaras, marcare, marcareis, marcaremos, marcaren, marcares, marcaron, marcará, marcarán, marcarás, marcaré, marcaréis, marcaría, marcaríais, marcaríamos, marcarían, marcarías, marcas, marcase, marcaseis, marcasen, marcases, marcaste, marcasteis, marco, marcá, marcábamos, marcáis, marcáramos, marcáremos, marcás, marcásemos, marcó, marque, marquemos, marquen, marques, marqué, marquéis, marqués
+instituto, institutos
+género, géneros
+revista, revistas
+marquita
+verde, verdecito, verdes
+raro, rara, raras, raros, rarísima, rarísimas, rarísimo, rarísimos
+pp, pps
+formación, formaciones
+confirmar, confirma, confirmaba, confirmabais, confirmaban, confirmabas, confirmad, confirmada, confirmadas, confirmado, confirmados, confirmamos, confirman, confirmando, confirmara, confirmarais, confirmaran, confirmaras, confirmare, confirmareis, confirmaremos, confirmaren, confirmares, confirmaron, confirmará, confirmarán, confirmarás, confirmaré, confirmaréis, confirmaría, confirmaríais, confirmaríamos, confirmarían, confirmarías, confirmas, confirmase, confirmaseis, confirmasen, confirmases, confirmaste, confirmasteis, confirme, confirmemos, confirmen, confirmes, confirmo, confirmá, confirmábamos, confirmáis, confirmáramos, confirmáremos, confirmás, confirmásemos, confirmé, confirméis, confirmés, confirmó
+referencia, referencias
+activo, activa, activas, activos, activísimo
+abogado, abogada, abogadas, abogadillo, abogadita, abogados
+publicación, publicaciones
+mesa, mesas, mesita
+relacionado, relacionada, relacionadas, relacionados
+desaparecer, desaparece, desapareced, desaparecemos, desaparecen, desapareceremos, desaparecerá, desaparecerán, desaparecerás, desapareceré, desapareceréis, desaparecería, desapareceríais, desapareceríamos, desaparecerían, desaparecerías, desapareces, desaparecida, desaparecidas, desaparecido, desaparecidos, desapareciendo, desapareciera, desaparecierais, desaparecieran, desaparecieras, desapareciere, desapareciereis, desaparecieren, desaparecieres, desaparecieron, desapareciese, desaparecieseis, desapareciesen, desaparecieses, desaparecimos, desapareciste, desaparecisteis, desapareciéramos, desapareciéremos, desapareciésemos, desapareció, desaparecé, desaparecéis, desaparecés, desaparecí, desaparecía, desaparecíais, desaparecíamos, desaparecían, desaparecías, desaparezca, desaparezcamos, desaparezcan, desaparezcas, desaparezco, desaparezcáis, desaparezcás
+beber, beba, bebamos, beban, bebas, bebe, bebed, bebemos, beben, beberemos, beberes, beberá, beberán, beberás, beberé, beberéis, bebería, beberíais, beberíamos, beberían, beberías, bebes, bebida, bebidas, bebido, bebidos, bebiendo, bebiera, bebierais, bebieran, bebieras, bebiere, bebiereis, bebieren, bebieres, bebieron, bebiese, bebieseis, bebiesen, bebieses, bebimos, bebiste, bebisteis, bebiéramos, bebiéremos, bebiésemos, bebió, bebo, bebáis, bebás, bebé, bebéis, bebés, bebí, bebía, bebíais, bebíamos, bebían, bebías
+grado, grados
+marcha, marchas
+responsabilidad, responsabilidades
+objeto, objetos
+conocidísimo
+re, res
+barrio, barriecito, barrios
+abandonar, abandona, abandonaba, abandonabais, abandonaban, abandonabas, abandonad, abandonada, abandonadas, abandonado, abandonados, abandonamos, abandonan, abandonando, abandonara, abandonarais, abandonaran, abandonaras, abandonare, abandonareis, abandonaremos, abandonaren, abandonares, abandonaron, abandonará, abandonarán, abandonarás, abandonaré, abandonaréis, abandonaría, abandonaríais, abandonaríamos, abandonarían, abandonarías, abandonas, abandonase, abandonaseis, abandonasen, abandonases, abandonaste, abandonasteis, abandone, abandonemos, abandonen, abandones, abandono, abandoná, abandonábamos, abandonáis, abandonáramos, abandonáremos, abandonás, abandonásemos, abandoné, abandonéis, abandonés, abandonó
+fiscal, fiscala, fiscalas, fiscales
+responsable, responsables
+constitución, constituciones
+revolución, revolucioncita, revoluciones
+despertar, despertaba, despertabais, despertaban, despertabas, despertad, despertada, despertadas, despertado, despertados, despertamos, despertando, despertara, despertarais, despertaran, despertaras, despertare, despertareis, despertaremos, despertaren, despertares, despertaron, despertará, despertarán, despertarás, despertaré, despertaréis, despertaría, despertaríais, despertaríamos, despertarían, despertarías, despertase, despertaseis, despertasen, despertases, despertaste, despertasteis, despertemos, despertá, despertábamos, despertáis, despertáramos, despertáremos, despertás, despertásemos, desperté, despertéis, despertés, despertó, despierta, despiertan, despiertas, despierte, despierten, despiertes, despierto
+siete, sietes
+bonito, bonita, bonitas, bonitico, bonitos, bonitísimo
+registrar, registra, registraba, registrabais, registraban, registrabas, registrad, registrada, registradas, registrado, registrados, registramos, registran, registrando, registrara, registrarais, registraran, registraras, registrare, registrareis, registraremos, registraren, registrares, registraron, registrará, registrarán, registrarás, registraré, registraréis, registraría, registraríais, registraríamos, registrarían, registrarías, registras, registrase, registraseis, registrasen, registrases, registraste, registrasteis, registre, registremos, registren, registres, registro, registrá, registrábamos, registráis, registráramos, registráremos, registrás, registrásemos, registré, registréis, registrés, registró
+don, dones, doña, doñas
+abajo
+atrás
+organizar, organice, organicemos, organicen, organices, organicé, organicéis, organicés, organiza, organizaba, organizabais, organizaban, organizabas, organizad, organizada, organizadas, organizado, organizados, organizamos, organizan, organizando, organizara, organizarais, organizaran, organizaras, organizare, organizareis, organizaremos, organizaren, organizares, organizaron, organizará, organizarán, organizarás, organizaré, organizaréis, organizaría, organizaríais, organizaríamos, organizarían, organizarías, organizas, organizase, organizaseis, organizasen, organizases, organizaste, organizasteis, organizo, organizá, organizábamos, organizáis, organizáramos, organizáremos, organizás, organizásemos, organizó
+superar, supera, superaba, superabais, superaban, superabas, superad, superada, superadas, superado, superados, superamos, superan, superando, superara, superarais, superaran, superaras, superare, superareis, superaremos, superaren, superares, superaron, superará, superarán, superarás, superaré, superaréis, superaría, superaríais, superaríamos, superarían, superarías, superas, superase, superaseis, superasen, superases, superaste, superasteis, supere, superemos, superen, superes, supero, superá, superábamos, superáis, superáramos, superáremos, superás, superásemos, superé, superéis, superés, superó
+víctima, víctimas
+cantar, canta, cantaba, cantabais, cantaban, cantabas, cantad, cantada, cantadas, cantado, cantados, cantamos, cantan, cantando, cantara, cantarais, cantaran, cantaras, cantare, cantareis, cantaremos, cantaren, cantares, cantaron, cantará, cantarán, cantarás, cantaré, cantaréis, cantaría, cantaríais, cantaríamos, cantarían, cantarías, cantas, cantase, cantaseis, cantasen, cantases, cantaste, cantasteis, cante, cantemos, canten, cantes, canto, cantá, cantábamos, cantáis, cantáramos, cantáremos, cantás, cantásemos, canté, cantéis, cantés, cantó
+famoso, famosa, famosas, famositico, famosos, famosísimo
+odio, odios
+científico, científica, científicas, científicos
+cubrir, cubierta, cubiertas, cubierto, cubiertos, cubra, cubramos, cubran, cubras, cubre, cubren, cubres, cubrid, cubriendo, cubriera, cubrierais, cubrieran, cubrieras, cubriere, cubriereis, cubrieren, cubrieres, cubrieron, cubriese, cubrieseis, cubriesen, cubrieses, cubrimos, cubriremos, cubrirá, cubrirán, cubrirás, cubriré, cubriréis, cubriría, cubriríais, cubriríamos, cubrirían, cubrirías, cubriste, cubristeis, cubriéramos, cubriéremos, cubriésemos, cubrió, cubro, cubráis, cubrás, cubrí, cubría, cubríais, cubríamos, cubrían, cubrías, cubrís
+presencia, presencias
+apenas, apenitas
+amar, ama, amaba, amabais, amaban, amabas, amad, amada, amadas, amado, amados, amamos, aman, amando, amara, amarais, amaran, amaras, amare, amareis, amaremos, amaren, amares, amaron, amará, amarán, amarás, amaré, amaréis, amaría, amaríais, amaríamos, amarían, amarías, amas, amase, amaseis, amasen, amases, amaste, amasteis, ame, amemos, amen, ames, amo, amá, amábamos, amáis, amáramos, amáremos, amás, amásemos, amé, améis, amés, amó
+materia, materias
+análisis
+totalmente
+tribunal, tribunales
+reír, reiremos, reirá, reirán, reirás, reiré, reiréis, reiría, reiríais, reiríamos, reirían, reirías, reí, reía, reíais, reíamos, reían, reías, reíd, reída, reídas, reído, reídos, reímos, reís, reíste, reísteis, riais, riamos, rias, riendo, riera, rierais, rieran, rieras, riere, riereis, rieren, rieres, rieron, riese, rieseis, riesen, rieses, rio, riéramos, riéremos, riésemos, ría, rían, rías, ríe, ríen, ríes
+interno, interna, internas, internos
+cortico, cortos, cortísimo
+enfrentar, enfrenta, enfrentaba, enfrentabais, enfrentaban, enfrentabas, enfrentad, enfrentada, enfrentadas, enfrentado, enfrentados, enfrentamos, enfrentan, enfrentando, enfrentara, enfrentarais, enfrentaran, enfrentaras, enfrentare, enfrentareis, enfrentaremos, enfrentaren, enfrentares, enfrentaron, enfrentará, enfrentarán, enfrentarás, enfrentaré, enfrentaréis, enfrentaría, enfrentaríais, enfrentaríamos, enfrentarían, enfrentarías, enfrentas, enfrentase, enfrentaseis, enfrentasen, enfrentases, enfrentaste, enfrentasteis, enfrente, enfrentemos, enfrenten, enfrentes, enfrento, enfrentá, enfrentábamos, enfrentáis, enfrentáramos, enfrentáremos, enfrentás, enfrentásemos, enfrenté, enfrentéis, enfrentés, enfrentó
+respeto, respetillo, respetos
+comentar, comenta, comentaba, comentabais, comentaban, comentabas, comentad, comentada, comentadas, comentado, comentados, comentamos, comentan, comentando, comentara, comentarais, comentaran, comentaras, comentare, comentareis, comentaremos, comentaren, comentares, comentaron, comentará, comentarán, comentarás, comentaré, comentaréis, comentaría, comentaríais, comentaríamos, comentarían, comentarías, comentas, comentase, comentaseis, comentasen, comentases, comentaste, comentasteis, comente, comentemos, comenten, comentes, comento, comentá, comentábamos, comentáis, comentáramos, comentáremos, comentás, comentásemos, comenté, comentéis, comentés, comentó
+casar, casaba, casabais, casaban, casabas, casad, casada, casadas, casado, casados, casamos, casan, casando, casara, casarais, casaran, casaras, casare, casareis, casaremos, casaren, casares, casaron, casará, casarán, casarás, casaré, casaréis, casaría, casaríais, casaríamos, casarían, casarías, casase, casaseis, casasen, casases, casaste, casasteis, case, casemos, casen, cases, casá, casábamos, casáis, casáramos, casáremos, casás, casásemos, casé, caséis, casés, casó
+falso, falsa, falsas, falsos, falsísima, falsísimas, falsísimo, falsísimos
+contacto, contactos
+exigir, exige, exigen, exiges, exigid, exigida, exigidas, exigido, exigidos, exigiendo, exigiera, exigierais, exigieran, exigieras, exigiere, exigiereis, exigieren, exigieres, exigieron, exigiese, exigieseis, exigiesen, exigieses, exigimos, exigiremos, exigirá, exigirán, exigirás, exigiré, exigiréis, exigiría, exigiríais, exigiríamos, exigirían, exigirías, exigiste, exigisteis, exigiéramos, exigiéremos, exigiésemos, exigió, exigí, exigía, exigíais, exigíamos, exigían, exigías, exigís, exija, exijamos, exijan, exijas, exijo, exijáis, exijás
+municipal, municipales
+estrella, estrellas
+escritor, escritora, escritoras, escritores
+registros
+régimen, regímenes
+llorar, llora, lloraba, llorabais, lloraban, llorabas, llorad, llorada, lloradas, llorado, llorados, lloramos, lloran, llorando, llorara, llorarais, lloraran, lloraras, llorare, llorareis, lloraremos, lloraren, llorares, lloraron, llorará, llorarán, llorarás, lloraré, lloraréis, lloraría, lloraríais, lloraríamos, llorarían, llorarías, lloras, llorase, lloraseis, llorasen, llorases, lloraste, llorasteis, llore, lloremos, lloren, llores, lloro, llorá, llorábamos, lloráis, lloráramos, lloráremos, llorás, llorásemos, lloré, lloréis, llorés, lloró
+sentar, sentaba, sentabais, sentaban, sentabas, sentad, sentada, sentadas, sentado, sentados, sentamos, sentando, sentara, sentarais, sentaran, sentaras, sentare, sentareis, sentaremos, sentaren, sentares, sentaron, sentará, sentarán, sentarás, sentaré, sentaréis, sentaría, sentaríais, sentaríamos, sentarían, sentarías, sentase, sentaseis, sentasen, sentases, sentaste, sentasteis, sentemos, sentá, sentábamos, sentáis, sentáramos, sentáremos, sentás, sentásemos, senté, sentéis, sentés, sentó
+abono
+abonos
+abrazo
+abrigo
+abrigos
+abuela
+abuelas
+abuelo
+abuelos
+aburrido
+academia
+accidente
+acostamos
+acostarse
+actor
+actores
+actrices
+actriz
+acuesto
+adiós
+aeropuerto
+aeropuertos
+aguacates
+ajedrez
+alemana
+alemania
+alemán
+alquilar
+alumna
+alumnas
+alumno
+alumnos
+alérgica
+alérgico
+amable
+amarillo
+ambulancia
+ana
+andenes
+andén
+anular
+aparcar
+apellido
+apellidos
+apetece
+app
+aproveche
+armario
+armarios
+arroba
+arrobas
+arroz
+ascensor
+ascensores
+aseos
+atentamente
+atocha
+australia
+australiana
+australiano
+autobuses
+autobús
+aviones
+avión
+ayuntamiento
+ayuntamientos
+azul
+azules
+azúcar
+bailar
+balcones
+balcón
+baloncesto
+bar
+barato
+barba
+barbacoa
+bares
+baño
+baños
+be
+benali
+beso
+besos
+bici
+bicicletas
+bicis
+billete
+billetes
+bocadillo
+bocadillos
+bolsa
+bolsas
+bolso
+bolsos
+bolígrafo
+bolígrafos
+botella
+botellas
+brazo
+brazos
+buen
+caballeros
+caballo
+caballos
+cabra
+cabras
+café
+cafés
+caja
+cajas
+cajón
+calcetines
+calcetín
+calentar
+caliente
+callao
+calor
+cama
+camarera
+camareras
+camarero
+camareros
+camas
+camisa
+camisas
+camiseta
+camisetas
+cansada
+cansado
+cantante
+cantantes
+cargador
+carne
+caro
+carolina
+casarse
+catorce
+caña
+cañas
+ce
+cena
+cenar
+cenas
+ceno
+cercanías
+cerdo
+cerdos
+cero
+certificado
+cerveza
+cervezas
+chao
+chaqueta
+chaquetas
+china
+cien
+cincuenta
+circular
+cita
+clientes
+clima
+climas
+cobra
+cobras
+coche
+coches
+cocina
+cocinar
+cocinas
+coger
+cojo
+colombia
+comprender
+concierto
+conciertos
+conducir
+conejo
+conejos
+consulta
+contenta
+contento
+contestar
+contraseña
+contraseñas
+copa
+copas
+correo
+correos
+correspondencia
+correspondencias
+costar
+cruzar
+cuaderno
+cuadernos
+cuarenta
+cuchara
+cucharas
+cuchillo
+cuchillos
+cuesta
+cuestan
+cumpleaños
+cuándo
+cuántas
+cuánto
+cuántos
+céntimo
+céntimos
+córdoba
+debajo
+dedicarse
+delante
+deletrear
+delgada
+delgado
+deporte
+deportes
+desayunar
+desayuno
+desayunos
+descansar
+despacio
+despertador
+despertadores
+despertarse
+destinatario
+destino
+destinos
+detrás
+dibujar
+diecinueve
+dieciocho
+dieciséis
+diente
+dientes
+disculpa
+disculpe
+diseñador
+diseñadora
+diseñadoras
+diseñadores
+divertida
+divertido
+dni
+doble
+dobles
+doce
+docena
+docenas
+domicilio
+dormitorio
+dormitorios
+doscientas
+doscientos
+ducha
+ducharse
+duchas
+ducho
+dulce
+durar
+dígame
+ecuador
+efectivo
+ele
+electrónico
+electrónicos
+emergencia
+empujar
+enferma
+enfermera
+enfermeras
+enfermero
+enfermeros
+enfermo
+enhorabuena
+entrenamiento
+equis
+equivocado
+erre
+espalda
+espaldas
+españa
+esquina
+esquinas
+estaciones
+estación
+estimada
+estimadas
+estimado
+estimados
+estómago
+estómagos
+euro
+euros
+examen
+exposiciones
+exposición
+exámenes
+eñe
+falda
+faldas
+farmacia
+farmacias
+favorito
+felicidades
+feo
+fiebre
+fiebres
+firma
+firmar
+firmas
+first
+fisioterapeuta
+fisioterapeutas
+formulario
+formularios
+francia
+fregar
+fresas
+fruta
+frutas
+frutería
+fruterías
+frío
+fumar
+gafas
+gallina
+gallinas
+garcía
+gas
+gato
+gatos
+ge
+genial
+gijón
+gimnasio
+gimnasios
+gira
+girar
+giras
+gluten
+gramo
+gramos
+griega
+gris
+guapa
+guapo
+guardia
+guion
+guitarra
+gómez
+habitaciones
+habitación
+hache
+hall
+hambre
+helado
+horario
+horarios
+horno
+hornos
+hostal
+hostales
+hotel
+hoteles
+huevo
+huevos
+i
+igualmente
+individual
+individuales
+informática
+informáticas
+informático
+informáticos
+ingeniera
+ingenieras
+ingeniero
+ingenieros
+inglaterra
+intercambio
+invierno
+inviernos
+invitación
+invitar
+invito
+irse
+italia
+izquierda
+jamones
+jamón
+jersey
+jerséis
+jota
+jubilada
+jubilado
+jueves
+karim
+kilo
+kilos
+lavar
+lavarse
+leche
+legazpi
+lento
+levantarse
+lima
+limpiar
+litro
+litros
+llamarse
+llave
+llaves
+llover
+llueve
+lluvia
+lluvias
+lucía
+luminoso
+lunes
+lápices
+lápiz
+m
+madrid
+maleta
+maletas
+manzana
+manzanas
+maracaibo
+marido
+maridos
+marrones
+marroquí
+marruecos
+marrón
+marta
+martes
+martín
+mascota
+mascotas
+materna
+mayúscula
+medianoche
+mediodía
+menú
+menús
+microondas
+miguel
+miércoles
+mochila
+mochilas
+moderno
+moncloa
+montar
+montaña
+montañas
+morado
+morena
+moreno
+museo
+museos
+muy
+máquina
+máster
+méxico
+móvil
+móviles
+nacimiento
+nacionalidad
+nacionalidades
+nadar
+name
+naranja
+naranjas
+natación
+navidad
+nerviosa
+nervioso
+nevar
+nevera
+neveras
+nicolás
+nie
+nieva
+nieve
+normalmente
+novecientos
+novela
+novelas
+noventa
+novia
+novias
+novio
+novios
+nube
+nubes
+nublada
+nublado
+nueve
+ocho
+oiga
+olla
+ollas
+once
+ordenador
+ordenadores
+oscuro
+otoño
+otoños
+oveja
+ovejas
+oye
+pablo
+paciente
+paella
+pan
+panes
+pantalla
+pantallas
+pantalones
+pantalón
+paquete
+paquetes
+parcial
+parque
+parques
+pasaporte
+pasaportes
+pasarlo
+pasear
+paseo
+paseos
+pasillo
+pastilla
+pastillas
+patata
+patatas
+pato
+patos
+patricia
+peces
+pedro
+peinarse
+pelo
+pelota
+pelotas
+perdona
+perdone
+perdón
+periodista
+periodistas
+permiso
+peruana
+perú
+pescado
+pescados
+pez
+pierna
+piernas
+piscina
+piscinas
+piso
+pisos
+plato
+platos
+playa
+playas
+podcasts
+politécnica
+ponerse
+portugal
+portátil
+portátiles
+postal
+postales
+postre
+postres
+prima
+primas
+primavera
+primaveras
+primer
+primo
+primos
+principiante
+prisa
+probador
+probadores
+probarse
+probármelo
+prohibida
+prohibido
+pronunciación
+propina
+propinas
+provecho
+puente
+puentes
+pájaro
+pájaros
+pérez
+qingtian
+quedarse
+queso
+quesos
+quince
+quinientos
+quitarse
+quédese
+raciones
+ración
+ratones
+ratón
+recepciones
+recepción
+receta
+recetas
+recomienda
+recto
+regular
+rellenar
+remitente
+reserva
+reservar
+reservas
+resfriado
+resfriados
+restaurante
+restaurantes
+retraso
+retrasos
+rosa
+rubia
+rubio
+rubén
+ruido
+ruiz
+rumanía
+salones
+saludo
+salón
+sam
+sartenes
+sartén
+sello
+semáforo
+semáforos
+sencillo
+sentarme
+sentirse
+separado
+servilleta
+servilletas
+sierra
+siesta
+siestas
+silla
+sillas
+simpática
+simpático
+siéntate
+siéntese
+socorro
+sofá
+sofás
+soleada
+soleado
+soltera
+soltero
+supermercado
+supermercados
+surname
+sábado
+sábados
+sídney
+talla
+tallas
+tapa
+tapas
+taquilla
+tarda
+tardamos
+tarjeta
+tarjetas
+taxi
+taxis
+taza
+tazas
+teatro
+teatros
+temperatura
+temperaturas
+tenedor
+tenedores
+tenis
+tercero
+terraza
+terrazas
+tetuán
+tienda
+tiendas
+tilde
+tinto
+tintos
+tique
+toledo
+tomates
+toro
+toros
+tos
+toses
+tostada
+tostadas
+traductor
+traductora
+traductoras
+traductores
+tranquila
+tranquilo
+transporte
+treinta
+tren
+trenes
+triste
+tu
+turista
+turistas
+tuteamos
+tutearme
+tutéame
+té
+tés
+tía
+tías
+tímida
+tímido
+tío
+tíos
+usera
+uve
+vaca
+vacaciones
+vacas
+valencia
+valeria
+vallecas
+vaqueros
+vaso
+vasos
+vegetariana
+vegetariano
+veinte
+veinticinco
+veintinueve
+veintiocho
+veintiséis
+veintitrés
+veintiuna
+veintiuno
+veintiún
+venezuela
+ventana
+ventanas
+ventanilla
+verano
+veranos
+vestido
+vestidos
+vestirse
+videojuego
+videojuegos
+viento
+vientos
+viernes
+vinos
+viuda
+viudo
+voleibol
+vídeo
+wifi
+zapatilla
+zapatillas
+zapato
+zapatos
+zeta
+zumo
+zumos
+álvaro
+árabe
+alhambra
+amal
+américa
+antonio
+arganzuela
+argumosa
+asturias
+b
+barcelona
+berlín
+c
+carabanchel
+caracas
+cercedilla
+chen
+cuatrocientas
+cuatrocientos
+cádiz
+d
+delicias
+diecisiete
+embajadores
+europa
+f
+fernández
+g
+granada
+guadarrama
+h
+irene
+j
+jaén
+jiménez
+k
+l
+latina
+lavapiés
+leyva
+malasaña
+mendoza
+ming
+málaga
+n
+neumann
+nico
+novecientas
+ochenta
+ochocientas
+ochocientos
+p
+prado
+príncipe
+pío
+q
+quinientas
+r
+rastro
+rayo
+retiro
+rioja
+s
+salamanca
+sarah
+segovia
+seiscientas
+seiscientos
+sesenta
+setecientas
+setecientos
+setenta
+sevilla
+t
+trece
+trescientas
+trescientos
+v
+vallecano
+veinticuatro
+veintidós
+veintisiete
+w
+x
+z
+ñ
