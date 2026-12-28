@@ -238,7 +238,7 @@ Each staff question has an *usted* form and a *tú* form. Only the verb ending c
 :::::
 
 :::{culture-note}
-In many Spanish bars people order at the bar and pay at the end. In some cities a small free tapa comes with a drink. This is rarer in Madrid and it changes from bar to bar.
+In many Spanish bars people order at the bar and pay at the end. In some parts of Spain a small free tapa comes with a drink. This changes from region to region and from bar to bar.
 :::
 
 :::{audio-examples}

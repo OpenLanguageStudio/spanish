@@ -35,7 +35,7 @@ myst:
 | {stack}`el abono \| the travel pass`⁴ | {stack}`los abonos \| the travel passes` |
 | {stack}`el aeropuerto \| the airport` | {stack}`los aeropuertos \| the airports` |
 
-¹ Madrid's local trains into the suburbs and the Sierra.
+¹ Local commuter trains from a big city into the suburbs and the surrounding area.
 
 ² Short for *la bicicleta*.
 

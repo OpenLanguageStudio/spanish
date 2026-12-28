@@ -4,10 +4,10 @@ skills: ["a1-talk-about-life"]
 tags: ["weather", "nature"]
 myst:
   html_meta:
-    description: "How to talk about the weather in Spanish: ¿Qué tiempo hace?, Hace calor, Hace frío, Llueve and Nieva, plus the seasons in Madrid."
+    description: "How to talk about the weather in Spanish: ¿Qué tiempo hace?, Hace calor, Hace frío, Llueve and Nieva, plus the seasons in Spain."
     keywords: "weather in spanish, qué tiempo hace, hace calor, hace frío, llueve, seasons in spanish, weather phrases"
     "property=og:title": "Talk about the weather"
-    "property=og:description": "How to talk about the weather in Spanish: ¿Qué tiempo hace?, Hace calor, Hace frío, Llueve and Nieva, plus the seasons in Madrid."
+    "property=og:description": "How to talk about the weather in Spanish: ¿Qué tiempo hace?, Hace calor, Hace frío, Llueve and Nieva, plus the seasons in Spain."
     "property=og:type": "article"
     author: "Open Language - Spanish"
 ---
@@ -108,7 +108,7 @@ Hace sol y no hace viento.
 : It's sunny and it isn't windy.
 :::
 
-## Seasons in Madrid
+## Seasons in Spain
 
 The seasons in Spanish follow *en* without an article: *en verano*, *en invierno*, *en primavera*, *en otoño*. The words for the seasons and the months are in [Weather and seasons](#a1-topics-weather-and-seasons-1).
 
@@ -118,12 +118,12 @@ The seasons in Spanish follow *en* without an article: *en verano*, *en invierno
 | {stack}`En invierno hace frío. \| In winter it's cold.` | Use the same pattern. |
 | {stack}`En primavera llueve un poco. \| In spring it rains a little.` | Add *un poco* for "a little". |
 | {stack}`En otoño hace buen tiempo. \| In autumn the weather is nice.` | Use the fixed phrase *hace buen tiempo*. |
-| {stack}`En la sierra nieva en invierno. \| In the mountains it snows in winter.` | Say *la sierra* for the mountains north of Madrid. |
+| {stack}`En la sierra nieva en invierno. \| In the mountains it snows in winter.` | Say *la sierra* for a mountain range. |
 | {stack}`Hoy hace un día muy bonito. \| It's a very nice day today.` | Say it in small talk about the day. |
 | {stack}`¿Qué tiempo hace en …? \| What's the weather like in …?` | Ask it about another place: *¿Qué tiempo hace en Berlín?* |
 
 :::{culture-note}
-Summers in Madrid are hot and dry, with temperatures often over thirty-five degrees in July. Winters are cold but usually sunny and snow in the city is rare. The mountains of the Sierra de Guadarrama, about an hour away, often have snow in winter.
+Summers in much of Spain are hot and dry, with temperatures often over thirty-five degrees in July inland and in the south. Winters are mild on the coasts and colder inland. The mountains often have snow.
 :::
 
 :::{audio-examples}

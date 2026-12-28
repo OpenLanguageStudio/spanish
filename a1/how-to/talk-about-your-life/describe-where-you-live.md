@@ -15,7 +15,7 @@ myst:
 (a1-how-to-describe-where-you-live)=
 # Describe where you live
 
-You name the kind of home, list the rooms and then say where it is. Most people in Madrid live in a *piso*, a flat in a building.
+You name the kind of home, list the rooms and then say where it is. Most people in Spanish cities live in a *piso*, a flat in a building.
 
 Rooms are listed with *hay* or *tiene* and the place is given with *estar*. [*Hay* or *está*](#a1-grammar-sentences-hay-hay-o-esta) explains the difference and [*estar*](#a1-grammar-verbs-ser-y-estar-estar) covers the place. The words for rooms and furniture are in [Home](#a1-topics-home-1).
 

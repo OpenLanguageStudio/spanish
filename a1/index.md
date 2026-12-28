@@ -40,7 +40,7 @@ html_theme.sidebar_secondary.remove:
 (a1-index)=
 # A1
 
-A1 is the first CEFR level, for learners starting Spanish from nothing. It covers the first days in Madrid: names, numbers, food, directions and the basic sentence.
+A1 is the first CEFR level, for learners starting Spanish from nothing. It covers the first days: names, numbers, food, directions and the basic sentence.
 
 ## What learners know
 
@@ -100,7 +100,7 @@ Word packs in series, such as the most common regular verbs.
 :link: topics/index
 :link-type: doc
 
-Words for one field, such as family or food, and everyday scenes in Madrid.
+Words for one field, such as family or food, and short everyday scenes.
 :::
 ::::
 

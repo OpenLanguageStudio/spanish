@@ -17,7 +17,7 @@ myst:
 
 When you take a taxi, you give an address and ask about the price or the time. One short phrase stops the taxi at the right place.
 
-Taxis in Madrid are white with a red stripe and a green light on the roof usually means the taxi is free. Your trip is an address, a question about price or time, and the stop.
+In Spain a green light on the roof of a taxi usually means that it is free. Your trip is an address, a question about price or time, and the stop.
 
 ## Getting a taxi
 
@@ -35,7 +35,7 @@ At a taxi rank or on the street, *¿Está libre?* asks whether the taxi is free.
 | {stack}`¿Cuánto cuesta ir a …? \| How much does it cost to go to …?` | Ask it before the ride or at the start. |
 
 :::{culture-note}
-Between the airport and the city centre, Madrid taxis usually charge a fixed price. The price changes over time, so it is best to check the current one before the trip.
+Taxis in Spain run on a meter. Extra charges often apply at night, on holidays and from airports or stations. Prices change over time, so for a long trip it is best to ask the price before you set off.
 :::
 
 :::{ol-examples}

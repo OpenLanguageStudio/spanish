@@ -62,4 +62,4 @@ sam: ¡Hasta luego, cariño!
 - *¿Qué hora es?* is answered with *Son las siete menos cuarto*, which is a quarter to seven.
 - *Yo me levanto a las siete y media* uses a {term}`reflexive verb` for the morning routine.
 - *Voy en bici a la oficina* says how Sam gets to work.
-- *¿Cenamos a las diez?* shows that dinner in Madrid is late.
+- *¿Cenamos a las diez?* shows that dinner in Spain is late.

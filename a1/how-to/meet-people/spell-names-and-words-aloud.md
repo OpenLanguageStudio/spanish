@@ -38,7 +38,7 @@ Only the letters that cause trouble are listed here. *Ele*, *eme*, *ene* and *es
 | {stack}`zeta \| z` | Use it for the last letter: *zeta de Zaragoza*. |
 | {stack}`equis \| x` | Say *equis*, not *ex*. |
 
-The track runs through the alphabet in groups, then spells three names from Madrid.
+The track runs through the alphabet in groups, then spells three place names.
 
 :::{audio-examples}
 :track: a1/how-to/spell-names-and-words-aloud

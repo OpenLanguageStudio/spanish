@@ -17,7 +17,7 @@ myst:
 
 Asking for information about a course in Spanish, *pedir información sobre un curso*, starts with what the writer wants to know and one reason. Short questions then ask for the details: when, how much and how to sign up.
 
-Madrid's district cultural centres, the *centros culturales*, run cheap courses in photography, dance and many other topics. The email uses the [formal email frame](#a1-writing-email-formal-1). An office has no name to greet, so the greeting is *Estimados señores:* or the friendlier *Buenos días:*. One sentence gives the reason and each question has its own *¿ … ?*. The writer asks the whole office, so the verb takes *ustedes*: *¿Tienen …?*
+In many Spanish towns, district cultural centres, the *centros culturales*, run cheap courses in photography, dance and many other topics. The email uses the [formal email frame](#a1-writing-email-formal-1). An office has no name to greet, so the greeting is *Estimados señores:* or the friendlier *Buenos días:*. One sentence gives the reason and each question has its own *¿ … ?*. The writer asks the whole office, so the verb takes *ustedes*: *¿Tienen …?*
 
 ## Building blocks
 

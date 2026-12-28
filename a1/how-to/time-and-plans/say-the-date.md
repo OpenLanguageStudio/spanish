@@ -4,10 +4,10 @@ skills: [a1-time-and-plans, a1-everyday-words]
 tags: [time and dates, numbers]
 myst:
   html_meta:
-    description: "How to say the date in Spanish: ¿Qué día es hoy?, el lunes, los lunes, el nueve de julio and ¿Cuándo es tu cumpleaños?, as Madrid says it."
+    description: "How to say the date in Spanish: ¿Qué día es hoy?, el lunes, los lunes, el nueve de julio and ¿Cuándo es tu cumpleaños?, as people say it in Spain."
     keywords: "say the date, ¿qué día es hoy?, el nueve de julio, ¿cuándo es tu cumpleaños?, el lunes, los lunes, en julio, ¿a cuántos estamos?"
     "property=og:title": "Say the date"
-    "property=og:description": "How to say the date in Spanish: ¿Qué día es hoy?, el lunes, los lunes, el nueve de julio and ¿Cuándo es tu cumpleaños?, as Madrid says it."
+    "property=og:description": "How to say the date in Spanish: ¿Qué día es hoy?, el lunes, los lunes, el nueve de julio and ¿Cuándo es tu cumpleaños?, as people say it in Spain."
     "property=og:type": "article"
     author: "Open Language - Spanish"
 ---

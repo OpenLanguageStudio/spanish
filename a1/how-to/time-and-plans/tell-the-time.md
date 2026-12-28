@@ -4,10 +4,10 @@ skills: [a1-time-and-plans, a1-everyday-words]
 tags: [time and dates, numbers]
 myst:
   html_meta:
-    description: "How to tell the time in Spanish: ¿Qué hora es?, Son las dos y media and ¿A qué hora …? with a las, de la tarde and por la mañana, as Madrid says it."
+    description: "How to tell the time in Spanish: ¿Qué hora es?, Son las dos y media and ¿A qué hora …? with a las, de la tarde and por la mañana, as people say it in Spain."
     keywords: "tell the time, ¿qué hora es?, son las dos y media, ¿a qué hora?, menos cuarto, de la tarde, por la mañana, en punto"
     "property=og:title": "Tell the time"
-    "property=og:description": "How to tell the time in Spanish: ¿Qué hora es?, Son las dos y media and ¿A qué hora …? with a las, de la tarde and por la mañana, as Madrid says it."
+    "property=og:description": "How to tell the time in Spanish: ¿Qué hora es?, Son las dos y media and ¿A qué hora …? with a las, de la tarde and por la mañana, as people say it in Spain."
     "property=og:type": "article"
     author: "Open Language - Spanish"
 ---
