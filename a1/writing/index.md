@@ -5,7 +5,7 @@ html_theme.sidebar_secondary.remove:
 (a1-writing-index)=
 # Writing
 
-Real Spanish correspondence for life in Madrid: emails, messages, notes, postcards and cards, formal (*usted*) and informal (*tú*). Each article gives a model text that can be heard read aloud.
+Real Spanish correspondence for everyday life in Spain: emails, messages, notes, postcards and cards, formal (*usted*) and informal (*tú*). Each article gives a model text that can be heard read aloud.
 
 Forms are on [Give your personal details](#a1-how-to-give-your-personal-details-forms).
 

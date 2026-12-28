@@ -24,7 +24,7 @@ You invite a friend with *¿Quieres venir a …?* Reply with thanks and a yes or
 The present is enough to name the event: *El viernes hago una cena en casa*. *Te invito a …* is a fixed phrase here; the polite invitation is *¿Quiere venir a …?*. *Hago* comes from *hacer*, one of the [irregular verbs](#a1-grammar-verbs-verbos-irregulares).
 
 :::{culture-note}
-*Te invito* in a bar or a restaurant usually means "I'm paying". People in Spain often take turns, so one pays this time and the other the next. Customs differ between groups.
+*Te invito* in a bar or a restaurant usually means "I'm paying". Answer *Gracias* or offer the next round yourself.
 :::
 
 | Phrase | Notes |

@@ -237,10 +237,6 @@ Each staff question has an *usted* form and a *tú* form. Only the verb ending c
 
 :::::
 
-:::{culture-note}
-In many Spanish bars people order at the bar and pay at the end. In some cities a small free tapa comes with a drink. This is rarer in Madrid and it changes from bar to bar.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/order-food-and-drink-staff
 :mode: examples

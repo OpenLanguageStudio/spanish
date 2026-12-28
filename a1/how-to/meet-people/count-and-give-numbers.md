@@ -196,12 +196,12 @@ Vivo en el tercero.
 (a1-how-to-count-and-give-numbers-phone-numbers)=
 ## Phone numbers
 
-A Spanish phone number has nine digits. You read it in pairs or in small groups. A pair such as 05 is *cero cinco*. Mobile numbers usually start with 6 or 7 and Madrid landlines with 91. People read numbers in different ways, so you often repeat the number back.
+A Spanish phone number has nine digits. You read it in pairs or in small groups. A pair such as 05 is *cero cinco*. Mobile numbers usually start with 6 or 7 and landlines with 8 or 9. People read numbers in different ways, so you often repeat the number back.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Seis, cero, cero, doce, treinta y cuatro, cincuenta y seis. \| Six, zero, zero, twelve, thirty-four, fifty-six.` | Read a mobile number like 600 12 34 56 with the first three digits one by one, then pairs. |
-| {stack}`Nueve, uno, cinco, cinco, cinco, cero uno, veintitrés. \| Nine, one, five, five, five, zero one, twenty-three.` | Read a Madrid landline like 91 555 01 23 with the first digits one by one, then pairs. |
+| {stack}`Nueve, uno, cinco, cinco, cinco, cero uno, veintitrés. \| Nine, one, five, five, five, zero one, twenty-three.` | Read a landline like 91 555 01 23 with the first digits one by one, then pairs. |
 | {stack}`Mi número es … \| My number is …` | Say the number after it, in pairs. |
 | {stack}`¿Me das tu número? \| Can you give me your number?` | Ask it with *tú*. Learn it as a fixed phrase. |
 | {stack}`¿Me da su número? \| Can you give me your number?` | Ask it with *usted*. Learn it as a fixed phrase. |

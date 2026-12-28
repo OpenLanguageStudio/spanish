@@ -65,7 +65,7 @@ carolina: Son las once y media. ¡Tu paciente!
 
 - *¿Queréis venir a cenar?* invites two people at once. *Queréis* is the *vosotros* form.
 - *¿Llevo algo?* is what a guest asks to offer help.
-- *A las diez* is a normal dinner time in Madrid.
+- *A las diez* is a normal dinner time in Spain.
 
 ## Related articles
 

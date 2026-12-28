@@ -41,6 +41,10 @@ Hola, ¿cómo te llamas?
 : Hello, what's your name?
 :::
 
+:::{culture-note}
+Among young people and colleagues in Spain, *tú* comes quickly, even at a first meeting. *Usted* stays for older people you don't know and for formal situations.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/choose-between-tu-and-usted
 :mode: examples

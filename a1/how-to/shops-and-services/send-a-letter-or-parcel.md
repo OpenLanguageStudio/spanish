@@ -36,10 +36,6 @@ You address staff at the counter with *usted*, so there are no informal forms he
 | {stack}`la carta / el paquete \| the letter / the parcel` | *Carta* is feminine and *paquete* is masculine. |
 | {stack}`el sello / el sobre \| the stamp / the envelope` | Both words are masculine. |
 
-:::{culture-note}
-*Correos* is the Spanish postal service and its signs are usually yellow. Stamps are also sold in *estancos*, the tobacconists' shops, so a letter does not always need a trip to the post office.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/send-a-letter-or-parcel
 :mode: examples

@@ -34,10 +34,6 @@ Your routine uses [reflexive verbs](#a1-grammar-verbs-verbos-reflexivos) such as
 | {stack}`Siempre / Normalmente / A veces / Nunca … \| Always / Usually / Sometimes / Never …` | Put the word before the verb: *Nunca ceno antes de las nueve*. |
 | {stack}`Los fines de semana … \| At weekends …` | Use it as it is; say *los sábados* for every Saturday. |
 
-:::{culture-note}
-Spain's day runs later than in many countries. Lunch is often around two in the afternoon and dinner at nine or ten at night. Shops and offices may close for a break, but this differs from place to place.
-:::
-
 :::{ol-examples}
 :presenters: sam
 Me levanto a las siete y media.

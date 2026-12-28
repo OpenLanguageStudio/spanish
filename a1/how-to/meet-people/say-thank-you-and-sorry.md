@@ -224,6 +224,10 @@ Oye, Álvaro, ¿tienes un momento?
 
 :::::
 
+:::{culture-note}
+To get past someone, say *perdón* or *con permiso*. It is normal and expected.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/say-thank-you-and-sorry-excuse-me
 :mode: examples

@@ -40,7 +40,7 @@ html_theme.sidebar_secondary.remove:
 (a1-index)=
 # A1
 
-A1 is the first CEFR level, for learners starting Spanish from nothing. It covers the first days in Madrid: names, numbers, food, directions and the basic sentence.
+A1 is the first CEFR level, for learners starting Spanish from nothing. It covers the first days: names, numbers, food, directions and the basic sentence.
 
 ## What learners know
 
@@ -100,7 +100,7 @@ Word packs in series, such as the most common regular verbs.
 :link: topics/index
 :link-type: doc
 
-Words for one field, such as family or food, and everyday scenes in Madrid.
+Words for one field, such as family or food, and short everyday scenes.
 :::
 ::::
 
@@ -113,4 +113,3 @@ External resources that complement this level.
 - [Instituto Cervantes: Plan curricular, specific notions A1-A2 (ES)](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/09_nociones_especificas_inventario_a1-a2.htm), the word fields of A1 and A2 by theme
 - [Instituto Cervantes: DELE exams (ES)](https://cervantes.org/es/examenes/dele), the official Spanish exams, A1 included
 - [Council of Europe: CEFR level descriptions](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions), what A1 means in the European framework
-- [Council of Europe: CEFR self-assessment grid](https://www.coe.int/en/web/common-european-framework-reference-languages/table-2-cefr-3.3-common-reference-levels-self-assessment-grid), a grid for judging a level skill by skill

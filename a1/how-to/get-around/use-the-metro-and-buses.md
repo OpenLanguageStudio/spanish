@@ -15,7 +15,7 @@ myst:
 (a1-how-to-use-the-metro-and-buses)=
 # Use the metro and buses
 
-A few questions are enough to use the metro and the bus: which line, where to change, which stop. In Madrid every line has a number and a colour, so the answers are short.
+A few questions are enough to use the metro and the bus: which line, where to change, which stop. In most Spanish cities every metro line has a number and a colour, so the answers are short.
 
 A journey on the metro is a line, a direction, a change and a stop. A bus journey is a bus, a stop and a time. Tickets are in [Buy a ticket](#a1-how-to-buy-a-ticket).
 

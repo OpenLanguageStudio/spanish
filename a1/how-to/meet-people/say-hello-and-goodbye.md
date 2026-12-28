@@ -39,10 +39,6 @@ Buenos días, Karim.
 
 *Hola* and *buenas* fit any hour, so they are safe when you are unsure of the time of day.
 
-:::{culture-note}
-People who meet socially usually kiss twice (*dos besos*), one on each cheek. This is common between two women and between a man and a woman who have just been introduced. Two men usually shake hands and so does everyone in a formal setting.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/say-hello-and-goodbye
 :mode: examples

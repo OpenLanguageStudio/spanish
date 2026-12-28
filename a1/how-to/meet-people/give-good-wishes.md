@@ -45,10 +45,6 @@ Celebrations usually take *feliz* (*¡Feliz cumpleaños!*). Wishes for something
 : Lots of luck with the new job!
 :::
 
-:::{culture-note}
-On New Year's Eve many people in Spain eat twelve grapes at midnight, one for each bell of the clock. The bells are often shown on television. Many people also raise a glass and say *¡Feliz año nuevo!* and *¡Salud!*
-:::
-
 :::{audio-examples}
 :track: a1/how-to/give-good-wishes
 :mode: examples

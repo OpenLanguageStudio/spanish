@@ -5,7 +5,7 @@ html_theme.sidebar_secondary.remove:
 (a1-topics-index)=
 # Topics
 
-Word packs on one field of everyday life, with the nouns, verbs and adjectives that come up together and Situations: short scenes in Madrid that put the How to pages to use. Everything is grouped by area of life and each page stands alone.
+Word packs on one field of everyday life, with the nouns, verbs and adjectives that come up together and Situations: short everyday scenes that put the How to pages to use. Everything is grouped by area of life and each page stands alone.
 
 ```{toctree}
 :maxdepth: 1

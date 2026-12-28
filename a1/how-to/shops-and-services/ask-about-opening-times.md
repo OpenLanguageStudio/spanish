@@ -102,10 +102,6 @@ An opening timetable says *el horario*. A time span is *de … a …*: *de nueve
 | {stack}`abierto / cerrado \| open / closed` | The ending agrees: *abierta*, *cerrada* with a feminine word. |
 | {stack}`cerrado por vacaciones \| closed for holidays` | You see it on a sign on the door. |
 
-:::{culture-note}
-In August many small shops close for the holidays, with a sign saying *cerrado por vacaciones*. This changes from town to town, so a sign or a call is the safe check.
-:::
-
 :::{ol-examples}
 :presenters: ming
 De lunes a viernes, de nueve a dos.
