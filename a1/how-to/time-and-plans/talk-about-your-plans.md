@@ -5,7 +5,7 @@ tags: [plans and invitations, time and dates]
 myst:
   html_meta:
     description: "How to talk about plans in Spanish: Voy a + infinitive, El sábado voy al cine, ¿Qué vas a hacer …? and Quiero + infinitive for wishes."
-    keywords: "talk about plans in spanish, voy a, ¿qué vas a hacer?, este fin de semana, quiero, todavía no tengo planes, el próximo verano"
+    keywords: "talk about your plans, voy a, ¿qué vas a hacer?, este fin de semana, quiero, todavía no tengo planes, el próximo verano"
     "property=og:title": "Talk about your plans"
     "property=og:description": "How to talk about plans in Spanish: Voy a + infinitive, El sábado voy al cine, ¿Qué vas a hacer …? and Quiero + infinitive for wishes."
     "property=og:type": "article"
@@ -15,7 +15,7 @@ myst:
 (a1-how-to-talk-about-your-plans)=
 # Talk about your plans
 
-To talk about plans in Spanish, use *voy a* + an infinitive: *Voy a estudiar*. The present with a time word works too and *quiero* + infinitive says what a speaker wants to do.
+Use *voy a* + an infinitive to talk about your plans: *Voy a estudiar*. The present with a time word works too and *quiero* + infinitive says what you want to do.
 
 A plan uses [*ir a*](#a1-grammar-verbs-verbos-con-infinitivo-ir-a) ("to be going to") or simply the present with a time word: *El sábado voy al cine*. The forms of *voy*, *vas*, *va*, *vamos*, *vais* and *van* are in [*ir*](#a1-grammar-verbs-verbos-irregulares-ir). Whoever asks about plans uses the same verb: *¿Qué vas a hacer?*. Invitations are in [Invite someone and reply](#a1-how-to-invite-someone-and-reply) and suggestions in [Suggest something to do](#a1-how-to-suggest-something-to-do).
 
@@ -25,16 +25,16 @@ After *voy a*, the verb stays in the {term}`infinitive`: *voy a comer*, *vamos a
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Voy a estudiar. \| I'm going to study.` | *voy a* + infinitive: a plan for the future |
-| {stack}`Vamos a cenar en casa. \| We're going to have dinner at home.` | *vamos a* is also the suggestion "let's" |
-| {stack}`Mañana trabajo hasta las seis. \| Tomorrow I work until six.` | the present with a time word also says a plan |
-| {stack}`El sábado voy al partido. \| On Saturday I'm going to the match.` | *ir* + *a* + place; the present is enough |
-| {stack}`este fin de semana / esta tarde \| this weekend / this afternoon` | time words, chunks; they stay at the start or the end |
-| {stack}`el próximo verano \| next summer` | chunk: *el próximo* and the season or month |
-| {stack}`¿Qué vas a hacer este fin de semana? \| What are you going to do this weekend?` | to a friend (*tú*) |
-| {stack}`¿Qué va a hacer usted el domingo? \| What are you going to do on Sunday?` | to a stranger or an older person (*usted*) |
-| {stack}`No sé todavía. \| I don't know yet.` | when the plan is open |
-| {stack}`Todavía no tengo planes. \| I don't have plans yet.` | *todavía* and *no* before the verb |
+| {stack}`Voy a estudiar. \| I'm going to study.` | Use *voy a* and an infinitive for a plan for the future. |
+| {stack}`Vamos a cenar en casa. \| We're going to have dinner at home.` | Note that *vamos a* is also the suggestion "let's". |
+| {stack}`Mañana trabajo hasta las seis. \| Tomorrow I work until six.` | Use the present with a time word to say a plan too. |
+| {stack}`El sábado voy al partido. \| On Saturday I'm going to the match.` | Use *ir*, *a* and a place; the present is enough. |
+| {stack}`este fin de semana / esta tarde \| this weekend / this afternoon` | Use these time words as chunks at the start or the end. |
+| {stack}`el próximo verano \| next summer` | Use *el próximo* with the season or month. |
+| {stack}`¿Qué vas a hacer este fin de semana? \| What are you going to do this weekend?` | Ask a friend this with *tú*. |
+| {stack}`¿Qué va a hacer usted el domingo? \| What are you going to do on Sunday?` | Ask a stranger or an older person this with *usted*. |
+| {stack}`No sé todavía. \| I don't know yet.` | Say it when your plan is still open. |
+| {stack}`Todavía no tengo planes. \| I don't have plans yet.` | Put *todavía* and *no* before the verb. |
 
 :::{ol-examples}
 :presenters: pablo
@@ -113,16 +113,16 @@ Todavía no sé qué voy a hacer.
 
 ## Wishes
 
-*Quiero* + infinitive says what a speaker wants to do: *Quiero aprender a tocar la guitarra*. It is a wish, not a fixed plan. A time word can start the sentence: *Este verano quiero …*. The verb *querer* is in [verbs with an infinitive](#a1-grammar-verbs-verbos-con-infinitivo).
+*Quiero* + infinitive says what you want to do: *Quiero aprender a tocar la guitarra*. It is a wish, not a fixed plan. A time word can start the sentence: *Este verano quiero …*. The verb *querer* is in [verbs with an infinitive](#a1-grammar-verbs-verbos-con-infinitivo).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Quiero ir a Sídney. \| I want to go to Sydney.` | *quiero* + infinitive |
-| {stack}`Este verano quiero montar en bici. \| This summer I want to ride my bike.` | the time word first, then *quiero* |
-| {stack}`Quiero aprender a tocar la guitarra. \| I want to learn to play the guitar.` | *aprender a* + infinitive |
-| {stack}`¿Qué quieres hacer? \| What do you want to do?` | to a friend (*tú*) |
-| {stack}`¿Qué quiere hacer usted? \| What do you want to do?` | polite (*usted*) |
-| {stack}`No quiero trabajar. \| I don't want to work.` | *no* before *quiero* |
+| {stack}`Quiero ir a Sídney. \| I want to go to Sydney.` | Use *quiero* and an infinitive. |
+| {stack}`Este verano quiero montar en bici. \| This summer I want to ride my bike.` | Put the time word first and then *quiero*. |
+| {stack}`Quiero aprender a tocar la guitarra. \| I want to learn to play the guitar.` | Use *aprender a* and an infinitive. |
+| {stack}`¿Qué quieres hacer? \| What do you want to do?` | Ask a friend this with *tú*. |
+| {stack}`¿Qué quiere hacer usted? \| What do you want to do?` | Ask this politely with *usted*. |
+| {stack}`No quiero trabajar. \| I don't want to work.` | Put *no* before *quiero*. |
 
 :::{ol-examples}
 :presenters: sam

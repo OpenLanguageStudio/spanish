@@ -5,7 +5,7 @@ tags: [plans and invitations, celebrations]
 myst:
   html_meta:
     description: "How to invite someone in Spanish and reply: ¿Quieres venir a …?, Te invito a …, Sí, me apetece mucho, Lo siento, no puedo and No puedo, tengo que …"
-    keywords: "invite someone in spanish, ¿quieres venir a?, te invito, me apetece mucho, lo siento no puedo, tengo que, ¿llevo algo?, otro día"
+    keywords: "invite a friend, ¿quieres venir a?, te invito, me apetece mucho, lo siento no puedo, tengo que, ¿llevo algo?, otro día"
     "property=og:title": "Invite someone and reply"
     "property=og:description": "How to invite someone in Spanish and reply: ¿Quieres venir a …?, Te invito a …, Sí, me apetece mucho, Lo siento, no puedo and No puedo, tengo que …"
     "property=og:type": "article"
@@ -15,9 +15,9 @@ myst:
 (a1-how-to-invite-someone-and-reply)=
 # Invite someone and reply
 
-To invite someone in Spanish, ask *¿Quieres venir a …?*. The answer is a thank-you and a yes or *Lo siento, no puedo* with a reason.
+You invite a friend with *¿Quieres venir a …?* Reply with thanks and a yes or say *Lo siento, no puedo* and give a reason.
 
-*¿Quieres venir a …?* is the everyday invitation. *Te invito* means "I'm inviting you" and often "I'm paying". A guest can ask *¿Llevo algo?* ("Shall I bring anything?") and *¿A qué hora es?*. An invitation for an activity, not an event, is in [Suggest something to do](#a1-how-to-suggest-something-to-do). The plans themselves are in [Talk about your plans](#a1-how-to-talk-about-your-plans).
+*¿Quieres venir a …?* is the everyday invitation. *Te invito* means "I'm inviting you" and often "I'm paying". As a guest you can ask *¿Llevo algo?* ("Shall I bring anything?") and *¿A qué hora es?*. An invitation for an activity, not an event, is in [Suggest something to do](#a1-how-to-suggest-something-to-do). The plans themselves are in [Talk about your plans](#a1-how-to-talk-about-your-plans).
 
 ## Inviting
 
@@ -29,13 +29,13 @@ The present is enough to name the event: *El viernes hago una cena en casa*. *Te
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Quieres venir a cenar? \| Would you like to come for dinner?` | to a friend (*tú*) |
-| {stack}`¿Quiere venir a la cena? \| Would you like to come to the dinner?` | polite (*usted*) |
-| {stack}`¿Queréis venir el viernes? \| Would you like to come on Friday?` | to friends (*vosotros*) |
-| {stack}`Te invito a cenar. \| I'm inviting you to dinner.` | fixed phrase; often "I'm paying" |
-| {stack}`El viernes hago una cena en casa. \| On Friday I'm having a dinner at home.` | the present for a plan |
-| {stack}`¿Llevo algo? \| Shall I bring anything?` | a guest asks; *llevar* means "to carry, to bring" |
-| {stack}`¿A qué hora es? \| What time is it at?` | here: "What time is the event?" |
+| {stack}`¿Quieres venir a cenar? \| Would you like to come for dinner?` | Ask a friend this with *tú*. |
+| {stack}`¿Quiere venir a la cena? \| Would you like to come to the dinner?` | Ask this politely with *usted*. |
+| {stack}`¿Queréis venir el viernes? \| Would you like to come on Friday?` | Ask friends this with *vosotros*. |
+| {stack}`Te invito a cenar. \| I'm inviting you to dinner.` | Use it as it is; it often means "I'm paying". |
+| {stack}`El viernes hago una cena en casa. \| On Friday I'm having a dinner at home.` | Use the present tense to name a plan. |
+| {stack}`¿Llevo algo? \| Shall I bring anything?` | Ask it as a guest; *llevar* means "to carry, to bring". |
+| {stack}`¿A qué hora es? \| What time is it at?` | Ask it to find out what time the event is. |
 
 :::::{tab-set}
 
@@ -132,11 +132,11 @@ A yes is warm: *Sí, me apetece mucho* and *¡Muchas gracias por la invitación!
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Sí, me apetece mucho. \| Yes, I'd love to.` | accepts warmly; *me apetece* is the answer to *¿Te apetece?* |
-| {stack}`¡Muchas gracias por la invitación! \| Thank you very much for the invitation!` | polite, accepting or declining |
-| {stack}`Lo siento, no puedo. \| I'm sorry, I can't.` | the soft no |
-| {stack}`No puedo, tengo que trabajar. \| I can't, I have to work.` | *tener que* + infinitive gives the reason |
-| {stack}`Otro día. \| Another time.` | closes a refusal kindly; *¿Otro día?* offers one |
+| {stack}`Sí, me apetece mucho. \| Yes, I'd love to.` | Say it to accept warmly; *me apetece* answers *¿Te apetece?* |
+| {stack}`¡Muchas gracias por la invitación! \| Thank you very much for the invitation!` | Say it politely, whether you accept or decline. |
+| {stack}`Lo siento, no puedo. \| I'm sorry, I can't.` | Use it as a soft no. |
+| {stack}`No puedo, tengo que trabajar. \| I can't, I have to work.` | Add *tener que* and an infinitive to give your reason. |
+| {stack}`Otro día. \| Another time.` | Say it to close a refusal kindly; ask *¿Otro día?* to offer one. |
 
 :::{ol-examples}
 :presenters: karim

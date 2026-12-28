@@ -5,7 +5,7 @@ tags: ["home", "directions"]
 myst:
   html_meta:
     description: "How to say where things are in Spanish: ¿Dónde está …?, Está en la mesa, encima de, debajo de and al lado de."
-    keywords: "say where things are in spanish, dónde está, dónde están, encima de, debajo de, al lado de, prepositions of place"
+    keywords: "say where things are, dónde está, dónde están, encima de, debajo de, al lado de, prepositions of place"
     "property=og:title": "Say where things are"
     "property=og:description": "How to say where things are in Spanish: ¿Dónde está …?, Está en la mesa, encima de, debajo de and al lado de."
     "property=og:type": "article"
@@ -15,24 +15,24 @@ myst:
 (a1-how-to-say-where-things-are)=
 # Say where things are
 
-To say where things are in Spanish, *¿Dónde está …?* ("Where is …?") asks for a thing the speaker knows exists. *Está* plus a place word answers it.
+When you say where things are, *¿Dónde está …?* ("Where is …?") asks for a thing you know exists. *Está* plus a place word answers it.
 
 With more than one thing, the question and the answer both turn plural: *¿Dónde están las llaves? Están en la mesa.* Whether a thing exists at all takes *hay* instead and [hay or está](#a1-grammar-sentences-hay-hay-o-esta) explains the difference. Streets and the way to a place are on [Ask for and give directions](#a1-how-to-ask-for-and-give-directions).
 
 ## Asking where
 
-*¿Sabes dónde está …?* is a softer way to ask and *¿Sabe dónde está …?* is the same question to a person addressed as *usted*. After *aquí*, *ahí* or *allí*, the speaker usually adds the exact place.
+*¿Sabes dónde está …?* is a softer way to ask and *¿Sabe dónde está …?* is the same question to a person you address as *usted*. After *aquí*, *ahí* or *allí*, you usually add the exact place.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Dónde está …? \| Where is …?` | one thing: *¿Dónde está el móvil?* |
-| {stack}`¿Dónde están …? \| Where are …?` | more than one: *¿Dónde están las llaves?* |
-| {stack}`¿Sabes dónde está …? \| Do you know where … is?` | informal; softer than the plain question |
-| {stack}`¿Sabe dónde está …? \| Do you know where … is?` | formal (usted) |
-| {stack}`No lo encuentro. \| I can't find it.` | fixed phrase; a thing that is lost |
-| {stack}`Aquí \| here` | near the speaker |
-| {stack}`Ahí \| there` | near the listener |
-| {stack}`Allí \| over there` | far from both |
+| {stack}`¿Dónde está …? \| Where is …?` | Use it for one thing: *¿Dónde está el móvil?* |
+| {stack}`¿Dónde están …? \| Where are …?` | Use it for more than one thing: *¿Dónde están las llaves?* |
+| {stack}`¿Sabes dónde está …? \| Do you know where … is?` | Use it with someone you call *tú*. It is softer than the plain question. |
+| {stack}`¿Sabe dónde está …? \| Do you know where … is?` | Use it with someone you call *usted*. |
+| {stack}`No lo encuentro. \| I can't find it.` | Say it when you have lost something. Learn it as a fixed phrase. |
+| {stack}`Aquí \| here` | Use it for a place near you. |
+| {stack}`Ahí \| there` | Use it for a place near the person you talk to. |
+| {stack}`Allí \| over there` | Use it for a place far from both of you. |
 
 :::{ol-examples}
 :presenters: pablo
@@ -109,13 +109,13 @@ Están allí, en el sofá.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Está en la mesa. \| It's on the table.` | *en* also means "in": *Está en el cajón.* |
-| {stack}`Está encima de la mesa. \| It's on top of the table.` | *encima de* + the place |
-| {stack}`Está debajo de la silla. \| It's under the chair.` | *debajo de* + the place |
-| {stack}`Está al lado de la puerta. \| It's next to the door.` | *al lado de* + the place |
-| {stack}`Está delante de la ventana. \| It's in front of the window.` | *delante de* + the place |
-| {stack}`Está detrás de la puerta. \| It's behind the door.` | *detrás de* + the place |
-| {stack}`Está al lado del sofá. \| It's next to the sofa.` | *de* + *el* becomes *del* |
+| {stack}`Está en la mesa. \| It's on the table.` | Use *en* for "on" and also for "in": *Está en el cajón.* |
+| {stack}`Está encima de la mesa. \| It's on top of the table.` | Add the place after *encima de*. |
+| {stack}`Está debajo de la silla. \| It's under the chair.` | Add the place after *debajo de*. |
+| {stack}`Está al lado de la puerta. \| It's next to the door.` | Add the place after *al lado de*. |
+| {stack}`Está delante de la ventana. \| It's in front of the window.` | Add the place after *delante de*. |
+| {stack}`Está detrás de la puerta. \| It's behind the door.` | Add the place after *detrás de*. |
+| {stack}`Está al lado del sofá. \| It's next to the sofa.` | Say *del* when *de* meets *el*. |
 
 :::{audio-examples}
 :track: a1/how-to/say-where-things-are-saying

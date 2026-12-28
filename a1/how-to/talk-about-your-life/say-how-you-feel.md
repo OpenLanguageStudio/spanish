@@ -5,7 +5,7 @@ tags: [feelings, health]
 myst:
   html_meta:
     description: "How to say how you feel in Spanish: Estoy cansado, Estoy bien, Tengo hambre, Tengo frío, ¿Qué te pasa? and ¡Qué pena! to react."
-    keywords: "feelings in spanish, estoy cansado, estoy bien, tengo hambre, tengo frío, tengo sueño, ¿qué te pasa?, ¡qué pena!"
+    keywords: "how you feel, estoy cansado, estoy bien, tengo hambre, tengo frío, tengo sueño, ¿qué te pasa?, ¡qué pena!"
     "property=og:title": "Say how you feel"
     "property=og:description": "How to say how you feel in Spanish: Estoy cansado, Estoy bien, Tengo hambre, Tengo frío, ¿Qué te pasa? and ¡Qué pena! to react."
     "property=og:type": "article"
@@ -15,9 +15,9 @@ myst:
 (a1-how-to-say-how-you-feel)=
 # Say how you feel
 
-Feelings in Spanish come in two patterns. *Estoy cansado* and *Estoy bien* use *estar* and *Tengo hambre* and *Tengo frío* use *tener*.
+You say how you feel in one of two patterns. *Estoy cansado* and *Estoy bien* use *estar*, while *Tengo hambre* and *Tengo frío* use *tener*.
 
-How someone feels right now takes *estar*. The choice between *estar* and *ser* is on [*ser* or *estar*](#a1-grammar-verbs-ser-y-estar-ser-o-estar). Some feelings that English says with "be" take *tener* in Spanish: *Tengo hambre* is "I'm hungry", word for word "I have hunger". They are on [*tener* with a noun](#a1-grammar-verbs-tener-edad-y-estados). Asking *¿Cómo estás?* in a greeting is in [Say hello and goodbye](#a1-how-to-say-hello-and-goodbye).
+How you feel right now takes *estar*. The choice between *estar* and *ser* is on [*ser* or *estar*](#a1-grammar-verbs-ser-y-estar-ser-o-estar). Some feelings that English says with "be" take *tener* in Spanish: *Tengo hambre* is "I'm hungry", word for word "I have hunger". They are on [*tener* with a noun](#a1-grammar-verbs-tener-edad-y-estados). Asking *¿Cómo estás?* in a greeting is in [Say hello and goodbye](#a1-how-to-say-hello-and-goodbye).
 
 ## How someone is
 
@@ -27,19 +27,19 @@ How someone feels right now takes *estar*. The choice between *estar* and *ser* 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Estoy bien. \| I'm fine.` | also *muy bien* ("very well") |
-| {stack}`Estoy regular. \| I'm so-so.` | fixed phrase; *regular* never changes |
-| {stack}`Estoy mal. \| I'm not well.` | also *Estoy fatal* ("I feel awful") |
-| {stack}`Estoy cansado. / Estoy cansada. \| I'm tired.` | *-o* for a man, *-a* for a woman |
-| {stack}`Estoy enfermo. / Estoy enferma. \| I'm ill.` | *-o* for a man, *-a* for a woman |
-| {stack}`Estoy nervioso. / Estoy nerviosa. \| I'm nervous.` | *-o* for a man, *-a* for a woman |
-| {stack}`Estoy contento. / Estoy contenta. \| I'm happy.` | *-o* for a man, *-a* for a woman |
-| {stack}`Estoy triste. \| I'm sad.` | the same for a man and a woman |
-| {stack}`¿Qué te pasa? \| What's the matter?` | fixed phrase; polite: *¿Qué le pasa?* |
-| {stack}`¿Estás bien? \| Are you OK?` | polite: *¿Está bien?* |
-| {stack}`¡Qué bien! \| How good!` | fixed phrase; reacts to good news |
-| {stack}`¡Vaya! \| Oh dear!` | fixed phrase; reacts to a small problem |
-| {stack}`¡Qué pena! \| What a pity!` | fixed phrase; reacts to sad news |
+| {stack}`Estoy bien. \| I'm fine.` | Add *muy* to say "very well": *muy bien*. |
+| {stack}`Estoy regular. \| I'm so-so.` | Use it as it is; *regular* never changes. |
+| {stack}`Estoy mal. \| I'm not well.` | Say *Estoy fatal* when you feel awful. |
+| {stack}`Estoy cansado. / Estoy cansada. \| I'm tired.` | End it in *-o* if you are a man and *-a* if you are a woman. |
+| {stack}`Estoy enfermo. / Estoy enferma. \| I'm ill.` | End it in *-o* if you are a man and *-a* if you are a woman. |
+| {stack}`Estoy nervioso. / Estoy nerviosa. \| I'm nervous.` | End it in *-o* if you are a man and *-a* if you are a woman. |
+| {stack}`Estoy contento. / Estoy contenta. \| I'm happy.` | End it in *-o* if you are a man and *-a* if you are a woman. |
+| {stack}`Estoy triste. \| I'm sad.` | Use it for a man or a woman. |
+| {stack}`¿Qué te pasa? \| What's the matter?` | Ask a friend this; say *¿Qué le pasa?* with *usted*. |
+| {stack}`¿Estás bien? \| Are you OK?` | Ask a friend this; say *¿Está bien?* with *usted*. |
+| {stack}`¡Qué bien! \| How good!` | Say it when you hear good news. |
+| {stack}`¡Vaya! \| Oh dear!` | Say it when you hear about a small problem. |
+| {stack}`¡Qué pena! \| What a pity!` | Say it when you hear sad news. |
 
 :::{audio-examples}
 :track: a1/how-to/say-how-you-feel
@@ -107,14 +107,14 @@ Estoy triste.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Tengo hambre. \| I'm hungry.` | word for word "I have hunger" |
-| {stack}`Tengo mucha hambre. \| I'm very hungry.` | *hambre* takes *mucha*, not *mucho* |
-| {stack}`Tengo sed. \| I'm thirsty.` | also *mucha sed* |
-| {stack}`Tengo frío. \| I'm cold.` | also *mucho frío* |
-| {stack}`Tengo calor. \| I'm hot.` | also *mucho calor* |
-| {stack}`Tengo sueño. \| I'm sleepy.` | also *mucho sueño* |
-| {stack}`Tengo prisa. \| I'm in a hurry.` | also *mucha prisa* |
-| {stack}`¿Tienes hambre? \| Are you hungry?` | to a friend; polite: *¿Tiene hambre?* |
+| {stack}`Tengo hambre. \| I'm hungry.` | It means "I have hunger" word for word. |
+| {stack}`Tengo mucha hambre. \| I'm very hungry.` | Say *mucha*, not *mucho*, because *hambre* is feminine. |
+| {stack}`Tengo sed. \| I'm thirsty.` | Add *mucha* for "very thirsty": *mucha sed*. |
+| {stack}`Tengo frío. \| I'm cold.` | Add *mucho* for "very cold": *mucho frío*. |
+| {stack}`Tengo calor. \| I'm hot.` | Add *mucho* for "very hot": *mucho calor*. |
+| {stack}`Tengo sueño. \| I'm sleepy.` | Add *mucho* for "very sleepy": *mucho sueño*. |
+| {stack}`Tengo prisa. \| I'm in a hurry.` | Add *mucha* for "in a big hurry": *mucha prisa*. |
+| {stack}`¿Tienes hambre? \| Are you hungry?` | Ask a friend this; say *¿Tiene hambre?* with *usted*. |
 
 :::{ol-examples}
 :presenters: pablo

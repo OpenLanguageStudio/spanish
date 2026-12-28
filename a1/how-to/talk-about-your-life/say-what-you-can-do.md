@@ -5,7 +5,7 @@ tags: [leisure, sport]
 myst:
   html_meta:
     description: "How to say what you can do in Spanish: Sé nadar, No sé cocinar, ¿Sabes …?, Toco la guitarra and the difference between saber and poder."
-    keywords: "skills in spanish, sé nadar, no sé cocinar, ¿sabes conducir?, saber or poder, toco la guitarra, juego al fútbol, sé nadar un poco"
+    keywords: "what you can do, sé nadar, no sé cocinar, ¿sabes conducir?, saber or poder, toco la guitarra, juego al fútbol, sé nadar un poco"
     "property=og:title": "Say what you can do"
     "property=og:description": "How to say what you can do in Spanish: Sé nadar, No sé cocinar, ¿Sabes …?, Toco la guitarra and the difference between saber and poder."
     "property=og:type": "article"
@@ -15,24 +15,24 @@ myst:
 (a1-how-to-say-what-you-can-do)=
 # Say what you can do
 
-Skills in Spanish take *saber* and an infinitive, as in *Sé nadar*. Being able to do something right now takes *poder*.
+You say what you can do with *saber* and an infinitive, as in *Sé nadar*. For what you can do right now, use *poder*.
 
-A skill that someone has learned is [*saber*](#a1-grammar-verbs-saber-y-conocer) + {term}`infinitive`. Whether something is possible now is [*poder*](#a1-grammar-verbs-verbos-con-infinitivo-poder) + infinitive: *Hoy no puedo*. *Sé* and *juego* are forms of [irregular verbs](#a1-grammar-verbs-verbos-irregulares). Likes belong to [Talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes).
+A skill you have learned is [*saber*](#a1-grammar-verbs-saber-y-conocer) + {term}`infinitive`. Whether something is possible now is [*poder*](#a1-grammar-verbs-verbos-con-infinitivo-poder) + infinitive: *Hoy no puedo*. *Sé* and *juego* are forms of [irregular verbs](#a1-grammar-verbs-verbos-irregulares). Likes belong to [Talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes).
 
 ## Skills
 
-*Un poco*, *bastante bien* and *muy bien* come after the infinitive: *Sé nadar un poco*. A sport or an instrument that someone plays often needs no *saber*. A sport takes *jugar al* + sport (*Juego al fútbol*) and an instrument takes *tocar* + instrument (*Toco la guitarra*). Languages are on [Talk about learning Spanish](#a1-how-to-talk-about-learning-spanish).
+*Un poco*, *bastante bien* and *muy bien* come after the infinitive: *Sé nadar un poco*. A sport or an instrument you play often needs no *saber*. A sport takes *jugar al* + sport (*Juego al fútbol*) and an instrument takes *tocar* + instrument (*Toco la guitarra*). Languages are on [Talk about learning Spanish](#a1-how-to-talk-about-learning-spanish).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Sé nadar. \| I can swim.` | *sé* is the *yo* form of *saber*: a learned skill |
-| {stack}`No sé cocinar. \| I can't cook.` | *no* goes before *sé* |
-| {stack}`Sé nadar un poco. \| I can swim a little.` | *un poco* comes last |
-| {stack}`Sé nadar bastante bien. \| I can swim quite well.` | *bastante bien* is "quite well" |
-| {stack}`Sé nadar muy bien. \| I can swim very well.` | *muy bien* is "very well" |
-| {stack}`Juego al fútbol. \| I play football.` | sports take *jugar al* (the same for tennis: *al tenis*) |
-| {stack}`Toco la guitarra. \| I play the guitar.` | instruments take *tocar*, never *jugar* |
-| {stack}`¿Sabes nadar? \| Can you swim?` | to a friend; polite: *¿Sabe nadar?* |
+| {stack}`Sé nadar. \| I can swim.` | Use *sé*, the *yo* form of *saber*, for a learned skill. |
+| {stack}`No sé cocinar. \| I can't cook.` | Put *no* before *sé*. |
+| {stack}`Sé nadar un poco. \| I can swim a little.` | Put *un poco* at the end. |
+| {stack}`Sé nadar bastante bien. \| I can swim quite well.` | Add *bastante bien* for "quite well". |
+| {stack}`Sé nadar muy bien. \| I can swim very well.` | Add *muy bien* for "very well". |
+| {stack}`Juego al fútbol. \| I play football.` | Use *jugar al* for a sport, such as *al tenis* for tennis. |
+| {stack}`Toco la guitarra. \| I play the guitar.` | Use *tocar* for an instrument, never *jugar*. |
+| {stack}`¿Sabes nadar? \| Can you swim?` | Ask a friend this; say *¿Sabe nadar?* with *usted*. |
 
 :::{audio-examples}
 :track: a1/how-to/say-what-you-can-do
@@ -107,9 +107,9 @@ In Latin America, *Puedo nadar* is often heard for a skill too. In Spain, *Sé n
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Sé nadar, pero hoy no puedo. \| I can swim, but today I can't.` | skill first, then the limit of today |
-| {stack}`¿Puedes venir? \| Can you come?` | possible now; polite: *¿Puede venir?* |
-| {stack}`¿Sabes conducir? \| Can you drive?` | a skill, so *saber* |
+| {stack}`Sé nadar, pero hoy no puedo. \| I can swim, but today I can't.` | Name the skill first and then what stops you today. |
+| {stack}`¿Puedes venir? \| Can you come?` | Ask it about something possible now; say *¿Puede venir?* with *usted*. |
+| {stack}`¿Sabes conducir? \| Can you drive?` | Use *saber* because driving is a skill. |
 
 :::{ol-examples}
 :presenters: valeria

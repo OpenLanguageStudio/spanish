@@ -15,22 +15,22 @@ myst:
 (a1-how-to-make-and-answer-requests)=
 # Make and answer requests
 
-A request in Spanish is a question with *puede* or *puedes* and an infinitive, such as *¿Puede abrir la ventana, por favor?*. The answer is usually a short yes or no.
+When you make a request in Spanish, ask a question with *puede* or *puedes* and an infinitive, such as *¿Puede abrir la ventana, por favor?*. The answer is usually a short yes or no.
 
 *Puede* and *puedes* come from [*poder*](#a1-grammar-verbs-verbos-con-infinitivo-poder) and the second verb stays in the infinitive. The polite form *¿Puede …?* comes first with strangers, with older people and at work. Friends and family hear *¿Puedes …?*. Asking whether *I* may do something, with *¿Puedo …?*, is a different question: [Ask for permission](#a1-how-to-ask-for-permission) covers it.
 
 ## Asking someone to do something
 
-To ask for help in Spanish, a short question is enough: *¿Me puede ayudar?*. *Por favor* goes at the end or the question stands alone with a friendly tone. In *¿Me puede ayudar?* and *¿Me ayudas?*, the word *me* stands before the verb. Both are fixed phrases here. *¿Podría …?* is a more polite version of *¿Puede …?*. It is a fixed phrase too, heard from staff and in offices.
+When you ask for help in Spanish, a short question is enough: *¿Me puede ayudar?*. *Por favor* goes at the end or the question stands alone with a friendly tone. In *¿Me puede ayudar?* and *¿Me ayudas?*, the word *me* stands before the verb. Both are fixed phrases here. *¿Podría …?* is a more polite version of *¿Puede …?*. It is a fixed phrase too, heard from staff and in offices.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Puede abrir la ventana, por favor? \| Can you open the window, please?` | polite (*usted*); the second verb stays in the infinitive |
-| {stack}`¿Puede cerrar la puerta, por favor? \| Can you close the door, please?` | polite (*usted*) |
-| {stack}`¿Puedes abrir la ventana? \| Can you open the window?` | friends, family and colleagues (*tú*) |
-| {stack}`¿Me puede ayudar, por favor? \| Can you help me, please?` | fixed phrase; polite; to a stranger or at work |
-| {stack}`¿Me ayudas? \| Will you help me?` | fixed phrase; informal |
-| {stack}`¿Podría esperar un momento, por favor? \| Could you wait a moment, please?` | fixed phrase; even more polite, often from staff |
+| {stack}`¿Puede abrir la ventana, por favor? \| Can you open the window, please?` | Use it politely (*usted*). The second verb stays in the infinitive. |
+| {stack}`¿Puede cerrar la puerta, por favor? \| Can you close the door, please?` | Use it politely (*usted*). |
+| {stack}`¿Puedes abrir la ventana? \| Can you open the window?` | Use it with friends, family and colleagues (*tú*). |
+| {stack}`¿Me puede ayudar, por favor? \| Can you help me, please?` | A fixed phrase. Use it politely with a stranger or at work. |
+| {stack}`¿Me ayudas? \| Will you help me?` | A fixed phrase for friends. |
+| {stack}`¿Podría esperar un momento, por favor? \| Could you wait a moment, please?` | A fixed phrase. It is even more polite and staff often use it. |
 
 :::::{tab-set}
 
@@ -129,14 +129,14 @@ Gracias, Sam.
 
 ## Asking for a thing
 
-To ask for something small, *¿Me da …?* is polite and *¿Me das …?* is for a friend. *¿Me deja …?* and *¿Me dejas …?* ask to borrow something. All four are fixed phrases here, with *me* before the verb. Written requests are in [Asking a favour](#a1-writing-sms-informal-3), a message to a friend, and [Asking about a course](#a1-writing-email-formal-3), a formal email.
+To ask for something small, use *¿Me da …?* politely and *¿Me das …?* with a friend. *¿Me deja …?* and *¿Me dejas …?* ask to borrow something. All four are fixed phrases here, with *me* before the verb. Written requests are in [Asking a favour](#a1-writing-sms-informal-3), a message to a friend, and [Asking about a course](#a1-writing-email-formal-3), a formal email.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Me da un bolígrafo, por favor? \| Can you give me a pen, please?` | fixed phrase; polite (*usted*) |
-| {stack}`¿Me das el cargador? \| Can you give me the charger?` | fixed phrase; informal (*tú*) |
-| {stack}`¿Me deja el bolígrafo un momento, por favor? \| Will you lend me the pen for a moment, please?` | fixed phrase; polite; to borrow |
-| {stack}`¿Me dejas el cargador? \| Will you lend me the charger?` | fixed phrase; informal; to borrow |
+| {stack}`¿Me da un bolígrafo, por favor? \| Can you give me a pen, please?` | A fixed phrase. Use it politely (*usted*). |
+| {stack}`¿Me das el cargador? \| Can you give me the charger?` | A fixed phrase. Use it with friends (*tú*). |
+| {stack}`¿Me deja el bolígrafo un momento, por favor? \| Will you lend me the pen for a moment, please?` | A fixed phrase. Use it politely to borrow something. |
+| {stack}`¿Me dejas el cargador? \| Will you lend me the charger?` | A fixed phrase. Use it with friends to borrow something. |
 
 :::{audio-examples}
 :track: a1/how-to/make-and-answer-requests-things
@@ -195,11 +195,11 @@ A yes is short and warm: *Sí, claro* and *Claro que sí* are the everyday answe
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Sí, claro. \| Yes, sure.` | the everyday yes |
-| {stack}`Claro que sí. \| Of course.` | warmer than *Sí, claro* |
-| {stack}`Por supuesto. \| Certainly.` | a little more formal |
-| {stack}`No, lo siento. \| No, I'm sorry.` | a polite no; a reason helps |
-| {stack}`Ahora no puedo. \| I can't now.` | "not now"; works with a reason after it |
+| {stack}`Sí, claro. \| Yes, sure.` | Say it as the everyday yes. |
+| {stack}`Claro que sí. \| Of course.` | It is warmer than *Sí, claro*. |
+| {stack}`Por supuesto. \| Certainly.` | It is a little more formal. |
+| {stack}`No, lo siento. \| No, I'm sorry.` | Say it for a polite no. Add a reason. |
+| {stack}`Ahora no puedo. \| I can't now.` | It means "not now". Add a reason after it. |
 
 :::{audio-examples}
 :track: a1/how-to/make-and-answer-requests-answers

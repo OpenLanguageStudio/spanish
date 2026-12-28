@@ -5,7 +5,7 @@ tags: ["numbers"]
 myst:
   html_meta:
     description: "How to count and give numbers in Spanish: cero to cien, veintiuno, ciento and doscientas, mil, years and phone numbers, with ¿Cuántos? and ¿Cuántas?."
-    keywords: "count in spanish, spanish numbers, veintiuno, ciento, phone numbers, cuántos años tienes"
+    keywords: "learn the numbers, spanish numbers, veintiuno, ciento, phone numbers, cuántos años tienes"
     "property=og:title": "Count and give numbers"
     "property=og:description": "How to count and give numbers in Spanish: cero to cien, veintiuno, ciento and doscientas, mil, years and phone numbers, with ¿Cuántos? and ¿Cuántas?."
     "property=og:type": "article"
@@ -15,27 +15,27 @@ myst:
 (a1-how-to-count-and-give-numbers)=
 # Count and give numbers
 
-To count in Spanish, a speaker learns the numbers from zero to fifteen by heart and then a few patterns. The same numbers give ages, prices, years, floors and phone numbers.
+You learn the numbers from zero to fifteen by heart and then a few patterns. The same numbers give ages, prices, years, floors and phone numbers.
 
 Spanish numbers run in one word up to *veintinueve*, then in tens joined with *y*: *treinta y uno*. Hundreds agree with what is counted: *doscientos euros*, *doscientas personas*.
 
 ## Zero to one hundred
 
-The numbers from *cero* to *quince* have no pattern, so they are learned one by one. After that the pattern is regular. From *dieciséis* to *veintinueve* every number is a single word. From *treinta y uno* upwards the number is three words.
+The numbers from *cero* to *quince* have no pattern, so you learn them one by one. After that the pattern is regular. From *dieciséis* to *veintinueve* every number is a single word. From *treinta y uno* upwards the number is three words.
 
 Spanish numbers go with the noun they count and *uno* changes shape there. The question *¿Cuántos …?* or *¿Cuántas …?* asks "how many" and agrees with the noun. [Questions](#a1-grammar-sentences-preguntas) covers the question words.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`cero, uno, dos … quince \| zero, one, two … fifteen` | learned one by one; *cero* is 0 and *quince* is 15 |
-| {stack}`dieciséis … diecinueve \| sixteen … nineteen` | one word each; 16 has a written accent |
-| {stack}`veinte \| twenty` | 20; the first number of the *veinti-* group |
-| {stack}`veintiuno … veintinueve \| twenty-one … twenty-nine` | one word, 21 to 29; accents on *veintidós*, *veintitrés* and *veintiséis* |
-| {stack}`treinta y uno \| thirty-one` | three words from 31: *treinta y dos*, *cuarenta y cinco*; the tens are *treinta*, *cuarenta*, *cincuenta*, *sesenta*, *setenta*, *ochenta*, *noventa* |
-| {stack}`cien \| one hundred` | exactly 100: *cien euros*; *ciento* is for 101 to 199 |
-| {stack}`veintiún años, veintiuna personas \| twenty-one years, twenty-one people` | *uno* becomes *un* or *una* before a noun; the same for *treinta y un euros* |
-| {stack}`¿Cuántos años tienes? \| How old are you?` | informal; *¿Cuántos años tiene?* is formal; *cuántos* agrees with the noun |
-| {stack}`¿Cuántas personas hay? \| How many people are there?` | *personas* is feminine, so *cuántas* |
+| {stack}`cero, uno, dos … quince \| zero, one, two … fifteen` | Learn them one by one. *Cero* is 0 and *quince* is 15. |
+| {stack}`dieciséis … diecinueve \| sixteen … nineteen` | Write each as one word, and put the accent on 16. |
+| {stack}`veinte \| twenty` | It is 20, the first number of the *veinti-* group. |
+| {stack}`veintiuno … veintinueve \| twenty-one … twenty-nine` | Write each as one word, from 21 to 29. Put accents on *veintidós*, *veintitrés* and *veintiséis*. |
+| {stack}`treinta y uno \| thirty-one` | From 31 you say three words: *treinta y dos*, *cuarenta y cinco*. The tens are *treinta*, *cuarenta*, *cincuenta*, *sesenta*, *setenta*, *ochenta*, *noventa* |
+| {stack}`cien \| one hundred` | Use it for exactly 100: *cien euros*. Use *ciento* for 101 to 199. |
+| {stack}`veintiún años, veintiuna personas \| twenty-one years, twenty-one people` | Change *uno* to *un* or *una* before a noun. Do the same for *treinta y un euros*. |
+| {stack}`¿Cuántos años tienes? \| How old are you?` | Use it with *tú*. Say *¿Cuántos años tiene?* with *usted*. *Cuántos* agrees with the noun. |
+| {stack}`¿Cuántas personas hay? \| How many people are there?` | Say *cuántas*, because *personas* is feminine. |
 
 :::{ol-examples}
 :presenters: pablo
@@ -123,13 +123,13 @@ Years are said as ordinary numbers, in full. Floors use the ordinals *primero* t
 
 | Phrase | Notes |
 |---|---|
-| {stack}`ciento uno, ciento veinte \| one hundred and one, one hundred and twenty` | *ciento* before any further number; *cien* only alone, before a noun or before *mil* |
-| {stack}`doscientos euros, doscientas personas \| two hundred euros, two hundred people` | *-cientos* agrees with the noun: *-cientas* for feminine; the same up to *novecientos* |
-| {stack}`quinientos \| five hundred` | irregular: not *cincocientos*; also *setecientos* and *novecientos* |
-| {stack}`mil, dos mil \| a thousand, two thousand` | *mil* never takes *un*: *mil euros*; 1000 and 2000 |
-| {stack}`mil novecientos noventa y tres \| nineteen ninety-three` | a year is said as one full number: 1993 |
-| {stack}`dos mil veintiséis \| two thousand and twenty-six` | 2026; Spanish never splits a year into two pairs |
-| {stack}`Vivo en el tercero. \| I live on the third floor.` | the ordinal stands alone for a floor; *primer* and *tercer* before a noun come later, at A2 |
+| {stack}`ciento uno, ciento veinte \| one hundred and one, one hundred and twenty` | Say *ciento* before any further number. Say *cien* only alone, before a noun or before *mil*. |
+| {stack}`doscientos euros, doscientas personas \| two hundred euros, two hundred people` | Make *-cientos* agree with the noun, so use *-cientas* for feminine. This works up to *novecientos*. |
+| {stack}`quinientos \| five hundred` | Never say *cincocientos*. *Setecientos* and *novecientos* are irregular too. |
+| {stack}`mil, dos mil \| a thousand, two thousand` | Never put *un* before *mil*: *mil euros*. This gives 1000 and 2000. |
+| {stack}`mil novecientos noventa y tres \| nineteen ninety-three` | Say a year as one full number: 1993. |
+| {stack}`dos mil veintiséis \| two thousand and twenty-six` | Say 2026 as one number, because Spanish never splits a year into two pairs. |
+| {stack}`Vivo en el tercero. \| I live on the third floor.` | Use the ordinal alone for a floor. *Primer* and *tercer* before a noun come later, at A2. |
 
 The ordinals run *primero*, *segundo*, *tercero*, *cuarto*, *quinto*, *sexto*, *séptimo*, *octavo*, *noveno*, *décimo*.
 
@@ -196,16 +196,16 @@ Vivo en el tercero.
 (a1-how-to-count-and-give-numbers-phone-numbers)=
 ## Phone numbers
 
-A Spanish phone number has nine digits. People read it in pairs or in small groups and a pair such as 05 is *cero cinco*. Mobile numbers usually start with 6 or 7 and Madrid landlines with 91. Speakers read numbers in different ways, so listeners often repeat the number back.
+A Spanish phone number has nine digits. You read it in pairs or in small groups. A pair such as 05 is *cero cinco*. Mobile numbers usually start with 6 or 7 and Madrid landlines with 91. People read numbers in different ways, so you often repeat the number back.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Seis, cero, cero, doce, treinta y cuatro, cincuenta y seis. \| Six, zero, zero, twelve, thirty-four, fifty-six.` | a mobile number, 600 12 34 56: the first three digits one by one, then pairs |
-| {stack}`Nueve, uno, cinco, cinco, cinco, cero uno, veintitrés. \| Nine, one, five, five, five, zero one, twenty-three.` | a Madrid landline, 91 555 01 23; the first digits are read one by one, then pairs |
-| {stack}`Mi número es … \| My number is …` | the number follows, in pairs |
-| {stack}`¿Me das tu número? \| Can you give me your number?` | informal; fixed phrase |
-| {stack}`¿Me da su número? \| Can you give me your number?` | formal; fixed phrase |
-| {stack}`¿Es así? \| Is that right?` | said after repeating a number back |
+| {stack}`Seis, cero, cero, doce, treinta y cuatro, cincuenta y seis. \| Six, zero, zero, twelve, thirty-four, fifty-six.` | Read a mobile number like 600 12 34 56 with the first three digits one by one, then pairs. |
+| {stack}`Nueve, uno, cinco, cinco, cinco, cero uno, veintitrés. \| Nine, one, five, five, five, zero one, twenty-three.` | Read a Madrid landline like 91 555 01 23 with the first digits one by one, then pairs. |
+| {stack}`Mi número es … \| My number is …` | Say the number after it, in pairs. |
+| {stack}`¿Me das tu número? \| Can you give me your number?` | Ask it with *tú*. Learn it as a fixed phrase. |
+| {stack}`¿Me da su número? \| Can you give me your number?` | Ask it with *usted*. Learn it as a fixed phrase. |
+| {stack}`¿Es así? \| Is that right?` | Say it after you repeat a number back. |
 
 [Give your personal details](#a1-how-to-give-your-personal-details) uses these phrases for forms.
 

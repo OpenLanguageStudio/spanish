@@ -15,21 +15,21 @@ myst:
 (a1-how-to-pay-the-bill)=
 # Pay the bill
 
-To ask for the bill in Spanish, a short phrase is enough: *La cuenta, por favor*. In a bar, people also say *¿Me cobras?* ("Can I pay?", literally "Will you charge me?").
+When you ask for the bill in Spanish, a short phrase is enough: *La cuenta, por favor*. In a bar, you can also say *¿Me cobras?* ("Can I pay?", literally "Will you charge me?").
 
-In Spain the waiter does not bring the bill until someone asks for it. The staff do not hurry a table, so waiting for the bill to come can take a long time. The guest calls the waiter's attention and asks.
+In Spain the waiter does not bring the bill until you ask for it. The staff do not hurry a table, so waiting for the bill can take a long time. Catch the waiter's eye and ask.
 
 ## Asking for the bill
 
-*La cuenta, por favor* works everywhere. At a bar, one person says *¿Me cobra?* to be polite. A table of several says *¿Nos trae la cuenta?* to the waiter. A young waiter gets the *tú* forms: *¿Me cobras?* and *¿Nos traes la cuenta?*
+*La cuenta, por favor* works everywhere. At a bar, say *¿Me cobra?* to be polite. At a table of several, say *¿Nos trae la cuenta?* to the waiter. A young waiter gets the *tú* forms: *¿Me cobras?* and *¿Nos traes la cuenta?*
 
 *¿Cuánto es?* ("How much is it?") asks for the total. The amount is said as in [prices](#a1-how-to-shop-and-pay-prices), with the numbers from [Count and give numbers](#a1-how-to-count-and-give-numbers).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`La cuenta, por favor. \| The bill, please.` | fine in any bar or restaurant |
-| {stack}`¿Me cobra? / ¿Me cobras? \| Can I pay?` | what people say at a bar in Spain; fixed phrase |
-| {stack}`¿Nos trae la cuenta? / ¿Nos traes la cuenta? \| Can you bring us the bill?` | a table of several; fixed phrase |
+| {stack}`La cuenta, por favor. \| The bill, please.` | Use it in any bar or restaurant. |
+| {stack}`¿Me cobra? / ¿Me cobras? \| Can I pay?` | A fixed phrase. People say it at a bar in Spain. |
+| {stack}`¿Nos trae la cuenta? / ¿Nos traes la cuenta? \| Can you bring us the bill?` | A fixed phrase. Say it for a table of several. |
 
 :::::{tab-set}
 
@@ -122,12 +122,12 @@ At a table, the waiter often asks *¿Juntos o por separado?* ("Together or separ
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Juntos. \| Together.` | one bill for the whole table |
-| {stack}`Por separado. \| Separately.` | one bill for each person |
-| {stack}`Pago yo. \| I'll pay.` | one person pays for everybody |
-| {stack}`Quédese con el cambio. \| Keep the change.` | polite, to the waiter; fixed form |
-| {stack}`Está bien así. \| That's fine as it is.` | the same idea: no change needed |
-| {stack}`la propina \| the tip` | a small extra amount for the waiter |
+| {stack}`Juntos. \| Together.` | Say it if you want one bill for the whole table. |
+| {stack}`Por separado. \| Separately.` | Say it if you want one bill for each person. |
+| {stack}`Pago yo. \| I'll pay.` | Say it when you pay for everybody. |
+| {stack}`Quédese con el cambio. \| Keep the change.` | A fixed form. Say it politely to the waiter. |
+| {stack}`Está bien así. \| That's fine as it is.` | It means the same: no change needed. |
+| {stack}`la propina \| the tip` | It is a small extra amount for the waiter. |
 
 :::{culture-note}
 Tips are small in Spain. People often round up or leave a few coins. Staff do not expect a fixed percentage, but habits can change from place to place.

@@ -5,7 +5,7 @@ tags: ["work", "education"]
 myst:
   html_meta:
     description: "How to talk about work and study in Spanish: Soy enfermera, Trabajo en …, Estudio … and the questions ¿A qué te dedicas? and ¿En qué trabajas?"
-    keywords: "talk about work in spanish, a qué te dedicas, soy enfermera, trabajo en, estudio en la universidad, en qué trabajas, estoy en paro"
+    keywords: "say your job, a qué te dedicas, soy enfermera, trabajo en, estudio en la universidad, en qué trabajas, estoy en paro"
     "property=og:title": "Talk about work and study"
     "property=og:description": "How to talk about work and study in Spanish: Soy enfermera, Trabajo en …, Estudio … and the questions ¿A qué te dedicas? and ¿En qué trabajas?"
     "property=og:type": "article"
@@ -15,24 +15,24 @@ myst:
 (a1-how-to-talk-about-work-and-study)=
 # Talk about work and study
 
-To talk about work in Spanish, the job comes after *soy* and the place after *trabajo en*. Studies use *estudio* and the subject.
+You say your job after *soy* and your workplace after *trabajo en*. For your studies you say *estudio* and the subject.
 
-A job after *ser* takes no article: *Soy enfermera*, not *Soy una enfermera*. The job word also changes for a man or a woman (*enfermero*, *enfermera*). The [articles](#a1-grammar-nouns-and-articles-articulos) page explains where an article is needed.
+A job after *ser* takes no article: *Soy enfermera*, not *Soy una enfermera*. The job word also changes if you are a man or a woman (*enfermero*, *enfermera*). The [articles](#a1-grammar-nouns-and-articles-articulos) page explains where an article is needed.
 
 ## Jobs and workplaces
 
-*Soy* and the job say what someone does. *Trabajo en …* names the place or the company and *trabajo de …* means "I work as …". Many job words have two forms: *ingeniero* and *ingeniera*, *profesor* and *profesora*. Some have one form for both, such as *periodista*. The [present tense](#a1-grammar-verbs-presente) is used for all of it.
+*Soy* and the job say what you do. *Trabajo en …* names the place or the company and *trabajo de …* means "I work as …". Many job words have two forms: *ingeniero* and *ingeniera*, *profesor* and *profesora*. Some have one form for both, such as *periodista*. The [present tense](#a1-grammar-verbs-presente) is used for all of it.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Soy ingeniero. / Soy ingeniera. \| I'm an engineer.` | no article; the ending shows whether the speaker is a man or a woman |
-| {stack}`Soy periodista. \| I'm a journalist.` | one form for both; the same for *Soy dentista* |
-| {stack}`Trabajo en un hospital. \| I work in a hospital.` | *en* with a place or a company; *Trabajo en el metro* |
-| {stack}`Trabajo de camarero. \| I work as a waiter.` | *de* for the job done |
-| {stack}`Trabajo por las noches. \| I work at night.` | *por las mañanas*, *por las tardes* work the same way |
-| {stack}`Trabajo a tiempo parcial. \| I work part-time.` | fixed phrase, no article |
-| {stack}`Estoy en paro. \| I'm unemployed.` | *estar*; a person out of work who is looking |
-| {stack}`Estoy jubilado. / Estoy jubilada. \| I'm retired.` | *estar* again, with the ending of the speaker |
+| {stack}`Soy ingeniero. / Soy ingeniera. \| I'm an engineer.` | Leave out the article; end the job in *-o* or *-a* to match you. |
+| {stack}`Soy periodista. \| I'm a journalist.` | Use the same form for a man or a woman, as in *Soy dentista*. |
+| {stack}`Trabajo en un hospital. \| I work in a hospital.` | Use *en* with a place or a company: *Trabajo en el metro*. |
+| {stack}`Trabajo de camarero. \| I work as a waiter.` | Use *de* for the job you do. |
+| {stack}`Trabajo por las noches. \| I work at night.` | Say *por las mañanas* or *por las tardes* the same way. |
+| {stack}`Trabajo a tiempo parcial. \| I work part-time.` | Use it as it is, with no article. |
+| {stack}`Estoy en paro. \| I'm unemployed.` | Use *estar* when you are out of work and looking. |
+| {stack}`Estoy jubilado. / Estoy jubilada. \| I'm retired.` | Use *estar* again and end it in *-o* or *-a* to match you. |
 
 :::{ol-examples}
 :presenters: miguel
@@ -102,15 +102,15 @@ No trabajo en una oficina.
 
 ## Studies
 
-*Estudio* is followed by the field (*estudio informática*) or by *en* and the place (*estudio en la universidad*). *Estoy en la universidad* says the same without the field. *Hago un máster en …* is "I'm doing a master's in …". Many people study and work at the same time and *Estudio y trabajo* says so.
+*Estudio* is followed by the field (*estudio informática*) or by *en* and the place (*estudio en la universidad*). *Estoy en la universidad* says the same without the field. *Hago un máster en …* is "I'm doing a master's in …". If you study and work at the same time, *Estudio y trabajo* says so.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Estudio informática. \| I study computer science.` | the field follows, no article |
-| {stack}`Estudio en la universidad. \| I study at the university.` | *en* with the place of study |
-| {stack}`Estoy en la universidad. \| I'm at university.` | *estar en*; a student's usual answer |
-| {stack}`Hago un máster en … \| I'm doing a master's in …` | *hacer* with *un máster* or *una carrera* |
-| {stack}`Estudio y trabajo. \| I study and I work.` | both at once |
+| {stack}`Estudio informática. \| I study computer science.` | Name the field after it, with no article. |
+| {stack}`Estudio en la universidad. \| I study at the university.` | Use *en* with the place you study. |
+| {stack}`Estoy en la universidad. \| I'm at university.` | Use *estar en*; it is a student's usual answer. |
+| {stack}`Hago un máster en … \| I'm doing a master's in …` | Use *hacer* with *un máster* or *una carrera*. |
+| {stack}`Estudio y trabajo. \| I study and I work.` | Say it when you do both at once. |
 
 :::{ol-examples}
 :presenters: pablo
@@ -174,7 +174,7 @@ Mi compañero de mesa es australiano.
 
 ## Asking about work
 
-*¿A qué te dedicas?* is the usual question about someone's work. For *usted* the question is *¿A qué se dedica?* *¿Trabajas o estudias?* is a good first question with a younger person. [Describe a daily routine](#a1-how-to-describe-a-daily-routine) covers the hours of a working day. [Introduce yourself](#a1-how-to-introduce-yourself) covers the first meeting.
+*¿A qué te dedicas?* is the usual question about a person's work. For *usted* the question is *¿A qué se dedica?* *¿Trabajas o estudias?* is a good first question with a younger person. [Describe a daily routine](#a1-how-to-describe-a-daily-routine) covers the hours of a working day. [Introduce yourself](#a1-how-to-introduce-yourself) covers the first meeting.
 
 :::::{tab-set}
 ::::{tab-item} Formal (usted)

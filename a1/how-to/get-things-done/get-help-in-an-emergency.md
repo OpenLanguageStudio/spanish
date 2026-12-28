@@ -5,7 +5,7 @@ tags: [emergencies, health]
 myst:
   html_meta:
     description: "How to get help in an emergency in Spanish: ¡Socorro!, ¡Llame al 112!, Necesito un médico, Hay un accidente, Me han robado el móvil and Estoy en …"
-    keywords: "emergency in spanish, socorro, llame al 112, necesito un médico, hay un accidente, me han robado, farmacia de guardia"
+    keywords: "get help in an emergency, socorro, llame al 112, necesito un médico, hay un accidente, me han robado, farmacia de guardia"
     "property=og:title": "Get help in an emergency"
     "property=og:description": "How to get help in an emergency in Spanish: ¡Socorro!, ¡Llame al 112!, Necesito un médico, Hay un accidente, Me han robado el móvil and Estoy en …"
     "property=og:type": "article"
@@ -15,9 +15,9 @@ myst:
 (a1-how-to-get-help-in-an-emergency)=
 # Get help in an emergency
 
-To get help in an emergency in Spanish, the first words are short: *¡Socorro!*, *¡Ayuda!* and *Necesito un médico*. After that come two facts: what happened and where.
+Your first words in an emergency are short: *¡Socorro!*, *¡Ayuda!* and *Necesito un médico*. After that, you give two facts: what happened and where.
 
-112 is the emergency number in Spain and in the rest of the EU. It is said *ciento doce* aloud and the call is usually free from any phone. The operator asks what happened and where the caller is. Short answers are enough and the operator stays on the line.
+112 is the emergency number in Spain and in the rest of the EU. It is said *ciento doce* aloud and the call is usually free from any phone. The operator asks what happened and where you are. Short answers are enough and the operator stays on the line.
 
 ## Calling for help
 
@@ -25,12 +25,12 @@ To get help in an emergency in Spanish, the first words are short: *¡Socorro!*,
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¡Socorro! / ¡Ayuda! \| Help!` | to people nearby; loud and short |
-| {stack}`¡Llame al 112! \| Call 112!` | fixed form; to one person; *ciento doce* aloud |
-| {stack}`¡Llamen a una ambulancia! \| Call an ambulance!` | fixed form; to several people |
-| {stack}`Necesito un médico. \| I need a doctor.` | also *una ambulancia*; with the police, *a la policía* |
-| {stack}`Hay un accidente. \| There's an accident.` | also *Hay un incendio* ("There's a fire") |
-| {stack}`Me han robado el móvil. \| Someone has stolen my phone.` | fixed phrase; also *la cartera* ("wallet") |
+| {stack}`¡Socorro! / ¡Ayuda! \| Help!` | Shout it to people nearby. Keep it loud and short. |
+| {stack}`¡Llame al 112! \| Call 112!` | A fixed form for one person. Say *ciento doce* aloud. |
+| {stack}`¡Llamen a una ambulancia! \| Call an ambulance!` | A fixed form for several people. |
+| {stack}`Necesito un médico. \| I need a doctor.` | It also works with *una ambulancia*. For the police, say *a la policía*. |
+| {stack}`Hay un accidente. \| There's an accident.` | Say what is happening. *Hay un incendio* means "There's a fire". |
+| {stack}`Me han robado el móvil. \| Someone has stolen my phone.` | A fixed phrase. Swap in *la cartera* ("wallet") for other things. |
 
 :::{ol-examples}
 :presenters: ruben
@@ -103,7 +103,7 @@ Gracias.
 
 ## What and where
 
-The operator asks two things: *¿Qué ha pasado?* ("What has happened?") and *¿Dónde está?* ("Where are you?"). Both are for understanding only. The answers are short. *Estoy en …* gives a street or a place. *Está en el suelo* is a fixed phrase for a person who has fallen. A person who feels ill says *Estoy enfermo* or *Estoy enferma*. Other symptoms are in [Say how you feel](#a1-how-to-say-how-you-feel). *¿Dónde está …?* asks the way to a hospital, a police station or a pharmacy. [Ask for and give directions](#a1-how-to-ask-for-and-give-directions) covers the answers. A person nearby can be asked for more help: [Make and answer requests](#a1-how-to-make-and-answer-requests).
+The operator asks two things: *¿Qué ha pasado?* ("What has happened?") and *¿Dónde está?* ("Where are you?"). Both are for understanding only. The answers are short. *Estoy en …* gives a street or a place. *Está en el suelo* is a fixed phrase for a person who has fallen. If you feel ill, say *Estoy enfermo* or *Estoy enferma*. Other symptoms are in [Say how you feel](#a1-how-to-say-how-you-feel). *¿Dónde está …?* asks the way to a hospital, a police station or a pharmacy. [Ask for and give directions](#a1-how-to-ask-for-and-give-directions) covers the answers. You can ask a person nearby for more help: [Make and answer requests](#a1-how-to-make-and-answer-requests).
 
 :::{culture-note}
 A *farmacia de guardia* stays open at night and on holidays. A list of the pharmacies on duty usually hangs on the door of every pharmacy. The list changes from day to day and from town to town.
@@ -111,13 +111,13 @@ A *farmacia de guardia* stays open at night and on holidays. A list of the pharm
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Qué ha pasado? \| What has happened?` | understand; the operator's first question |
-| {stack}`¿Dónde está? \| Where are you?` | understand; the operator's second question |
-| {stack}`Estoy en … \| I'm in …` | a street, a park, a place: *Estoy en la calle Mayor* |
-| {stack}`Está en el suelo. \| He's on the ground.` | fixed phrase; a person who has fallen |
-| {stack}`Estoy enfermo. / Estoy enferma. \| I'm ill.` | *enfermo* for a man, *enferma* for a woman |
-| {stack}`¿Dónde está el hospital? \| Where is the hospital?` | also *la comisaría* ("the police station") |
-| {stack}`¿Dónde está la farmacia de guardia? \| Where is the duty pharmacy?` | *de guardia* means open at night |
+| {stack}`¿Qué ha pasado? \| What has happened?` | You only need to understand it. It is the operator's first question. |
+| {stack}`¿Dónde está? \| Where are you?` | You only need to understand it. It is the operator's second question. |
+| {stack}`Estoy en … \| I'm in …` | Add a street, a park or a place: *Estoy en la calle Mayor*. |
+| {stack}`Está en el suelo. \| He's on the ground.` | A fixed phrase. Use it for a person who has fallen. |
+| {stack}`Estoy enfermo. / Estoy enferma. \| I'm ill.` | Say *enfermo* if you are a man and *enferma* if you are a woman. |
+| {stack}`¿Dónde está el hospital? \| Where is the hospital?` | Use it for a hospital. For the police station, say *la comisaría*. |
+| {stack}`¿Dónde está la farmacia de guardia? \| Where is the duty pharmacy?` | *De guardia* means open at night. |
 
 :::{audio-examples}
 :track: a1/how-to/get-help-in-an-emergency-where

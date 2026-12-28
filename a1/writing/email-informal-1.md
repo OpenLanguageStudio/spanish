@@ -16,7 +16,7 @@ myst:
 
 An informal email to family or friends has a warm greeting, the news of the week and a hug or a kiss at the end. It uses a few fixed phrases and the present tense.
 
-The email uses *tú* from the first line to the last, unlike the [formal email](#a1-writing-email-formal-1) to an office or a landlord. The greeting is *Querido* or *Querida* ("dear") plus the name or a simple *¡Hola!*. The news is in the [present tense](#a1-grammar-verbs-presente): what the writer does each week. A close such as *Un abrazo* ("a hug") or *Un beso* ("a kiss") ends the email. Words for the family are in [Family](#a1-topics-family-1). This page explains the frame and the other informal pages use it too.
+The email uses *tú* from the first line to the last, unlike the [formal email](#a1-writing-email-formal-1) to an office or a landlord. The greeting is *Querido* or *Querida* ("dear") plus the name or a simple *¡Hola!*. The news is in the [present tense](#a1-grammar-verbs-presente): what the writer does each week. A close such as *Un abrazo* ("a hug") or *Un beso* ("a kiss") ends the email. Words for the family are in [Family](#a1-topics-family-1). The other informal pages use the same frame.
 
 ## Building blocks
 

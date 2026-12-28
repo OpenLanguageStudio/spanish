@@ -15,27 +15,27 @@ myst:
 (a1-how-to-book-a-room)=
 # Book a room
 
-To book a room in Spanish, a hotel needs only a short list: the room, the nights, breakfast and the price. *Quería una habitación doble* ("I'd like a double room") starts the call.
+When you book a room in Spanish, the hotel needs only a short list: the room, the nights, breakfast and the price. *Quería una habitación doble* ("I'd like a double room") starts the call.
 
-Hotel staff normally use *usted* with guests, so this page has no informal forms. The same phrases work by phone and at the desk.
+Hotel staff normally use *usted* with guests, so there are no informal forms here. The same phrases work by phone and at the desk.
 
 ## Booking
 
-A room is *doble* (two people, one or two beds) or *individual* (one person). The nights come with *para*: *para dos noches*. The dates use *del … al …*, as in *del tres al cinco de mayo*, and [Say the date](#a1-how-to-say-the-date) explains how to say them. The price is *por noche* ("per night"). The guest can also write the booking: [Booking a room by email](#a1-writing-email-formal-4) shows how.
+A room is *doble* (two people, one or two beds) or *individual* (one person). The nights come with *para*: *para dos noches*. The dates use *del … al …*, as in *del tres al cinco de mayo*, and [Say the date](#a1-how-to-say-the-date) explains how to say them. The price is *por noche* ("per night"). You can also write the booking: [Booking a room by email](#a1-writing-email-formal-4) shows how.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Quería una habitación doble / individual. \| I'd like a double / single room.` | polite; fixed phrase |
-| {stack}`¿Tienen habitaciones libres? \| Do you have any rooms free?` | *libres* is "free" or "available" |
-| {stack}`Para dos noches. \| For two nights.` | *para*, then the number of nights |
-| {stack}`Del tres al cinco de mayo. \| From the third to the fifth of May.` | 3 to 5 May; the month in small letters |
-| {stack}`Con baño. \| With a bathroom.` | the room has its own bathroom |
-| {stack}`Con desayuno. \| With breakfast.` | breakfast is part of the price |
-| {stack}`¿El desayuno está incluido? \| Is breakfast included?` | *incluido* is "included" |
-| {stack}`¿Cuánto es por noche? \| How much is it per night?` | the price for one night |
+| {stack}`Quería una habitación doble / individual. \| I'd like a double / single room.` | A fixed phrase. It is polite. |
+| {stack}`¿Tienen habitaciones libres? \| Do you have any rooms free?` | *Libres* means "free" or "available". |
+| {stack}`Para dos noches. \| For two nights.` | Say *para*, then the number of nights. |
+| {stack}`Del tres al cinco de mayo. \| From the third to the fifth of May.` | This means 3 to 5 May. Write the month in small letters. |
+| {stack}`Con baño. \| With a bathroom.` | Say it if you want a room with its own bathroom. |
+| {stack}`Con desayuno. \| With breakfast.` | Say it if you want breakfast in the price. |
+| {stack}`¿El desayuno está incluido? \| Is breakfast included?` | *Incluido* means "included". |
+| {stack}`¿Cuánto es por noche? \| How much is it per night?` | Ask it to get the price for one night. |
 
 :::{note}
-A hotel is a place of *usted*. The guest may hear *tú* from a young receptionist, but the staff's questions and the guest's replies here use *usted*.
+A hotel is a place of *usted*. You may hear *tú* from a young receptionist, but the staff's questions and your replies here use *usted*.
 :::
 
 :::{audio-examples}
@@ -107,11 +107,11 @@ At the desk, the receptionist asks for a name and a document. The request for th
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Tengo una reserva a nombre de … \| I have a booking in the name of …` | said first at the desk |
-| {stack}`¿Me deja su DNI o su pasaporte? \| May I have your ID or your passport?` | the receptionist's request; fixed phrase |
-| {stack}`¿Cuál es la contraseña del wifi? \| What is the wifi password?` | *contraseña* is "password" |
-| {stack}`¿A qué hora hay que dejar la habitación? \| What time do I have to leave the room?` | *hay que* is "one has to" |
-| {stack}`¿A qué hora es el desayuno? \| What time is breakfast?` | the answer: *de las siete a las diez* |
+| {stack}`Tengo una reserva a nombre de … \| I have a booking in the name of …` | Say it first at the desk. |
+| {stack}`¿Me deja su DNI o su pasaporte? \| May I have your ID or your passport?` | The receptionist asks it. It is a fixed phrase. |
+| {stack}`¿Cuál es la contraseña del wifi? \| What is the wifi password?` | *Contraseña* means "password". |
+| {stack}`¿A qué hora hay que dejar la habitación? \| What time do I have to leave the room?` | *Hay que* means "one has to". |
+| {stack}`¿A qué hora es el desayuno? \| What time is breakfast?` | The answer sounds like *de las siete a las diez*. |
 
 :::{ol-examples}
 :presenters: karim

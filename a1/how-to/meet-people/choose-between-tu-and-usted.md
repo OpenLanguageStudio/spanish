@@ -15,22 +15,22 @@ myst:
 (a1-how-to-choose-between-tu-and-usted)=
 # Choose between tú and usted
 
-To choose between *tú* and *usted* in Spanish, the speaker looks at the other person's age, role and place. In Spain the informal *tú* is very common, even with strangers of the same age.
+To choose between *tú* and *usted*, look at the other person's age, role and place. In Spain the informal *tú* is very common, even with strangers of your age.
 
-Spanish has two words for "you" to one person, *tú* and *usted*, and two for more than one person, *vosotros* and *ustedes*. The forms are on [Personal pronouns](#a1-grammar-small-words-pronombres-personales-tu-o-usted). This page covers who gets which. *Usted* takes the same verb form as *él* and *ella* in the [present tense](#a1-grammar-verbs-presente), so *¿Cómo se llama?* asks a person's name formally.
+Spanish has two words for "you" to one person, *tú* and *usted*, and two for more than one person, *vosotros* and *ustedes*. The forms are on [Personal pronouns](#a1-grammar-small-words-pronombres-personales-tu-o-usted). Who gets which depends on the other person. *Usted* takes the same verb form as *él* and *ella* in the [present tense](#a1-grammar-verbs-presente), so *¿Cómo se llama?* asks a person's name formally.
 
 ## *Tú* or *usted*
 
-*Tú* fits friends, family, children, people of the speaker's age and colleagues. *Usted* fits older people, officials, a doctor or a teacher the speaker does not know, and staff in formal places. When unsure, *usted* is the safe choice. Most people in Spain move to *tú* quickly, so the other person's form is a good guide.
+Use *tú* with friends, family, children, people of your age and colleagues. Use *usted* with older people, officials, a doctor or a teacher you do not know, and staff in formal places. When you are unsure, *usted* is the safe choice. Most people in Spain move to *tú* quickly, so the other person's form is a good guide.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Cómo te llamas? / ¿Cómo se llama? \| What's your name?` | *tú* / *usted* |
-| {stack}`¿De dónde eres? / ¿De dónde es? \| Where are you from?` | *tú* / *usted* |
-| {stack}`¿Quieres un café? / ¿Quiere un café? \| Would you like a coffee?` | *tú* / *usted* |
-| {stack}`Perdona. / Perdone. \| Excuse me.` | fixed phrases; *tú* / *usted* |
-| {stack}`señor / señora + surname \| Mr / Mrs …` | formal and respectful: *señora Gómez* |
-| {stack}`don / doña + first name \| Mr / Mrs …` | respectful, for older people: *doña Rosa* |
+| {stack}`¿Cómo te llamas? / ¿Cómo se llama? \| What's your name?` | Ask the first with *tú* and the second with *usted*. |
+| {stack}`¿De dónde eres? / ¿De dónde es? \| Where are you from?` | Ask the first with *tú* and the second with *usted*. |
+| {stack}`¿Quieres un café? / ¿Quiere un café? \| Would you like a coffee?` | Offer the first with *tú* and the second with *usted*. |
+| {stack}`Perdona. / Perdone. \| Excuse me.` | Say the first to someone you call *tú* and the second to someone you call *usted*. |
+| {stack}`señor / señora + surname \| Mr / Mrs …` | Use it to be formal and respectful: *señora Gómez*. |
+| {stack}`don / doña + first name \| Mr / Mrs …` | Use it respectfully for older people: *doña Rosa*. |
 
 :::{ol-examples}
 :presenters: carolina
@@ -106,13 +106,13 @@ Hola, Miguel. ¿Quieres un café?
 
 ## *Vosotros* or *ustedes*
 
-*Vosotros* is the plural of *tú*: a group of people the speaker would call *tú*. *Ustedes* is the plural of *usted*. The verb ends in *-áis*, *-éis* or *-ís* after *vosotros*, and it has the same form as *ellos* after *ustedes*.
+*Vosotros* is the plural of *tú*: a group of people you would call *tú*. *Ustedes* is the plural of *usted*. The verb ends in *-áis*, *-éis* or *-ís* after *vosotros*, and it has the same form as *ellos* after *ustedes*.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Vosotros sois …? / ¿Ustedes son …? \| Are you …?` | *vosotros* / *ustedes*, a group |
-| {stack}`¿Queréis …? / ¿Quieren …? \| Do you want …?` | *vosotros* / *ustedes* |
-| {stack}`¿De dónde sois? / ¿De dónde son? \| Where are you from?` | *vosotros* / *ustedes* |
+| {stack}`¿Vosotros sois …? / ¿Ustedes son …? \| Are you …?` | Ask a group: use the first with *vosotros* and the second with *ustedes*. |
+| {stack}`¿Queréis …? / ¿Quieren …? \| Do you want …?` | Ask a group: use the first with *vosotros* and the second with *ustedes*. |
+| {stack}`¿De dónde sois? / ¿De dónde son? \| Where are you from?` | Ask a group: use the first with *vosotros* and the second with *ustedes*. |
 
 :::{note}
 In Latin America, *ustedes* is the plural for every group, informal groups too, and *usted* is used more often with strangers. In Argentina and other countries *vos* replaces *tú*, with its own forms (*vos sos*). It is only understood here, not taught.
@@ -175,10 +175,10 @@ A change from *usted* to *tú* is usually offered by the older person or the one
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Nos tuteamos? \| Shall we use tú with each other?` | fixed phrase; offers or asks for *tú* |
-| {stack}`Puedes tutearme. \| You can call me tú.` | fixed phrase; offers *tú* |
-| {stack}`Tutéame. \| Call me tú.` | fixed phrase; offers *tú*, more direct |
-| {stack}`Sí, claro. \| Yes, of course.` | the usual answer to the offer |
+| {stack}`¿Nos tuteamos? \| Shall we use tú with each other?` | Say it to offer *tú* or to ask for it. Learn it as a fixed phrase. |
+| {stack}`Puedes tutearme. \| You can call me tú.` | Say it to offer *tú*. Learn it as a fixed phrase. |
+| {stack}`Tutéame. \| Call me tú.` | Say it to offer *tú* in a more direct way. Learn it as a fixed phrase. |
+| {stack}`Sí, claro. \| Yes, of course.` | Say it to accept the offer. |
 
 :::{audio-examples}
 :track: a1/how-to/choose-between-tu-and-usted-offering

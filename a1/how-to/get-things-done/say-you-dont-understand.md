@@ -5,7 +5,7 @@ tags: [languages and learning, politeness]
 myst:
   html_meta:
     description: "How to say you don't understand in Spanish: No entiendo, ¿Puede repetir, por favor?, Más despacio, por favor, ¿Qué significa …? and ¿Cómo se dice …?"
-    keywords: "say you don't understand in spanish, no entiendo, puede repetir, más despacio, qué significa, cómo se dice, hablo poco español"
+    keywords: "don't understand in spanish, no entiendo, puede repetir, más despacio, qué significa, cómo se dice, hablo poco español"
     "property=og:title": "Say you don't understand"
     "property=og:description": "How to say you don't understand in Spanish: No entiendo, ¿Puede repetir, por favor?, Más despacio, por favor, ¿Qué significa …? and ¿Cómo se dice …?"
     "property=og:type": "article"
@@ -15,7 +15,7 @@ myst:
 (a1-how-to-say-you-dont-understand)=
 # Say you don't understand
 
-To say you don't understand in Spanish, *No entiendo* is enough. A request to repeat or to slow down follows and one word checked is often all that is missing.
+When you don't understand in Spanish, *No entiendo* is enough. Then ask the other person to repeat or slow down, because one word is often all that is missing.
 
 Native speakers often talk fast and asking is normal. Nobody is offended by *¿Puede repetir, por favor?*. A few short phrases slow the other person down and keep the conversation going.
 
@@ -29,15 +29,15 @@ A bare *¿Qué?* sounds abrupt. *¿Cómo?* or *¿Perdón?* asks for a repeat pol
 
 | Phrase | Notes |
 |---|---|
-| {stack}`No entiendo. \| I don't understand.` | works with everyone |
-| {stack}`Perdone, no entiendo. \| Excuse me, I don't understand.` | polite (*usted*); *perdone* is a fixed form |
-| {stack}`No te entiendo. \| I don't understand you.` | fixed phrase; informal (*tú*) |
-| {stack}`¿Puede repetir, por favor? \| Can you repeat, please?` | polite (*usted*) |
-| {stack}`¿Puedes repetir? \| Can you repeat?` | informal (*tú*) |
-| {stack}`Más despacio, por favor. \| More slowly, please.` | fixed phrase; works in both registers |
-| {stack}`¿Cómo? \| Sorry?` | asks for a repeat; polite |
-| {stack}`¿Perdón? \| Pardon?` | asks for a repeat; polite |
-| {stack}`Hablo poco español. \| I speak little Spanish.` | tells the other person to keep it simple |
+| {stack}`No entiendo. \| I don't understand.` | Say it to anyone. |
+| {stack}`Perdone, no entiendo. \| Excuse me, I don't understand.` | Use it politely (*usted*). *Perdone* is a fixed form. |
+| {stack}`No te entiendo. \| I don't understand you.` | A fixed phrase. Use it with a friend (*tú*). |
+| {stack}`¿Puede repetir, por favor? \| Can you repeat, please?` | Use it politely (*usted*). |
+| {stack}`¿Puedes repetir? \| Can you repeat?` | Use it with a friend (*tú*). |
+| {stack}`Más despacio, por favor. \| More slowly, please.` | A fixed phrase. It works with *usted* and *tú*. |
+| {stack}`¿Cómo? \| Sorry?` | Say it to ask politely for a repeat. |
+| {stack}`¿Perdón? \| Pardon?` | Say it to ask politely for a repeat. |
+| {stack}`Hablo poco español. \| I speak little Spanish.` | Say it to ask the other person to keep it simple. |
 
 :::::{tab-set}
 
@@ -137,12 +137,12 @@ One unknown word can stop a whole sentence. *¿Qué significa …?* asks for the
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Qué significa …? \| What does … mean?` | the unknown word goes in the gap |
-| {stack}`¿Cómo se dice … en español? \| How do you say … in Spanish?` | the English word goes in the gap |
-| {stack}`¿Quieres decir …? \| Do you mean …?` | informal (*tú*); a guess to check |
-| {stack}`¿Quiere decir …? \| Do you mean …?` | polite (*usted*) |
-| {stack}`¿Lunes o martes? \| Monday or Tuesday?` | checks between two choices |
-| {stack}`Ah, vale, ya entiendo. \| Ah, OK, now I understand.` | closes the check; *vale* means "OK" |
+| {stack}`¿Qué significa …? \| What does … mean?` | Put the word you don't know in the gap. |
+| {stack}`¿Cómo se dice … en español? \| How do you say … in Spanish?` | Put the English word in the gap. |
+| {stack}`¿Quieres decir …? \| Do you mean …?` | Use it with a friend (*tú*) to check a guess. |
+| {stack}`¿Quiere decir …? \| Do you mean …?` | Use it politely (*usted*) to check a guess. |
+| {stack}`¿Lunes o martes? \| Monday or Tuesday?` | Use it to check between two choices. |
+| {stack}`Ah, vale, ya entiendo. \| Ah, OK, now I understand.` | Say it to close the check. *Vale* means "OK". |
 
 :::{audio-examples}
 :track: a1/how-to/say-you-dont-understand-words

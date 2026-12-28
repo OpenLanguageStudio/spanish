@@ -5,7 +5,7 @@ tags: [transport, directions]
 myst:
   html_meta:
     description: "How to use the metro and buses in Spanish: coger el metro, ¿Qué línea va a …?, ¿Dónde tengo que cambiar?, ¿Este autobús va a …? and Me bajo en …"
-    keywords: "use the metro in spanish, coger el metro, ¿qué línea va a?, ¿dónde tengo que cambiar?, ¿en qué parada me bajo?, ¿cuánto se tarda?"
+    keywords: "use the metro, coger el metro, ¿qué línea va a?, ¿dónde tengo que cambiar?, ¿en qué parada me bajo?, ¿cuánto se tarda?"
     "property=og:title": "Use the metro and buses"
     "property=og:description": "How to use the metro and buses in Spanish: coger el metro, ¿Qué línea va a …?, ¿Dónde tengo que cambiar?, ¿Este autobús va a …? and Me bajo en …"
     "property=og:type": "article"
@@ -15,13 +15,13 @@ myst:
 (a1-how-to-use-the-metro-and-buses)=
 # Use the metro and buses
 
-To use the metro in Spanish and the bus too, a few questions are enough: which line, where to change, which stop. In Madrid the answers are short, because every line has a number and a colour.
+A few questions are enough to use the metro and the bus: which line, where to change, which stop. In Madrid every line has a number and a colour, so the answers are short.
 
 A journey on the metro is a line, a direction, a change and a stop. A bus journey is a bus, a stop and a time. Tickets are in [Buy a ticket](#a1-how-to-buy-a-ticket).
 
 ## Metro lines and changes
 
-*Coger el metro* and *tomar el metro* both mean "take the metro". *Ir en metro* says how a person travels and *a pie* says it is on foot. Each direction of a line is named after its last station, so *dirección Moncloa* tells which way the train goes. The signs inside the station are in [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements).
+*Coger el metro* and *tomar el metro* both mean "take the metro". *Ir en metro* says how you travel and *a pie* says you go on foot. Each direction of a line is named after its last station, so *dirección Moncloa* tells which way the train goes. The signs inside the station are in [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements).
 
 :::{important}
 *Coger* is the everyday word in Spain for taking a train or a bus. In much of Latin America it is vulgar, so *tomar* is the safe choice anywhere.
@@ -29,16 +29,16 @@ A journey on the metro is a line, a direction, a change and a stop. A bus journe
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Cojo el metro. / Tomo el metro. \| I take the metro.` | *coger* in Spain; *tomar* works everywhere |
-| {stack}`Voy en metro. / Voy a pie. \| I go by metro. / I go on foot.` | *en* with a vehicle, never *por* |
-| {stack}`¿Qué línea va a …? \| Which line goes to …?` | the answer is a number: *la línea tres* |
-| {stack}`la línea circular \| the circle line` | line six, which goes round the centre |
-| {stack}`dirección … \| towards …` | the last station of the line, not the stop wanted |
-| {stack}`¿Dónde tengo que cambiar? \| Where do I have to change?` | with [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que) |
-| {stack}`Hay que cambiar en … \| You have to change at …` | the usual answer; for anyone |
-| {stack}`la estación \| the station` | the whole building |
-| {stack}`el andén \| the platform` | where the train stops |
-| {stack}`la salida \| the exit` | also *salida* on the signs |
+| {stack}`Cojo el metro. / Tomo el metro. \| I take the metro.` | Use *coger* in Spain. *Tomar* works everywhere. |
+| {stack}`Voy en metro. / Voy a pie. \| I go by metro. / I go on foot.` | Use *en* with a vehicle, never *por*. |
+| {stack}`¿Qué línea va a …? \| Which line goes to …?` | Expect a number as the answer: *la línea tres*. |
+| {stack}`la línea circular \| the circle line` | Take it when you want to go round the centre. It is line six. |
+| {stack}`dirección … \| towards …` | Name the last station of the line, not the stop you want. |
+| {stack}`¿Dónde tengo que cambiar? \| Where do I have to change?` | Use it to ask where you must change, with [*tener que*](#a1-grammar-verbs-verbos-con-infinitivo-tener-que). |
+| {stack}`Hay que cambiar en … \| You have to change at …` | You hear it as the usual answer. It speaks to anyone. |
+| {stack}`la estación \| the station` | Use it for the whole building. |
+| {stack}`el andén \| the platform` | Use it for the place where the train stops. |
+| {stack}`la salida \| the exit` | Look for *salida* on the signs. |
 
 :::{ol-examples}
 :presenters: miguel
@@ -121,14 +121,14 @@ A bus is *un autobús* and the place where it stops is *la parada*. *Bajarse* ("
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Cojo el autobús. / Tomo el autobús. \| I take the bus.` | *coger* in Spain; *tomar* works everywhere |
-| {stack}`¿Este autobús va a …? \| Does this bus go to …?` | asked at the stop or at the door |
-| {stack}`¿Para en …? \| Does it stop at …?` | *para* here is *parar*, "to stop" |
-| {stack}`¿En qué parada me bajo? \| Which stop do I get off at?` | asking the driver or another passenger |
-| {stack}`Me bajo en … \| I get off at …` | with the name of the stop |
-| {stack}`¿Cuánto se tarda? \| How long does it take?` | the answer is a time |
-| {stack}`Son veinte minutos. \| It's twenty minutes.` | the usual answer |
-| {stack}`la parada \| the stop` | *la parada de autobús* |
+| {stack}`Cojo el autobús. / Tomo el autobús. \| I take the bus.` | Use *coger* in Spain. *Tomar* works everywhere. |
+| {stack}`¿Este autobús va a …? \| Does this bus go to …?` | Ask it at the stop or at the door. |
+| {stack}`¿Para en …? \| Does it stop at …?` | Ask it to check a stop. *Para* here is *parar*, "to stop". |
+| {stack}`¿En qué parada me bajo? \| Which stop do I get off at?` | Ask the driver or another passenger. |
+| {stack}`Me bajo en … \| I get off at …` | Add the name of the stop. |
+| {stack}`¿Cuánto se tarda? \| How long does it take?` | Expect a time as the answer. |
+| {stack}`Son veinte minutos. \| It's twenty minutes.` | You hear it as the usual answer. |
+| {stack}`la parada \| the stop` | You also say *la parada de autobús*. |
 
 :::{note}
 In Argentina a bus is *un colectivo* and in Mexico it is often *un camión*. In Spain the word is *autobús*.

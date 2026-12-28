@@ -15,22 +15,22 @@ myst:
 (a1-how-to-talk-about-learning-spanish)=
 # Talk about learning Spanish
 
-Learning Spanish comes up in most first conversations. *Hablo alemán* says which languages someone speaks and *Estudio español para trabajar* says why they study.
+Learning Spanish comes up in most first conversations. *Hablo alemán* says which languages you speak and *Estudio español para trabajar* says why you study.
 
 Languages are written with [small letters](#a1-grammar-nouns-and-articles-sustantivos-genero-y-numero-mayusculas): *inglés*, *español*, *alemán*. They go straight after *hablar*, with no article: *Hablo alemán*. At the start of a sentence, a language takes an article: *El español es fácil*.
 
 ## Languages
 
-*Hablo …* names a language. *Un poco de* ("a little") and *bien* ("well") say how well. *Mi lengua materna es …* gives the first language. The questions *¿Hablas inglés?* and *¿Habla inglés?* ask the same of a friend and of a stranger.
+*Hablo …* names a language. *Un poco de* ("a little") and *bien* ("well") say how well. *Mi lengua materna es …* gives the first language. The questions *¿Hablas inglés?* and *¿Habla inglés?* ask a friend and a stranger the same thing.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Hablo alemán. \| I speak German.` | no article after *hablar*; small letter |
-| {stack}`Hablo un poco de español. \| I speak a little Spanish.` | *un poco de* + language |
-| {stack}`Hablo español bastante bien. \| I speak Spanish quite well.` | *bien* after the language; *muy bien* is "very well" |
-| {stack}`No hablo árabe. \| I don't speak Arabic.` | *no* goes before *hablo* |
-| {stack}`Mi lengua materna es el alemán. \| My first language is German.` | *lengua materna* ("mother tongue"); *el* before the language here |
-| {stack}`¿Hablas inglés? \| Do you speak English?` | to a friend; polite: *¿Habla inglés?* |
+| {stack}`Hablo alemán. \| I speak German.` | Leave out the article after *hablar* and use a small letter. |
+| {stack}`Hablo un poco de español. \| I speak a little Spanish.` | Put *un poco de* before the language. |
+| {stack}`Hablo español bastante bien. \| I speak Spanish quite well.` | Put *bien* after the language; *muy bien* means "very well". |
+| {stack}`No hablo árabe. \| I don't speak Arabic.` | Put *no* before *hablo*. |
+| {stack}`Mi lengua materna es el alemán. \| My first language is German.` | Use *lengua materna* ("mother tongue") and put *el* before the language here. |
+| {stack}`¿Hablas inglés? \| Do you speak English?` | Ask a friend this; say *¿Habla inglés?* with *usted*. |
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-learning-spanish
@@ -91,18 +91,18 @@ Hablo español con mi marido.
 
 ## Learning Spanish
 
-*Para* + {term}`infinitive` says the purpose: *Estudio español para trabajar* ("I study Spanish in order to work"). More on [Prepositions](#a1-grammar-small-words-preposiciones). Where or how someone studies takes *en* or *con*. Words for classes and school are in [School and classes](#a1-topics-school-and-classes-1). When a sentence is too fast to follow, [Say you don't understand](#a1-how-to-say-you-dont-understand) has the phrases.
+*Para* + {term}`infinitive` says the purpose: *Estudio español para trabajar* ("I study Spanish in order to work"). More on [Prepositions](#a1-grammar-small-words-preposiciones). Where or how you study takes *en* or *con*. Words for classes and school are in [School and classes](#a1-topics-school-and-classes-1). When a sentence is too fast to follow, [Say you don't understand](#a1-how-to-say-you-dont-understand) has the phrases.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Estudio español para trabajar. \| I study Spanish to work.` | *para* + infinitive: the reason |
-| {stack}`Estudio español para vivir aquí. \| I study Spanish to live here.` | *aquí* means "here" |
-| {stack}`Estudio en una academia. \| I study at a language school.` | *academia* is a private language school |
-| {stack}`Estudio con una app. \| I study with an app.` | *con* + the thing used |
-| {stack}`Estudio en un intercambio. \| I study in a language exchange.` | *intercambio*: two people teach each other their languages |
-| {stack}`Es fácil. / Es difícil. \| It's easy. / It's difficult.` | also with the thing named: *El español es fácil* |
-| {stack}`La pronunciación es difícil. \| The pronunciation is difficult.` | the noun keeps its article |
-| {stack}`Soy principiante. \| I'm a beginner.` | the same for a man and a woman |
+| {stack}`Estudio español para trabajar. \| I study Spanish to work.` | Use *para* and an infinitive to give the reason. |
+| {stack}`Estudio español para vivir aquí. \| I study Spanish to live here.` | Say *aquí* for "here". |
+| {stack}`Estudio en una academia. \| I study at a language school.` | Say *academia* for a private language school. |
+| {stack}`Estudio con una app. \| I study with an app.` | Use *con* and the thing you use. |
+| {stack}`Estudio en un intercambio. \| I study in a language exchange.` | Say *intercambio* when two people teach each other their languages. |
+| {stack}`Es fácil. / Es difícil. \| It's easy. / It's difficult.` | Name the thing too if you like: *El español es fácil*. |
+| {stack}`La pronunciación es difícil. \| The pronunciation is difficult.` | Keep the article before the noun. |
+| {stack}`Soy principiante. \| I'm a beginner.` | Use it whether you are a man or a woman. |
 
 :::{ol-examples}
 :presenters: sam

@@ -5,7 +5,7 @@ tags: [demonstrative adjective]
 myst:
   html_meta:
     description: "Spanish este, ese and aquel at A1: this and that for three distances, esto eso aquello, and the place words aquí, ahí and allí."
-    keywords: "este ese aquel, this and that in spanish, esto eso aquello, aquí ahí allí, demonstrative adjectives"
+    keywords: "este ese aquel, this and that, esto eso aquello, aquí ahí allí, demonstrative adjectives"
     "property=og:title": "este, ese & aquel: this & that"
     "property=og:description": "Spanish este, ese and aquel at A1: this and that for three distances, esto eso aquello, and the place words aquí, ahí and allí."
     "property=og:type": "article"
@@ -15,7 +15,7 @@ myst:
 (a1-grammar-small-words-demostrativos)=
 # *este, ese & aquel*
 
-To say this and that in Spanish, there are three words where English has two: *este*, *ese* and *aquel*. The choice depends on distance.
+Where English has two words, this and that, Spanish has three: *este*, *ese* and *aquel*. The choice depends on distance.
 
 *Este* is for what is near the speaker. *Ese* is for what is near the listener or a little away and *aquel* is for what is far from both. {term}`Demonstrative adjectives <demonstrative adjective>` agree with the noun in {term}`gender` and number and they take no article. For example,
 

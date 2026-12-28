@@ -5,7 +5,7 @@ tags: [directions, transport]
 myst:
   html_meta:
     description: "How to ask for and give directions in Spanish: Perdone, ¿dónde está …?, ¿Hay un … por aquí?, todo recto, a la derecha and Tiene que …"
-    keywords: "ask for directions in spanish, ¿dónde está?, ¿hay un … por aquí?, todo recto, a la derecha, a la izquierda, ¿está lejos?, al lado de"
+    keywords: "ask for directions, ¿dónde está?, ¿hay un … por aquí?, todo recto, a la derecha, a la izquierda, ¿está lejos?, al lado de"
     "property=og:title": "Ask for and give directions"
     "property=og:description": "How to ask for and give directions in Spanish: Perdone, ¿dónde está …?, ¿Hay un … por aquí?, todo recto, a la derecha and Tiene que …"
     "property=og:type": "article"
@@ -15,24 +15,24 @@ myst:
 (a1-how-to-ask-for-and-give-directions)=
 # Ask for and give directions
 
-To ask for directions in Spanish, one polite question is enough: *Perdone, ¿dónde está …?* The answer is usually a few short words for straight on, right and left.
+When you ask for directions, one polite question is enough: *Perdone, ¿dónde está …?* The answer is usually a few short words for straight on, right and left.
 
-*¿Dónde está …?* asks for a place the speaker knows exists. *¿Hay un … por aquí?* asks whether there is one nearby at all. The difference is the one in [hay or está](#a1-grammar-sentences-hay-hay-o-esta). Things in a room, such as keys on a table, are in [Say where things are](#a1-how-to-say-where-things-are). Directions come in the {term}`present tense` (*Sigues todo recto*) or with *tener que*.
+*¿Dónde está …?* asks for a place you know exists. *¿Hay un … por aquí?* asks whether there is one nearby at all. The difference is the one in [hay or está](#a1-grammar-sentences-hay-hay-o-esta). Things in a room, such as keys on a table, are in [Say where things are](#a1-how-to-say-where-things-are). Directions come in the {term}`present tense` (*Sigues todo recto*) or with *tener que*.
 
 ## Asking the way
 
-A stranger gets *usted*: *Perdone* opens the question. Before *el*, the word *a* joins with it into *al*: *¿Para ir al museo?* The contraction is in [*al* and *del*](#a1-grammar-nouns-and-articles-articulos-al-y-del).
+Use *usted* with a stranger and open with *Perdone*. Before *el*, the word *a* joins with it into *al*: *¿Para ir al museo?* The contraction is in [*al* and *del*](#a1-grammar-nouns-and-articles-articulos-al-y-del).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Perdone, ¿dónde está …? \| Excuse me, where is …?` | polite, to a stranger; the place is known |
-| {stack}`¿Para ir a …? \| How do I get to …?` | literally "To go to …?"; with *el* it becomes *¿Para ir al …?* |
-| {stack}`¿Hay un … por aquí? \| Is there a … around here?` | *un* before a masculine place; *¿Hay una …?* before a feminine one |
-| {stack}`¿Está lejos? \| Is it far?` | the answer is often a time, not a distance |
-| {stack}`¿Está cerca? \| Is it near?` | *cerca* is "near", *lejos* is "far" |
-| {stack}`Está a cinco minutos. \| It's five minutes away.` | people measure distance in minutes |
-| {stack}`Está a cinco minutos a pie. \| It's five minutes away on foot.` | *a pie* means "on foot" |
-| {stack}`Gracias, es muy amable. \| Thank you, that's very kind.` | after the answer; polite |
+| {stack}`Perdone, ¿dónde está …? \| Excuse me, where is …?` | Use it to open a question to a stranger about a place you know exists. |
+| {stack}`¿Para ir a …? \| How do I get to …?` | It means "To go to …?". Before *el* it becomes *¿Para ir al …?* |
+| {stack}`¿Hay un … por aquí? \| Is there a … around here?` | Say *un* before a masculine place and *¿Hay una …?* before a feminine one. |
+| {stack}`¿Está lejos? \| Is it far?` | Expect the answer to be a time, not a distance. |
+| {stack}`¿Está cerca? \| Is it near?` | Use *cerca* for "near" and *lejos* for "far". |
+| {stack}`Está a cinco minutos. \| It's five minutes away.` | Listen for minutes, because people measure distance that way. |
+| {stack}`Está a cinco minutos a pie. \| It's five minutes away on foot.` | Add *a pie* when you mean "on foot". |
+| {stack}`Gracias, es muy amable. \| Thank you, that's very kind.` | Say it after you get the answer. It is polite. |
 
 :::{ol-examples}
 :presenters: sam
@@ -113,15 +113,15 @@ Place words work as short chunks, for example *al lado de*, *enfrente de* and *e
 
 | Phrase | Notes |
 |---|---|
-| {stack}`todo recto \| straight on` | often after *seguir*: *sigue* (usted) or *sigues* (tú) |
-| {stack}`a la derecha \| to the right` | with *girar*: *gira a la derecha* |
-| {stack}`a la izquierda \| to the left` | the opposite of *a la derecha* |
-| {stack}`la primera / la segunda calle \| the first / the second street` | feminine, because *calle* is feminine |
-| {stack}`al lado de … \| next to …` | chunk; *al lado del banco* uses *del* |
-| {stack}`enfrente de … \| opposite …` | chunk |
-| {stack}`en la esquina \| on the corner` | chunk |
-| {stack}`al final de la calle \| at the end of the street` | chunk |
-| {stack}`Hay que cruzar la plaza. \| You have to cross the square.` | *hay que* + infinitive: for anyone, no *usted* or *tú* |
+| {stack}`todo recto \| straight on` | You often hear it after *seguir*: *sigue* (usted) or *sigues* (tú). |
+| {stack}`a la derecha \| to the right` | Use it with *girar*: *gira a la derecha*. |
+| {stack}`a la izquierda \| to the left` | Use it the same way as *a la derecha*. |
+| {stack}`la primera / la segunda calle \| the first / the second street` | Use the feminine forms, because *calle* is feminine. |
+| {stack}`al lado de … \| next to …` | Learn it as one chunk. Say *al lado del banco* with *del*. |
+| {stack}`enfrente de … \| opposite …` | Learn it as one chunk. |
+| {stack}`en la esquina \| on the corner` | Learn it as one chunk. |
+| {stack}`al final de la calle \| at the end of the street` | Learn it as one chunk. |
+| {stack}`Hay que cruzar la plaza. \| You have to cross the square.` | Use *hay que* with an infinitive when you mean anyone, so you need no *usted* or *tú*. |
 
 :::::{tab-set}
 ::::{tab-item} Formal (usted)

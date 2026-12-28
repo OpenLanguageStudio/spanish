@@ -5,7 +5,7 @@ tags: [likes and dislikes, leisure]
 myst:
   html_meta:
     description: "How to talk about likes and dislikes in Spanish: Me gusta …, Me gustan …, No me gusta …, ¿Te gusta …? and A mí también, with prefiero."
-    keywords: "likes and dislikes in spanish, me gusta, me gustan, no me gusta, ¿te gusta?, a mí también, a mí tampoco, tiempo libre"
+    keywords: "say what you like, me gusta, me gustan, no me gusta, ¿te gusta?, a mí también, a mí tampoco, tiempo libre"
     "property=og:title": "Talk about likes and dislikes"
     "property=og:description": "How to talk about likes and dislikes in Spanish: Me gusta …, Me gustan …, No me gusta …, ¿Te gusta …? and A mí también, with prefiero."
     "property=og:type": "article"
@@ -15,9 +15,9 @@ myst:
 (a1-how-to-talk-about-likes-and-dislikes)=
 # Talk about likes and dislikes
 
-Likes and dislikes in Spanish start with *Me gusta …* and *No me gusta …*. *¿Te gusta …?* asks a friend the same and *A mí también* agrees.
+Say what you like with *Me gusta …* and what you dislike with *No me gusta …*. Ask a friend with *¿Te gusta …?* and agree with *A mí también*.
 
-*Gustar* works the other way round from "like". The thing that is liked comes after the verb and the verb agrees with it: *Me gusta el fútbol*, *Me gustan los perros*. The whole system is on [*gustar*](#a1-grammar-sentences-gustar). This page uses it for the everyday cases. A short written version is in [Social media post](#a1-writing-post-1).
+*Gustar* works the other way round from "like". The thing that is liked comes after the verb and the verb agrees with it: *Me gusta el fútbol*, *Me gustan los perros*. The whole system is on [*gustar*](#a1-grammar-sentences-gustar). Here you meet the everyday cases. A short written version is in [Social media post](#a1-writing-post-1).
 
 ## Likes and dislikes
 
@@ -25,15 +25,15 @@ A noun after *gusta* or *gustan* keeps its article: *Me gusta **la** paella*. Wi
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Me gusta el cine. \| I like the cinema.` | one thing, with its article |
-| {stack}`Me gustan los perros. \| I like dogs.` | several things: *gustan* |
-| {stack}`Me gusta leer. \| I like reading.` | an infinitive: always *gusta* |
-| {stack}`No me gusta … \| I don't like …` | *no* goes before *me*: *No me gusta el frío* |
-| {stack}`No me gustan … \| I don't like …` | plural: *No me gustan las películas de miedo* |
-| {stack}`Me gusta mucho … \| I like … a lot` | *mucho* after the verb: *Me gusta mucho la música* |
-| {stack}`Me gusta bastante … \| I quite like …` | less strong than *mucho* |
-| {stack}`Prefiero … \| I prefer …` | *Prefiero el té* |
-| {stack}`En mi tiempo libre … \| In my free time …` | opens a sentence about hobbies: *En mi tiempo libre dibujo* |
+| {stack}`Me gusta el cine. \| I like the cinema.` | Use it for one thing, with its article. |
+| {stack}`Me gustan los perros. \| I like dogs.` | Use *gustan* for several things. |
+| {stack}`Me gusta leer. \| I like reading.` | Use *gusta* with an infinitive, always. |
+| {stack}`No me gusta … \| I don't like …` | Put *no* before *me*: *No me gusta el frío*. |
+| {stack}`No me gustan … \| I don't like …` | Use *gustan* for a plural: *No me gustan las películas de miedo*. |
+| {stack}`Me gusta mucho … \| I like … a lot` | Put *mucho* after the verb: *Me gusta mucho la música*. |
+| {stack}`Me gusta bastante … \| I quite like …` | Use it when you like something less strongly than with *mucho*. |
+| {stack}`Prefiero … \| I prefer …` | Say what you choose over something else: *Prefiero el té*. |
+| {stack}`En mi tiempo libre … \| In my free time …` | Use it to open a sentence about hobbies: *En mi tiempo libre dibujo*. |
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-likes-and-dislikes
@@ -106,15 +106,15 @@ The agreeing answers are fixed phrases too. *A mí también* agrees with a yes. 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Te gusta …? \| Do you like …?` | to a friend: *¿Te gusta el baloncesto?* |
-| {stack}`¿Le gusta …? \| Do you like …?` | polite, to one person (*usted*) |
-| {stack}`¿Y a ti? \| And you?` | fixed phrase; to a friend |
-| {stack}`¿Y a usted? \| And you?` | fixed phrase; polite |
-| {stack}`A mí también. \| Me too.` | fixed phrase; agrees with a yes: *Me gusta el café.* *A mí también.* |
-| {stack}`A mí tampoco. \| Me neither.` | fixed phrase; agrees with a no: *No me gusta el frío.* *A mí tampoco.* |
-| {stack}`A mí sí. \| I do.` | fixed phrase; the other person said no |
-| {stack}`A mí no. \| I don't.` | fixed phrase; the other person said yes |
-| {stack}`¿Qué haces en tu tiempo libre? \| What do you do in your free time?` | to a friend; polite: *¿Qué hace en su tiempo libre?* |
+| {stack}`¿Te gusta …? \| Do you like …?` | Ask a friend this: *¿Te gusta el baloncesto?* |
+| {stack}`¿Le gusta …? \| Do you like …?` | Ask one person this with *usted*. |
+| {stack}`¿Y a ti? \| And you?` | Use it to give the question back to a friend. |
+| {stack}`¿Y a usted? \| And you?` | Use it to give the question back with *usted*. |
+| {stack}`A mí también. \| Me too.` | Say it to agree with a yes: *Me gusta el café.* *A mí también.* |
+| {stack}`A mí tampoco. \| Me neither.` | Say it to agree with a no: *No me gusta el frío.* *A mí tampoco.* |
+| {stack}`A mí sí. \| I do.` | Say it when the other person said no. |
+| {stack}`A mí no. \| I don't.` | Say it when the other person said yes. |
+| {stack}`¿Qué haces en tu tiempo libre? \| What do you do in your free time?` | Ask a friend this; say *¿Qué hace en su tiempo libre?* with *usted*. |
 
 :::::{tab-set}
 

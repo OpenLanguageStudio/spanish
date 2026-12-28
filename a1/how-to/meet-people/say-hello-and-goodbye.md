@@ -5,7 +5,7 @@ tags: ["greetings", "politeness"]
 myst:
   html_meta:
     description: "How to say hello and goodbye in Spanish: Hola, Buenos días, Buenas tardes, ¿Qué tal?, Hasta luego and Nos vemos, with the right greeting for the time of day."
-    keywords: "say hello and goodbye in spanish, spanish greetings, buenos días, buenas tardes, buenas noches, hasta luego, cómo estás, qué tal"
+    keywords: "say hello and goodbye, spanish greetings, buenos días, buenas tardes, buenas noches, hasta luego, cómo estás, qué tal"
     "property=og:title": "Say hello and goodbye"
     "property=og:description": "How to say hello and goodbye in Spanish: Hola, Buenos días, Buenas tardes, ¿Qué tal?, Hasta luego and Nos vemos, with the right greeting for the time of day."
     "property=og:type": "article"
@@ -15,7 +15,7 @@ myst:
 (a1-how-to-say-hello-and-goodbye)=
 # Say hello and goodbye
 
-To say hello and goodbye in Spanish, a speaker picks the greeting that fits the time of day and closes with *hasta luego* or *adiós*. A short question about the other person usually follows the greeting.
+When you say hello and goodbye, pick the greeting that fits the time of day and close with *hasta luego* or *adiós*. A short question about the other person usually follows the greeting.
 
 Spanish greetings depend on the time of day and Spain's day runs late. Lunch is usually at about two and dinner at nine or ten. So *buenas tardes* lasts until dinner time, not only until the evening starts.
 
@@ -23,11 +23,11 @@ Spanish greetings depend on the time of day and Spain's day runs late. Lunch is 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Hola. \| Hello.` | any time, with anyone |
-| {stack}`Buenos días. \| Good morning.` | from the morning until lunch, about two o'clock |
-| {stack}`Buenas tardes. \| Good afternoon.` | after lunch, until dark or until dinner |
-| {stack}`Buenas noches. \| Good evening. / Good night.` | in the evening, and also when going to bed |
-| {stack}`Buenas. \| Hello.` | casual short form of the three; any time of day |
+| {stack}`Hola. \| Hello.` | Say it at any time, with anyone. |
+| {stack}`Buenos días. \| Good morning.` | Say it from the morning until lunch, about two o'clock. |
+| {stack}`Buenas tardes. \| Good afternoon.` | Say it after lunch, until dark or until dinner. |
+| {stack}`Buenas noches. \| Good evening. / Good night.` | Say it in the evening, and also when you go to bed. |
+| {stack}`Buenas. \| Hello.` | Use it as a casual short form of the three at any time of day. |
 
 A name often follows the greeting,
 
@@ -37,7 +37,7 @@ Buenos días, Karim.
 : Good morning, Karim.
 :::
 
-*Hola* and *buenas* fit any hour, so they are safe when the time of day is unclear.
+*Hola* and *buenas* fit any hour, so they are safe when you are unsure of the time of day.
 
 :::{culture-note}
 People who meet socially usually kiss twice (*dos besos*), one on each cheek. This is common between two women and between a man and a woman who have just been introduced. Two men usually shake hands and so does everyone in a formal setting.
@@ -99,17 +99,17 @@ Buenas tardes, Patricia.
 
 ## Asking how someone is
 
-People ask how the other person is straight after the greeting. The answer is short. *¿Qué tal?* works with everyone. *¿Cómo estás?* is informal (*tú*) and *¿Cómo está?* is formal (*usted*). [Choose between tú and usted](#a1-how-to-choose-between-tu-and-usted) explains which one fits a person. [Say how you feel](#a1-how-to-say-how-you-feel) gives longer answers. To a group, the questions are *¿Cómo están?* (formal, *ustedes*) and *¿Cómo estáis?* (informal, *vosotros*).
+You ask how the other person is straight after the greeting. The answer is short. *¿Qué tal?* works with everyone. *¿Cómo estás?* is informal (*tú*) and *¿Cómo está?* is formal (*usted*). [Choose between tú and usted](#a1-how-to-choose-between-tu-and-usted) explains which one fits the person. [Say how you feel](#a1-how-to-say-how-you-feel) gives longer answers. To a group, the questions are *¿Cómo están?* (formal, *ustedes*) and *¿Cómo estáis?* (informal, *vosotros*).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Qué tal? \| How are you?` | the most common; formal and informal |
-| {stack}`¿Cómo estás? \| How are you?` | informal, to one person |
-| {stack}`¿Cómo está? \| How are you?` | formal, to one person |
-| {stack}`Bien, gracias, ¿y tú? \| Fine, thank you, and you?` | informal answer that returns the question |
-| {stack}`Bien, gracias, ¿y usted? \| Fine, thank you, and you?` | formal answer that returns the question |
-| {stack}`Muy bien. \| Very well.` | a warmer answer |
-| {stack}`Regular. \| So-so.` | neither good nor bad |
+| {stack}`¿Qué tal? \| How are you?` | Use it with everyone. It is the most common. |
+| {stack}`¿Cómo estás? \| How are you?` | Ask it to one person you call *tú*. |
+| {stack}`¿Cómo está? \| How are you?` | Ask it to one person you call *usted*. |
+| {stack}`Bien, gracias, ¿y tú? \| Fine, thank you, and you?` | Answer a *tú* question with it and ask back. |
+| {stack}`Bien, gracias, ¿y usted? \| Fine, thank you, and you?` | Answer an *usted* question with it and ask back. |
+| {stack}`Muy bien. \| Very well.` | Say it for a warmer answer. |
+| {stack}`Regular. \| So-so.` | Say it when things are neither good nor bad. |
 
 :::::{tab-set}
 
@@ -208,17 +208,17 @@ Regular, ¿y tú?
 
 ## Saying goodbye
 
-*Hasta luego* is the most common goodbye. It does not mean that the speakers will meet again soon. A shopkeeper says it to a customer who will not come back for weeks. The other phrases name a time or a mood.
+*Hasta luego* is the most common goodbye. It does not mean that you will meet again soon. A shopkeeper says it to a customer who will not come back for weeks. The other phrases name a time or a mood.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Adiós. \| Goodbye.` | works everywhere; a little more final than *hasta luego* |
-| {stack}`Hasta luego. \| See you later.` | the most common goodbye, even when no new meeting is planned |
-| {stack}`Hasta mañana. \| See you tomorrow.` | the next day is the next meeting |
-| {stack}`Hasta el lunes. \| See you on Monday.` | *hasta el* + a day of the week, in small letters |
-| {stack}`Hasta pronto. \| See you soon.` | warm, for people met again soon |
-| {stack}`Nos vemos. \| See you.` | informal, among friends and family |
-| {stack}`Chao. \| Bye.` | casual, among friends |
+| {stack}`Adiós. \| Goodbye.` | Say it anywhere. It is a little more final than *hasta luego*. |
+| {stack}`Hasta luego. \| See you later.` | Say it as the most common goodbye, even when you plan no new meeting. |
+| {stack}`Hasta mañana. \| See you tomorrow.` | Say it when you meet again the next day. |
+| {stack}`Hasta el lunes. \| See you on Monday.` | Add a day of the week after *hasta el*, in small letters. |
+| {stack}`Hasta pronto. \| See you soon.` | Say it warmly to people you will meet again soon. |
+| {stack}`Nos vemos. \| See you.` | Say it among friends and family. |
+| {stack}`Chao. \| Bye.` | Say it casually among friends. |
 
 :::{ol-examples}
 :presenters: valeria

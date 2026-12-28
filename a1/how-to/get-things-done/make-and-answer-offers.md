@@ -15,7 +15,7 @@ myst:
 (a1-how-to-make-and-answer-offers)=
 # Make and answer offers
 
-To make an offer in Spanish, the question starts with *quieres* or *quiere*: *¿Quieres un café?*. The answer is a thank-you with *sí* or *no*.
+When you make an offer in Spanish, the question starts with *quieres* or *quiere*: *¿Quieres un café?*. The answer is a thank-you with *sí* or *no*.
 
 An invitation to an event is a different thing: [Invite someone and reply](#a1-how-to-invite-someone-and-reply) covers it. An offer is also the other side of a request: [Make and answer requests](#a1-how-to-make-and-answer-requests).
 
@@ -25,13 +25,13 @@ An invitation to an event is a different thing: [Invite someone and reply](#a1-h
 
 | Phrase | Notes |
 |---|---|
-| {stack}`¿Quieres un café? \| Would you like a coffee?` | informal (*tú*); the thing offered comes after the verb |
-| {stack}`¿Quiere un café? \| Would you like a coffee?` | polite (*usted*) |
-| {stack}`¿Quieres algo de beber? \| Would you like something to drink?` | *algo de beber* means "something to drink" |
-| {stack}`¿Te ayudo? \| Shall I help you?` | fixed phrase; informal |
-| {stack}`¿Necesita ayuda? \| Do you need help?` | the polite offer of help |
-| {stack}`Toma. / Tome. \| Here you are.` | fixed forms; handing something over; *Toma* to a friend, *Tome* politely |
-| {stack}`¿De verdad? / ¿Seguro? \| Really? / Sure?` | when someone says no; asks once more |
+| {stack}`¿Quieres un café? \| Would you like a coffee?` | Use it with a friend (*tú*). The thing you offer comes after the verb. |
+| {stack}`¿Quiere un café? \| Would you like a coffee?` | Use it with someone you address as *usted*. |
+| {stack}`¿Quieres algo de beber? \| Would you like something to drink?` | *Algo de beber* means "something to drink". |
+| {stack}`¿Te ayudo? \| Shall I help you?` | A fixed phrase for a friend. |
+| {stack}`¿Necesita ayuda? \| Do you need help?` | Use it to offer help politely. |
+| {stack}`Toma. / Tome. \| Here you are.` | Fixed forms for handing something over. Say *Toma* to a friend and *Tome* politely. |
+| {stack}`¿De verdad? / ¿Seguro? \| Really? / Sure?` | Say it once more when someone says no. |
 
 :::::{tab-set}
 
@@ -138,12 +138,12 @@ At a Spanish table, the host often offers again after a *no*. A second *No, grac
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Sí, gracias. \| Yes, thank you.` | accepts |
-| {stack}`Sí, por favor. \| Yes, please.` | accepts; a little warmer |
-| {stack}`No, gracias. \| No, thank you.` | refuses; short |
-| {stack}`No, muchas gracias. \| No, thank you very much.` | a warmer no |
-| {stack}`Muy amable. \| That's very kind.` | thanks for the offer |
-| {stack}`Es usted muy amable. \| You're very kind.` | polite (*usted*) |
+| {stack}`Sí, gracias. \| Yes, thank you.` | Say it to accept. |
+| {stack}`Sí, por favor. \| Yes, please.` | Say it to accept a little more warmly. |
+| {stack}`No, gracias. \| No, thank you.` | Say it to refuse in a few words. |
+| {stack}`No, muchas gracias. \| No, thank you very much.` | Say it for a warmer no. |
+| {stack}`Muy amable. \| That's very kind.` | Say it to thank someone for the offer. |
+| {stack}`Es usted muy amable. \| You're very kind.` | Say it to thank someone you address as *usted*. |
 
 :::{audio-examples}
 :track: a1/how-to/make-and-answer-offers-answers
