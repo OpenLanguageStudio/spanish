@@ -473,8 +473,8 @@ wheels = [
 
 [[package]]
 name = "open-language"
-version = "0.47.0"
-source = { git = "https://github.com/OpenLanguageStudio/open-language?rev=v0.47.0#c6d53ae60bec846bed79ec95e3b4e07af7b6751e" }
+version = "0.49.0"
+source = { git = "https://github.com/OpenLanguageStudio/open-language?rev=v0.49.0#5378efdc7a8266147c0f0e7059fcde2c4d978d61" }
 dependencies = [
     { name = "markdown-it-py" },
     { name = "mdit-py-plugins" },
@@ -782,7 +782,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "open-language", extras = ["render"], git = "https://github.com/OpenLanguageStudio/open-language?rev=v0.47.0" }]
+requires-dist = [{ name = "open-language", extras = ["render"], git = "https://github.com/OpenLanguageStudio/open-language?rev=v0.49.0" }]
 
 [[package]]
 name = "sphinx"
